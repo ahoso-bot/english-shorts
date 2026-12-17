@@ -89,6 +89,9 @@ def load_pending_items(csv_path: Path, uploaded: Dict[str, Any]) -> List[Dict[st
 
 
 def upload_longform_video(youtube, item: Dict[str, Any], publish_at_iso: Optional[str]) -> str:
+    import random
+    import time
+    from googleapiclient.errors import HttpError
     from googleapiclient.http import MediaFileUpload
 
     status_body: Dict[str, Any] = {
@@ -110,27 +113,60 @@ def upload_longform_video(youtube, item: Dict[str, Any], publish_at_iso: Optiona
         "status": status_body,
     }
 
-    media = MediaFileUpload(str(item["video_path"]), mimetype="video/mp4", resumable=True)
+    # 8 MB chunks (multiple of 256 KB) with exponential backoff for resilient 500MB+ CI uploads
+    media = MediaFileUpload(
+        str(item["video_path"]),
+        mimetype="video/mp4",
+        chunksize=8 * 1024 * 1024,
+        resumable=True,
+    )
     request = youtube.videos().insert(part="snippet,status", body=body, media_body=media)
 
+    retryable_statuses = {429, 500, 502, 503, 504}
+    max_retries = 6
     response = None
+    retry = 0
     while response is None:
-        status, response = request.next_chunk()
-        if status:
-            print(f"  Upload progress: {int(status.progress() * 100)}%")
+        try:
+            status, response = request.next_chunk()
+            retry = 0
+            if status:
+                print(f"  Upload progress: {int(status.progress() * 100)}%")
+        except HttpError as e:
+            code = getattr(getattr(e, "resp", None), "status", None)
+            if code in retryable_statuses and retry < max_retries:
+                retry += 1
+                sleep_s = (2 ** retry) + random.uniform(0.5, 2.0)
+                print(f"  Transient HTTP {code} during upload; retrying in {sleep_s:.1f}s ({retry}/{max_retries})...")
+                time.sleep(sleep_s)
+            else:
+                raise
+        except Exception as e:
+            if retry < max_retries:
+                retry += 1
+                sleep_s = (2 ** retry) + random.uniform(0.5, 2.0)
+                print(f"  Transient network error ({e}); retrying in {sleep_s:.1f}s ({retry}/{max_retries})...")
+                time.sleep(sleep_s)
+            else:
+                raise
 
     video_id = response["id"]
     print(f"  Uploaded OK! Video ID: {video_id} (https://www.youtube.com/watch?v={video_id})")
 
     if item.get("thumbnail_path") and item["thumbnail_path"].exists():
-        try:
-            youtube.thumbnails().set(
-                videoId=video_id,
-                media_body=MediaFileUpload(str(item["thumbnail_path"]), mimetype="image/png"),
-            ).execute()
-            print("  1280x720 custom thumbnail attached.")
-        except Exception as e:
-            print(f"  Note: Thumbnail upload skipped ({e})")
+        for t_try in range(1, 4):
+            try:
+                youtube.thumbnails().set(
+                    videoId=video_id,
+                    media_body=MediaFileUpload(str(item["thumbnail_path"]), mimetype="image/png"),
+                ).execute()
+                print("  1280x720 custom thumbnail attached.")
+                break
+            except Exception as e:
+                if t_try < 3:
+                    time.sleep(2 ** t_try)
+                else:
+                    print(f"  Note: Thumbnail upload skipped ({e})")
 
     return video_id
 

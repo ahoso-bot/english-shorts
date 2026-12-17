@@ -251,9 +251,11 @@ def select_ordered_quotes(
     # Sort unused: theme-matched first (higher overlap first), preserving bank order within ties
     unused_sorted = sorted(unused_items, key=lambda q: (-_theme_score(q),))
 
-    # If no history is tracked (stateless run), rotate unused_sorted by episode so episodes stay distinct
+    # If no history is tracked (stateless cloud run), use a fixed 12-quote stride per episode
+    # so parallel mixed-preset episodes (6, 8, or 12 quotes) never collide across 10 consecutive episodes
     if not used_list and episode and episode > 1 and unused_sorted:
-        rot = ((episode - 1) * sessions * quotes_per_break) % len(unused_sorted)
+        stride = max(12, sessions * quotes_per_break)
+        rot = ((episode - 1) * stride) % len(unused_sorted)
         unused_sorted = unused_sorted[rot:] + unused_sorted[:rot]
 
     # Fallback tail: least-recently-used first, with theme match as tie-breaker
