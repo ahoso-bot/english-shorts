@@ -31,6 +31,27 @@ from pathlib import Path
 from typing import Any, Dict
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
+
+
+def _load_dotenv_if_present() -> None:
+    """Auto-load local .env into os.environ (without overwriting explicit env vars / CI secrets)."""
+    env_path = ROOT_DIR / ".env"
+    if not env_path.exists():
+        return
+    try:
+        for raw_line in env_path.read_text(encoding="utf-8").splitlines():
+            line = raw_line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            key, val = line.split("=", 1)
+            key = key.strip()
+            val = val.strip().strip('"').strip("'")
+            if key and val:
+                os.environ.setdefault(key, val)
+    except Exception:
+        pass
+
+
 ASSET_PREFIXES = [
     "assets/pomodoro_bg",
     "assets/pomodoro_bgm",
@@ -48,12 +69,26 @@ def _get_s3_client():
         print("Error: boto3 is required for Cloudflare R2 sync. Install with: pip install boto3", file=sys.stderr)
         sys.exit(1)
 
+    _load_dotenv_if_present()
     endpoint = os.environ.get("R2_ENDPOINT_URL", "").strip()
     key_id = os.environ.get("R2_ACCESS_KEY_ID", "").strip()
     secret = os.environ.get("R2_SECRET_ACCESS_KEY", "").strip()
     bucket = os.environ.get("R2_BUCKET_NAME", "").strip()
-    if not all([endpoint, key_id, secret, bucket]):
-        print("Error: Missing R2_ENDPOINT_URL / R2_ACCESS_KEY_ID / R2_SECRET_ACCESS_KEY / R2_BUCKET_NAME.", file=sys.stderr)
+    missing = [
+        name for name, val in [
+            ("R2_ENDPOINT_URL", endpoint),
+            ("R2_ACCESS_KEY_ID", key_id),
+            ("R2_SECRET_ACCESS_KEY", secret),
+            ("R2_BUCKET_NAME", bucket),
+        ]
+        if not val or val.startswith("your_")
+    ]
+    if missing:
+        print(
+            f"Error: Missing {', '.join(missing)}.\n"
+            f"Tip: Add them once to {ROOT_DIR / '.env'} (gitignored) so you never need to re-export them.",
+            file=sys.stderr,
+        )
         sys.exit(1)
 
     client = boto3.client(
