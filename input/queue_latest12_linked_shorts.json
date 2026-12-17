@@ -1,0 +1,1444 @@
+[
+  {
+    "sentence": "The more that is learnt about what the poor really need and want, the clearer it becomes that the family is more vital for them than for anybody else.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      [
+        "The more that is learnt",
+        "yellow"
+      ],
+      [
+        "about what the poor really need and want,",
+        "white"
+      ],
+      [
+        "the clearer it becomes",
+        "yellow"
+      ],
+      [
+        "that the family is more vital",
+        "cyan"
+      ],
+      [
+        "for them than for anybody else.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "貧しい人々が真に必要とし求めているものについて学べば学ぶほど、家族が他の誰にとってよりも彼らにとって極めて重要であることが、ますます明らかになる。",
+    "literal_translation": "貧しい人々が実際に必要とし欲しているものについて学ばれることが多ければ多いほど、家族が他の誰にとってもよりも彼らにとってより不可欠であるということが、より明確になる。",
+    "translation_lines": [
+      [
+        "貧しい人々が真に求めるものを知るほど、",
+        "white"
+      ],
+      [
+        "誰よりも彼らにとって家族こそが",
+        "white"
+      ],
+      [
+        "不可欠であると、より明白になる。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "the 比較級 ~, the 比較級 … ＋ 形式主語 it",
+    "answer_narration": "つなげると、貧しい人々が真に求めるものを知るほど、誰よりも彼らにとって家族が不可欠だと、より明白になる、となります。",
+    "grammar_summary": "the 比較級 S V, the 比較級 S V（〜すればするほど…）構文。後半節の it becomes clearer that ~ は形式主語 it を用いた構文で、clearer が the と共に文頭に出ている。than for anybody else は for them との対比。",
+    "core_phrase": "The more ~, the clearer it becomes that ...",
+    "core_meaning": "〜するほど、…であることがより明確になる",
+    "key_points": [
+      "The more ..., the clearer ...：比例構文（〜するほど、ますます…）",
+      "the clearer it becomes that ~：形式主語 it（that節が真主語）",
+      "for them than for anybody else：前置詞句どうしの対比"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / THE MORE THE",
+        "stamp": "比例 ＋ 形式主語",
+        "focus_phrase": "The more ... the clearer it becomes that",
+        "main_lines": [
+          [
+            "The more ~ ＝ 学べば学ぶほど",
+            "white"
+          ],
+          [
+            "the clearer [it] becomes [that ~]",
+            "yellow"
+          ],
+          [
+            "＝ that以下であることが明白になる",
+            "cyan"
+          ]
+        ],
+        "sub_text": "it becomes clearer that の clearer が前置",
+        "narration": "the 比較級が2つの比例構文。後半は it becomes clearer that の clearer が前に出た形です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PROPORTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / THAN FOR",
+        "stamp": "前置詞句の対比",
+        "focus_phrase": "more vital for them than for anybody else",
+        "main_lines": [
+          [
+            "more vital [for them]",
+            "white"
+          ],
+          [
+            "than [for anybody else]",
+            "yellow"
+          ],
+          [
+            "＝ 他の誰にとってよりも彼らにとって",
+            "cyan"
+          ]
+        ],
+        "sub_text": "for them と for anybody else の対応",
+        "narration": "than の後ろに for があるのは for them と対比しているから。誰にとってよりも彼らにとって、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PARALLEL",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "the 比較級, the 比較級",
+        "yellow"
+      ],
+      [
+        "形式主語 it と that節の呼応",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "the 比較級が2つで比例、than の後の前置詞の一致を見る。復習用に、いいねと保存をして覚えてね。",
+    "source_longform_title": "「The more ~, the clearer it becomes that」比例構文×形式主語の難関和訳を完全解剖"
+  },
+  {
+    "sentence": "The picture that emerges from the process is a structure of space.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      [
+        "The picture",
+        "yellow"
+      ],
+      [
+        "that emerges from the process",
+        "cyan"
+      ],
+      [
+        "is a structure of space.",
+        "yellow"
+      ]
+    ],
+    "natural_translation": "その過程から浮かび上がってくる全体像は、空間の構造である。",
+    "literal_translation": "そのプロセスから現れる絵（全体像）は、空間の構造である。",
+    "translation_lines": [
+      [
+        "その過程から浮かび上がってくる",
+        "white"
+      ],
+      [
+        "全体像は、",
+        "white"
+      ],
+      [
+        "空間の構造である。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "picture（絵ではなく『全体像・状況』）",
+    "answer_narration": "つなげると、その過程から浮かび上がってくる全体像は、空間の構造である、となります。",
+    "grammar_summary": "主語 The picture を関係代名詞節 that emerges from the process が修飾し、動詞 is に続く SVC 構造。picture は『絵・写真』だけでなく『全体像・情勢・見取り図』の意味で頻出。",
+    "core_phrase": "The picture that emerges",
+    "core_meaning": "浮かび上がってくる全体像",
+    "key_points": [
+      "The picture (that emerges ~) is ...：主語と動詞の骨格",
+      "picture：絵ではなく『全体像・状況』",
+      "emerge from ~：〜から現れる・浮かび上がる"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / SKELETON",
+        "stamp": "主語と動詞",
+        "focus_phrase": "The picture that emerges ... is",
+        "main_lines": [
+          [
+            "S ＝ The picture [that emerges ~]",
+            "white"
+          ],
+          [
+            "V ＝ is ／ C ＝ a structure of space",
+            "yellow"
+          ],
+          [
+            "＝ 浮かび上がる像は空間の構造だ",
+            "cyan"
+          ]
+        ],
+        "sub_text": "that節を挟んだシンプルなSVC構文",
+        "narration": "that 節を挟んで動詞は is。過程から浮かび上がる像は、空間の構造である、というシンプルな文型です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PICTURE",
+        "stamp": "picture の意味",
+        "focus_phrase": "The picture that emerges",
+        "main_lines": [
+          [
+            "× 過程から現れる絵画",
+            "strike"
+          ],
+          [
+            "picture ＝ 全体像・状況・情勢",
+            "yellow"
+          ],
+          [
+            "＝ 浮かび上がってくる全体像",
+            "cyan"
+          ]
+        ],
+        "sub_text": "文脈に応じた抽象的な訳語の選択",
+        "narration": "picture は絵画ではなく全体像や情勢。思考や理論の文脈では、全体像、と訳すと綺麗です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCABULARY",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "picture ＝ 全体像・状況",
+        "yellow"
+      ],
+      [
+        "that節を外して SVC を掴む",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "picture は全体像、that 節を外して主語と動詞を見る。復習用に、いいねと保存をして覚えてね。",
+    "source_longform_title": "「picture＝絵」と訳すな！関係代名詞を挟むSVC骨格と抽象名詞の訳し方を完全解剖"
+  },
+  {
+    "sentence": "It is natural to assume that someone must give orders to make sure that the \"right\" products are produced in the \"right\" amounts and available at the \"right\" places.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      [
+        "It is natural to assume that",
+        "white"
+      ],
+      [
+        "someone must give orders",
+        "yellow"
+      ],
+      [
+        "to make sure that",
+        "cyan"
+      ],
+      [
+        "the \"right\" products are produced",
+        "white"
+      ],
+      [
+        "in the \"right\" amounts",
+        "white"
+      ],
+      [
+        "and available at the \"right\" places.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "「適切な」製品が「適切な」量だけ生産され「適切な」場所で手に入るように、誰かが指示を出さねばならないと思い込むのも無理はない。",
+    "literal_translation": "「適切な」製品が「適切な」量で生産され、「適切な」場所で入手可能であることを確実にするために誰かが命令を出さなければならないと仮定することは自然である。",
+    "translation_lines": [
+      [
+        "「適切な」製品が適量生産され、",
+        "white"
+      ],
+      [
+        "適所で手に入るよう誰かが指示を",
+        "white"
+      ],
+      [
+        "出すはずだと考えるのも無理はない。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "make sure that ~（〜であることを確実にする）",
+    "answer_narration": "つなげると、適切な製品が適量生産され適所で手に入るよう、誰かが指示を出すはずだと考えるのも無理はない、となります。",
+    "grammar_summary": "It is natural to assume that ~ は『〜と考えるのも無理はない・当然だ』。to make sure that は目的を表す不定詞。that節内で are produced（受動態）と (are) available（形容詞）が and で並列している。",
+    "core_phrase": "to make sure that ~",
+    "core_meaning": "〜であることを確実にするために",
+    "key_points": [
+      "It is natural to assume that ~：〜と考えるのも自然だ（無理はない）",
+      "to make sure that ~：〜を確実にするために（目的の不定詞）",
+      "are produced and (are) available：述語の並列"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / MAKE SURE",
+        "stamp": "make sure that",
+        "focus_phrase": "orders to make sure that",
+        "main_lines": [
+          [
+            "give orders ← [to make sure that ~]",
+            "white"
+          ],
+          [
+            "make sure that ~ ＝ 〜を確実にする",
+            "yellow"
+          ],
+          [
+            "＝ 確実に〜となるよう指示を出す",
+            "cyan"
+          ]
+        ],
+        "sub_text": "to make sure は目的を表す",
+        "narration": "to make sure that は、確実に〜となるように。指示を出す目的を後ろから説明しています。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PURPOSE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PARALLEL PREDICATE",
+        "stamp": "are produced and available",
+        "focus_phrase": "are produced ... and available",
+        "main_lines": [
+          [
+            "products [are produced in ~ amounts]",
+            "white"
+          ],
+          [
+            "and [(are) available at ~ places]",
+            "yellow"
+          ],
+          [
+            "＝ 生産され、手に入るように",
+            "cyan"
+          ]
+        ],
+        "sub_text": "are が省略された述語の並列",
+        "narration": "are produced と (are) available の並列。適切な量で生産され、適切な場所で入手可能になる、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PARALLEL",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "It is natural to assume that ~",
+        "yellow"
+      ],
+      [
+        "make sure that ＝ 〜を確実にする",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "make sure that は確実にする、述語の並列を見抜く。復習用に、いいねと保存をして覚えてね。",
+    "source_longform_title": "「are produced and available」省略された並列と to make sure that を完全解剖"
+  },
+  {
+    "sentence": "Yet, in spite of these and other major differences, Australia and the United States have more in common with each other than either one has with most of the rest of the world.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      [
+        "Yet, in spite of these and other major differences,",
+        "white"
+      ],
+      [
+        "Australia and the United States",
+        "yellow"
+      ],
+      [
+        "have more in common with each other",
+        "yellow"
+      ],
+      [
+        "than either one has",
+        "cyan"
+      ],
+      [
+        "with most of the rest of the world.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "しかし、こうした相違や他の大きな違いにもかかわらず、オーストラリアとアメリカは、世界の他の大部分の国々と共有する共通点よりも、互いに共有する共通点の方が多い。",
+    "literal_translation": "しかしながら、これらや他の主要な違いにもかかわらず、オーストラリアと合衆国は、世界の残りの大部分とどちらか一方が持っているよりも、お互いにより多くの共通点を持っている。",
+    "translation_lines": [
+      [
+        "大きな違いがあるにもかかわらず、",
+        "white"
+      ],
+      [
+        "豪と米は、世界の他の大半の国と",
+        "white"
+      ],
+      [
+        "共有するより多くの共通点を持つ。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "have more in common with A than B",
+    "answer_narration": "つなげると、大きな違いがあるにもかかわらず、豪と米は、世界の他の大半の国と共有するより多くの共通点を持つ、となります。",
+    "grammar_summary": "have A in common with B（Bと共通してAを持つ）の比較級 have more in common with A than with B。Australia and the United States（二国間）と either one has with ~（一方が他国と）を比較している。",
+    "core_phrase": "have more in common with A than B",
+    "core_meaning": "BとよりAと共通点が多い",
+    "key_points": [
+      "have ~ in common with ...：…と共通して〜を持つ",
+      "more in common with each other than either one has with ~：比較構造",
+      "in spite of ~：〜にもかかわらず"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / IN COMMON",
+        "stamp": "have in common",
+        "focus_phrase": "have more in common with each other",
+        "main_lines": [
+          [
+            "have [more] in common with each other",
+            "white"
+          ],
+          [
+            "have ~ in common with ...",
+            "yellow"
+          ],
+          [
+            "＝ 互いに多くの共通点を持つ",
+            "cyan"
+          ]
+        ],
+        "sub_text": "more は共通点が多いという比較級",
+        "narration": "have in common with は〜と共通点を持つ。more が入って、お互いにより多くの共通点を持つ、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / COMPARISON",
+        "stamp": "than 以下の対比",
+        "focus_phrase": "than either one has with",
+        "main_lines": [
+          [
+            "have more with each other",
+            "white"
+          ],
+          [
+            "than [either one has with the world]",
+            "yellow"
+          ],
+          [
+            "＝ 他の国々と共有するよりも",
+            "cyan"
+          ]
+        ],
+        "sub_text": "each other と either one has with ~ の比較",
+        "narration": "豪米の二国間で共有する点の方が、世界の他の大部分の国々と共有する点よりも多い、という比較です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "COMPARISON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "have more in common with A than B",
+        "yellow"
+      ],
+      [
+        "＝ BとよりAと共通点が多い",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "have in common with は共通点を持つ、than 以下の対比を捉える。復習用に、いいねと保存をして覚えてね。",
+    "source_longform_title": "「have more in common with A than B」長い比較対象を一瞬で整理する英文解釈"
+  },
+  {
+    "sentence": "The Japanese perception of shape and arrangement of what are to us empty spaces, appears in many aspects of their life.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      [
+        "The Japanese perception",
+        "yellow"
+      ],
+      [
+        "of shape and arrangement",
+        "white"
+      ],
+      [
+        "of what are to us empty spaces,",
+        "cyan"
+      ],
+      [
+        "appears in many aspects",
+        "yellow"
+      ],
+      [
+        "of their life.",
+        "white"
+      ]
+    ],
+    "natural_translation": "私たちにとっては空白の空間であるものの形や配置に対する日本人の認識は、彼らの生活の多くの側面に現れている。",
+    "literal_translation": "私たちにとって何が空虚な空間であるかの形と配置に関する日本人の知覚は、彼らの生活の多くの側面に現れる。",
+    "translation_lines": [
+      [
+        "私たちには余白にすぎないものの",
+        "white"
+      ],
+      [
+        "形や配置に対する日本人の感覚は、",
+        "white"
+      ],
+      [
+        "生活の多くの側面に現れている。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "what are (to us) empty spaces（to us の挿入）",
+    "answer_narration": "つなげると、私たちには余白にすぎないものの形や配置に対する日本人の感覚は、生活の多くの側面に現れている、となります。",
+    "grammar_summary": "what are to us empty spaces は関係代名詞 what 節で、to us（私たちにとっては）が挿入されている（what are empty spaces to us）。主語 The Japanese perception ... に対して動詞は appears。",
+    "core_phrase": "what are to us empty spaces",
+    "core_meaning": "私たちにとっての空白空間であるもの",
+    "key_points": [
+      "what are (to us) empty spaces：to us の挿入",
+      "S ＝ The Japanese perception ... ／ V ＝ appears",
+      "aspects of life：生活の側面"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / INSERTION",
+        "stamp": "to us の挿入を外す",
+        "focus_phrase": "what are to us empty spaces",
+        "main_lines": [
+          [
+            "what are (to us) empty spaces",
+            "white"
+          ],
+          [
+            "外すと what are empty spaces",
+            "yellow"
+          ],
+          [
+            "＝ 私たちにとって空白であるもの",
+            "cyan"
+          ]
+        ],
+        "sub_text": "関係代名詞 what 節の中の挿入句",
+        "narration": "to us は挿入。外すと what are empty spaces。私たちにとって余白であるもの、と解釈します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / SKELETON",
+        "stamp": "主語と動詞",
+        "focus_phrase": "The Japanese perception ... appears",
+        "main_lines": [
+          [
+            "S ＝ The Japanese perception",
+            "white"
+          ],
+          [
+            "V ＝ appears in many aspects",
+            "yellow"
+          ],
+          [
+            "＝ 日本人の認識は多くの面に現れる",
+            "cyan"
+          ]
+        ],
+        "sub_text": "長い of 句を抜いた文の骨格",
+        "narration": "perception に対して動詞は appears。余白の配置に対する日本人の感覚は、生活の多くの面に現れるのです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "what are (to us) ~",
+        "yellow"
+      ],
+      [
+        "挿入を外して骨格を捉える",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "to us は挿入、perception に対する動詞は appears。復習用に、いいねと保存をして覚えてね。",
+    "source_longform_title": "「what are to us empty spaces」挿入句を見抜く難関和訳を完全解剖"
+  },
+  {
+    "sentence": "It is language, more obviously than anything else, that distinguishes man from the rest of the animal world.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      [
+        "It is language,",
+        "yellow"
+      ],
+      [
+        "more obviously than anything else,",
+        "cyan"
+      ],
+      [
+        "that distinguishes man",
+        "yellow"
+      ],
+      [
+        "from the rest of the animal world.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "人間を他の動物界から明確に区別しているのは、他の何よりも明らかに言語である。",
+    "literal_translation": "他の何よりも明白に、人間を動物世界の残りから区別するのは言語である。",
+    "translation_lines": [
+      [
+        "人間を他の動物たちから区別しているのは、",
+        "white"
+      ],
+      [
+        "他の何よりも明らかに、",
+        "white"
+      ],
+      [
+        "言語なのだ。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "It is A that ~（強調構文）＋ 比較級の挿入",
+    "answer_narration": "つなげると、人間を他の動物から区別しているのは、他の何よりも明らかに言語なのだ、となります。",
+    "grammar_summary": "It is language ... that distinguishes man ~ の強調構文で、強調される language の直後に比較表現 more obviously than anything else（他の何よりも明らかに）が挿入されている。distinguish A from B は『AをBと区別する』。",
+    "core_phrase": "It is A that ~ / distinguish A from B",
+    "core_meaning": "〜なのはAだ / AをBと区別する",
+    "key_points": [
+      "It is language that distinguishes ~：強調構文",
+      "more obviously than anything else：他の何よりも明らかに（挿入）",
+      "distinguish A from B：AをBから区別する"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / CLEFT",
+        "stamp": "強調構文と挿入",
+        "focus_phrase": "It is language ... that distinguishes",
+        "main_lines": [
+          [
+            "It is [language] (挿入) that distinguishes",
+            "white"
+          ],
+          [
+            "It is と that を外すと文が成立",
+            "yellow"
+          ],
+          [
+            "＝ 区別しているのは言語なのだ",
+            "cyan"
+          ]
+        ],
+        "sub_text": "Language distinguishes man ~ の強調",
+        "narration": "It is と that を外すと成立する強調構文。間に挿入を挟みつつ、人間を分けるのは言語だ、と強調します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CLEFT",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / DISTINGUISH FROM",
+        "stamp": "distinguish A from B",
+        "focus_phrase": "distinguishes man from the rest",
+        "main_lines": [
+          [
+            "distinguish [man] from [the rest]",
+            "white"
+          ],
+          [
+            "from ＝ 〜と（区別・分離）",
+            "yellow"
+          ],
+          [
+            "＝ 人間を他の動物界から区別する",
+            "cyan"
+          ]
+        ],
+        "sub_text": "from は「分離・区別」を表す",
+        "narration": "distinguish A from B で AをBと区別する。from の分離のイメージを意識して訳しましょう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "It is A that ~（強調構文）",
+        "yellow"
+      ],
+      [
+        "distinguish A from B（AをBと区別）",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "It is that は強調構文、distinguish A from B は区別する。復習用に、いいねと保存をして覚えてね。",
+    "source_longform_title": "「It is language, more obviously than ~, that」挿入付き強調構文を完全解剖"
+  },
+  {
+    "sentence": "Nothing makes them happier than to say that Japanese is untranslatable.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      [
+        "Nothing makes them happier",
+        "yellow"
+      ],
+      [
+        "than to say that",
+        "cyan"
+      ],
+      [
+        "Japanese is untranslatable.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "日本語は翻訳不可能だと言うことほど、彼らを喜ばせるものはない。",
+    "literal_translation": "日本語が翻訳不可能であると言うことよりも彼らをより幸福にするものは何もない。",
+    "translation_lines": [
+      [
+        "日本語は翻訳不可能だと言うことほど、",
+        "white"
+      ],
+      [
+        "彼らを喜ばせるものは",
+        "white"
+      ],
+      [
+        "何もない。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "Nothing makes ... happier than ~（否定主語＋比較級＝最上級）",
+    "answer_narration": "つなげると、日本語は翻訳不可能だと言うことほど、彼らを喜ばせるものは何もない、となります。",
+    "grammar_summary": "Nothing ＋ 比較級 ＋ than ~ は『〜ほど…なものはない』という最上級相当の表現。make O C は『OをCにする』。than の後は不定詞 to say that ~ で、文頭の Nothing と呼応している。",
+    "core_phrase": "Nothing makes ... happier than to say",
+    "core_meaning": "〜と言うことほど喜ばしいものはない",
+    "key_points": [
+      "Nothing ＋ 比較級 ＋ than：〜ほど…なものはない（最上級の意味）",
+      "make them happier：彼らをより幸せにする（make O C）",
+      "untranslatable：翻訳できない"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / NEGATIVE COMPARATIVE",
+        "stamp": "否定主語 ＋ 比較級",
+        "focus_phrase": "Nothing makes ... happier than",
+        "main_lines": [
+          [
+            "Nothing is more ~ than A",
+            "white"
+          ],
+          [
+            "否定主語 ＋ 比較級 ＝ 最上級",
+            "yellow"
+          ],
+          [
+            "＝ Aほど喜ばせるものはない",
+            "cyan"
+          ]
+        ],
+        "sub_text": "最も喜ばしいことは A である",
+        "narration": "Nothing と happier の組み合わせは最上級。日本語は翻訳不可能だと言うことほど喜ぶものはない、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SUPERLATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / MAKE O C",
+        "stamp": "使役動詞 make",
+        "focus_phrase": "makes them happier",
+        "main_lines": [
+          [
+            "make [them] [happier]",
+            "white"
+          ],
+          [
+            "O ＝ them ／ C ＝ happier",
+            "yellow"
+          ],
+          [
+            "＝ 彼らを幸せにする・喜ばせる",
+            "cyan"
+          ]
+        ],
+        "sub_text": "第5文型 make O C",
+        "narration": "make them happier で彼らをより幸せにする。彼らにとって最も嬉しいことだ、という意味になります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR FOCUS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "Nothing ＋ 比較級 ＋ than",
+        "yellow"
+      ],
+      [
+        "＝ 〜ほど…なものはない（最上級）",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "Nothing と比較級で最上級、make O C で喜ばせる。復習用に、いいねと保存をして覚えてね。",
+    "source_longform_title": "「Nothing makes them happier than to say」否定主語×比較級＝最上級を完全解剖"
+  },
+  {
+    "sentence": "Those who had wells in their gardens would not give away a drop, as they feared if they did theirs, too, would run dry.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      [
+        "Those who had wells in their gardens",
+        "white"
+      ],
+      [
+        "would not give away a drop,",
+        "yellow"
+      ],
+      [
+        "as they feared",
+        "white"
+      ],
+      [
+        "if they did",
+        "cyan"
+      ],
+      [
+        "theirs, too, would run dry.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "庭に井戸を持っている人々は一滴も分け与えようとしなかった。もしそうすれば自分たちの井戸も干上がってしまうのではないかと恐れたからである。",
+    "literal_translation": "庭に井戸を持っていた人々は一滴も与えようとしなかった。もしそうすれば自分たちのものもまた干上がるだろうと彼らが恐れたからである。",
+    "translation_lines": [
+      [
+        "庭に井戸を持つ人々は一滴も譲ろうと",
+        "white"
+      ],
+      [
+        "しなかった。そうすれば自分の井戸も",
+        "white"
+      ],
+      [
+        "干上がると恐れたからである。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "挿入 if they did ＋ 代動詞 did",
+    "answer_narration": "つなげると、庭に井戸を持つ人々は一滴も譲ろうとしなかった。そうすれば自分の井戸も干上がると恐れたからである、となります。",
+    "grammar_summary": "Those who ~ は『〜な人々』。would not は拒絶（どうしても〜しようとしなかった）。feared の目的語である that 節（that省略）の中に、仮定の if they did（did＝gave away a drop）が挿入されている。theirs は their wells の代名詞、run dry は『干上がる』。",
+    "core_phrase": "feared if they did, theirs would ...",
+    "core_meaning": "もしそうすれば自分のも…になると恐れた",
+    "key_points": [
+      "Those who ~：〜な人々（先行詞 Those）",
+      "would not：どうしても〜しようとしなかった（拒絶）",
+      "feared (that) if they did, theirs ...：feared that節内の if 節挿入",
+      "did ＝ gave away a drop（代動詞）／ theirs ＝ their wells"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / INSERTION IF",
+        "stamp": "feared の中の if 節",
+        "focus_phrase": "feared if they did theirs ... would run dry",
+        "main_lines": [
+          [
+            "feared (that) [if they did] [theirs would]",
+            "white"
+          ],
+          [
+            "did ＝ 分け与えたら（代動詞）",
+            "yellow"
+          ],
+          [
+            "＝ そうすれば自分のも干上がると恐れた",
+            "cyan"
+          ]
+        ],
+        "sub_text": "that節の内部に条件節が挿入された構造",
+        "narration": "feared の後の that 節に if 節が挿入。分け与えたら自分の井戸も干上がると恐れた、という構造です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / WOULD NOT",
+        "stamp": "拒絶の would not",
+        "focus_phrase": "would not give away a drop",
+        "main_lines": [
+          [
+            "would not ＝ どうしても〜しようとしなかった",
+            "white"
+          ],
+          [
+            "give away ＝ 分け与える",
+            "yellow"
+          ],
+          [
+            "＝ 一滴も譲ろうとしなかった",
+            "cyan"
+          ]
+        ],
+        "sub_text": "強い拒絶を表す過去の would not",
+        "narration": "would not は強い拒絶。一滴も分け与えようとしなかった、という断固とした意志を表します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR FOCUS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "feared (that) if they did ~",
+        "yellow"
+      ],
+      [
+        "would not ＝ どうしても〜しなかった（拒絶）",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "that節内の if節挿入を見抜く、would not は拒絶。復習用に、いいねと保存をして覚えてね。",
+    "source_longform_title": "「feared if they did theirs, too, would run dry」挿入if節×代動詞×拒絶would notを完全解剖"
+  },
+  {
+    "sentence": "No one can tell another person in any definite way how he should think, any more than how he ought to breathe or to have his blood circulate.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      [
+        "No one can tell another person",
+        "yellow"
+      ],
+      [
+        "in any definite way how he should think,",
+        "white"
+      ],
+      [
+        "any more than",
+        "yellow"
+      ],
+      [
+        "how he ought to breathe",
+        "cyan"
+      ],
+      [
+        "or to have his blood circulate.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "人がどう息を吸うべきか、あるいは血液をどう循環させるべきかを指示できないのと同様に、人がどう考えるべきかを明確に指図できる人など誰もいない。",
+    "literal_translation": "人がどのように呼吸すべきか、あるいは自分の血液を循環させるべきかを教えることができないのと同様に、いかなる明確な方法においても人がどのように考えるべきかを他の人に教えることができる人は誰もいない。",
+    "translation_lines": [
+      [
+        "呼吸や血液の循環を指示できないのと",
+        "white"
+      ],
+      [
+        "同様に、人がどう考えるべきかを明確に",
+        "white"
+      ],
+      [
+        "指図できる人など誰もいない。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "not ... any more than ~（クジラ構文：〜でないのと同様に…でない）",
+    "answer_narration": "つなげると、呼吸や血液の循環を指示できないのと同様に、人がどう考えるべきかを明確に指図できる人など誰もいない、となります。",
+    "grammar_summary": "No one can ... any more than ~ は【not ... any more than ~】の発展形（クジラ構文）。否定主語 No one を受けて『〜でないのと同様に、…でない』と訳す。後半の have his blood circulate は使役 have ＋ O ＋ 原形不定詞。",
+    "core_phrase": "No one can ... any more than ~",
+    "core_meaning": "〜でないのと同様に…でない（クジラ構文）",
+    "key_points": [
+      "No one can ... any more than ~：クジラ構文の発展形",
+      "tell 人 how ~：人にどう〜すべきかを教える・指示する",
+      "have his blood circulate：使役 have ＋ O ＋ 原形（血液を循環させる）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / WHALE SYNTAX",
+        "stamp": "クジラ構文を見抜く",
+        "focus_phrase": "No one can ... any more than",
+        "main_lines": [
+          [
+            "No one can ~ any more than ...",
+            "white"
+          ],
+          [
+            "＝ not ... any more than ~",
+            "yellow"
+          ],
+          [
+            "＝ …でないのと同様に〜でない",
+            "cyan"
+          ]
+        ],
+        "sub_text": "否定主語 No one と any more than の呼応",
+        "narration": "No one と any more than でクジラ構文。息の吸い方を指示できないのと同様に、考え方も指図できない、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "COMPARISON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / CAUSATIVE HAVE",
+        "stamp": "使役 have ＋ 原形",
+        "focus_phrase": "have his blood circulate",
+        "main_lines": [
+          [
+            "have ＋ [O: his blood] ＋ [原形: circulate]",
+            "white"
+          ],
+          [
+            "血液を循環させる（使役）",
+            "yellow"
+          ],
+          [
+            "＝ 血液をどう巡らせるか",
+            "cyan"
+          ]
+        ],
+        "sub_text": "breathe と have his blood circulate の並列",
+        "narration": "have の後ろに原形 circulate が続く使役。血液をどう循環させるべきか、という無意識の生理現象の例です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CAUSATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "No one can ... any more than ~",
+        "yellow"
+      ],
+      [
+        "＝ 〜でないのと同様に…でない",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "クジラ構文を見抜く、使役 have ＋ 原形。復習用に、いいねと保存をして覚えてね。",
+    "source_longform_title": "「No one can ... any more than」クジラ構文×使役haveの東大・京大レベル和訳を完全解剖"
+  },
+  {
+    "sentence": "The present stage of human civilization has taken men thousands of years to build, but the entire world can be destroyed in a push-button war of a few hours.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      [
+        "The present stage of human civilization",
+        "yellow"
+      ],
+      [
+        "has taken men thousands of years to build,",
+        "yellow"
+      ],
+      [
+        "but the entire world",
+        "white"
+      ],
+      [
+        "can be destroyed in a push-button war",
+        "cyan"
+      ],
+      [
+        "of a few hours.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "現在の人類文明の段階を築き上げるのに人間は何千年もの歳月を要したが、全世界はわずか数時間のボタン押し戦争で破壊されうるのだ。",
+    "literal_translation": "人間文明の現在の段階は、人間が建設するのに数千年を奪ったが、全世界は数時間のボタン戦争で破壊されうる。",
+    "translation_lines": [
+      [
+        "現代の人類文明を築くのに何千年も",
+        "white"
+      ],
+      [
+        "かかったが、全世界はわずか数時間の",
+        "white"
+      ],
+      [
+        "ボタン一つの戦争で破壊されうる。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "It takes 人 時間 to do の S takes 人 時間 to build",
+    "answer_narration": "つなげると、現代の人類文明を築くのに何千年もかかったが、全世界はわずか数時間のボタン一つの戦争で破壊されうる、となります。",
+    "grammar_summary": "S has taken 人 時間 to do は『人間がSを築くのに〜の時間がかかった』という構文（Sが build の目的語から主語に移動）。後半は can be destroyed ... in a push-button war of a few hours（数時間のボタン戦争で破壊されうる）。",
+    "core_phrase": "S has taken men 時間 to build",
+    "core_meaning": "Sを築くのに人間は何千年もかかった",
+    "key_points": [
+      "S take 人 時間 to do：Sするのに人が〜の時間を要する",
+      "The present stage of human civilization が build の目的語",
+      "push-button war：ボタン一つで核ミサイルが発射される近代戦争"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / TAKE TIME",
+        "stamp": "take 人 時間 to do",
+        "focus_phrase": "has taken men thousands of years to build",
+        "main_lines": [
+          [
+            "It takes 人 時間 to build S",
+            "white"
+          ],
+          [
+            "S has taken 人 時間 to build",
+            "yellow"
+          ],
+          [
+            "＝ Sを築くのに人間は何千年もかかった",
+            "cyan"
+          ]
+        ],
+        "sub_text": "主語 S が build の目的語の関係",
+        "narration": "文頭の文明が build の目的語。現代の人類文明を築くのに、人間は何千年もかかった、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PUSH-BUTTON",
+        "stamp": "push-button war",
+        "focus_phrase": "push-button war of a few hours",
+        "main_lines": [
+          [
+            "push-button ＝ ボタン操作一つで行われる",
+            "white"
+          ],
+          [
+            "war of a few hours ＝ 数時間の戦争",
+            "yellow"
+          ],
+          [
+            "＝ わずか数時間のボタン一つの戦争",
+            "cyan"
+          ]
+        ],
+        "sub_text": "何千年の建設と数時間の破壊の対比",
+        "narration": "何千年もかけて築いた文明が、数時間のボタン戦争で一瞬にして破壊される、という痛烈な対比です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CONTRAST",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "S take 人 時間 to build",
+        "yellow"
+      ],
+      [
+        "＝ Sを築くのに人間は〜の時間を要した",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "S take 人 時間 to do の構文、対比の意図を掴む。復習用に、いいねと保存をして覚えてね。",
+    "source_longform_title": "「S has taken men thousands of years to build」無生物主語 take の構文を完全解剖"
+  },
+  {
+    "sentence": "Such opening remarks may also reflect a certain self-restraint or even politeness since they allow either party to depart after a sentence or two if they are in a hurry.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      [
+        "Such opening remarks",
+        "yellow"
+      ],
+      [
+        "may also reflect",
+        "yellow"
+      ],
+      [
+        "a certain self-restraint or even politeness",
+        "white"
+      ],
+      [
+        "since they allow either party",
+        "cyan"
+      ],
+      [
+        "to depart after a sentence or two",
+        "cyan"
+      ],
+      [
+        "if they are in a hurry.",
+        "white"
+      ]
+    ],
+    "natural_translation": "そうした冒頭の言葉は、急いでいる場合にはどちらの当事者も一言二言話した後に立ち去ることを可能にするため、ある種の自制心や、さらには礼儀正しささえも反映しているかもしれない。",
+    "literal_translation": "もし急いでいるならば、1文か2文の後にどちらの側も立ち去ることをそれらが許すので、そのような開始の言葉はまた、ある種の自制、あるいは礼儀正しささえも反映しているかもしれない。",
+    "translation_lines": [
+      [
+        "急ぎなら一言二言で立ち去る余地を",
+        "white"
+      ],
+      [
+        "相手に与えるため、冒頭の挨拶は",
+        "white"
+      ],
+      [
+        "自制心や礼儀正しさの表れでもある。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "allow O to do（Oが〜することを可能にする）",
+    "answer_narration": "つなげると、急ぎなら一言二言で立ち去る余地を与えるため、冒頭の言葉は自制心や礼儀正しさの表れでもある、となります。",
+    "grammar_summary": "since they allow either party to depart は接続詞 since（〜なので）の中に allow O to do（Oが〜するのを可能にする）が含まれる。either party は『当事者のどちらでも』。after a sentence or two は『一言二言のあとで』。",
+    "core_phrase": "allow either party to depart",
+    "core_meaning": "どちらの側も立ち去ることを可能にする",
+    "key_points": [
+      "opening remarks：冒頭の挨拶・切り出しの言葉",
+      "allow O to do：Oが〜するのを許す・可能にする",
+      "either party：双方のどちらの当事者でも",
+      "after a sentence or two：一言二言ののちに"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / ALLOW TO",
+        "stamp": "allow O to do",
+        "focus_phrase": "allow either party to depart",
+        "main_lines": [
+          [
+            "allow ＋ [either party] ＋ [to depart]",
+            "white"
+          ],
+          [
+            "either party ＝ どちらの当事者でも",
+            "yellow"
+          ],
+          [
+            "＝ どちらの側も立ち去ることを可能にする",
+            "cyan"
+          ]
+        ],
+        "sub_text": "無生物主語 they ＝ opening remarks",
+        "narration": "allow O to do は O が立ち去るのを可能にする。急ぎなら一言二言で立ち去る余地を与える、ということです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CAUSATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / VOCABULARY",
+        "stamp": "opening remarks",
+        "focus_phrase": "opening remarks / self-restraint",
+        "main_lines": [
+          [
+            "opening remarks ＝ 切り出しの言葉・冒頭挨拶",
+            "white"
+          ],
+          [
+            "self-restraint ＝ 自制心",
+            "yellow"
+          ],
+          [
+            "politeness ＝ 礼儀正しさ",
+            "cyan"
+          ]
+        ],
+        "sub_text": "会話の作法についての重要語彙",
+        "narration": "opening remarks は冒頭の挨拶。相手を引き留めすぎないよう配慮する、英米の会話作法を説明しています。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCABULARY",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "allow O to do",
+        "yellow"
+      ],
+      [
+        "＝ Oが〜することを可能にする",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "allow O to do は〜を可能にする、either party はどちらの側でも。復習用に、いいねと保存をして覚えてね。",
+    "source_longform_title": "「allow either party to depart」無生物主語 allow と会話作法の英文解釈を完全解剖"
+  },
+  {
+    "sentence": "It was held that life was renewed on that day, which was thought magically to repeat one's actual birth.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      [
+        "It was held that",
+        "yellow"
+      ],
+      [
+        "life was renewed on that day,",
+        "white"
+      ],
+      [
+        "which was thought",
+        "cyan"
+      ],
+      [
+        "magically to repeat",
+        "cyan"
+      ],
+      [
+        "one's actual birth.",
+        "white"
+      ]
+    ],
+    "natural_translation": "その日に生命が刷新されると考えられていたが、その日は実際の誕生を呪術的に再現するものとみなされていた。",
+    "literal_translation": "その日に生命が更新されたと考えられており、そしてその日は実際の誕生を魔法のように繰り返すと考えられていた。",
+    "translation_lines": [
+      [
+        "その日に生命が刷新されると考えられ、",
+        "white"
+      ],
+      [
+        "その日は実際の誕生を呪術的に",
+        "white"
+      ],
+      [
+        "再現するものとみなされていた。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "It was held that ~ ＋ 非制限用法 which（連鎖関係詞）",
+    "answer_narration": "つなげると、その日に生命が刷新されると考えられ、その日は実際の誕生を呪術的に再現するものとみなされていた、となります。",
+    "grammar_summary": "It was held that ~ は形式主語構文で『〜と考えられていた・信じられていた』。that day を受ける非制限用法の関係代名詞 which に was thought が挟まり、which was thought to repeat ~（〜を再現すると考えられていた）の連鎖関係詞構造になっている。",
+    "core_phrase": "which was thought to repeat ~",
+    "core_meaning": "〜を再現すると考えられていた（非制限用法）",
+    "key_points": [
+      "It was held that ~：〜と考えられていた（hold that〜の受動態）",
+      ", which was thought magically to repeat ...：that day を受ける非制限用法",
+      "think O to do（Oが〜するとみなす）の受動態 O was thought to do"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / IT WAS HELD",
+        "stamp": "hold that の受動態",
+        "focus_phrase": "It was held that life was renewed",
+        "main_lines": [
+          [
+            "People held that ~（人々は〜と考えた）",
+            "white"
+          ],
+          [
+            "It was held that ~",
+            "yellow"
+          ],
+          [
+            "＝ 〜と考えられていた",
+            "cyan"
+          ]
+        ],
+        "sub_text": "hold は「信じる・みなす」という意味",
+        "narration": "It was held that は、〜と考えられていた。生命がその日に更新されると信じられていた、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / CHAIN RELATIVE",
+        "stamp": "連鎖関係詞の構造",
+        "focus_phrase": "which was thought magically to repeat",
+        "main_lines": [
+          [
+            "that day, which was thought to repeat ~",
+            "white"
+          ],
+          [
+            "was thought ＋ to repeat",
+            "yellow"
+          ],
+          [
+            "＝ 実際の誕生を再現すると考えられていた",
+            "cyan"
+          ]
+        ],
+        "sub_text": "コンマ付き which は前から訳し下ろす",
+        "narration": "コンマ付き which は that day を受けます。そしてその日は、実際の誕生を呪術的に再現するとみなされていたのです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "RELATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "It was held that ~ ＝ 〜と考えられていた",
+        "yellow"
+      ],
+      [
+        "which was thought to do の訳し下ろし",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "It was held that は考えられていた、which was thought to do は再現するとみなされた。復習用に、いいねと保存をして覚えてね。",
+    "source_longform_title": "「It was held that ... , which was thought to」受動形式主語×非制限用法の難関和訳を完全解剖"
+  }
+]

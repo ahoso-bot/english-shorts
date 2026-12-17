@@ -1,0 +1,220 @@
+name: Pomodoro Cloud Video Factory
+
+on:
+  workflow_dispatch:
+    inputs:
+      preset:
+        description: "Pomodoro preset from input/pomodoro/presets.json"
+        type: choice
+        default: "morning_1h_25x2"
+        options:
+          - morning_1h_25x2
+          - midnight_2h_25x4
+          - exam_2h_50x2
+          - demo_2min
+      episodes:
+        description: "'auto' (use R2 state.json) OR comma-separated episode numbers (e.g. 2,3,4)"
+        type: string
+        default: "auto"
+      batch_size:
+        description: "Number of episodes to generate in 'auto' mode (e.g. 1 or 2 per week)"
+        type: string
+        default: "1"
+      vocab_step:
+        description: "Vocabulary words per episode (50 for 1h, 100 for 2h)"
+        type: string
+        default: "50"
+      upload_to_youtube:
+        description: "Upload finished video directly to YouTube scheduled queue"
+        type: boolean
+        default: false
+      start_date:
+        description: "First YouTube publish date YYYY-MM-DD (JST, optional; blank = tomorrow)"
+        type: string
+        default: ""
+      publish_time:
+        description: "YouTube publish time HH:MM (JST)"
+        type: string
+        default: "18:00"
+      interval_hours:
+        description: "Hours between scheduled uploads across episodes"
+        type: string
+        default: "168"
+
+jobs:
+  plan-matrix:
+    runs-on: ubuntu-latest
+    outputs:
+      jobs_json: ${{ steps.plan.outputs.jobs_json }}
+      is_auto: ${{ steps.plan.outputs.is_auto }}
+      episodes_count: ${{ steps.plan.outputs.episodes_count }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Resolve episode matrix (auto via R2 state.json or manual list)
+        id: plan
+        env:
+          R2_ENDPOINT_URL: ${{ secrets.R2_ENDPOINT_URL }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+        run: |
+          if [ -n "$R2_ENDPOINT_URL" ]; then
+            pip install -q boto3
+          fi
+          python - << 'EOF'
+          import json, os, subprocess
+
+          raw_ep = "${{ github.event.inputs.episodes }}".strip().lower()
+          batch_size = max(1, int("${{ github.event.inputs.batch_size }}" or "1"))
+          vocab_step = max(1, int("${{ github.event.inputs.vocab_step }}" or "50"))
+          total_vocab = 1324
+          has_r2 = bool(os.environ.get("R2_ENDPOINT_URL"))
+
+          jobs = []
+          is_auto = (raw_ep == "auto")
+          if is_auto:
+              if has_r2:
+                  out = subprocess.check_output(["python", "scripts/r2_sync.py", "get-state"], text=True).strip()
+                  st = json.loads(out)
+                  start_ep = int(st.get("next_episode", 2))
+                  start_vocab = int(st.get("next_vocab_start", 51))
+              else:
+                  start_ep, start_vocab = 2, 51
+              for i in range(batch_size):
+                  ep = start_ep + i
+                  vs = ((start_vocab - 1 + i * vocab_step) % total_vocab) + 1
+                  jobs.append({"episode": ep, "vocab_start": vs, "slot_index": i})
+          else:
+              eps = [int(x.strip()) for x in raw_ep.split(",") if x.strip().isdigit()] or [1]
+              for i, ep in enumerate(eps):
+                  vs = (((ep - 1) * vocab_step) % total_vocab) + 1
+                  jobs.append({"episode": ep, "vocab_start": vs, "slot_index": i})
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write(f"jobs_json={json.dumps(jobs)}\n")
+              f.write(f"is_auto={'true' if is_auto else 'false'}\n")
+              f.write(f"episodes_count={len(jobs)}\n")
+          print("Planned cloud jobs:", jobs)
+          EOF
+
+  render-and-publish:
+    needs: plan-matrix
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        job: ${{ fromJson(needs.plan-matrix.outputs.jobs_json) }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install FFmpeg and Japanese CJK Fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-cjk
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip -q
+          pip install -q -r requirements.txt boto3
+
+      - name: Pull assets from Cloudflare R2 (if configured)
+        if: ${{ env.R2_ENDPOINT_URL != '' }}
+        env:
+          R2_ENDPOINT_URL: ${{ secrets.R2_ENDPOINT_URL }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+        run: python -u scripts/r2_sync.py pull-assets
+
+      - name: Render Pomodoro Episode #${{ matrix.job.episode }} (No.${{ matrix.job.vocab_start }}~)
+        run: |
+          python -u scripts/produce_pomodoro.py \
+            --preset "${{ github.event.inputs.preset }}" \
+            --episode "${{ matrix.job.episode }}" \
+            --vocab-start "${{ matrix.job.vocab_start }}" \
+            --workers 4 \
+            --output-fps 24 \
+            --force
+
+      - name: Upload YouTube Scheduled Video (Optional)
+        if: ${{ github.event.inputs.upload_to_youtube == true }}
+        env:
+          YOUTUBE_CLIENT_SECRET_JSON: ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+        run: |
+          mkdir -p config
+          printf '%s' "$YOUTUBE_CLIENT_SECRET_JSON" > config/youtube_client_secret.json
+          printf '%s' "$YOUTUBE_TOKEN_JSON" > config/youtube_token.json
+
+          SLOT_OFFSET=$(( ${{ matrix.job.slot_index }} * ${{ github.event.inputs.interval_hours }} ))
+          START_DATE="${{ github.event.inputs.start_date }}"
+          if [ -z "$START_DATE" ]; then
+            START_DATE=$(python -c "import datetime; jst=datetime.timezone(datetime.timedelta(hours=9)); d=datetime.datetime.now(jst)+datetime.timedelta(days=1, hours=$SLOT_OFFSET); print(d.strftime('%Y-%m-%d'))")
+          fi
+          python -u scripts/youtube_upload_longform.py \
+            --csv output/pomodoro/batch_summary.csv \
+            --start-date "$START_DATE" \
+            --time "${{ github.event.inputs.publish_time }}" \
+            --limit 1
+
+      - name: Upload Thumbnail & Metadata Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: pomodoro-ep-${{ matrix.job.episode }}-assets
+          path: |
+            output/pomodoro/thumb_*.png
+            output/pomodoro/meta_*.txt
+            output/pomodoro/meta_*.json
+            output/pomodoro/batch_summary.csv
+          retention-days: 14
+
+      - name: Upload MP4 Artifact (when not uploaded directly to YouTube)
+        if: ${{ github.event.inputs.upload_to_youtube == false }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: pomodoro-ep-${{ matrix.job.episode }}-video
+          path: output/pomodoro/pomodoro_*.mp4
+          retention-days: 7
+
+  advance-state:
+    needs: [plan-matrix, render-and-publish]
+    if: ${{ needs.plan-matrix.outputs.is_auto == 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Advance next_episode & next_vocab_start in Cloudflare R2
+        env:
+          R2_ENDPOINT_URL: ${{ secrets.R2_ENDPOINT_URL }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
+        run: |
+          if [ -n "$R2_ENDPOINT_URL" ]; then
+            pip install -q boto3
+            python scripts/r2_sync.py advance-state \
+              --episodes-done "${{ needs.plan-matrix.outputs.episodes_count }}" \
+              --vocab-step "${{ github.event.inputs.vocab_step }}"
+          else
+            echo "R2 not configured; skipping state advance."
+          fi

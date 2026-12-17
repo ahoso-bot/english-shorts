@@ -1,0 +1,358 @@
+[
+  {
+    "sentence": "The system of having a permanent name for each family linking its members together and going on from one generation to another is very practical and convenient.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["The system", "yellow"],
+      ["of having a permanent name for each family", "white"],
+      ["linking its members together", "cyan"],
+      ["and going on from one generation to another", "cyan"],
+      ["is very practical and convenient.", "yellow"]
+    ],
+    "natural_translation": "各家族に固定した姓を持たせ、家族の成員を結びつけ、代々受け継いでいく制度は、非常に実用的で便利である。",
+    "literal_translation": "そのメンバーを互いに結びつけ、ある世代から別の世代へと続いていく各家族のための恒久的な名前を持つという制度は、非常に実用的で便利である。",
+    "translation_lines": [
+      ["家族の構成員を結び、", "white"],
+      ["代々受け継がれる固定の姓を持つ制度は、", "white"],
+      ["非常に実用的で便利だ。", "yellow"]
+    ],
+    "translation_sub_text": "長い主語（現在分詞 linking と going on の修飾）",
+    "answer_narration": "つなげると、家族を結び、代々受け継がれる固定の姓を持つ制度は、非常に実用的で便利だ、となります。",
+    "grammar_summary": "主語 The system から another までの長い主語。permanent name を2つの現在分詞句 linking its members together と going on from one generation to another が and で並列修飾している。動詞は is。",
+    "core_phrase": "The system ... is very practical",
+    "core_meaning": "制度は非常に実用的だ（主語と動詞の骨格）",
+    "key_points": [
+      "The system (of ~ linking ~ and going on ~) is ...：長い主語構造",
+      "linking と going on が and で並列して name を修飾",
+      "go on from one generation to another：世代から世代へと受け継がれる"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / SKELETON",
+        "stamp": "主語と動詞の距離",
+        "focus_phrase": "The system ... is very practical",
+        "main_lines": [
+          ["S ＝ The system (of having ~)", "white"],
+          ["修飾句を外すと S is ...", "yellow"],
+          ["＝ その制度は非常に実用的で便利", "cyan"]
+        ],
+        "sub_text": "動詞 is にたどり着くまでの長い修飾",
+        "narration": "主語は The system、動詞は末尾の is。修飾句が長くても、その制度は実用的で便利だ、と骨格を捉えます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PARTICIPLE",
+        "stamp": "分詞の並列修飾",
+        "focus_phrase": "linking ... and going on ...",
+        "main_lines": [
+          ["name ← [linking members together]", "white"],
+          ["and ← [going on from generation]", "yellow"],
+          ["＝ 家族を結び代々続く名前", "cyan"]
+        ],
+        "sub_text": "2つの現在分詞句が name を後置修飾",
+        "narration": "linking と going on が名前を修飾。家族を結びつけ、代々受け継がれていく固定の名前です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "MODIFIER",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["S ... is practical（骨格を掴む）", "yellow"],
+      ["-ing and -ing の並列修飾", "cyan"]
+    ],
+    "cta_narration": "主語と動詞の骨格を見抜く、2つの分詞が修飾。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Government ought to do all the things for which it is needed and for which it was established.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["Government ought to do", "yellow"],
+      ["all the things", "yellow"],
+      ["for which it is needed", "cyan"],
+      ["and for which it was established.", "cyan"]
+    ],
+    "natural_translation": "政府は、自らが必要とされ、かつ自らが設立された目的であるすべての事柄を行うべきである。",
+    "literal_translation": "政府は、そのためにそれが必要とされ、そしてそのためにそれが設立されたすべてのことを行うべきである。",
+    "translation_lines": [
+      ["政府は、必要とされ、", "white"],
+      ["設立された目的である", "white"],
+      ["すべての事を行うべきだ。", "yellow"]
+    ],
+    "translation_sub_text": "for which の2連続並列（前置詞＋関係代名詞）",
+    "answer_narration": "つなげると、政府は、必要とされ、設立された目的であるすべての事を行うべきだ、となります。",
+    "grammar_summary": "先行詞 all the things に対して、前置詞＋関係代名詞の節 for which it is needed と for which it was established が and で並列修飾している（it is needed for the things / it was established for the things）。ought to do は『〜すべきである』。",
+    "core_phrase": "for which ... and for which ...",
+    "core_meaning": "そのために〜され、そのために…された",
+    "key_points": [
+      "all the things を2つの for which 節が並列修飾",
+      "for the things（そのことのために）の for が前に出た形",
+      "ought to do：〜すべきである"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / FOR WHICH",
+        "stamp": "for which の正体",
+        "focus_phrase": "all the things for which it is needed",
+        "main_lines": [
+          ["it is needed for all the things", "white"],
+          ["for the things → for which", "yellow"],
+          ["＝ そのために政府が必要とされる事柄", "cyan"]
+        ],
+        "sub_text": "前置詞 for が関係代名詞の前に置かれた形",
+        "narration": "元は it is needed for the things。そのために政府が必要とされること、と修飾します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "RELATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PARALLEL",
+        "stamp": "for which の並列",
+        "focus_phrase": "for which ... and for which ...",
+        "main_lines": [
+          ["things ← [for which it is needed]", "white"],
+          ["and ← [for which it was established]", "yellow"],
+          ["＝ 必要とされ、設立された目的", "cyan"]
+        ],
+        "sub_text": "先行詞 all the things に2つかかる",
+        "narration": "for which が and で2回続きます。必要とされること、そして設立された目的であること、の2つです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PARALLEL",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["for which 節の並列", "yellow"],
+      ["先行詞 all the things に2重にかかる", "cyan"]
+    ],
+    "cta_narration": "for which は理由・目的、and で2回修飾。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "As women's sense of their freedom to make choices grows, the importance of what women have done and been in the past will acquire a new possibility.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["As women's sense", "white"],
+      ["of their freedom to make choices grows,", "white"],
+      ["the importance", "yellow"],
+      ["of what women have done and been in the past", "cyan"],
+      ["will acquire a new possibility.", "yellow"]
+    ],
+    "natural_translation": "女性が選択を行う自由への意識が高まるにつれて、過去に女性がなし遂げてきたことや存在してきた姿の重要性は、新たな可能性を獲得するだろう。",
+    "literal_translation": "選択をする彼女たちの自由についての女性たちの感覚が増大するにつれて、過去に女性たちがなし、そしてあったことの重要性は、新しい可能性を獲得するだろう。",
+    "translation_lines": [
+      ["選択の自由への意識が高まるにつれ、", "white"],
+      ["女性が過去になし、存在してきたことの", "white"],
+      ["重要性は新たな可能性を得るだろう。", "yellow"]
+    ],
+    "translation_sub_text": "比例の As ＋ what women have done and been",
+    "answer_narration": "つなげると、選択の自由への意識が高まるにつれ、過去に女性がなし遂げ、存在してきたことの重要性は、新たな可能性を得るだろう、となります。",
+    "grammar_summary": "接続詞 As は『〜するにつれて』という比例。主節の主語 the importance of ~ の of の目的語は what節で、what women have done（なし遂げたこと）と have been（あった姿・存在）が and で並列している。",
+    "core_phrase": "what women have done and been",
+    "core_meaning": "女性がなし、存在してきたこと",
+    "key_points": [
+      "As S grows：〜が高まるにつれて（比例のAs）",
+      "freedom to make choices：選択を行う自由（不定詞形容詞的用法）",
+      "what women have done and (have) been：doneとbeenの完了形の並列"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / PROPORTION AS",
+        "stamp": "比例の As",
+        "focus_phrase": "As women's sense ... grows",
+        "main_lines": [
+          ["As ＋ 変化を表す動詞 grows", "white"],
+          ["As ＝ 〜するにつれて（比例）", "yellow"],
+          ["＝ 自由の意識が高まるにつれて", "cyan"]
+        ],
+        "sub_text": "grow, increase などの変化動詞と呼応",
+        "narration": "grow などの変化動詞と一緒の As は、〜するにつれて。意識が高まるにつれて、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CONJUNCTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 02 / DONE AND BEEN",
+        "stamp": "done と been の並列",
+        "focus_phrase": "what women have done and been",
+        "main_lines": [
+          ["have [done] and [been]", "white"],
+          ["what ＝ 〜なこと", "yellow"],
+          ["＝ なし遂げたことと、その存在", "cyan"]
+        ],
+        "sub_text": "have been ＝ どのような存在であったか",
+        "narration": "have done と have been の並列。過去に女性がなし遂げたこと、そしてどのような存在であったか、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["As ＋ 変化動詞 ＝ 〜するにつれて", "yellow"],
+      ["what S have done and been", "cyan"]
+    ],
+    "cta_narration": "As は比例、done and been は行動と存在。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "The past can only be apprehended by the relics and traces which it has left.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["The past can only be apprehended", "yellow"],
+      ["by the relics and traces", "white"],
+      ["which it has left.", "cyan"]
+    ],
+    "natural_translation": "過去は、それが残した遺物や痕跡によってしか把握することはできない。",
+    "literal_translation": "過去は、それが残した遺物と痕跡によってのみ理解されうる。",
+    "translation_lines": [
+      ["過去というものは、", "white"],
+      ["過去が残した遺物や痕跡によってしか", "white"],
+      ["把握することができない。", "yellow"]
+    ],
+    "translation_sub_text": "can only be ~ by ...（…によってしか〜できない）",
+    "answer_narration": "つなげると、過去というものは、それが残した遺物や痕跡によってしか把握することができない、となります。",
+    "grammar_summary": "can only be p.p. by ~ は『〜によってのみ理解できる＝〜によってしか理解できない』。apprehend は『理解する・把握する』。it has left の it は The past を指し、which は left の目的語になる目的格関係代名詞。",
+    "core_phrase": "can only be apprehended by ~",
+    "core_meaning": "〜によってしか把握できない",
+    "key_points": [
+      "can only be ~ by ...：〜によってしか…できない（限定）",
+      "apprehend：把握する・理解する（逮捕する以外の重要義）",
+      "it has left の it は The past"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / APPREHEND",
+        "stamp": "apprehend の意味",
+        "focus_phrase": "can only be apprehended",
+        "main_lines": [
+          ["× 過去を逮捕する", "strike"],
+          ["apprehend ＝ 把握する・理解する", "yellow"],
+          ["＝ 過去は把握されうる", "cyan"]
+        ],
+        "sub_text": "大学入試で頻出の難単語の意味",
+        "narration": "apprehend は逮捕するではなく、理解する・把握する。過去は把握されうる、と受動態で解釈します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCABULARY",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 02 / ONLY BY",
+        "stamp": "only by の限定",
+        "focus_phrase": "only be ... by the relics and traces",
+        "main_lines": [
+          ["can only be ~ by ...", "white"],
+          ["only by ＝ 〜によってのみ", "yellow"],
+          ["＝ 遺物や痕跡によってしか〜できない", "cyan"]
+        ],
+        "sub_text": "it has left の it ＝ The past",
+        "narration": "only by は〜によってしか…できない。過去が残した遺物や痕跡によってしか捉えられないのです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR FOCUS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["apprehend ＝ 把握する・理解する", "yellow"],
+      ["only by ＝ 〜によってしか…ない", "cyan"]
+    ],
+    "cta_narration": "apprehend は把握する、only by は〜によってしか。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Specific details that the reader needs to remember, but which do not fit into a pattern, also require slow reading.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["Specific details", "yellow"],
+      ["that the reader needs to remember,", "cyan"],
+      ["but which do not fit into a pattern,", "cyan"],
+      ["also require slow reading.", "yellow"]
+    ],
+    "natural_translation": "読者が覚えておく必要があるものの、パターンに当てはまらない具体的な詳細は、ゆっくり読まれることも必要とする。",
+    "literal_translation": "読者が覚える必要があるが、パターンに適合しない特定の詳細はまた、遅い読書を必要とする。",
+    "translation_lines": [
+      ["記憶する必要があるがパターンに", "white"],
+      ["当てはまらない具体的な細部もまた、", "white"],
+      ["ゆっくり読むことが必要だ。", "yellow"]
+    ],
+    "translation_sub_text": "関係代名詞 that と which の but による並列",
+    "answer_narration": "つなげると、記憶する必要があるがパターンに当てはまらない具体的な細部もまた、ゆっくり読むことが必要だ、となります。",
+    "grammar_summary": "主語 Specific details を関係代名詞節 that the reader needs to remember と which do not fit into a pattern が but で並列修飾している（先行詞は同一だが that と which が混在）。動詞は require。",
+    "core_phrase": "Specific details ... require slow reading",
+    "core_meaning": "具体的な詳細はゆっくり読むことを要する",
+    "key_points": [
+      "Specific details (that ... but which ...) require：主語と動詞の骨格",
+      "that節（目的格）と which節（主格）が but で結ばれている",
+      "fit into a pattern：パターンに当てはまる"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / THAT AND WHICH",
+        "stamp": "関係詞の並列",
+        "focus_phrase": "that ... but which ...",
+        "main_lines": [
+          ["details ← [that reader needs to remember]", "white"],
+          ["but ← [which do not fit into a pattern]", "yellow"],
+          ["＝ 覚えるべきだがパターンに合わない細部", "cyan"]
+        ],
+        "sub_text": "that と which の形が違っても並列可能",
+        "narration": "that 節と which 節が but で並列。覚える必要があるが、パターンに合わない詳細、と修飾します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "RELATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / SKELETON",
+        "stamp": "主語と動詞",
+        "focus_phrase": "Specific details ... also require",
+        "main_lines": [
+          ["S ＝ Specific details", "white"],
+          ["V ＝ also require slow reading", "yellow"],
+          ["＝ 具体的な細部も熟読を必要とする", "cyan"]
+        ],
+        "sub_text": "修飾部を抜いた文の骨格",
+        "narration": "修飾部を外すと、具体的な詳細はゆっくり読むことを必要とする、というシンプルな第3文型です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["that節 but which節 の並列修飾", "yellow"],
+      ["主語と動詞の骨格を意識する", "cyan"]
+    ],
+    "cta_narration": "that と which が並列、主語と動詞を見抜く。復習用に、いいねと保存をして覚えてね。"
+  }
+]

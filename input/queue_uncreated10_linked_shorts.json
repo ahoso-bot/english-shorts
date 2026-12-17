@@ -1,0 +1,722 @@
+[
+  {
+    "sentence": "People never reveal their true nature so clearly as when they criticize others'.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "source_longform_title": "「never ... so clearly as when ... others'」否定×原級比較の最上級と省略を完全解剖",
+    "display_chunks": [
+      ["People never reveal their true nature", "white"],
+      ["so clearly as", "yellow"],
+      ["when they criticize", "cyan"],
+      ["others'.", "yellow"]
+    ],
+    "natural_translation": "人々が自らの本性を最もはっきりとさらけ出すのは、他人の本性を批判するときである。",
+    "literal_translation": "他人の本性を批判するときほどはっきりと人々が自らの本性をさらけ出すことは決してない。",
+    "translation_lines": [
+      ["他人の本性を批判するときほど、", "white"],
+      ["人々が自らの本性をはっきりと", "white"],
+      ["さらけ出すことはない。", "yellow"]
+    ],
+    "translation_sub_text": "never ... so ~ as when（最上級）＋ others'（省略）",
+    "answer_narration": "つなげると、他人の本性を批判するときほど、人々が自らの本性をはっきりとさらけ出すことはない、となります。",
+    "grammar_summary": "never ... so 原級 as when ~ は最上級相当（〜するときほど…することはない）。文末の others' は others' (true nature) の省略で「他人の本性」。",
+    "core_phrase": "never ... so ~ as when ... others'",
+    "core_meaning": "〜するときほど…することはない／他人の本性",
+    "key_points": [
+      "never ... so clearly as when ~：否定＋原級比較＝最上級",
+      "others' ＝ others' (true nature) の所有格省略",
+      "reveal one's true nature：本性をさらけ出す"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / SUPERLATIVE",
+        "stamp": "否定 ＋ 原級比較",
+        "focus_phrase": "never ... so clearly as when",
+        "main_lines": [
+          ["never ... so clearly as when ~", "white"],
+          ["否定 ＋ 原級比較 ＝ 最上級", "yellow"],
+          ["＝ 〜するときほどはっきり出すことはない", "cyan"]
+        ],
+        "sub_text": "「〜するときが一番はっきり表れる」",
+        "narration": "never と so clearly as で最上級。〜するときほどはっきり本性を出すことはない、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SUPERLATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / OMISSION",
+        "stamp": "others' の省略",
+        "focus_phrase": "criticize others'",
+        "main_lines": [
+          ["× 他人を批判するとき（others）", "strike"],
+          ["others' ＝ others' (true nature)", "yellow"],
+          ["＝ 他人の本性を批判するとき", "cyan"]
+        ],
+        "sub_text": "アポストロフィ1文字を見落とさない",
+        "narration": "文末の others' は所有格。直前の true nature が省略されており、他人の本性を批判するとき、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "OMISSION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["never ... so ~ as ＝ 最上級", "yellow"],
+      ["others' ＝ 他人の本性（省略）", "cyan"]
+    ],
+    "cta_narration": "否定＋原級で最上級、文末の others' は所有格の省略。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Studies in cognitive psychology have shown the positive effect on long-term recall of having participants practice summarizing the text to be remembered.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "source_longform_title": "「effect on B of having participants practice ~ing」後置修飾×使役haveの難関和訳を完全解剖",
+    "display_chunks": [
+      ["Studies in cognitive psychology have shown", "white"],
+      ["the positive effect on long-term recall", "yellow"],
+      ["of having participants practice summarizing", "cyan"],
+      ["the text to be remembered.", "white"]
+    ],
+    "natural_translation": "認知心理学の研究は、記憶すべき文章を要約する練習を参加者にさせることが、長期的な記憶の想起に良い影響を及ぼすことを示してきた。",
+    "literal_translation": "認知心理学の研究は、記憶されるべき文章を要約する練習を参加者にさせることの、長期想起に対する良い影響を示してきた。",
+    "translation_lines": [
+      ["記憶すべき文章を要約する練習を", "white"],
+      ["参加者にさせることが長期記憶に", "white"],
+      ["良い影響を及ぼすと研究は示す。", "yellow"]
+    ],
+    "translation_sub_text": "effect on B of A（of句の後置）＋ 使役 have O 原形",
+    "answer_narration": "つなげると、記憶すべき文章を要約する練習を参加者にさせることが、長期記憶に良い影響を及ぼすと認知心理学の研究は示してきた、となります。",
+    "grammar_summary": "effect of A on B の長い of A が後ろに回った effect on B of A。having participants practice summarizing は使役 have ＋ O ＋ 原形＋practice -ing。",
+    "core_phrase": "effect on B of having O practice -ing",
+    "core_meaning": "Oに〜を練習させることがBに及ぼす影響",
+    "key_points": [
+      "effect on B of A：AがBに及ぼす影響（of A の後置）",
+      "have participants practice -ing：参加者に〜する練習をさせる",
+      "the text to be remembered：記憶すべき文章"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / POSTPOSITION",
+        "stamp": "effect on B of A",
+        "focus_phrase": "effect on long-term recall of having",
+        "main_lines": [
+          ["基本：effect [of A] [on B]", "white"],
+          ["長い of A を後置 → effect [on B] [of A]", "yellow"],
+          ["＝ Aが長期想起に及ぼす良い影響", "cyan"]
+        ],
+        "sub_text": "of 以下は直前の recall ではなく effect にかかる",
+        "narration": "of 以下が長いため on B の後ろに回った形。Aが長期的な記憶想起に及ぼす良い影響、と結びます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / CAUSATIVE",
+        "stamp": "使役 have ＋ practice -ing",
+        "focus_phrase": "having participants practice summarizing",
+        "main_lines": [
+          ["have ＋ [participants] ＋ [practice]", "white"],
+          ["practice ＋ [summarizing ~]", "yellow"],
+          ["＝ 参加者に要約する練習をさせること", "cyan"]
+        ],
+        "sub_text": "to be remembered ＝ 記憶すべき（文章）",
+        "narration": "使役 have で参加者に練習させる、practice -ing で要約する練習。4つの要素を前から繋ぎます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CAUSATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["effect on B of A ＝ AがBに及ぼす影響", "yellow"],
+      ["have O practice -ing ＝ Oに〜を練習させる", "cyan"]
+    ],
+    "cta_narration": "effect on B of A の後置と、使役 have O 原形。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Travel is, so to speak, an extra helping of wisdom for which, in my view, we are never sufficiently thankful.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "source_longform_title": "「an extra helping of wisdom ... never sufficiently thankful」多義語helpingとcannot...too変形を完全解剖",
+    "display_chunks": [
+      ["Travel is, so to speak,", "white"],
+      ["an extra helping of wisdom", "yellow"],
+      ["for which, in my view,", "cyan"],
+      ["we are never sufficiently thankful.", "yellow"]
+    ],
+    "natural_translation": "旅はいわば知恵のおかわりであり、私の考えでは、それに対して私たちはどれほど感謝しても感謝しきれないのである。",
+    "literal_translation": "旅はいわば知恵の追加の一盛りであり、それに対して私の見解では私たちは決して十分に感謝しきれない。",
+    "translation_lines": [
+      ["旅はいわば知恵のおかわりであり、", "white"],
+      ["それに対してどれほど感謝しても", "white"],
+      ["感謝しきれないものである。", "yellow"]
+    ],
+    "translation_sub_text": "an extra helping（おかわり）＋ never sufficiently（〜しきれない）",
+    "answer_narration": "つなげると、旅はいわば知恵のおかわりであり、それに対してどれほど感謝しても感謝しきれないのである、となります。",
+    "grammar_summary": "可算名詞 helping は「（食事の）一盛り・おかわり」。for which は be thankful for ~ の for が前置された形。never sufficiently は cannot ... too の変形で「いくら〜しても十分すぎることはない」。",
+    "core_phrase": "an extra helping / never sufficiently ~",
+    "core_meaning": "おかわり ／ いくら〜してもしきれない",
+    "key_points": [
+      "an extra helping of ~：〜のおかわり・もう一盛り（食事の比喩）",
+      "for which：be thankful for ~ の for が関係代名詞の前に",
+      "never sufficiently thankful：どれほど感謝しても感謝しきれない"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / VOCABULARY",
+        "stamp": "helping ＝ おかわり",
+        "focus_phrase": "an extra helping of wisdom",
+        "main_lines": [
+          ["× 知恵の余分な助け", "strike"],
+          ["an extra helping ＝ 食事のおかわり", "yellow"],
+          ["＝ いわば「知恵のおかわり」", "cyan"]
+        ],
+        "sub_text": "直前の so to speak（いわば）が比喩のサイン",
+        "narration": "可算名詞の helping は料理の一盛り・おかわり。so to speak があるので、いわば知恵のおかわり、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCABULARY",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / CANNOT TOO",
+        "stamp": "never sufficiently",
+        "focus_phrase": "for which ... never sufficiently thankful",
+        "main_lines": [
+          ["be thankful for ~ → for which", "white"],
+          ["never sufficiently ~ ＝ cannot ... too", "yellow"],
+          ["＝ どれほど感謝しても感謝しきれない", "cyan"]
+        ],
+        "sub_text": "in my view（私の考えでは）は挿入句",
+        "narration": "never sufficiently は cannot ... too の親戚。どれほど感謝しても感謝しきれない、という強調表現です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["an extra helping ＝ おかわり", "yellow"],
+      ["never sufficiently ＝ いくら〜してもしきれない", "cyan"]
+    ],
+    "cta_narration": "helping はおかわり、never sufficiently はいくら〜してもしきれない。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Seldom have simplicity and durability been so strongly in public demand. Cafés that serve specialty coffee are appearing in the most unremarkable of local towns.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "source_longform_title": "「Seldom have S p.p. ... in the most unremarkable of」否定倒置×譲歩の最上級を完全解剖",
+    "display_chunks": [
+      ["Seldom have simplicity and durability been", "yellow"],
+      ["so strongly in public demand.", "white"],
+      ["Cafés that serve specialty coffee are appearing", "white"],
+      ["in the most unremarkable of local towns.", "cyan"]
+    ],
+    "natural_translation": "シンプルさと耐久性がこれほど強く世間で求められたことは、かつてめったにない。スペシャルティコーヒーを出すカフェが、どんなにありふれた地方の町にさえ現れつつある。",
+    "literal_translation": "単純さと耐久性がこれほど強く公衆の需要の中にあったことはめったにない。スペシャルティコーヒーを出すカフェが、最も目立たない地方の町にも現れている。",
+    "translation_lines": [
+      ["シンプルさと耐久性がこれほど強く", "white"],
+      ["求められたことはめったにない。", "yellow"],
+      ["どんなにありふれた地方の町にさえカフェが現れている。", "cyan"]
+    ],
+    "translation_sub_text": "Seldom の否定倒置 ＋ 譲歩の最上級（the most ~ of）",
+    "answer_narration": "つなげると、シンプルさと耐久性がこれほど強く求められたことはめったになく、どんなにありふれた地方の町にさえこだわりカフェが現れつつある、となります。",
+    "grammar_summary": "1文目は準否定語 Seldom の文頭倒置（Seldom have S been ...）。2文目の in the most unremarkable of local towns は「どんなにありふれた地方の町にさえも」という譲歩の最上級。",
+    "core_phrase": "Seldom have S p.p. / the most ~ of",
+    "core_meaning": "めったに〜ない（倒置）／ どんなに〜な…にさえ",
+    "key_points": [
+      "Seldom have S been so ~：否定語文頭倒置の強調",
+      "be in public demand：世間で需要がある・求められている",
+      "in the most unremarkable of ~：譲歩の最上級（どんなにありふれた〜にさえ）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / INVERSION",
+        "stamp": "否定語文頭倒置",
+        "focus_phrase": "Seldom have simplicity and durability been",
+        "main_lines": [
+          ["Seldom ＋ have ＋ [S] ＋ been", "white"],
+          ["現在完了 ＋ so strongly で強調", "yellow"],
+          ["＝ これほど求められたことはめったにない", "cyan"]
+        ],
+        "sub_text": "今が空前の需要であることを強調",
+        "narration": "Seldom が文頭に出て have S been と倒置。これまでこれほど強く求められたことはめったにない、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "INVERSION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / CONCESSIVE",
+        "stamp": "譲歩の最上級",
+        "focus_phrase": "in the most unremarkable of local towns",
+        "main_lines": [
+          ["the 最上級 of 複数名詞", "white"],
+          ["even（〜でさえ）を補って訳す", "yellow"],
+          ["＝ どんなにありふれた地方の町にさえも", "cyan"]
+        ],
+        "sub_text": "極端な例を挙げて広がりを強調",
+        "narration": "the 最上級 of は譲歩の最上級。どんなにありふれた地方の町にさえもカフェが現れている、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SUPERLATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["Seldom have S p.p. ＝ 否定倒置", "yellow"],
+      ["the most ~ of ＝ どんなに〜な…にさえ", "cyan"]
+    ],
+    "cta_narration": "Seldom の文頭倒置と、譲歩の最上級に「さえ」を補う。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "We can scarcely imagine science without mathematics — not science that is rigorous, anyway.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "source_longform_title": "「— not science that is rigorous, anyway.」ダッシュ後の否定省略文を完全解剖",
+    "display_chunks": [
+      ["We can scarcely imagine", "yellow"],
+      ["science without mathematics", "white"],
+      ["— not science that is rigorous,", "cyan"],
+      ["anyway.", "yellow"]
+    ],
+    "natural_translation": "私たちは数学抜きの科学などほとんど想像できない――少なくとも、厳密な科学についてはなおさら想像できないのだ。",
+    "literal_translation": "私たちは数学なしの科学をほとんど想像できない――いずれにせよ、厳密な科学は想像できない。",
+    "translation_lines": [
+      ["数学抜きの科学などほとんど想像できない", "white"],
+      ["――少なくとも、厳密な科学については", "white"],
+      ["（想像できない）のだ。", "yellow"]
+    ],
+    "translation_sub_text": "scarcely（準否定）＋ ダッシュ後の否定省略文（not X, anyway）",
+    "answer_narration": "つなげると、数学抜きの科学などほとんど想像できない、少なくとも厳密な科学についてはなおさら想像できないのだ、となります。",
+    "grammar_summary": "scarcely は準否定語（ほとんど〜ない）。ダッシュ以下の not science that is rigorous, anyway は (we can) not (imagine) science ... の省略（否定省略文）。",
+    "core_phrase": "— not science that is rigorous, anyway",
+    "core_meaning": "少なくとも厳密な科学は（想像できない）",
+    "key_points": [
+      "can scarcely imagine ~：〜などほとんど想像できない",
+      "— not X, anyway：前の否定動詞を補う否定省略文",
+      "rigorous：厳密な・緻密な"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / ELLIPSIS",
+        "stamp": "否定省略文を復元",
+        "focus_phrase": "— not science that is rigorous, anyway",
+        "main_lines": [
+          ["× 厳密な科学ではない、とにかく", "strike"],
+          ["(we can) not (imagine) science that is rigorous", "yellow"],
+          ["＝ 少なくとも厳密な科学は想像できない", "cyan"]
+        ],
+        "sub_text": "前の否定文の動詞を補って念押し",
+        "narration": "not は rigorous の否定ではなく、前の can imagine の省略。少なくとも厳密な科学は想像できない、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "ELLIPSIS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / VOCABULARY",
+        "stamp": "scarcely と anyway",
+        "focus_phrase": "scarcely / rigorous / anyway",
+        "main_lines": [
+          ["scarcely ＝ ほとんど〜ない（準否定）", "white"],
+          ["rigorous ＝ 厳密な・厳格な", "yellow"],
+          ["anyway ＝ 少なくとも・いずれにせよ", "cyan"]
+        ],
+        "sub_text": "範囲を絞って主張を確定させる anyway",
+        "narration": "scarcely が否定だから後半を not で受けられます。anyway は「少なくとも」と訳すとピッタリ決まります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCABULARY",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["— not X, anyway ＝ 否定省略文", "yellow"],
+      ["少なくともXは（〜できない）と補う", "cyan"]
+    ],
+    "cta_narration": "ダッシュ後の not X, anyway は前の動詞を補う否定省略文。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "The champion's triumph in the 2024 final match was an exceptionally narrow one, with a dispute over who deserved the last-minute penalty, among others.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "source_longform_title": "「an exceptionally narrow one, with ..., among others」挿入を跨ぐ one と among others を完全解剖",
+    "display_chunks": [
+      ["The champion's triumph in the 2024 final match", "white"],
+      ["was an exceptionally narrow one,", "yellow"],
+      ["with a dispute over who deserved", "cyan"],
+      ["the last-minute penalty, among others.", "yellow"]
+    ],
+    "natural_translation": "2024年の決勝戦における王者の勝利は、他の要因もある中でとりわけ終了間際のペナルティを得る資格が誰にあったかをめぐる論争も伴う、異例なほど僅差のものであった。",
+    "literal_translation": "2024年決勝戦での王者の勝利は例外的に僅差のものであり、他のものの中でも終了間際のペナルティに誰が値したかをめぐる論争を伴っていた。",
+    "translation_lines": [
+      ["2024年決勝の王者の勝利は、", "white"],
+      ["終了間際の判定をめぐる論争などもあり、", "white"],
+      ["異例なほど僅差のものだった。", "yellow"]
+    ],
+    "translation_sub_text": "narrow one（僅差の勝利）＋ with 句 ＋ among others",
+    "answer_narration": "つなげると、2024年決勝の王者の勝利は、とりわけ終了間際のペナルティをめぐる論争もあり、異例なほど僅差のものだった、となります。",
+    "grammar_summary": "one は直前の triumph を受け、narrow one は「僅差の勝利・辛勝」。with a dispute over [間接疑問文] が背景を添え、文末の among others が「他の要因（論争）もある中でとりわけ」と補足。",
+    "core_phrase": "an exceptionally narrow one ..., among others",
+    "core_meaning": "異例なほど僅差の勝利／とりわけ",
+    "key_points": [
+      "a narrow one（triumph）：僅差の勝利・辛勝",
+      "with a dispute over who deserved ~：〜をめぐる論争もあり",
+      ", among others：他にもある中でとりわけ・なかでも"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / NARROW ONE",
+        "stamp": "僅差の勝利",
+        "focus_phrase": "an exceptionally narrow one",
+        "main_lines": [
+          ["one ＝ triumph（勝利）の代名詞", "white"],
+          ["narrow victory / triumph ＝ 僅差の勝利", "yellow"],
+          ["＝ 異例なほど僅差の勝利だった", "cyan"]
+        ],
+        "sub_text": "狭い勝利ではなく「僅差の勝利・辛勝」",
+        "narration": "one は triumph を受けます。試合の文脈の narrow は「僅差の・際どい」。異例なほど僅差の勝利、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCABULARY",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / AMONG OTHERS",
+        "stamp": "with 句と among others",
+        "focus_phrase": "with a dispute over ... , among others",
+        "main_lines": [
+          ["dispute over [who deserved ~]", "white"],
+          [", among others ＝ 他にもある中でとりわけ", "yellow"],
+          ["＝ とりわけ終了間際の判定をめぐる論争もあり", "cyan"]
+        ],
+        "sub_text": "カンマの区切りで修飾先を整理",
+        "narration": "over の後ろに間接疑問文。文末の among others は「他にもある中でとりわけ」と背景を補足します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["narrow triumph ＝ 僅差の勝利・辛勝", "yellow"],
+      [", among others ＝ 他にもある中でとりわけ", "cyan"]
+    ],
+    "cta_narration": "narrow は僅差の、among others はとりわけ。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "The most influential jazz musicians in that city from the late 1950's were Miller, who had frequently been called mentor to Davis, and Carter.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "source_longform_title": "「were Miller, who ..., and Carter」非制限用法の挿入を跨ぐ遠距離並列を完全解剖",
+    "display_chunks": [
+      ["The most influential jazz musicians ... were", "yellow"],
+      ["Miller,", "yellow"],
+      ["who had frequently been called mentor to Davis,", "cyan"],
+      ["and Carter.", "yellow"]
+    ],
+    "natural_translation": "1950年代後半以降、その街で最も影響力のあったジャズ音楽家は、しばしばデイヴィスの師匠と呼ばれていたミラーと、カーターであった。",
+    "literal_translation": "1950年代後半からその街で最も影響力のあるジャズ音楽家たちは、しばしばデイヴィスの師匠と呼ばれていたミラーと、カーターであった。",
+    "translation_lines": [
+      ["1950年代後半以降、最も影響力があったのは、", "white"],
+      ["しばしばデイヴィスの師匠と呼ばれていた", "white"],
+      ["ミラーと、カーターであった。", "yellow"]
+    ],
+    "translation_sub_text": "非制限用法の挿入を跨ぐ遠距離並列（Miller and Carter）",
+    "answer_narration": "つなげると、1950年代後半以降その街で最も影響力のあったジャズ音楽家は、しばしばデイヴィスの師匠と呼ばれていたミラーと、カーターであった、となります。",
+    "grammar_summary": "複数主語 musicians と複数動詞 were を受ける補語は Miller and Carter。間に非制限用法 who had frequently been called mentor to Davis がカンマ2つで挿入されている。",
+    "core_phrase": "were Miller, (who ...), and Carter",
+    "core_meaning": "挿入を跨ぐ Miller と Carter の並列",
+    "key_points": [
+      "musicians ... were [Miller] and [Carter]：複数動詞が並列の証拠",
+      ", who had frequently been called mentor to Davis,：Miller の補足挿入",
+      "A, (挿入), and B の遠距離並列パターン"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / PARALLEL",
+        "stamp": "遠距離並列を見抜く",
+        "focus_phrase": "were Miller, who ..., and Carter",
+        "main_lines": [
+          ["× デイヴィスとカーターの師匠", "strike"],
+          ["主語 musicians ＋ 動詞 were（複数！）", "yellow"],
+          ["＝ 補語は [Miller] and [Carter] の2人", "cyan"]
+        ],
+        "sub_text": "カンマ2つの挿入を外すと構造が見える",
+        "narration": "動詞が複数形の were なので補語は2人。カンマで挟まれた who 節を外すと、ミラーとカーター、と確定します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PARALLEL",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / INSERTION",
+        "stamp": "過去完了受動態の補足",
+        "focus_phrase": "who had frequently been called mentor to Davis",
+        "main_lines": [
+          ["had been called ＋ mentor（無冠詞）", "white"],
+          ["mentor to Davis ＝ デイヴィスの師匠", "yellow"],
+          ["＝ しばしばデイヴィスの師匠と呼ばれていた", "cyan"]
+        ],
+        "sub_text": "Miller を前から修飾して訳すと自然",
+        "narration": "who 節はミラーだけの補足説明。しばしばデイヴィスの師匠と呼ばれていたミラーと、カーター、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "INSERTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["A, (who ...), and B ＝ 遠距離並列", "yellow"],
+      ["複数動詞 were から2人の並列を確定", "cyan"]
+    ],
+    "cta_narration": "カンマの挿入を外して遠距離並列を見抜く。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Mr. Sato couldn't risk unlocking that cabinet, not with the guests around, and so slipped the key into his pocket.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "source_longform_title": "「couldn't risk unlocking ..., not with the guests around」risk -ing×否定省略withを完全解剖",
+    "display_chunks": [
+      ["Mr. Sato couldn't risk unlocking that cabinet,", "yellow"],
+      ["not with the guests around,", "cyan"],
+      ["and so slipped the key", "white"],
+      ["into his pocket.", "white"]
+    ],
+    "natural_translation": "佐藤さんは、客たちが近くにいる状況ではとてもそのキャビネットの鍵を開ける危険は冒せず、そこで鍵をポケットにそっと忍ばせた。",
+    "literal_translation": "佐藤さんは、客たちが周囲にいる状態ではそのキャビネットの鍵を開ける危険を冒せず、そして鍵をポケットにそっと入れた。",
+    "translation_lines": [
+      ["客たちが近くにいる状況ではとても", "white"],
+      ["鍵を開ける危険は冒せず、", "yellow"],
+      ["鍵をポケットにそっと忍ばせた。", "cyan"]
+    ],
+    "translation_sub_text": "not with O C（否定省略文）＋ slip A into B",
+    "answer_narration": "つなげると、佐藤さんは客たちが近くにいる状況ではとても鍵を開ける危険は冒せず、鍵をポケットにそっと忍ばせた、となります。",
+    "grammar_summary": "risk -ing は「危険を冒して〜する」。not with the guests around は前の couldn't risk を繰り返す否定省略文（客が近くにいる状況ではとても無理）。slip A into B は「AをBにそっと忍ばせる」。",
+    "core_phrase": "not with the guests around",
+    "core_meaning": "客たちが近くにいる状況では（とても無理）",
+    "key_points": [
+      "not with O C：否定省略文（OがCの状況では〜できない）",
+      "couldn't risk unlocking：鍵を開ける危険は冒せなかった（risk -ing）",
+      "slip A into B：AをBにそっと忍ばせる"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / ELLIPSIS",
+        "stamp": "not with O C の罠",
+        "focus_phrase": "not with the guests around",
+        "main_lines": [
+          ["× 客が周りにいないのに", "strike"],
+          ["(could) not (risk it) with the guests around", "yellow"],
+          ["＝ 客が近くにいる状況ではとても無理", "cyan"]
+        ],
+        "sub_text": "前の否定動詞を念押しする否定省略文",
+        "narration": "not は「客がいない」ではなく前の couldn't risk の念押し。客が近くにいる状況ではとても危険を冒せない、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "ELLIPSIS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / VOCABULARY",
+        "stamp": "risk -ing と slip",
+        "focus_phrase": "risk unlocking / slipped ... into",
+        "main_lines": [
+          ["risk -ing ＝ 危険を冒して〜する", "white"],
+          ["slip A into B ＝ AをBにそっと忍ばせる", "yellow"],
+          ["＝ 鍵をポケットにそっと忍ばせた", "cyan"]
+        ],
+        "sub_text": "人目を気にする緊迫感を表す動詞",
+        "narration": "risk は動名詞のみを取る動詞。slip A into B は人に気づかれず「そっと忍ばせる」という意味です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCABULARY",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["not with O C ＝ OがCでは（〜できない）", "yellow"],
+      ["slip A into B ＝ そっと忍ばせる", "cyan"]
+    ],
+    "cta_narration": "not with O C は前の否定の念押し、slip はそっと忍ばせる。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "The mildest and most obedient employees resented this policy, protesting against any attempts to impose rules unrelated to their duties upon their daily work.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "source_longform_title": "「The mildest and most obedient employees resented ~」譲歩の最上級×分詞構文×impose A upon Bを完全解剖",
+    "display_chunks": [
+      ["The mildest and most obedient employees", "yellow"],
+      ["resented this policy,", "white"],
+      ["protesting against any attempts", "cyan"],
+      ["to impose rules unrelated to their duties upon their daily work.", "yellow"]
+    ],
+    "natural_translation": "最も穏やかで従順な従業員たちでさえこの方針に憤慨し、自らの職務とは無関係な規則を日常業務に押し付けようとするいかなる試みにも抗議した。",
+    "literal_translation": "最も穏やかで従順な従業員たちがこの方針に憤慨し、職務と無関係な規則を日常業務に課そうとするいかなる試みにも抗議した。",
+    "translation_lines": [
+      ["最も穏やかで従順な従業員たちでさえ", "yellow"],
+      ["この方針に憤慨し、無関係な規則を", "white"],
+      ["日常業務に押し付ける試みに抗議した。", "cyan"]
+    ],
+    "translation_sub_text": "譲歩の最上級（〜でさえ）＋ impose A upon B",
+    "answer_narration": "つなげると、最も穏やかで従順な従業員たちでさえこの方針に憤慨し、職務と無関係な規則を日常業務に押し付けるいかなる試みにも抗議した、となります。",
+    "grammar_summary": "主語の最上級は文脈から「〜でさえ」を補う譲歩の最上級。protesting 以下は分詞構文。impose [rules unrelated to their duties] upon [their daily work] の語法を見抜く。",
+    "core_phrase": "The mildest ... resented / impose A upon B",
+    "core_meaning": "最も穏やかな〜でさえ憤慨した／AをBに押し付ける",
+    "key_points": [
+      "The mildest ... employees：even を補う譲歩の最上級",
+      ", protesting against ~：分詞構文（〜に抗議した）",
+      "impose [A] upon [B]：AをBに押し付ける・課す"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / CONCESSIVE",
+        "stamp": "主語に「さえ」を補う",
+        "focus_phrase": "The mildest and most obedient employees resented",
+        "main_lines": [
+          ["最も穏やかで従順な社員 ＋ 憤慨した", "white"],
+          ["ギャップから「〜でさえ」を補う", "yellow"],
+          ["＝ 最も穏やかな従業員たちでさえ憤慨した", "cyan"]
+        ],
+        "sub_text": "even がなくても譲歩の最上級で訳す",
+        "narration": "一番穏やかで従順な社員が怒っているのだから、譲歩の最上級。「でさえ」を補うと文意が一気に鮮明になります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SUPERLATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / IMPOSE UPON",
+        "stamp": "impose A upon B",
+        "focus_phrase": "impose rules unrelated to their duties upon their daily work",
+        "main_lines": [
+          ["impose [A: rules unrelated to their duties]", "white"],
+          ["upon [B: their daily work]", "yellow"],
+          ["＝ 無関係な規則を日常業務に押し付ける", "cyan"]
+        ],
+        "sub_text": "impose を見たら後ろの on / upon を予測",
+        "narration": "impose A upon B でAをBに押し付ける。rules に修飾語がついて upon が離れていますが、語法で一発で見抜けます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["最上級主語 ＝「〜でさえ」を補う", "yellow"],
+      ["impose A upon B ＝ AをBに押し付ける", "cyan"]
+    ],
+    "cta_narration": "最上級主語に「でさえ」を補い、離れた impose A upon B を結ぶ。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "What the novel published by the young author lacks in plot, it more than makes up for otherwise.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "source_longform_title": "「What S lacks in plot, it more than makes up for otherwise」目的語倒置×more than×otherwiseを完全解剖",
+    "display_chunks": [
+      ["What the novel published by the young author", "white"],
+      ["lacks in plot,", "yellow"],
+      ["it more than makes up for", "cyan"],
+      ["otherwise.", "yellow"]
+    ],
+    "natural_translation": "その若い作家によって出版された小説は、筋書きの面で欠けている点を、他の点で補って余りある。",
+    "literal_translation": "その若い作家によって出版された小説がプロットの面で欠いているものを、それは他の点で補って余りある。",
+    "translation_lines": [
+      ["その若い作家が出版した小説は、", "white"],
+      ["筋書きの面で欠けている点を、", "white"],
+      ["他の点で補って余りある。", "yellow"]
+    ],
+    "translation_sub_text": "What節の目的語倒置 ＋ more than make up for ＋ otherwise",
+    "answer_narration": "つなげると、その若い作家が出版した小説は、筋書きの面で欠けている点を、他の点で補って余りある、となります。",
+    "grammar_summary": "文頭の What 節は make up for の目的語が前置された倒置。more than ＋動詞は「〜して余りある」。otherwise は in plot と対比して「他の点で・別の面で」。",
+    "core_phrase": "more than makes up for otherwise",
+    "core_meaning": "他の点で補って余りある",
+    "key_points": [
+      "What S lacks in A, S makes up for ...：What 節の目的語倒置",
+      "more than make up for ~：〜を補って余りある",
+      "otherwise：他の点で・別の面で（in plot との対比）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / INVERSION",
+        "stamp": "What 節の目的語倒置",
+        "focus_phrase": "What the novel ... lacks in plot, it ... makes up for",
+        "main_lines": [
+          ["元の語順：it makes up for [What ~ lacks]", "white"],
+          ["for の目的語 What 節が文頭へ移動", "yellow"],
+          ["＝ 筋書きで欠けている点を補う", "cyan"]
+        ],
+        "sub_text": "主語は What 節ではなくカンマ後の it",
+        "narration": "for の後ろに目的語がないので、文頭の What 節が目的語の前置。筋書きで欠けている点を、その小説は補う、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / IDIOM",
+        "stamp": "more than と otherwise",
+        "focus_phrase": "more than makes up for otherwise",
+        "main_lines": [
+          ["× そうでなければもっと補う", "strike"],
+          ["more than V ＝ 〜して余りある", "yellow"],
+          ["otherwise ＝ 他の点で（in plot と対比）", "cyan"]
+        ],
+        "sub_text": "「他の点で補って余りある」の名訳",
+        "narration": "more than make up for は「補って余りある」。otherwise は「他の点で」と in plot に対比して訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      ["more than make up for ＝ 補って余りある", "yellow"],
+      ["otherwise ＝ 他の点で（in plot と対比）", "cyan"]
+    ],
+    "cta_narration": "more than make up for は補って余りある、otherwise は他の点で。復習用に、いいねと保存をして覚えてね。"
+  }
+]

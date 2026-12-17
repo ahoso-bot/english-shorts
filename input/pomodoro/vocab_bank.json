@@ -1,0 +1,6628 @@
+{
+  "bank": "teppeki_target",
+  "label": "東大・京大・早慶 頻出英単語",
+  "source_url": "https://ukaru-eigo.com/teppeki-target-dup-list/",
+  "count": 1324,
+  "entries": [
+    {
+      "no": 1,
+      "word": "Arctic",
+      "meaning_ja": "北極の（⇔ Antarctic 南極の）"
+    },
+    {
+      "no": 2,
+      "word": "Muslim",
+      "meaning_ja": "イスラム教徒"
+    },
+    {
+      "no": 3,
+      "word": "abandon",
+      "meaning_ja": "を捨てる；を放棄する，断念する"
+    },
+    {
+      "no": 4,
+      "word": "abolish",
+      "meaning_ja": "を廃止する（≒ do away with）"
+    },
+    {
+      "no": 5,
+      "word": "absolute",
+      "meaning_ja": "絶対的な（⇔ relative 相対的な）"
+    },
+    {
+      "no": 6,
+      "word": "absorb",
+      "meaning_ja": "を吸収する；を併合する；を夢中にさせる"
+    },
+    {
+      "no": 7,
+      "word": "abstract",
+      "meaning_ja": "抽象的な（⇔ concrete）"
+    },
+    {
+      "no": 8,
+      "word": "absurd",
+      "meaning_ja": "ばかげた；不合理な"
+    },
+    {
+      "no": 9,
+      "word": "abundant",
+      "meaning_ja": "豊富な；（～に）富む（in）"
+    },
+    {
+      "no": 10,
+      "word": "abuse",
+      "meaning_ja": "乱用；虐待"
+    },
+    {
+      "no": 11,
+      "word": "academic",
+      "meaning_ja": "学問の；大学の"
+    },
+    {
+      "no": 12,
+      "word": "accelerate",
+      "meaning_ja": "を加速させる，促進する；加速する"
+    },
+    {
+      "no": 13,
+      "word": "access",
+      "meaning_ja": "利用，入手；接近（の機会・方法・権利）"
+    },
+    {
+      "no": 14,
+      "word": "accommodate",
+      "meaning_ja": "を収容する；を（～に）適応させる（to）"
+    },
+    {
+      "no": 15,
+      "word": "accomplish",
+      "meaning_ja": "を成し遂げる"
+    },
+    {
+      "no": 16,
+      "word": "accord",
+      "meaning_ja": "一致；合意，協定"
+    },
+    {
+      "no": 17,
+      "word": "account",
+      "meaning_ja": "説明；勘定；口座"
+    },
+    {
+      "no": 18,
+      "word": "accumulate",
+      "meaning_ja": "を蓄積する，集める；積もる"
+    },
+    {
+      "no": 19,
+      "word": "accurate",
+      "meaning_ja": "正確な；精密な"
+    },
+    {
+      "no": 20,
+      "word": "accuse",
+      "meaning_ja": "を非難する；を告訴する"
+    },
+    {
+      "no": 21,
+      "word": "achieve",
+      "meaning_ja": "を達成する；を成し遂げる"
+    },
+    {
+      "no": 22,
+      "word": "acknowledge",
+      "meaning_ja": "（事実など）を認める（≒ admit；に謝意を表す"
+    },
+    {
+      "no": 23,
+      "word": "acquire",
+      "meaning_ja": "を得る；を習得する"
+    },
+    {
+      "no": 24,
+      "word": "acute",
+      "meaning_ja": "（痛み・感情などが）激しい；（知覚などが）鋭い；急性の（⇔ chronic）"
+    },
+    {
+      "no": 25,
+      "word": "adapt",
+      "meaning_ja": "適応する；を（～に）適合させる（to）"
+    },
+    {
+      "no": 26,
+      "word": "addict",
+      "meaning_ja": "〔受身形で〕（～の）中毒になる（to）；（～に）凝る"
+    },
+    {
+      "no": 27,
+      "word": "address",
+      "meaning_ja": "（問題など）に対処する；に演説する；（手紙など）を（～宛てに）出す（to）"
+    },
+    {
+      "no": 28,
+      "word": "adequate",
+      "meaning_ja": "十分な；適切な（⇔ inadequate 不適切な）"
+    },
+    {
+      "no": 29,
+      "word": "adjust",
+      "meaning_ja": "を調整する；を適合させる；順応する"
+    },
+    {
+      "no": 30,
+      "word": "admire",
+      "meaning_ja": "に（～のことで）敬服［感心］する（for）"
+    },
+    {
+      "no": 31,
+      "word": "admit",
+      "meaning_ja": "（を）（しぶしぶ）認める；に（～への）入場［入学など］を認める（to / into）"
+    },
+    {
+      "no": 32,
+      "word": "adolescent",
+      "meaning_ja": "青年；青年期の"
+    },
+    {
+      "no": 33,
+      "word": "adopt",
+      "meaning_ja": "を採用する；（態度など）をとる；を養子にする"
+    },
+    {
+      "no": 34,
+      "word": "advance",
+      "meaning_ja": "を進歩させる；を進める；進歩する；進む"
+    },
+    {
+      "no": 35,
+      "word": "advantage",
+      "meaning_ja": "利点；優勢；有利"
+    },
+    {
+      "no": 36,
+      "word": "advent",
+      "meaning_ja": "〔the ～〕出現，到来"
+    },
+    {
+      "no": 37,
+      "word": "adverse",
+      "meaning_ja": "不都合な；逆の"
+    },
+    {
+      "no": 38,
+      "word": "advocate",
+      "meaning_ja": "を主張する；を擁護する"
+    },
+    {
+      "no": 39,
+      "word": "aesthetic",
+      "meaning_ja": "美的な；美学の"
+    },
+    {
+      "no": 40,
+      "word": "affect",
+      "meaning_ja": "に影響を及ぼす（≒ influence）；を感動させる"
+    },
+    {
+      "no": 41,
+      "word": "affluent",
+      "meaning_ja": "裕福な；豊富な"
+    },
+    {
+      "no": 42,
+      "word": "afford",
+      "meaning_ja": "を持つ［する］余裕がある；を与える"
+    },
+    {
+      "no": 43,
+      "word": "agenda",
+      "meaning_ja": "協議事項（リスト）；議事日程（表）；（政治上の）課題"
+    },
+    {
+      "no": 44,
+      "word": "agent",
+      "meaning_ja": "仲介者，代理人；薬剤"
+    },
+    {
+      "no": 45,
+      "word": "aggressive",
+      "meaning_ja": "攻撃的な；意欲的な"
+    },
+    {
+      "no": 46,
+      "word": "agriculture",
+      "meaning_ja": "農業；農学，畜産"
+    },
+    {
+      "no": 47,
+      "word": "aim",
+      "meaning_ja": "目的，目標；狙い"
+    },
+    {
+      "no": 48,
+      "word": "aisle",
+      "meaning_ja": "（座席間などの）通路"
+    },
+    {
+      "no": 49,
+      "word": "alert",
+      "meaning_ja": "警戒して；敏速な"
+    },
+    {
+      "no": 50,
+      "word": "alien",
+      "meaning_ja": "（～にとって）異質の（to）；外国の；宇宙人の"
+    },
+    {
+      "no": 51,
+      "word": "allergy",
+      "meaning_ja": "アレルギー"
+    },
+    {
+      "no": 52,
+      "word": "allow",
+      "meaning_ja": "を許す；を与える；（～を）考慮に入れる（for）"
+    },
+    {
+      "no": 53,
+      "word": "ally",
+      "meaning_ja": "同盟国；提携者；援助者；盟友"
+    },
+    {
+      "no": 54,
+      "word": "alter",
+      "meaning_ja": "を変える；変わる（≒ change）"
+    },
+    {
+      "no": 55,
+      "word": "altitude",
+      "meaning_ja": "高度，標高"
+    },
+    {
+      "no": 56,
+      "word": "amaze",
+      "meaning_ja": "をびっくりさせる"
+    },
+    {
+      "no": 57,
+      "word": "ambiguous",
+      "meaning_ja": "あいまいな；多義的な"
+    },
+    {
+      "no": 58,
+      "word": "ample",
+      "meaning_ja": "十分すぎるほどの；広い"
+    },
+    {
+      "no": 59,
+      "word": "amuse",
+      "meaning_ja": "をおもしろがらせる，楽しませる"
+    },
+    {
+      "no": 60,
+      "word": "analogy",
+      "meaning_ja": "類推；類似"
+    },
+    {
+      "no": 61,
+      "word": "ancestor",
+      "meaning_ja": "祖先（⇔ descendant 子孫）；原型"
+    },
+    {
+      "no": 62,
+      "word": "ancient",
+      "meaning_ja": "古代の；昔からの"
+    },
+    {
+      "no": 63,
+      "word": "anniversary",
+      "meaning_ja": "（～周年）記念日"
+    },
+    {
+      "no": 64,
+      "word": "announce",
+      "meaning_ja": "を発表［公表］する，知らせる；（物事が）を告げる"
+    },
+    {
+      "no": 65,
+      "word": "annoy",
+      "meaning_ja": "を悩ます；〔受身形で〕腹が立つ"
+    },
+    {
+      "no": 66,
+      "word": "annual",
+      "meaning_ja": "年1回の，例年の；1年間の"
+    },
+    {
+      "no": 67,
+      "word": "anonymous",
+      "meaning_ja": "匿名の"
+    },
+    {
+      "no": 68,
+      "word": "anthropology",
+      "meaning_ja": "人類学"
+    },
+    {
+      "no": 69,
+      "word": "anticipate",
+      "meaning_ja": "を予期する；楽しみに待つ"
+    },
+    {
+      "no": 70,
+      "word": "antique",
+      "meaning_ja": "骨董の，アンティークの；古風な"
+    },
+    {
+      "no": 71,
+      "word": "anxious",
+      "meaning_ja": "心配して；切望して"
+    },
+    {
+      "no": 72,
+      "word": "apparent",
+      "meaning_ja": "明白な；一見～らしい"
+    },
+    {
+      "no": 73,
+      "word": "appeal",
+      "meaning_ja": "訴える；抗議する；（上級審に）上訴する"
+    },
+    {
+      "no": 74,
+      "word": "appetite",
+      "meaning_ja": "食欲；欲求"
+    },
+    {
+      "no": 75,
+      "word": "apply",
+      "meaning_ja": "を適用［応用］する；申し込む；（～に）適用される（to / in）"
+    },
+    {
+      "no": 76,
+      "word": "appoint",
+      "meaning_ja": "を任命する；（日時・場所など）を指定する"
+    },
+    {
+      "no": 77,
+      "word": "appreciate",
+      "meaning_ja": "を正当に評価する；を鑑賞する；を感謝する"
+    },
+    {
+      "no": 78,
+      "word": "approach",
+      "meaning_ja": "に近づく；に取り組む"
+    },
+    {
+      "no": 79,
+      "word": "appropriate",
+      "meaning_ja": "（～に）適切な（for / to）"
+    },
+    {
+      "no": 80,
+      "word": "approve",
+      "meaning_ja": "賛成する；を承認する"
+    },
+    {
+      "no": 81,
+      "word": "apt",
+      "meaning_ja": "（...する）傾向がある（to do）；適切な；利発な"
+    },
+    {
+      "no": 82,
+      "word": "arbitrary",
+      "meaning_ja": "恣意的な；独断的な"
+    },
+    {
+      "no": 83,
+      "word": "archaeology",
+      "meaning_ja": "考古学"
+    },
+    {
+      "no": 84,
+      "word": "architecture",
+      "meaning_ja": "建築；建築様式；構造"
+    },
+    {
+      "no": 85,
+      "word": "argue",
+      "meaning_ja": "と主張する（≒ claim, maintain）；議論する"
+    },
+    {
+      "no": 86,
+      "word": "arise",
+      "meaning_ja": "生じる"
+    },
+    {
+      "no": 87,
+      "word": "arithmetic",
+      "meaning_ja": "計算；算数"
+    },
+    {
+      "no": 88,
+      "word": "arouse",
+      "meaning_ja": "（感情など）を引き起こす；を目覚めさせる"
+    },
+    {
+      "no": 89,
+      "word": "arrest",
+      "meaning_ja": "を逮捕する；を止める；（注意）を引く"
+    },
+    {
+      "no": 90,
+      "word": "arrogant",
+      "meaning_ja": "横柄な，傲慢な"
+    },
+    {
+      "no": 91,
+      "word": "article",
+      "meaning_ja": "記事；条項；品物"
+    },
+    {
+      "no": 92,
+      "word": "artificial",
+      "meaning_ja": "人工の（⇔ natural 自然の）；不自然な"
+    },
+    {
+      "no": 93,
+      "word": "ascend",
+      "meaning_ja": "（を）上がる（⇔ descend）"
+    },
+    {
+      "no": 94,
+      "word": "aspect",
+      "meaning_ja": "（物事の）側面；観点；様相"
+    },
+    {
+      "no": 95,
+      "word": "aspire",
+      "meaning_ja": "（～を）熱望する（to）"
+    },
+    {
+      "no": 96,
+      "word": "assault",
+      "meaning_ja": "に暴行する；を攻撃する"
+    },
+    {
+      "no": 97,
+      "word": "assemble",
+      "meaning_ja": "を集める；を組み立てる；集まる"
+    },
+    {
+      "no": 98,
+      "word": "assert",
+      "meaning_ja": "を主張する"
+    },
+    {
+      "no": 99,
+      "word": "assess",
+      "meaning_ja": "を評価する；を査定する"
+    },
+    {
+      "no": 100,
+      "word": "asset",
+      "meaning_ja": "〔通例～s〕資産；価値のあるもの；利点"
+    },
+    {
+      "no": 101,
+      "word": "assign",
+      "meaning_ja": "を割り当てる；を（～に）配属する（to）"
+    },
+    {
+      "no": 102,
+      "word": "associate",
+      "meaning_ja": "を結び付けて考える；（～と）交際する（with）"
+    },
+    {
+      "no": 103,
+      "word": "assume",
+      "meaning_ja": "を当然のことと思う，と仮定する；（権力など）を手に入れる；（責任など）を引き受ける"
+    },
+    {
+      "no": 104,
+      "word": "assure",
+      "meaning_ja": "に自信を持って言う；を保証する"
+    },
+    {
+      "no": 105,
+      "word": "astonish",
+      "meaning_ja": "を驚かす"
+    },
+    {
+      "no": 106,
+      "word": "astronomy",
+      "meaning_ja": "天文学"
+    },
+    {
+      "no": 107,
+      "word": "atmosphere",
+      "meaning_ja": "〔the ～〕大気；雰囲気"
+    },
+    {
+      "no": 108,
+      "word": "attach",
+      "meaning_ja": "を（取り）付ける；を付与する"
+    },
+    {
+      "no": 109,
+      "word": "attain",
+      "meaning_ja": "を獲得する，達成する；に達する"
+    },
+    {
+      "no": 110,
+      "word": "attempt",
+      "meaning_ja": "を試みる，企てる"
+    },
+    {
+      "no": 111,
+      "word": "attend",
+      "meaning_ja": "に出席する；（を）世話する；（～に）対処［対応］する（to）"
+    },
+    {
+      "no": 112,
+      "word": "attitude",
+      "meaning_ja": "態度；考え方，心構え"
+    },
+    {
+      "no": 113,
+      "word": "attract",
+      "meaning_ja": "を引きつける"
+    },
+    {
+      "no": 114,
+      "word": "attribute",
+      "meaning_ja": "（結果など）を（～に）帰する（to）"
+    },
+    {
+      "no": 115,
+      "word": "audience",
+      "meaning_ja": "〔集合的に〕聴衆，観客；視聴者"
+    },
+    {
+      "no": 116,
+      "word": "authentic",
+      "meaning_ja": "本物の；信頼できる"
+    },
+    {
+      "no": 117,
+      "word": "authority",
+      "meaning_ja": "〔通例 the ～ties〕（関係）当局；権威；権限"
+    },
+    {
+      "no": 118,
+      "word": "autonomy",
+      "meaning_ja": "（個人の）自律；自治（権）；自治体"
+    },
+    {
+      "no": 119,
+      "word": "available",
+      "meaning_ja": "手に入る；利用できる；手が空いている"
+    },
+    {
+      "no": 120,
+      "word": "avoid",
+      "meaning_ja": "を避ける"
+    },
+    {
+      "no": 121,
+      "word": "award",
+      "meaning_ja": "（～の）賞（for）；（証書などの）授与"
+    },
+    {
+      "no": 122,
+      "word": "aware",
+      "meaning_ja": "気づいて，知って"
+    },
+    {
+      "no": 123,
+      "word": "awkward",
+      "meaning_ja": "気まずい；ぎこちない；厄介な"
+    },
+    {
+      "no": 124,
+      "word": "ban",
+      "meaning_ja": "を（法的に）禁止する；を締め出す"
+    },
+    {
+      "no": 125,
+      "word": "bankrupt",
+      "meaning_ja": "破産宣告を受けた；破綻している"
+    },
+    {
+      "no": 126,
+      "word": "barrier",
+      "meaning_ja": "（～に対する）障壁（against / to）；防壁"
+    },
+    {
+      "no": 127,
+      "word": "basis",
+      "meaning_ja": "基礎；根拠；基準"
+    },
+    {
+      "no": 128,
+      "word": "bear",
+      "meaning_ja": "に耐える（≒ endure）；を負う；を産む；を（心に）抱く"
+    },
+    {
+      "no": 129,
+      "word": "beat",
+      "meaning_ja": "を打ち負かす；（を）打つ，たたく"
+    },
+    {
+      "no": 130,
+      "word": "beg",
+      "meaning_ja": "に（～を）切に頼む（for）；（を）懇願する"
+    },
+    {
+      "no": 131,
+      "word": "behave",
+      "meaning_ja": "振る舞う；作動する"
+    },
+    {
+      "no": 132,
+      "word": "bend",
+      "meaning_ja": "を曲げる；を屈服させる；曲がる"
+    },
+    {
+      "no": 133,
+      "word": "benefit",
+      "meaning_ja": "利益，恩恵；給付金"
+    },
+    {
+      "no": 134,
+      "word": "bet",
+      "meaning_ja": "と確信する，断言する；（金などを）かける"
+    },
+    {
+      "no": 135,
+      "word": "betray",
+      "meaning_ja": "をうっかり表す；を裏切る"
+    },
+    {
+      "no": 136,
+      "word": "beverage",
+      "meaning_ja": "（水以外の）飲み物，飲料"
+    },
+    {
+      "no": 137,
+      "word": "bias",
+      "meaning_ja": "偏見；傾向"
+    },
+    {
+      "no": 138,
+      "word": "bill",
+      "meaning_ja": "請求書；【英】勘定書（≒ 【米】check）；法案"
+    },
+    {
+      "no": 139,
+      "word": "bind",
+      "meaning_ja": "を縛る；を束縛する；を結び付ける"
+    },
+    {
+      "no": 140,
+      "word": "bitter",
+      "meaning_ja": "苦い，つらい；辛辣な；怒りっぽい"
+    },
+    {
+      "no": 141,
+      "word": "blame",
+      "meaning_ja": "を責める；の責任を負わせる"
+    },
+    {
+      "no": 142,
+      "word": "bleed",
+      "meaning_ja": "出血する"
+    },
+    {
+      "no": 143,
+      "word": "bless",
+      "meaning_ja": "に恩恵を与える；に感謝する"
+    },
+    {
+      "no": 144,
+      "word": "blink",
+      "meaning_ja": "まばたきする；点滅する；（目）をまたたく"
+    },
+    {
+      "no": 145,
+      "word": "bloom",
+      "meaning_ja": "花が咲く；栄える"
+    },
+    {
+      "no": 146,
+      "word": "blur",
+      "meaning_ja": "をぼかす；を曇らせる；をあいまいにする"
+    },
+    {
+      "no": 147,
+      "word": "boast",
+      "meaning_ja": "を誇る；（を）自慢する"
+    },
+    {
+      "no": 148,
+      "word": "bond",
+      "meaning_ja": "絆；債券；束縛；接着剤"
+    },
+    {
+      "no": 149,
+      "word": "boost",
+      "meaning_ja": "を押し上げる；を増加させる"
+    },
+    {
+      "no": 150,
+      "word": "bore",
+      "meaning_ja": "（人）を退屈させる，うんざりさせる"
+    },
+    {
+      "no": 151,
+      "word": "bother",
+      "meaning_ja": "を悩ます；（～を）気にかける（about / with）"
+    },
+    {
+      "no": 152,
+      "word": "boundary",
+      "meaning_ja": "境界（線）；〔通例～ries〕限界"
+    },
+    {
+      "no": 153,
+      "word": "bow",
+      "meaning_ja": "おじぎする；屈服する"
+    },
+    {
+      "no": 154,
+      "word": "brave",
+      "meaning_ja": "勇敢な（⇔cowardly 臆病な）；見事な"
+    },
+    {
+      "no": 155,
+      "word": "breakthrough",
+      "meaning_ja": "大発見，飛躍的進歩"
+    },
+    {
+      "no": 156,
+      "word": "breed",
+      "meaning_ja": "を繁殖させる，育てる；繁殖する"
+    },
+    {
+      "no": 157,
+      "word": "bribe",
+      "meaning_ja": "賄賂"
+    },
+    {
+      "no": 158,
+      "word": "brilliant",
+      "meaning_ja": "すばらしい；才能にあふれた；きらめく"
+    },
+    {
+      "no": 159,
+      "word": "budget",
+      "meaning_ja": "予算；経費"
+    },
+    {
+      "no": 160,
+      "word": "bulk",
+      "meaning_ja": "〔the ～〕（～の）大半（of）；大きさ；大量"
+    },
+    {
+      "no": 161,
+      "word": "bully",
+      "meaning_ja": "をいじめる；を脅す"
+    },
+    {
+      "no": 162,
+      "word": "burden",
+      "meaning_ja": "負担；（重い）義務；積み荷"
+    },
+    {
+      "no": 163,
+      "word": "burst",
+      "meaning_ja": "破裂する；（～を）突然始める（into）"
+    },
+    {
+      "no": 164,
+      "word": "bury",
+      "meaning_ja": "を埋める；を埋葬する；を隠す"
+    },
+    {
+      "no": 165,
+      "word": "calculate",
+      "meaning_ja": "を計算する；を予測する"
+    },
+    {
+      "no": 166,
+      "word": "campaign",
+      "meaning_ja": "運動；軍事行動"
+    },
+    {
+      "no": 167,
+      "word": "candidate",
+      "meaning_ja": "（～の）候補（者）（for）；志願者"
+    },
+    {
+      "no": 168,
+      "word": "capable",
+      "meaning_ja": "能力がある；有能な"
+    },
+    {
+      "no": 169,
+      "word": "capacity",
+      "meaning_ja": "（最大）容量，収容能力；（潜在）能力"
+    },
+    {
+      "no": 170,
+      "word": "capital",
+      "meaning_ja": "資本；首都；大文字（≒ capital letter）"
+    },
+    {
+      "no": 171,
+      "word": "capture",
+      "meaning_ja": "をとらえる；をとりこにする"
+    },
+    {
+      "no": 172,
+      "word": "carve",
+      "meaning_ja": "を彫る；を切り開く；（肉）を切り分ける"
+    },
+    {
+      "no": 173,
+      "word": "cast",
+      "meaning_ja": "を投じる；に役を当てる"
+    },
+    {
+      "no": 174,
+      "word": "casual",
+      "meaning_ja": "何気ない；形式ばらない"
+    },
+    {
+      "no": 175,
+      "word": "category",
+      "meaning_ja": "部類，区分；範疇"
+    },
+    {
+      "no": 176,
+      "word": "cater",
+      "meaning_ja": "（の）料理をまかなう；（要望などに）応える"
+    },
+    {
+      "no": 177,
+      "word": "cattle",
+      "meaning_ja": "〔集合的に〕牛"
+    },
+    {
+      "no": 178,
+      "word": "cause",
+      "meaning_ja": "原因（⇔ effect）；理由；大義"
+    },
+    {
+      "no": 179,
+      "word": "cease",
+      "meaning_ja": "をやめる；終わる"
+    },
+    {
+      "no": 180,
+      "word": "celebrate",
+      "meaning_ja": "を祝う；を挙行する"
+    },
+    {
+      "no": 181,
+      "word": "cell",
+      "meaning_ja": "細胞；独房；電池"
+    },
+    {
+      "no": 182,
+      "word": "census",
+      "meaning_ja": "国勢調査；交通調査"
+    },
+    {
+      "no": 183,
+      "word": "cereal",
+      "meaning_ja": "〔通例～s〕穀物；シリアル（穀物加工食品）"
+    },
+    {
+      "no": 184,
+      "word": "certificate",
+      "meaning_ja": "証明書；免許状"
+    },
+    {
+      "no": 185,
+      "word": "challenge",
+      "meaning_ja": "に異議を唱える；（人）に挑む"
+    },
+    {
+      "no": 186,
+      "word": "chaos",
+      "meaning_ja": "混沌，大混乱"
+    },
+    {
+      "no": 187,
+      "word": "character",
+      "meaning_ja": "性格，個性；特徴；登場人物；文字"
+    },
+    {
+      "no": 188,
+      "word": "charge",
+      "meaning_ja": "料金；世話；管理；告発"
+    },
+    {
+      "no": 189,
+      "word": "charm",
+      "meaning_ja": "魅力；お守り"
+    },
+    {
+      "no": 190,
+      "word": "cherish",
+      "meaning_ja": "を大切にする；を心に抱く"
+    },
+    {
+      "no": 191,
+      "word": "chronic",
+      "meaning_ja": "慢性の（⇔ acute）；長引く；常習の"
+    },
+    {
+      "no": 192,
+      "word": "circumstance",
+      "meaning_ja": "〔通例～s〕状況，事情；境遇"
+    },
+    {
+      "no": 193,
+      "word": "cite",
+      "meaning_ja": "を引き合いに出す；を引用する"
+    },
+    {
+      "no": 194,
+      "word": "civil",
+      "meaning_ja": "市民の；民間の；民事の（⇔ criminal 刑事の）"
+    },
+    {
+      "no": 195,
+      "word": "claim",
+      "meaning_ja": "と主張する；を（自分のものとして）要求する"
+    },
+    {
+      "no": 196,
+      "word": "clash",
+      "meaning_ja": "衝突；対立；かち合うこと；ガチャンという音"
+    },
+    {
+      "no": 197,
+      "word": "cling",
+      "meaning_ja": "しがみつく；くっつく"
+    },
+    {
+      "no": 198,
+      "word": "clue",
+      "meaning_ja": "（～の）手がかり（to / about）；（パズルの）ヒント"
+    },
+    {
+      "no": 199,
+      "word": "cluster",
+      "meaning_ja": "集団；（植物の）房，束"
+    },
+    {
+      "no": 200,
+      "word": "coherent",
+      "meaning_ja": "一貫した，筋の通った；結束した"
+    },
+    {
+      "no": 201,
+      "word": "coincide",
+      "meaning_ja": "同時に起こる；一致する"
+    },
+    {
+      "no": 202,
+      "word": "collapse",
+      "meaning_ja": "崩壊する；（人が）倒れる；を折り畳む"
+    },
+    {
+      "no": 203,
+      "word": "colleague",
+      "meaning_ja": "（職場の）同僚"
+    },
+    {
+      "no": 204,
+      "word": "collision",
+      "meaning_ja": "衝突；対立"
+    },
+    {
+      "no": 205,
+      "word": "colony",
+      "meaning_ja": "植民地；集団居住地；（動植物の）コロニー"
+    },
+    {
+      "no": 206,
+      "word": "combine",
+      "meaning_ja": "を（～と）結び付ける（with）；（～と）結び付く（with）"
+    },
+    {
+      "no": 207,
+      "word": "comfort",
+      "meaning_ja": "快適さ；慰め"
+    },
+    {
+      "no": 208,
+      "word": "command",
+      "meaning_ja": "を命じる；を指揮する；（景色）を見渡せる"
+    },
+    {
+      "no": 209,
+      "word": "comment",
+      "meaning_ja": "意見，コメント；批判"
+    },
+    {
+      "no": 210,
+      "word": "commerce",
+      "meaning_ja": "商業；貿易"
+    },
+    {
+      "no": 211,
+      "word": "commit",
+      "meaning_ja": "〔commit oneselfまたは受身形で〕献身する；（罪など）を犯す；を投入する"
+    },
+    {
+      "no": 212,
+      "word": "commodity",
+      "meaning_ja": "商品；有用なもの"
+    },
+    {
+      "no": 213,
+      "word": "common",
+      "meaning_ja": "共通の；普通の；一般の"
+    },
+    {
+      "no": 214,
+      "word": "communicate",
+      "meaning_ja": "（～と）情報交換をする（with）；を伝達する"
+    },
+    {
+      "no": 215,
+      "word": "community",
+      "meaning_ja": "（共同）社会，～界；地域社会；地域住民"
+    },
+    {
+      "no": 216,
+      "word": "commute",
+      "meaning_ja": "通勤［通学］する"
+    },
+    {
+      "no": 217,
+      "word": "company",
+      "meaning_ja": "会社；〔集合的に〕仲間；（仲間と）一緒にいること；一座"
+    },
+    {
+      "no": 218,
+      "word": "compare",
+      "meaning_ja": "を比較する；を（～に）たとえる（to）"
+    },
+    {
+      "no": 219,
+      "word": "compassion",
+      "meaning_ja": "同情"
+    },
+    {
+      "no": 220,
+      "word": "compatible",
+      "meaning_ja": "矛盾しない；互換性のある；気が合う"
+    },
+    {
+      "no": 221,
+      "word": "compel",
+      "meaning_ja": "に強いる"
+    },
+    {
+      "no": 222,
+      "word": "compensate",
+      "meaning_ja": "補償する（≒ make up）；に償う"
+    },
+    {
+      "no": 223,
+      "word": "compete",
+      "meaning_ja": "競う；〔通例否定文で〕（～に）匹敵する（with）"
+    },
+    {
+      "no": 224,
+      "word": "compile",
+      "meaning_ja": "を編集する；（資料など）をまとめる"
+    },
+    {
+      "no": 225,
+      "word": "complain",
+      "meaning_ja": "（と）不平［苦情］を言う；訴える"
+    },
+    {
+      "no": 226,
+      "word": "complete",
+      "meaning_ja": "を完成させる，仕上げる"
+    },
+    {
+      "no": 227,
+      "word": "complex",
+      "meaning_ja": "複雑な；複合（体）の"
+    },
+    {
+      "no": 228,
+      "word": "compliment",
+      "meaning_ja": "賛辞；表敬"
+    },
+    {
+      "no": 229,
+      "word": "comply",
+      "meaning_ja": "従う，応じる"
+    },
+    {
+      "no": 230,
+      "word": "component",
+      "meaning_ja": "構成要素；部品"
+    },
+    {
+      "no": 231,
+      "word": "compose",
+      "meaning_ja": "を構成する；を創作する；を鎮静する"
+    },
+    {
+      "no": 232,
+      "word": "comprehend",
+      "meaning_ja": "を理解する"
+    },
+    {
+      "no": 233,
+      "word": "comprise",
+      "meaning_ja": "から成る；を構成する"
+    },
+    {
+      "no": 234,
+      "word": "compromise",
+      "meaning_ja": "妥協する；を危うくする"
+    },
+    {
+      "no": 235,
+      "word": "conceal",
+      "meaning_ja": "を隠す（≒ hide）；を秘密にする（⇔uncover）"
+    },
+    {
+      "no": 236,
+      "word": "conceive",
+      "meaning_ja": "（を）思いつく；と想像する；（を）妊娠する"
+    },
+    {
+      "no": 237,
+      "word": "concentrate",
+      "meaning_ja": "（を）集中する"
+    },
+    {
+      "no": 238,
+      "word": "concern",
+      "meaning_ja": "〔受身形で〕心配している；〔受身形で〕（～に）関係する（with）；に関連する"
+    },
+    {
+      "no": 239,
+      "word": "conclude",
+      "meaning_ja": "と結論づける；を締めくくる；を締結する"
+    },
+    {
+      "no": 240,
+      "word": "concrete",
+      "meaning_ja": "具体的な（⇔ abstract）；有形の"
+    },
+    {
+      "no": 241,
+      "word": "condemn",
+      "meaning_ja": "を非難する；〔受身形で〕（～の刑を）宣告される（to）"
+    },
+    {
+      "no": 242,
+      "word": "conduct",
+      "meaning_ja": "（調査・実験など）を実施する；を導く"
+    },
+    {
+      "no": 243,
+      "word": "conference",
+      "meaning_ja": "会議；協議"
+    },
+    {
+      "no": 244,
+      "word": "confess",
+      "meaning_ja": "（を）告白する"
+    },
+    {
+      "no": 245,
+      "word": "confidence",
+      "meaning_ja": "自信；信頼；秘密"
+    },
+    {
+      "no": 246,
+      "word": "conflict",
+      "meaning_ja": "争い；論争；不一致"
+    },
+    {
+      "no": 247,
+      "word": "conform",
+      "meaning_ja": "順応する；一致する"
+    },
+    {
+      "no": 248,
+      "word": "confront",
+      "meaning_ja": "に立ち向かう；（困難などが）に立ちはだかる"
+    },
+    {
+      "no": 249,
+      "word": "confuse",
+      "meaning_ja": "を混同する；を当惑させる"
+    },
+    {
+      "no": 250,
+      "word": "congress",
+      "meaning_ja": "（米国などの）議会；会議"
+    },
+    {
+      "no": 251,
+      "word": "connect",
+      "meaning_ja": "をつなぐ；を関連づける"
+    },
+    {
+      "no": 252,
+      "word": "conquer",
+      "meaning_ja": "を征服する；を克服する"
+    },
+    {
+      "no": 253,
+      "word": "conscience",
+      "meaning_ja": "良心；分別"
+    },
+    {
+      "no": 254,
+      "word": "conscious",
+      "meaning_ja": "意識して，気づいて（≒ aware）"
+    },
+    {
+      "no": 255,
+      "word": "consensus",
+      "meaning_ja": "総意；（意見の）一致"
+    },
+    {
+      "no": 256,
+      "word": "consent",
+      "meaning_ja": "同意，承諾"
+    },
+    {
+      "no": 257,
+      "word": "consequence",
+      "meaning_ja": "〔通例～s〕結果；重大性"
+    },
+    {
+      "no": 258,
+      "word": "consider",
+      "meaning_ja": "を見なす；について考える"
+    },
+    {
+      "no": 259,
+      "word": "consist",
+      "meaning_ja": "（～から）成る（of）；（～に）ある（in）"
+    },
+    {
+      "no": 260,
+      "word": "console",
+      "meaning_ja": "を慰める"
+    },
+    {
+      "no": 261,
+      "word": "conspicuous",
+      "meaning_ja": "目立つ"
+    },
+    {
+      "no": 262,
+      "word": "constant",
+      "meaning_ja": "絶え間ない；一定の"
+    },
+    {
+      "no": 263,
+      "word": "constitute",
+      "meaning_ja": "を構成する；になる，に等しい"
+    },
+    {
+      "no": 264,
+      "word": "construct",
+      "meaning_ja": "を建設する（＝ build）；を構成する"
+    },
+    {
+      "no": 265,
+      "word": "consult",
+      "meaning_ja": "（に）相談する；を参照する"
+    },
+    {
+      "no": 266,
+      "word": "consume",
+      "meaning_ja": "を消費する；を食べる，飲む"
+    },
+    {
+      "no": 267,
+      "word": "contain",
+      "meaning_ja": "を含む；を収容する；（感情など）を抑える"
+    },
+    {
+      "no": 268,
+      "word": "contaminate",
+      "meaning_ja": "を汚染する；を堕落させる"
+    },
+    {
+      "no": 269,
+      "word": "contemporary",
+      "meaning_ja": "現代の；同時代の；同年輩の"
+    },
+    {
+      "no": 270,
+      "word": "contempt",
+      "meaning_ja": "軽蔑；恥辱"
+    },
+    {
+      "no": 271,
+      "word": "contend",
+      "meaning_ja": "と主張する；競う"
+    },
+    {
+      "no": 272,
+      "word": "context",
+      "meaning_ja": "状況，背景；文脈"
+    },
+    {
+      "no": 273,
+      "word": "contract",
+      "meaning_ja": "契約（書）；協定"
+    },
+    {
+      "no": 274,
+      "word": "contradict",
+      "meaning_ja": "と矛盾する；に反対意見を言う"
+    },
+    {
+      "no": 275,
+      "word": "contrary",
+      "meaning_ja": "（～と）反対の（to）"
+    },
+    {
+      "no": 276,
+      "word": "contrast",
+      "meaning_ja": "（～との）対照（with / to）"
+    },
+    {
+      "no": 277,
+      "word": "contribute",
+      "meaning_ja": "貢献する，一因となる；（を）寄付する；（を）寄稿する"
+    },
+    {
+      "no": 278,
+      "word": "controversy",
+      "meaning_ja": "論争"
+    },
+    {
+      "no": 279,
+      "word": "convenient",
+      "meaning_ja": "便利な，都合のいい"
+    },
+    {
+      "no": 280,
+      "word": "convert",
+      "meaning_ja": "を変える；を改宗［転向］させる；を交換する"
+    },
+    {
+      "no": 281,
+      "word": "convey",
+      "meaning_ja": "を伝える；を運ぶ，運搬する"
+    },
+    {
+      "no": 282,
+      "word": "convince",
+      "meaning_ja": "を納得［確信］させる"
+    },
+    {
+      "no": 283,
+      "word": "coordinate",
+      "meaning_ja": "を調整する；を組織する；（服など）をコーディネートする"
+    },
+    {
+      "no": 284,
+      "word": "core",
+      "meaning_ja": "核心；芯"
+    },
+    {
+      "no": 285,
+      "word": "correct",
+      "meaning_ja": "正しい；適切な"
+    },
+    {
+      "no": 286,
+      "word": "correspond",
+      "meaning_ja": "一致する；（～に）相当する（to）；文通する"
+    },
+    {
+      "no": 287,
+      "word": "corrupt",
+      "meaning_ja": "を堕落させる；を買収する；堕落する"
+    },
+    {
+      "no": 288,
+      "word": "council",
+      "meaning_ja": "（地方）議会；評議会；（公の）会議"
+    },
+    {
+      "no": 289,
+      "word": "counterpart",
+      "meaning_ja": "相当する物［人］"
+    },
+    {
+      "no": 290,
+      "word": "court",
+      "meaning_ja": "裁判所，法廷；裁判；宮廷；中庭"
+    },
+    {
+      "no": 291,
+      "word": "courtesy",
+      "meaning_ja": "礼儀正しさ；好意；優遇"
+    },
+    {
+      "no": 292,
+      "word": "cram",
+      "meaning_ja": "に詰め込む；詰め込み勉強をする"
+    },
+    {
+      "no": 293,
+      "word": "crash",
+      "meaning_ja": "衝突する，墜落する；をぶつけて壊す"
+    },
+    {
+      "no": 294,
+      "word": "create",
+      "meaning_ja": "を創り出す；を引き起こす"
+    },
+    {
+      "no": 295,
+      "word": "credit",
+      "meaning_ja": "（功績など）を（～に）帰する（to）；を信じる"
+    },
+    {
+      "no": 296,
+      "word": "crime",
+      "meaning_ja": "罪，犯罪；違法行為"
+    },
+    {
+      "no": 297,
+      "word": "crisis",
+      "meaning_ja": "危機"
+    },
+    {
+      "no": 298,
+      "word": "criterion",
+      "meaning_ja": "（判断・評価の）基準"
+    },
+    {
+      "no": 299,
+      "word": "criticize",
+      "meaning_ja": "を批判する；を批評する"
+    },
+    {
+      "no": 300,
+      "word": "crop",
+      "meaning_ja": "〔しばしば～s〕作物；収穫高"
+    },
+    {
+      "no": 301,
+      "word": "crucial",
+      "meaning_ja": "重要な"
+    },
+    {
+      "no": 302,
+      "word": "crude",
+      "meaning_ja": "大まかな；粗野な；未精製の"
+    },
+    {
+      "no": 303,
+      "word": "cruel",
+      "meaning_ja": "残酷な；むごい"
+    },
+    {
+      "no": 304,
+      "word": "crush",
+      "meaning_ja": "を押しつぶす；を弾圧する；を絞り出す"
+    },
+    {
+      "no": 305,
+      "word": "cue",
+      "meaning_ja": "合図；手がかり；（次の演技の）キュー"
+    },
+    {
+      "no": 306,
+      "word": "cultivate",
+      "meaning_ja": "を養う；を耕す；を栽培する"
+    },
+    {
+      "no": 307,
+      "word": "culture",
+      "meaning_ja": "文化；教養；耕作；養殖；培養"
+    },
+    {
+      "no": 308,
+      "word": "cure",
+      "meaning_ja": "を治す；を取り除く；（病気が）治る"
+    },
+    {
+      "no": 309,
+      "word": "curious",
+      "meaning_ja": "好奇心の強い；奇妙な"
+    },
+    {
+      "no": 310,
+      "word": "current",
+      "meaning_ja": "現在の；現代の；通用している"
+    },
+    {
+      "no": 311,
+      "word": "curriculum",
+      "meaning_ja": "教育課程，カリキュラム"
+    },
+    {
+      "no": 312,
+      "word": "curse",
+      "meaning_ja": "悪態，ののしりの言葉；呪い；〔通例a ～〕災い"
+    },
+    {
+      "no": 313,
+      "word": "custom",
+      "meaning_ja": "（社会的な）慣習；〔～s〕税関；〔～s〕関税"
+    },
+    {
+      "no": 314,
+      "word": "deaf",
+      "meaning_ja": "耳が聞こえない（≒ hard of hearing）"
+    },
+    {
+      "no": 315,
+      "word": "deal",
+      "meaning_ja": "〔deal withで〕を処理する；〔deal inで〕を商う；を分配する"
+    },
+    {
+      "no": 316,
+      "word": "debate",
+      "meaning_ja": "討論，論争；討論会"
+    },
+    {
+      "no": 317,
+      "word": "debris",
+      "meaning_ja": "（破壊された後の）残骸，瓦礫；がらくた"
+    },
+    {
+      "no": 318,
+      "word": "debt",
+      "meaning_ja": "借金，負債；恩義"
+    },
+    {
+      "no": 319,
+      "word": "decade",
+      "meaning_ja": "10年間"
+    },
+    {
+      "no": 320,
+      "word": "decay",
+      "meaning_ja": "腐敗する（≒ rot）；（徐々に）衰える"
+    },
+    {
+      "no": 321,
+      "word": "deceive",
+      "meaning_ja": "をだます（≒ take in）"
+    },
+    {
+      "no": 322,
+      "word": "decent",
+      "meaning_ja": "まずまずの；きちんとした；上品な"
+    },
+    {
+      "no": 323,
+      "word": "decide",
+      "meaning_ja": "を決める；に決着をつける"
+    },
+    {
+      "no": 324,
+      "word": "declare",
+      "meaning_ja": "を宣言する；を申告する"
+    },
+    {
+      "no": 325,
+      "word": "decline",
+      "meaning_ja": "減少する；衰退する；を断る"
+    },
+    {
+      "no": 326,
+      "word": "decrease",
+      "meaning_ja": "減少する（⇔ increase）；を減らす"
+    },
+    {
+      "no": 327,
+      "word": "dedicate",
+      "meaning_ja": "をささげる；を献呈する"
+    },
+    {
+      "no": 328,
+      "word": "deduce",
+      "meaning_ja": "を推測する，演繹する"
+    },
+    {
+      "no": 329,
+      "word": "defeat",
+      "meaning_ja": "を負かす（≒ beat）；を失敗させる"
+    },
+    {
+      "no": 330,
+      "word": "defect",
+      "meaning_ja": "欠陥；不足"
+    },
+    {
+      "no": 331,
+      "word": "defend",
+      "meaning_ja": "を防御する；を弁護する"
+    },
+    {
+      "no": 332,
+      "word": "deficit",
+      "meaning_ja": "赤字，不足；欠陥"
+    },
+    {
+      "no": 333,
+      "word": "define",
+      "meaning_ja": "を定義する；を明確にする"
+    },
+    {
+      "no": 334,
+      "word": "delete",
+      "meaning_ja": "を削除する，消す"
+    },
+    {
+      "no": 335,
+      "word": "deliberate",
+      "meaning_ja": "故意の；慎重な"
+    },
+    {
+      "no": 336,
+      "word": "delicate",
+      "meaning_ja": "繊細な；扱いにくい；もろい"
+    },
+    {
+      "no": 337,
+      "word": "delight",
+      "meaning_ja": "を喜ばせる；（～を）大いに喜ぶ（in）"
+    },
+    {
+      "no": 338,
+      "word": "demand",
+      "meaning_ja": "を要求する"
+    },
+    {
+      "no": 339,
+      "word": "democracy",
+      "meaning_ja": "民主主義，民主政治；民主国家"
+    },
+    {
+      "no": 340,
+      "word": "demonstrate",
+      "meaning_ja": "を論証［証明］する；デモをする"
+    },
+    {
+      "no": 341,
+      "word": "dense",
+      "meaning_ja": "密集した，密度の高い；（霧などが）濃い"
+    },
+    {
+      "no": 342,
+      "word": "deny",
+      "meaning_ja": "を否定する；を拒む"
+    },
+    {
+      "no": 343,
+      "word": "depart",
+      "meaning_ja": "出発する；（～から）それる（from）"
+    },
+    {
+      "no": 344,
+      "word": "depend",
+      "meaning_ja": "頼る；～次第である"
+    },
+    {
+      "no": 345,
+      "word": "depict",
+      "meaning_ja": "を描く"
+    },
+    {
+      "no": 346,
+      "word": "deposit",
+      "meaning_ja": "を置く；を預ける；を堆積させる"
+    },
+    {
+      "no": 347,
+      "word": "deprive",
+      "meaning_ja": "から（権利などを）奪う"
+    },
+    {
+      "no": 348,
+      "word": "derive",
+      "meaning_ja": "由来する；を引き出す；を推論する"
+    },
+    {
+      "no": 349,
+      "word": "descend",
+      "meaning_ja": "（を）降りる（⇔ ascend）；受け継がれる"
+    },
+    {
+      "no": 350,
+      "word": "describe",
+      "meaning_ja": "について述べる，を説明する"
+    },
+    {
+      "no": 351,
+      "word": "desert",
+      "meaning_ja": "砂漠；不毛の地"
+    },
+    {
+      "no": 352,
+      "word": "deserve",
+      "meaning_ja": "に値する"
+    },
+    {
+      "no": 353,
+      "word": "designate",
+      "meaning_ja": "を指定する；を任命する"
+    },
+    {
+      "no": 354,
+      "word": "desire",
+      "meaning_ja": "を強く望む"
+    },
+    {
+      "no": 355,
+      "word": "despair",
+      "meaning_ja": "絶望"
+    },
+    {
+      "no": 356,
+      "word": "despite",
+      "meaning_ja": "～にもかかわらず（≒ in spite of）"
+    },
+    {
+      "no": 357,
+      "word": "destroy",
+      "meaning_ja": "を破壊する；（人）を破滅させる"
+    },
+    {
+      "no": 358,
+      "word": "detail",
+      "meaning_ja": "〔～s〕詳細（な情報），細部"
+    },
+    {
+      "no": 359,
+      "word": "detect",
+      "meaning_ja": "を感知する；を見つけ出す；に気づく"
+    },
+    {
+      "no": 360,
+      "word": "determine",
+      "meaning_ja": "を決定する；を正確に知る"
+    },
+    {
+      "no": 361,
+      "word": "devote",
+      "meaning_ja": "をささげる"
+    },
+    {
+      "no": 362,
+      "word": "diabetes",
+      "meaning_ja": "糖尿病"
+    },
+    {
+      "no": 363,
+      "word": "diagnose",
+      "meaning_ja": "（を）診断する"
+    },
+    {
+      "no": 364,
+      "word": "dialect",
+      "meaning_ja": "方言"
+    },
+    {
+      "no": 365,
+      "word": "dialogue",
+      "meaning_ja": "対話，会話；意見の交換"
+    },
+    {
+      "no": 366,
+      "word": "dictate",
+      "meaning_ja": "を指図する；を書き取らせる；を規定する"
+    },
+    {
+      "no": 367,
+      "word": "differ",
+      "meaning_ja": "異なる"
+    },
+    {
+      "no": 368,
+      "word": "digest",
+      "meaning_ja": "を消化する；を理解する；を要約する"
+    },
+    {
+      "no": 369,
+      "word": "dignity",
+      "meaning_ja": "尊厳；威厳"
+    },
+    {
+      "no": 370,
+      "word": "dilemma",
+      "meaning_ja": "ジレンマ、板ばさみ"
+    },
+    {
+      "no": 371,
+      "word": "dim",
+      "meaning_ja": "薄暗い；ぼんやりした"
+    },
+    {
+      "no": 372,
+      "word": "diminish",
+      "meaning_ja": "を減らす；減少する（≒decrease）"
+    },
+    {
+      "no": 373,
+      "word": "dip",
+      "meaning_ja": "を浸す；（手など）を（～に）突っ込む（into / in）；下がる"
+    },
+    {
+      "no": 374,
+      "word": "disappoint",
+      "meaning_ja": "を失望させる；（希望など）をくじく"
+    },
+    {
+      "no": 375,
+      "word": "disaster",
+      "meaning_ja": "災害；惨事"
+    },
+    {
+      "no": 376,
+      "word": "discipline",
+      "meaning_ja": "規律，しつけ；訓練；懲戒；学問分野"
+    },
+    {
+      "no": 377,
+      "word": "disclose",
+      "meaning_ja": "を公表する，暴く"
+    },
+    {
+      "no": 378,
+      "word": "discourse",
+      "meaning_ja": "話し合い，会話；講演；論説"
+    },
+    {
+      "no": 379,
+      "word": "disguise",
+      "meaning_ja": "を（～に）変装させる（as）；を偽る"
+    },
+    {
+      "no": 380,
+      "word": "disgust",
+      "meaning_ja": "をむかつかせる；に愛想を尽かせる"
+    },
+    {
+      "no": 381,
+      "word": "dismiss",
+      "meaning_ja": "（意見など）を退ける；を解雇する"
+    },
+    {
+      "no": 382,
+      "word": "dispose",
+      "meaning_ja": "〔dispose ofで〕を処分する；を（...する）気にさせる（to do）；を配置する"
+    },
+    {
+      "no": 383,
+      "word": "dispute",
+      "meaning_ja": "に異議を唱える；（を）議論する"
+    },
+    {
+      "no": 384,
+      "word": "disrupt",
+      "meaning_ja": "を混乱させる；を分裂させる"
+    },
+    {
+      "no": 385,
+      "word": "dissolve",
+      "meaning_ja": "（を）溶かす；（議会など）を解散する；（契約など）を解消する；溶ける"
+    },
+    {
+      "no": 386,
+      "word": "distinguish",
+      "meaning_ja": "を区別する"
+    },
+    {
+      "no": 387,
+      "word": "distort",
+      "meaning_ja": "を歪める；歪む"
+    },
+    {
+      "no": 388,
+      "word": "distract",
+      "meaning_ja": "（注意など）をそらす"
+    },
+    {
+      "no": 389,
+      "word": "distress",
+      "meaning_ja": "苦悩；苦痛；困窮"
+    },
+    {
+      "no": 390,
+      "word": "distribute",
+      "meaning_ja": "を（～に）分配する（to）；〔受身形で〕分布する"
+    },
+    {
+      "no": 391,
+      "word": "district",
+      "meaning_ja": "地区；行政区"
+    },
+    {
+      "no": 392,
+      "word": "disturb",
+      "meaning_ja": "をかき乱す；を妨害する；を動揺させる"
+    },
+    {
+      "no": 393,
+      "word": "divert",
+      "meaning_ja": "（注意など）をそらす；を迂回させる；（資金など）を転用する"
+    },
+    {
+      "no": 394,
+      "word": "divide",
+      "meaning_ja": "を分ける；分かれる"
+    },
+    {
+      "no": 395,
+      "word": "divine",
+      "meaning_ja": "神の；神にささげる"
+    },
+    {
+      "no": 396,
+      "word": "divorce",
+      "meaning_ja": "離婚；分離"
+    },
+    {
+      "no": 397,
+      "word": "dizzy",
+      "meaning_ja": "目まいがする；当惑した"
+    },
+    {
+      "no": 398,
+      "word": "doctrine",
+      "meaning_ja": "教義；【米】（政策上の）主義"
+    },
+    {
+      "no": 399,
+      "word": "document",
+      "meaning_ja": "（公）文書，書類；記録，資料"
+    },
+    {
+      "no": 400,
+      "word": "domain",
+      "meaning_ja": "分野；領域；ドメイン（＝ domain name）"
+    },
+    {
+      "no": 401,
+      "word": "domestic",
+      "meaning_ja": "家庭の；国内の；（動物が）飼いならされた"
+    },
+    {
+      "no": 402,
+      "word": "donate",
+      "meaning_ja": "を寄付する；（臓器・血液）を提供する"
+    },
+    {
+      "no": 403,
+      "word": "doom",
+      "meaning_ja": "〔通例受身形で〕運命にある"
+    },
+    {
+      "no": 404,
+      "word": "dose",
+      "meaning_ja": "（薬の1回分の）服用量；放射線の1回の照射量"
+    },
+    {
+      "no": 405,
+      "word": "doubt",
+      "meaning_ja": "ではないと思う；を疑う"
+    },
+    {
+      "no": 406,
+      "word": "drag",
+      "meaning_ja": "を引きずる；ぐずぐずする"
+    },
+    {
+      "no": 407,
+      "word": "drain",
+      "meaning_ja": "（液体）を流出させる；（液体が）流れ出る"
+    },
+    {
+      "no": 408,
+      "word": "drastic",
+      "meaning_ja": "徹底的な，抜本的な；極端な"
+    },
+    {
+      "no": 409,
+      "word": "dread",
+      "meaning_ja": "をひどく恐れる"
+    },
+    {
+      "no": 410,
+      "word": "drought",
+      "meaning_ja": "干ばつ；（慢性的な）不足"
+    },
+    {
+      "no": 411,
+      "word": "due",
+      "meaning_ja": "予定された；（支払）期日で；しかるべき"
+    },
+    {
+      "no": 412,
+      "word": "dumb",
+      "meaning_ja": "ばかげた；口のきけない；無言の"
+    },
+    {
+      "no": 413,
+      "word": "duty",
+      "meaning_ja": "義務；〔しばしば～ties〕職務；関税"
+    },
+    {
+      "no": 414,
+      "word": "eager",
+      "meaning_ja": "（～を）熱望して（for）；熱心な"
+    },
+    {
+      "no": 415,
+      "word": "earnest",
+      "meaning_ja": "まじめな，熱心な"
+    },
+    {
+      "no": 416,
+      "word": "ecology",
+      "meaning_ja": "生態学；生態系；環境保護"
+    },
+    {
+      "no": 417,
+      "word": "economy",
+      "meaning_ja": "経済（状態）；経済圏；節約"
+    },
+    {
+      "no": 418,
+      "word": "edible",
+      "meaning_ja": "食用の，食べられる"
+    },
+    {
+      "no": 419,
+      "word": "educate",
+      "meaning_ja": "を教育する；に教える；（能力など）を養う"
+    },
+    {
+      "no": 420,
+      "word": "effect",
+      "meaning_ja": "影響，効果；結果"
+    },
+    {
+      "no": 421,
+      "word": "efficient",
+      "meaning_ja": "効率的な；有能な"
+    },
+    {
+      "no": 422,
+      "word": "elaborate",
+      "meaning_ja": "入念な；凝った"
+    },
+    {
+      "no": 423,
+      "word": "elect",
+      "meaning_ja": "を選出する"
+    },
+    {
+      "no": 424,
+      "word": "element",
+      "meaning_ja": "要素，成分；元素；〔an / ofで〕少しの"
+    },
+    {
+      "no": 425,
+      "word": "eliminate",
+      "meaning_ja": "を取り除く"
+    },
+    {
+      "no": 426,
+      "word": "elite",
+      "meaning_ja": "〔通例the ～〕〔集合的に〕エリート"
+    },
+    {
+      "no": 427,
+      "word": "eloquent",
+      "meaning_ja": "雄弁な；説得力のある"
+    },
+    {
+      "no": 428,
+      "word": "embark",
+      "meaning_ja": "（～に）乗り出す（on）；乗船［搭乗］する"
+    },
+    {
+      "no": 429,
+      "word": "embarrass",
+      "meaning_ja": "に恥ずかしい思いをさせる"
+    },
+    {
+      "no": 430,
+      "word": "embassy",
+      "meaning_ja": "大使館；大使一行"
+    },
+    {
+      "no": 431,
+      "word": "embody",
+      "meaning_ja": "を具現する；を包含する"
+    },
+    {
+      "no": 432,
+      "word": "embrace",
+      "meaning_ja": "を受け入れる；（を）抱擁する；を包含する"
+    },
+    {
+      "no": 433,
+      "word": "emerge",
+      "meaning_ja": "現れる；明らかになる；台頭する"
+    },
+    {
+      "no": 434,
+      "word": "emit",
+      "meaning_ja": "（光・熱など）を出す，排出する；（信号）を送る"
+    },
+    {
+      "no": 435,
+      "word": "emotion",
+      "meaning_ja": "感情，情動；感動"
+    },
+    {
+      "no": 436,
+      "word": "empathy",
+      "meaning_ja": "感情移入，共感"
+    },
+    {
+      "no": 437,
+      "word": "emphasize",
+      "meaning_ja": "を強調する；を重視する"
+    },
+    {
+      "no": 438,
+      "word": "employ",
+      "meaning_ja": "を雇う（≒ give ～ a job）；を使う（≒ use）"
+    },
+    {
+      "no": 439,
+      "word": "enable",
+      "meaning_ja": "（人）が...できるようにする；を可能にする"
+    },
+    {
+      "no": 440,
+      "word": "enclose",
+      "meaning_ja": "を同封する；を取り囲む"
+    },
+    {
+      "no": 441,
+      "word": "encounter",
+      "meaning_ja": "に遭遇する；に（思いがけず）出会う"
+    },
+    {
+      "no": 442,
+      "word": "encourage",
+      "meaning_ja": "を奨励する；を励ます（⇔ discourage）"
+    },
+    {
+      "no": 443,
+      "word": "endure",
+      "meaning_ja": "に耐える（≒ put up with）；（に）持ちこたえる"
+    },
+    {
+      "no": 444,
+      "word": "engage",
+      "meaning_ja": "を従事させる；を（～として）雇う（as）；（～に）従事する（in / with）"
+    },
+    {
+      "no": 445,
+      "word": "enhance",
+      "meaning_ja": "（価値など）を高める，増す"
+    },
+    {
+      "no": 446,
+      "word": "enormous",
+      "meaning_ja": "莫大な，巨大な"
+    },
+    {
+      "no": 447,
+      "word": "enroll",
+      "meaning_ja": "登録する，入会する；を登録させる"
+    },
+    {
+      "no": 448,
+      "word": "ensure",
+      "meaning_ja": "を確実にする（≒ make sure）；を守る"
+    },
+    {
+      "no": 449,
+      "word": "entail",
+      "meaning_ja": "を伴う，引き起こす；（...すること）を含む（doing）"
+    },
+    {
+      "no": 450,
+      "word": "enterprise",
+      "meaning_ja": "企業，事業；企画；進取の気性"
+    },
+    {
+      "no": 451,
+      "word": "entertain",
+      "meaning_ja": "を楽しませる；をもてなす"
+    },
+    {
+      "no": 452,
+      "word": "entire",
+      "meaning_ja": "全体の，全部の（≒ whole）；完全な"
+    },
+    {
+      "no": 453,
+      "word": "entitle",
+      "meaning_ja": "に権利を与える；に題名をつける"
+    },
+    {
+      "no": 454,
+      "word": "entrepreneur",
+      "meaning_ja": "起業家，事業家"
+    },
+    {
+      "no": 455,
+      "word": "environment",
+      "meaning_ja": "環境（≒ surroundings）"
+    },
+    {
+      "no": 456,
+      "word": "envy",
+      "meaning_ja": "をうらやむ"
+    },
+    {
+      "no": 457,
+      "word": "epidemic",
+      "meaning_ja": "流行（病）；蔓延"
+    },
+    {
+      "no": 458,
+      "word": "equal",
+      "meaning_ja": "（～に）等しい（to）；匹敵する；平等な"
+    },
+    {
+      "no": 459,
+      "word": "equip",
+      "meaning_ja": "に備えつける"
+    },
+    {
+      "no": 460,
+      "word": "equivalent",
+      "meaning_ja": "等しい，相当する"
+    },
+    {
+      "no": 461,
+      "word": "erase",
+      "meaning_ja": "を消す"
+    },
+    {
+      "no": 462,
+      "word": "erect",
+      "meaning_ja": "を建てる；を直立させる"
+    },
+    {
+      "no": 463,
+      "word": "erupt",
+      "meaning_ja": "（火山が）噴火する；勃発する"
+    },
+    {
+      "no": 464,
+      "word": "essential",
+      "meaning_ja": "（～に）必要不可欠な（to / for）；本質的な"
+    },
+    {
+      "no": 465,
+      "word": "establish",
+      "meaning_ja": "を確立する；を設立する"
+    },
+    {
+      "no": 466,
+      "word": "estate",
+      "meaning_ja": "（動産・不動産などの）財産；私有地"
+    },
+    {
+      "no": 467,
+      "word": "esteem",
+      "meaning_ja": "を尊敬する；を見なす"
+    },
+    {
+      "no": 468,
+      "word": "estimate",
+      "meaning_ja": "と推定する；を見積もる；を評価する"
+    },
+    {
+      "no": 469,
+      "word": "eternal",
+      "meaning_ja": "永遠の；不変の"
+    },
+    {
+      "no": 470,
+      "word": "ethnic",
+      "meaning_ja": "民族の，人種の；民族特有の"
+    },
+    {
+      "no": 471,
+      "word": "evaluate",
+      "meaning_ja": "を評価する；を査定する"
+    },
+    {
+      "no": 472,
+      "word": "eventually",
+      "meaning_ja": "結局（は）"
+    },
+    {
+      "no": 473,
+      "word": "evil",
+      "meaning_ja": "邪悪な；有害な"
+    },
+    {
+      "no": 474,
+      "word": "evoke",
+      "meaning_ja": "を呼び起こす"
+    },
+    {
+      "no": 475,
+      "word": "evolve",
+      "meaning_ja": "（徐々に）発展する；進化する"
+    },
+    {
+      "no": 476,
+      "word": "exaggerate",
+      "meaning_ja": "（を）誇張する；を強調する"
+    },
+    {
+      "no": 477,
+      "word": "exceed",
+      "meaning_ja": "を超える；に勝る"
+    },
+    {
+      "no": 478,
+      "word": "excel",
+      "meaning_ja": "（～で）秀でている（in / at）；に勝る"
+    },
+    {
+      "no": 479,
+      "word": "excess",
+      "meaning_ja": "過剰，超過"
+    },
+    {
+      "no": 480,
+      "word": "exclude",
+      "meaning_ja": "を除外する（⇔include を含む）"
+    },
+    {
+      "no": 481,
+      "word": "execute",
+      "meaning_ja": "を実行する；を処刑する"
+    },
+    {
+      "no": 482,
+      "word": "exert",
+      "meaning_ja": "を及ぼす；（力など）を行使する"
+    },
+    {
+      "no": 483,
+      "word": "exhaust",
+      "meaning_ja": "を疲れ果てさせる；を使い尽くす；排気する"
+    },
+    {
+      "no": 484,
+      "word": "exhibit",
+      "meaning_ja": "を示す，見せる；を展示する"
+    },
+    {
+      "no": 485,
+      "word": "exile",
+      "meaning_ja": "亡命（者）；（国外）追放"
+    },
+    {
+      "no": 486,
+      "word": "exist",
+      "meaning_ja": "存在する；生存する"
+    },
+    {
+      "no": 487,
+      "word": "expand",
+      "meaning_ja": "（を）拡大する；（を）詳説する"
+    },
+    {
+      "no": 488,
+      "word": "expel",
+      "meaning_ja": "を追放する；を吐き出す"
+    },
+    {
+      "no": 489,
+      "word": "expense",
+      "meaning_ja": "〔～s〕経費；費用；犠牲"
+    },
+    {
+      "no": 490,
+      "word": "experiment",
+      "meaning_ja": "（～を対象とする）実験（on）"
+    },
+    {
+      "no": 491,
+      "word": "explode",
+      "meaning_ja": "爆発する；急増する；を論破する"
+    },
+    {
+      "no": 492,
+      "word": "exploit",
+      "meaning_ja": "を活用する；を搾取する，につけ込む"
+    },
+    {
+      "no": 493,
+      "word": "explore",
+      "meaning_ja": "（を）調査［探究］する；（を）探検［探査］する"
+    },
+    {
+      "no": 494,
+      "word": "export",
+      "meaning_ja": "（を）輸出する（⇔ import を輸入する）"
+    },
+    {
+      "no": 495,
+      "word": "expose",
+      "meaning_ja": "をさらす；を暴露する；を露出する"
+    },
+    {
+      "no": 496,
+      "word": "express",
+      "meaning_ja": "を表す，述べる"
+    },
+    {
+      "no": 497,
+      "word": "extend",
+      "meaning_ja": "を伸［延］ばす；伸びる；及ぶ"
+    },
+    {
+      "no": 498,
+      "word": "external",
+      "meaning_ja": "外部の（⇔ internal）；対外的な"
+    },
+    {
+      "no": 499,
+      "word": "extra",
+      "meaning_ja": "追加の，余分の；別勘定の"
+    },
+    {
+      "no": 500,
+      "word": "extract",
+      "meaning_ja": "を取り［搾り］出す；を抜粋する"
+    },
+    {
+      "no": 501,
+      "word": "extreme",
+      "meaning_ja": "極端な；極度の，過激な"
+    },
+    {
+      "no": 502,
+      "word": "fabric",
+      "meaning_ja": "織物、布（地）；構造"
+    },
+    {
+      "no": 503,
+      "word": "facility",
+      "meaning_ja": "施設，設備；機能；才能"
+    },
+    {
+      "no": 504,
+      "word": "faculty",
+      "meaning_ja": "能力、機能；学部；教授陣"
+    },
+    {
+      "no": 505,
+      "word": "fade",
+      "meaning_ja": "薄れる；衰える"
+    },
+    {
+      "no": 506,
+      "word": "faint",
+      "meaning_ja": "かすかな；めまいがする；弱々しい"
+    },
+    {
+      "no": 507,
+      "word": "faith",
+      "meaning_ja": "（～への）信頼（in）；信仰（心）"
+    },
+    {
+      "no": 508,
+      "word": "fake",
+      "meaning_ja": "偽の；見せかけだけの"
+    },
+    {
+      "no": 509,
+      "word": "false",
+      "meaning_ja": "間違った；虚偽の；偽の"
+    },
+    {
+      "no": 510,
+      "word": "fame",
+      "meaning_ja": "名声"
+    },
+    {
+      "no": 511,
+      "word": "familiar",
+      "meaning_ja": "精通している；よく知られている"
+    },
+    {
+      "no": 512,
+      "word": "famine",
+      "meaning_ja": "飢饉；（食糧・物資の）ひどい不足"
+    },
+    {
+      "no": 513,
+      "word": "fancy",
+      "meaning_ja": "（気まぐれな）好み；空想；思いつき"
+    },
+    {
+      "no": 514,
+      "word": "fantasy",
+      "meaning_ja": "空想；幻想；幻想的作品"
+    },
+    {
+      "no": 515,
+      "word": "fare",
+      "meaning_ja": "（乗り物の）料金"
+    },
+    {
+      "no": 516,
+      "word": "fascinate",
+      "meaning_ja": "を魅了する"
+    },
+    {
+      "no": 517,
+      "word": "fashion",
+      "meaning_ja": "流行，ファッション；方法，流儀"
+    },
+    {
+      "no": 518,
+      "word": "fate",
+      "meaning_ja": "運命；結末；最期"
+    },
+    {
+      "no": 519,
+      "word": "fatigue",
+      "meaning_ja": "疲労（≒exhaustion）"
+    },
+    {
+      "no": 520,
+      "word": "fault",
+      "meaning_ja": "〔通例one's ～〕責任；欠点；誤り"
+    },
+    {
+      "no": 521,
+      "word": "favor",
+      "meaning_ja": "に賛成する；を好む；をひいきする"
+    },
+    {
+      "no": 522,
+      "word": "feast",
+      "meaning_ja": "祝宴；大ごちそう；楽しみ"
+    },
+    {
+      "no": 523,
+      "word": "feat",
+      "meaning_ja": "偉業，功績；妙技"
+    },
+    {
+      "no": 524,
+      "word": "feature",
+      "meaning_ja": "特徴；〔通例～s〕顔つき；特集記事［番組］"
+    },
+    {
+      "no": 525,
+      "word": "federal",
+      "meaning_ja": "連邦（政府）の"
+    },
+    {
+      "no": 526,
+      "word": "fee",
+      "meaning_ja": "料金；謝礼"
+    },
+    {
+      "no": 527,
+      "word": "feed",
+      "meaning_ja": "に食べ物［乳］を与える；に（～を）供給［補給］する（with）；餌を食べる"
+    },
+    {
+      "no": 528,
+      "word": "fellow",
+      "meaning_ja": "仲間，同僚；同級生；男"
+    },
+    {
+      "no": 529,
+      "word": "feminine",
+      "meaning_ja": "女らしい（⇔ masculine）"
+    },
+    {
+      "no": 530,
+      "word": "fertile",
+      "meaning_ja": "肥沃な（⇔ barren 不毛の）；多産の"
+    },
+    {
+      "no": 531,
+      "word": "fetch",
+      "meaning_ja": "を（行って）持って［連れて］くる"
+    },
+    {
+      "no": 532,
+      "word": "fierce",
+      "meaning_ja": "猛烈な；どう猛な"
+    },
+    {
+      "no": 533,
+      "word": "figure",
+      "meaning_ja": "数字；姿；人物；図表"
+    },
+    {
+      "no": 534,
+      "word": "firm",
+      "meaning_ja": "確固たる；堅固な；安定した"
+    },
+    {
+      "no": 535,
+      "word": "flavor",
+      "meaning_ja": "風味；特色"
+    },
+    {
+      "no": 536,
+      "word": "flee",
+      "meaning_ja": "（から）逃げる"
+    },
+    {
+      "no": 537,
+      "word": "flesh",
+      "meaning_ja": "（人・動物の）肉；果肉"
+    },
+    {
+      "no": 538,
+      "word": "flexible",
+      "meaning_ja": "融通の利く，柔軟な"
+    },
+    {
+      "no": 539,
+      "word": "float",
+      "meaning_ja": "漂う，浮かぶ；を浮かべる"
+    },
+    {
+      "no": 540,
+      "word": "flock",
+      "meaning_ja": "群がる，集まる"
+    },
+    {
+      "no": 541,
+      "word": "flourish",
+      "meaning_ja": "繁栄する；繁茂する；を振りかざす"
+    },
+    {
+      "no": 542,
+      "word": "fluid",
+      "meaning_ja": "流動体，液体"
+    },
+    {
+      "no": 543,
+      "word": "focus",
+      "meaning_ja": "焦点；関心の的"
+    },
+    {
+      "no": 544,
+      "word": "fold",
+      "meaning_ja": "を折り畳む；（両腕）を組む；（折り）畳める"
+    },
+    {
+      "no": 545,
+      "word": "folk",
+      "meaning_ja": "人々；〔～s〕皆さん；〔one's ～s〕家族"
+    },
+    {
+      "no": 546,
+      "word": "forbid",
+      "meaning_ja": "を禁じる（⇔permit 許可する）"
+    },
+    {
+      "no": 547,
+      "word": "force",
+      "meaning_ja": "に強いる；を強要する"
+    },
+    {
+      "no": 548,
+      "word": "forge",
+      "meaning_ja": "を偽造する；（関係など）を築く；を鍛造する"
+    },
+    {
+      "no": 549,
+      "word": "forgive",
+      "meaning_ja": "を許す；を免除する"
+    },
+    {
+      "no": 550,
+      "word": "formula",
+      "meaning_ja": "方法，解決策；公式"
+    },
+    {
+      "no": 551,
+      "word": "fortune",
+      "meaning_ja": "財産；幸運（≒ luck）；運命"
+    },
+    {
+      "no": 552,
+      "word": "fossil",
+      "meaning_ja": "化石；時代遅れの人［物］"
+    },
+    {
+      "no": 553,
+      "word": "foster",
+      "meaning_ja": "をはぐくむ；を養育する；を心に抱く"
+    },
+    {
+      "no": 554,
+      "word": "found",
+      "meaning_ja": "を設立する；（理論など）を（～に基づいて）築く（on）"
+    },
+    {
+      "no": 555,
+      "word": "fraction",
+      "meaning_ja": "わずか（≒ bit），一部；分数"
+    },
+    {
+      "no": 556,
+      "word": "fragile",
+      "meaning_ja": "壊れやすい；虚弱な"
+    },
+    {
+      "no": 557,
+      "word": "fragment",
+      "meaning_ja": "断片"
+    },
+    {
+      "no": 558,
+      "word": "friction",
+      "meaning_ja": "不和；摩擦"
+    },
+    {
+      "no": 559,
+      "word": "frighten",
+      "meaning_ja": "（人）を怖がらせる"
+    },
+    {
+      "no": 560,
+      "word": "frontier",
+      "meaning_ja": "〔通例the ～s〕最先端；〔the ～〕 【米】辺境地；国境"
+    },
+    {
+      "no": 561,
+      "word": "frown",
+      "meaning_ja": "眉をひそめる"
+    },
+    {
+      "no": 562,
+      "word": "frustrate",
+      "meaning_ja": "をいら立たせる；（計画・希望など）を挫折させる"
+    },
+    {
+      "no": 563,
+      "word": "fuel",
+      "meaning_ja": "燃料；勢いを増加させるもの"
+    },
+    {
+      "no": 564,
+      "word": "fulfill",
+      "meaning_ja": "を実現させる；を果たす；を満たす"
+    },
+    {
+      "no": 565,
+      "word": "function",
+      "meaning_ja": "機能；関数"
+    },
+    {
+      "no": 566,
+      "word": "fund",
+      "meaning_ja": "〔しばしば～s〕基金，資金"
+    },
+    {
+      "no": 567,
+      "word": "fundamental",
+      "meaning_ja": "基本的な；必須の"
+    },
+    {
+      "no": 568,
+      "word": "funeral",
+      "meaning_ja": "葬式"
+    },
+    {
+      "no": 569,
+      "word": "furnish",
+      "meaning_ja": "に（～を）備えつける（with）"
+    },
+    {
+      "no": 570,
+      "word": "gain",
+      "meaning_ja": "を獲得する；（を）増す"
+    },
+    {
+      "no": 571,
+      "word": "galaxy",
+      "meaning_ja": "星雲，銀河；〔the G～〕銀河系"
+    },
+    {
+      "no": 572,
+      "word": "gaze",
+      "meaning_ja": "じっと見る"
+    },
+    {
+      "no": 573,
+      "word": "gender",
+      "meaning_ja": "（社会的・文化的）性，性別"
+    },
+    {
+      "no": 574,
+      "word": "gene",
+      "meaning_ja": "遺伝子"
+    },
+    {
+      "no": 575,
+      "word": "generate",
+      "meaning_ja": "を生み出す；（電気など）を発生させる"
+    },
+    {
+      "no": 576,
+      "word": "generous",
+      "meaning_ja": "寛大な；気前のよい（⇔ stingy けちな）；豊富な"
+    },
+    {
+      "no": 577,
+      "word": "genuine",
+      "meaning_ja": "本物の（≒ authentic, real）；偽りのない"
+    },
+    {
+      "no": 578,
+      "word": "geography",
+      "meaning_ja": "〔the ～〕地理；地理学"
+    },
+    {
+      "no": 579,
+      "word": "geometry",
+      "meaning_ja": "幾何学"
+    },
+    {
+      "no": 580,
+      "word": "glance",
+      "meaning_ja": "（～を）ちらっと見ること（at）"
+    },
+    {
+      "no": 581,
+      "word": "glimpse",
+      "meaning_ja": "ちらりと見えること"
+    },
+    {
+      "no": 582,
+      "word": "globe",
+      "meaning_ja": "地球（≒ earth）；世界；球"
+    },
+    {
+      "no": 583,
+      "word": "glow",
+      "meaning_ja": "光り［照り］輝く；赤く燃える；紅潮する"
+    },
+    {
+      "no": 584,
+      "word": "govern",
+      "meaning_ja": "（を）統治する、支配する"
+    },
+    {
+      "no": 585,
+      "word": "grab",
+      "meaning_ja": "をつかむ；を横取りする；を急いで食べる"
+    },
+    {
+      "no": 586,
+      "word": "gradual",
+      "meaning_ja": "徐々の，緩やかな"
+    },
+    {
+      "no": 587,
+      "word": "grain",
+      "meaning_ja": "穀物；粒；きめ"
+    },
+    {
+      "no": 588,
+      "word": "grasp",
+      "meaning_ja": "を把握［理解］する；をしっかり握る"
+    },
+    {
+      "no": 589,
+      "word": "grateful",
+      "meaning_ja": "感謝している"
+    },
+    {
+      "no": 590,
+      "word": "gravity",
+      "meaning_ja": "重力，引力；重量；重大さ"
+    },
+    {
+      "no": 591,
+      "word": "greed",
+      "meaning_ja": "強欲"
+    },
+    {
+      "no": 592,
+      "word": "greet",
+      "meaning_ja": "に挨拶する；を迎える"
+    },
+    {
+      "no": 593,
+      "word": "grief",
+      "meaning_ja": "深い悲しみ"
+    },
+    {
+      "no": 594,
+      "word": "grind",
+      "meaning_ja": "（穀物など）をひく"
+    },
+    {
+      "no": 595,
+      "word": "grocery",
+      "meaning_ja": "〔～ies〕食料雑貨；食料雑貨店"
+    },
+    {
+      "no": 596,
+      "word": "gross",
+      "meaning_ja": "総計の；甚だしい；粗野な"
+    },
+    {
+      "no": 597,
+      "word": "guarantee",
+      "meaning_ja": "を保証する"
+    },
+    {
+      "no": 598,
+      "word": "guilty",
+      "meaning_ja": "罪悪感のある；（～について）有罪の（of）"
+    },
+    {
+      "no": 599,
+      "word": "habitat",
+      "meaning_ja": "生息地；（人の）居住地"
+    },
+    {
+      "no": 600,
+      "word": "halt",
+      "meaning_ja": "を止める；止まる"
+    },
+    {
+      "no": 601,
+      "word": "harm",
+      "meaning_ja": "害，損害"
+    },
+    {
+      "no": 602,
+      "word": "harsh",
+      "meaning_ja": "厳しい；（光・色・味などが）不快な"
+    },
+    {
+      "no": 603,
+      "word": "harvest",
+      "meaning_ja": "収穫（物）；収穫期；漁獲高"
+    },
+    {
+      "no": 604,
+      "word": "haunt",
+      "meaning_ja": "（記憶・考えなどが）につきまとう；（幽霊などが）に出る；によく行く"
+    },
+    {
+      "no": 605,
+      "word": "hazard",
+      "meaning_ja": "危険（要素）；偶然"
+    },
+    {
+      "no": 606,
+      "word": "headline",
+      "meaning_ja": "（新聞などの）見出し"
+    },
+    {
+      "no": 607,
+      "word": "heal",
+      "meaning_ja": "（人・傷など）を治す；治る"
+    },
+    {
+      "no": 608,
+      "word": "herd",
+      "meaning_ja": "（牛などの）群れ；群衆"
+    },
+    {
+      "no": 609,
+      "word": "heritage",
+      "meaning_ja": "遺産"
+    },
+    {
+      "no": 610,
+      "word": "hesitate",
+      "meaning_ja": "躊躇する，ためらう"
+    },
+    {
+      "no": 611,
+      "word": "hierarchy",
+      "meaning_ja": "（社会の）階層制；〔the ～〕支配層"
+    },
+    {
+      "no": 612,
+      "word": "hinder",
+      "meaning_ja": "を妨げる"
+    },
+    {
+      "no": 613,
+      "word": "horror",
+      "meaning_ja": "恐怖；強い嫌悪；嫌な物［人］"
+    },
+    {
+      "no": 614,
+      "word": "hospitality",
+      "meaning_ja": "親切なもてなし，歓待；受容性"
+    },
+    {
+      "no": 615,
+      "word": "hostile",
+      "meaning_ja": "敵意のある（⇔friendly 友好的な）"
+    },
+    {
+      "no": 616,
+      "word": "humble",
+      "meaning_ja": "謙虚な；質素な；身分が低い"
+    },
+    {
+      "no": 617,
+      "word": "humid",
+      "meaning_ja": "湿気のある（≒ muggy 蒸し暑い）"
+    },
+    {
+      "no": 618,
+      "word": "humor",
+      "meaning_ja": "ユーモア；気分，機嫌；気質"
+    },
+    {
+      "no": 619,
+      "word": "hypothesis",
+      "meaning_ja": "仮説；憶測"
+    },
+    {
+      "no": 620,
+      "word": "ideal",
+      "meaning_ja": "理想的な；観念的な"
+    },
+    {
+      "no": 621,
+      "word": "identify",
+      "meaning_ja": "を特定する；を（～と）同一視する（with）"
+    },
+    {
+      "no": 622,
+      "word": "ideology",
+      "meaning_ja": "イデオロギー，思想傾向"
+    },
+    {
+      "no": 623,
+      "word": "ignore",
+      "meaning_ja": "を無視する"
+    },
+    {
+      "no": 624,
+      "word": "illuminate",
+      "meaning_ja": "を照らす；を解明する"
+    },
+    {
+      "no": 625,
+      "word": "illusion",
+      "meaning_ja": "錯覚，思い違い；幻想"
+    },
+    {
+      "no": 626,
+      "word": "illustrate",
+      "meaning_ja": "を説明する；に挿絵を入れる"
+    },
+    {
+      "no": 627,
+      "word": "image",
+      "meaning_ja": "印象，イメージ；画像；像"
+    },
+    {
+      "no": 628,
+      "word": "imagine",
+      "meaning_ja": "（を）想像する；（を）推測する"
+    },
+    {
+      "no": 629,
+      "word": "imitate",
+      "meaning_ja": "をまねる；を模造する"
+    },
+    {
+      "no": 630,
+      "word": "immediate",
+      "meaning_ja": "即座の；当面の；すぐそばの；直接の"
+    },
+    {
+      "no": 631,
+      "word": "immense",
+      "meaning_ja": "膨大な"
+    },
+    {
+      "no": 632,
+      "word": "immune",
+      "meaning_ja": "（～に対して）免疫を持つ（to）；（～を）免れた（from）"
+    },
+    {
+      "no": 633,
+      "word": "impact",
+      "meaning_ja": "影響；（激しい）衝突；衝撃（力）"
+    },
+    {
+      "no": 634,
+      "word": "impair",
+      "meaning_ja": "を損なう"
+    },
+    {
+      "no": 635,
+      "word": "imperial",
+      "meaning_ja": "帝国の；皇帝の"
+    },
+    {
+      "no": 636,
+      "word": "implement",
+      "meaning_ja": "を実行［実施］する"
+    },
+    {
+      "no": 637,
+      "word": "imply",
+      "meaning_ja": "を暗に意味する；を必然的に伴う"
+    },
+    {
+      "no": 638,
+      "word": "import",
+      "meaning_ja": "を輸入する（⇔ export （を）輸出する）；を取り込む"
+    },
+    {
+      "no": 639,
+      "word": "impose",
+      "meaning_ja": "を課す；を押しつける"
+    },
+    {
+      "no": 640,
+      "word": "impress",
+      "meaning_ja": "を感動させる；に印象を与える"
+    },
+    {
+      "no": 641,
+      "word": "improve",
+      "meaning_ja": "を向上させる；よくなる"
+    },
+    {
+      "no": 642,
+      "word": "impulse",
+      "meaning_ja": "衝動；刺激"
+    },
+    {
+      "no": 643,
+      "word": "incentive",
+      "meaning_ja": "動機（づけ）；報奨金"
+    },
+    {
+      "no": 644,
+      "word": "incident",
+      "meaning_ja": "出来事，事件；紛争"
+    },
+    {
+      "no": 645,
+      "word": "include",
+      "meaning_ja": "を含む（⇔ exclude）"
+    },
+    {
+      "no": 646,
+      "word": "income",
+      "meaning_ja": "収入；所得"
+    },
+    {
+      "no": 647,
+      "word": "incorporate",
+      "meaning_ja": "を取り入れる；を法人にする；合併する"
+    },
+    {
+      "no": 648,
+      "word": "increase",
+      "meaning_ja": "増加する（⇔ decrease）；を増やす"
+    },
+    {
+      "no": 649,
+      "word": "incredible",
+      "meaning_ja": "信じられない；すばらしい"
+    },
+    {
+      "no": 650,
+      "word": "independent",
+      "meaning_ja": "（～から）独立した（of / from）"
+    },
+    {
+      "no": 651,
+      "word": "index",
+      "meaning_ja": "指標；索引；指数"
+    },
+    {
+      "no": 652,
+      "word": "indicate",
+      "meaning_ja": "を指し示す；を述べる"
+    },
+    {
+      "no": 653,
+      "word": "indifferent",
+      "meaning_ja": "無関心な（≒uninterested）"
+    },
+    {
+      "no": 654,
+      "word": "indigenous",
+      "meaning_ja": "原産の，先住の；（その土地に）固有の"
+    },
+    {
+      "no": 655,
+      "word": "indispensable",
+      "meaning_ja": "不可欠な（⇔ dispensable なくてもすむ）"
+    },
+    {
+      "no": 656,
+      "word": "individual",
+      "meaning_ja": "個々の；個人の"
+    },
+    {
+      "no": 657,
+      "word": "induce",
+      "meaning_ja": "を引き起こす；を説得する"
+    },
+    {
+      "no": 658,
+      "word": "industry",
+      "meaning_ja": "産業；勤勉（≒ diligence）"
+    },
+    {
+      "no": 659,
+      "word": "inevitable",
+      "meaning_ja": "避けられない"
+    },
+    {
+      "no": 660,
+      "word": "infer",
+      "meaning_ja": "を推論する，推測する"
+    },
+    {
+      "no": 661,
+      "word": "inferior",
+      "meaning_ja": "より劣った（⇔superior よりすぐれた）"
+    },
+    {
+      "no": 662,
+      "word": "infinite",
+      "meaning_ja": "無限の（⇔ finite 有限の）；無数の"
+    },
+    {
+      "no": 663,
+      "word": "influence",
+      "meaning_ja": "影響（力）"
+    },
+    {
+      "no": 664,
+      "word": "inform",
+      "meaning_ja": "に知らせる；情報を提供する"
+    },
+    {
+      "no": 665,
+      "word": "ingredient",
+      "meaning_ja": "材料，成分；（成功の）要因"
+    },
+    {
+      "no": 666,
+      "word": "inherent",
+      "meaning_ja": "生来の，本来的に備わっている"
+    },
+    {
+      "no": 667,
+      "word": "inherit",
+      "meaning_ja": "を受け継ぐ；を相続する"
+    },
+    {
+      "no": 668,
+      "word": "initial",
+      "meaning_ja": "初めの"
+    },
+    {
+      "no": 669,
+      "word": "innate",
+      "meaning_ja": "生まれながらの；固有の"
+    },
+    {
+      "no": 670,
+      "word": "innocent",
+      "meaning_ja": "無罪の（⇔guilty 有罪の）；無邪気な；無知の"
+    },
+    {
+      "no": 671,
+      "word": "innovation",
+      "meaning_ja": "革新；新機軸"
+    },
+    {
+      "no": 672,
+      "word": "inquire",
+      "meaning_ja": "（を）尋ねる"
+    },
+    {
+      "no": 673,
+      "word": "insert",
+      "meaning_ja": "を挿入する"
+    },
+    {
+      "no": 674,
+      "word": "insight",
+      "meaning_ja": "見識，理解（力）；洞察力"
+    },
+    {
+      "no": 675,
+      "word": "insist",
+      "meaning_ja": "（を）強く主張する；要求する"
+    },
+    {
+      "no": 676,
+      "word": "inspect",
+      "meaning_ja": "を点検する；を視察する"
+    },
+    {
+      "no": 677,
+      "word": "inspire",
+      "meaning_ja": "（人）を奮起させる；を喚起する"
+    },
+    {
+      "no": 678,
+      "word": "install",
+      "meaning_ja": "をインストールする；を設置する；を就任させる"
+    },
+    {
+      "no": 679,
+      "word": "instinct",
+      "meaning_ja": "本能；勘，直感；（自然に起こる）衝動"
+    },
+    {
+      "no": 680,
+      "word": "instrument",
+      "meaning_ja": "器具；楽器（≒ musical instrument）"
+    },
+    {
+      "no": 681,
+      "word": "insult",
+      "meaning_ja": "を侮辱する（≒ affront）"
+    },
+    {
+      "no": 682,
+      "word": "insurance",
+      "meaning_ja": "保険；保険料；保険金"
+    },
+    {
+      "no": 683,
+      "word": "intellect",
+      "meaning_ja": "知性；〔the ～（s）〕知識人"
+    },
+    {
+      "no": 684,
+      "word": "intelligible",
+      "meaning_ja": "（簡単に）理解できる"
+    },
+    {
+      "no": 685,
+      "word": "intense",
+      "meaning_ja": "強烈な；熱烈な"
+    },
+    {
+      "no": 686,
+      "word": "interact",
+      "meaning_ja": "影響し合う；相互に作用する"
+    },
+    {
+      "no": 687,
+      "word": "interest",
+      "meaning_ja": "興味；利子；利害"
+    },
+    {
+      "no": 688,
+      "word": "interfere",
+      "meaning_ja": "干渉する，介入する；邪魔する"
+    },
+    {
+      "no": 689,
+      "word": "internal",
+      "meaning_ja": "内部の（⇔ external）；国内の；内面的な"
+    },
+    {
+      "no": 690,
+      "word": "interpret",
+      "meaning_ja": "を解釈する；（を）通訳する"
+    },
+    {
+      "no": 691,
+      "word": "interrupt",
+      "meaning_ja": "を中断させる；（の）邪魔をする"
+    },
+    {
+      "no": 692,
+      "word": "interval",
+      "meaning_ja": "（時間の）間隔；合間；隔たり；小休止"
+    },
+    {
+      "no": 693,
+      "word": "intimate",
+      "meaning_ja": "親密な；密接な"
+    },
+    {
+      "no": 694,
+      "word": "intrigue",
+      "meaning_ja": "に興味を持たせる；陰謀を企てる"
+    },
+    {
+      "no": 695,
+      "word": "intrinsic",
+      "meaning_ja": "固有の，本質的な（⇔ extrinsic 非本質的な）"
+    },
+    {
+      "no": 696,
+      "word": "intuition",
+      "meaning_ja": "直観（力），直感"
+    },
+    {
+      "no": 697,
+      "word": "invade",
+      "meaning_ja": "を侵略する；を侵害する；（場所）に殺到する"
+    },
+    {
+      "no": 698,
+      "word": "invest",
+      "meaning_ja": "（を）投資する；に（～を）与える（with）"
+    },
+    {
+      "no": 699,
+      "word": "investigate",
+      "meaning_ja": "を調査する；を究明する；（～を）調査する（into）"
+    },
+    {
+      "no": 700,
+      "word": "involve",
+      "meaning_ja": "を関与させる；を伴う"
+    },
+    {
+      "no": 701,
+      "word": "irony",
+      "meaning_ja": "皮肉"
+    },
+    {
+      "no": 702,
+      "word": "irrigation",
+      "meaning_ja": "灌漑"
+    },
+    {
+      "no": 703,
+      "word": "irritate",
+      "meaning_ja": "をいらいらさせる；をひりひりさせる"
+    },
+    {
+      "no": 704,
+      "word": "isolate",
+      "meaning_ja": "を孤立させる"
+    },
+    {
+      "no": 705,
+      "word": "issue",
+      "meaning_ja": "問題（点）；発行（物）；発表"
+    },
+    {
+      "no": 706,
+      "word": "item",
+      "meaning_ja": "品目，項目；（同種の中の）～個；（短い）記事"
+    },
+    {
+      "no": 707,
+      "word": "jealous",
+      "meaning_ja": "嫉妬深い；用心深い"
+    },
+    {
+      "no": 708,
+      "word": "judge",
+      "meaning_ja": "（を）判断する；に判決を下す"
+    },
+    {
+      "no": 709,
+      "word": "jury",
+      "meaning_ja": "陪審（員団）；審査員団"
+    },
+    {
+      "no": 710,
+      "word": "justice",
+      "meaning_ja": "公正，正義；司法"
+    },
+    {
+      "no": 711,
+      "word": "juvenile",
+      "meaning_ja": "青少年の"
+    },
+    {
+      "no": 712,
+      "word": "keen",
+      "meaning_ja": "熱心な；鋭敏な；（感情・関心などが）強い"
+    },
+    {
+      "no": 713,
+      "word": "kidney",
+      "meaning_ja": "腎臓"
+    },
+    {
+      "no": 714,
+      "word": "knowledge",
+      "meaning_ja": "知識；知っていること；認識"
+    },
+    {
+      "no": 715,
+      "word": "laboratory",
+      "meaning_ja": "実験室，研究室"
+    },
+    {
+      "no": 716,
+      "word": "landscape",
+      "meaning_ja": "風景；領域；状況"
+    },
+    {
+      "no": 717,
+      "word": "latitude",
+      "meaning_ja": "緯度；（行動・思想などの）許容範囲"
+    },
+    {
+      "no": 718,
+      "word": "laundry",
+      "meaning_ja": "洗濯（物）；クリーニング店"
+    },
+    {
+      "no": 719,
+      "word": "leak",
+      "meaning_ja": "漏れる；を漏らす"
+    },
+    {
+      "no": 720,
+      "word": "lean",
+      "meaning_ja": "傾く；寄りかかる；をもたせかける"
+    },
+    {
+      "no": 721,
+      "word": "leap",
+      "meaning_ja": "跳ぶ；さっと動く；急上昇する"
+    },
+    {
+      "no": 722,
+      "word": "legacy",
+      "meaning_ja": "遺産"
+    },
+    {
+      "no": 723,
+      "word": "legal",
+      "meaning_ja": "法律の；合法の（⇔ illegal 違法の）"
+    },
+    {
+      "no": 724,
+      "word": "legitimate",
+      "meaning_ja": "合法的な；妥当な"
+    },
+    {
+      "no": 725,
+      "word": "liable",
+      "meaning_ja": "しがちな；（～を）受けやすい（to）；責任がある"
+    },
+    {
+      "no": 726,
+      "word": "likely",
+      "meaning_ja": "ありそうな（⇔ unlikely ありそうもない）"
+    },
+    {
+      "no": 727,
+      "word": "limb",
+      "meaning_ja": "手足"
+    },
+    {
+      "no": 728,
+      "word": "linguistic",
+      "meaning_ja": "言語の，言語学の"
+    },
+    {
+      "no": 729,
+      "word": "liquid",
+      "meaning_ja": "液体"
+    },
+    {
+      "no": 730,
+      "word": "literal",
+      "meaning_ja": "文字どおりの；逐語的な；散文的な"
+    },
+    {
+      "no": 731,
+      "word": "literary",
+      "meaning_ja": "文学の；文語の（⇔ colloquial 口語体の）"
+    },
+    {
+      "no": 732,
+      "word": "liver",
+      "meaning_ja": "肝臓"
+    },
+    {
+      "no": 733,
+      "word": "load",
+      "meaning_ja": "に積む；に負わせる"
+    },
+    {
+      "no": 734,
+      "word": "locate",
+      "meaning_ja": "〔受身形で〕位置する；の位置を探し当てる"
+    },
+    {
+      "no": 735,
+      "word": "logic",
+      "meaning_ja": "論理；道理；論理学"
+    },
+    {
+      "no": 736,
+      "word": "loyal",
+      "meaning_ja": "（～に）忠実な（to）；誠実な"
+    },
+    {
+      "no": 737,
+      "word": "luxury",
+      "meaning_ja": "ぜいたく（品）；〔形容詞的に〕豪華な"
+    },
+    {
+      "no": 738,
+      "word": "magnificent",
+      "meaning_ja": "壮大な；見事な"
+    },
+    {
+      "no": 739,
+      "word": "maintain",
+      "meaning_ja": "を維持する；と主張する；を養う"
+    },
+    {
+      "no": 740,
+      "word": "major",
+      "meaning_ja": "主要な；大きい（ほうの）；長調の"
+    },
+    {
+      "no": 741,
+      "word": "mammal",
+      "meaning_ja": "哺乳動物"
+    },
+    {
+      "no": 742,
+      "word": "manage",
+      "meaning_ja": "をなんとか成し遂げる；を管理する"
+    },
+    {
+      "no": 743,
+      "word": "manipulate",
+      "meaning_ja": "を（巧みに）操る；を改ざんする"
+    },
+    {
+      "no": 744,
+      "word": "manner",
+      "meaning_ja": "〔～s〕作法；方法；物腰"
+    },
+    {
+      "no": 745,
+      "word": "manual",
+      "meaning_ja": "体［手］を使う；手の；手動式の"
+    },
+    {
+      "no": 746,
+      "word": "manufacture",
+      "meaning_ja": "を製造する；をでっち上げる"
+    },
+    {
+      "no": 747,
+      "word": "manuscript",
+      "meaning_ja": "（手書きの）原稿；写本"
+    },
+    {
+      "no": 748,
+      "word": "margin",
+      "meaning_ja": "余白；差；利ざや"
+    },
+    {
+      "no": 749,
+      "word": "mark",
+      "meaning_ja": "に印をつける；を（記号で）示す；に汚れをつける"
+    },
+    {
+      "no": 750,
+      "word": "masculine",
+      "meaning_ja": "男らしい（⇔ feminine）"
+    },
+    {
+      "no": 751,
+      "word": "mass",
+      "meaning_ja": "大規模な，大量の；大衆（向け）の"
+    },
+    {
+      "no": 752,
+      "word": "match",
+      "meaning_ja": "（と）合う；に匹敵する；一致する"
+    },
+    {
+      "no": 753,
+      "word": "material",
+      "meaning_ja": "材料，素材；資料；生地"
+    },
+    {
+      "no": 754,
+      "word": "matter",
+      "meaning_ja": "事柄；問題；〔～s〕事態；〔the ～〕困難；物質"
+    },
+    {
+      "no": 755,
+      "word": "mature",
+      "meaning_ja": "成熟した（⇔ immature 未熟な）；熟した"
+    },
+    {
+      "no": 756,
+      "word": "maximum",
+      "meaning_ja": "最大限（⇔ minimum）"
+    },
+    {
+      "no": 757,
+      "word": "mean",
+      "meaning_ja": "を意味する；（...する）つもりである（to do）"
+    },
+    {
+      "no": 758,
+      "word": "means",
+      "meaning_ja": "〔単数・複数扱い〕手段；〔複数扱い〕資力，収入"
+    },
+    {
+      "no": 759,
+      "word": "measure",
+      "meaning_ja": "を測る；を（比較して）評価する"
+    },
+    {
+      "no": 760,
+      "word": "medicine",
+      "meaning_ja": "薬；医学"
+    },
+    {
+      "no": 761,
+      "word": "medieval",
+      "meaning_ja": "中世の；時代遅れの"
+    },
+    {
+      "no": 762,
+      "word": "melt",
+      "meaning_ja": "溶ける；なごむ；を溶かす"
+    },
+    {
+      "no": 763,
+      "word": "mental",
+      "meaning_ja": "精神の；知能の；頭の中で行う"
+    },
+    {
+      "no": 764,
+      "word": "mention",
+      "meaning_ja": "に言及する；と言う"
+    },
+    {
+      "no": 765,
+      "word": "mercy",
+      "meaning_ja": "慈悲；〔通例a ～〕幸運"
+    },
+    {
+      "no": 766,
+      "word": "mere",
+      "meaning_ja": "単なる，ほんの"
+    },
+    {
+      "no": 767,
+      "word": "merge",
+      "meaning_ja": "（を）合併する；を融合させる；溶け込む"
+    },
+    {
+      "no": 768,
+      "word": "merit",
+      "meaning_ja": "利点（⇔demerit 欠点）；功績；真価"
+    },
+    {
+      "no": 769,
+      "word": "mess",
+      "meaning_ja": "散らかった状態［物］；混乱状態"
+    },
+    {
+      "no": 770,
+      "word": "metaphor",
+      "meaning_ja": "隠喩；比喩"
+    },
+    {
+      "no": 771,
+      "word": "method",
+      "meaning_ja": "方法；体系；秩序"
+    },
+    {
+      "no": 772,
+      "word": "migrate",
+      "meaning_ja": "移住する；（鳥などが）渡る"
+    },
+    {
+      "no": 773,
+      "word": "military",
+      "meaning_ja": "軍の，軍事（用）の"
+    },
+    {
+      "no": 774,
+      "word": "mineral",
+      "meaning_ja": "鉱物；ミネラル"
+    },
+    {
+      "no": 775,
+      "word": "minimum",
+      "meaning_ja": "最小限度（⇔ maximum）"
+    },
+    {
+      "no": 776,
+      "word": "minister",
+      "meaning_ja": "大臣；（プロテスタント系の）聖職者"
+    },
+    {
+      "no": 777,
+      "word": "minor",
+      "meaning_ja": "重要でない；小さい（⇔ major）"
+    },
+    {
+      "no": 778,
+      "word": "mission",
+      "meaning_ja": "使命；（外交）使節団；布教"
+    },
+    {
+      "no": 779,
+      "word": "mock",
+      "meaning_ja": "をばかにする（≒ make fun of）；のまねをしてからかう"
+    },
+    {
+      "no": 780,
+      "word": "mode",
+      "meaning_ja": "方式；気分；形態；流行"
+    },
+    {
+      "no": 781,
+      "word": "moderate",
+      "meaning_ja": "適度な；穏健な"
+    },
+    {
+      "no": 782,
+      "word": "modify",
+      "meaning_ja": "を修正する；を緩和する"
+    },
+    {
+      "no": 783,
+      "word": "mold",
+      "meaning_ja": "鋳型；鋳物；性格；かび"
+    },
+    {
+      "no": 784,
+      "word": "molecule",
+      "meaning_ja": "分子；微粒子"
+    },
+    {
+      "no": 785,
+      "word": "monopoly",
+      "meaning_ja": "独占（権）"
+    },
+    {
+      "no": 786,
+      "word": "monotonous",
+      "meaning_ja": "単調な"
+    },
+    {
+      "no": 787,
+      "word": "mood",
+      "meaning_ja": "気分；機嫌；雰囲気"
+    },
+    {
+      "no": 788,
+      "word": "moral",
+      "meaning_ja": "道徳（上）の，倫理的な；道徳的な"
+    },
+    {
+      "no": 789,
+      "word": "mortal",
+      "meaning_ja": "致命的な（≒ fatal）；死すべき（運命の）（⇔ immortal 不死の）"
+    },
+    {
+      "no": 790,
+      "word": "motive",
+      "meaning_ja": "動機"
+    },
+    {
+      "no": 791,
+      "word": "mourn",
+      "meaning_ja": "（を）悼む（≒ grieve）；（を）嘆く"
+    },
+    {
+      "no": 792,
+      "word": "mutual",
+      "meaning_ja": "相互の；共通の"
+    },
+    {
+      "no": 793,
+      "word": "myth",
+      "meaning_ja": "作り話；神話"
+    },
+    {
+      "no": 794,
+      "word": "naive",
+      "meaning_ja": "お人よしの，愚直な；純朴な"
+    },
+    {
+      "no": 795,
+      "word": "naked",
+      "meaning_ja": "裸の"
+    },
+    {
+      "no": 796,
+      "word": "narrative",
+      "meaning_ja": "物語、話；（小説の）叙述部分、地の文"
+    },
+    {
+      "no": 797,
+      "word": "nationality",
+      "meaning_ja": "国籍；国民；国民性"
+    },
+    {
+      "no": 798,
+      "word": "native",
+      "meaning_ja": "出生地の；原産の；生得の"
+    },
+    {
+      "no": 799,
+      "word": "neat",
+      "meaning_ja": "きちんとした；見事な"
+    },
+    {
+      "no": 800,
+      "word": "negative",
+      "meaning_ja": "否定的な；消極的な；（検査結果が）陰性の"
+    },
+    {
+      "no": 801,
+      "word": "neglect",
+      "meaning_ja": "をおろそかにする，怠る；を無視する"
+    },
+    {
+      "no": 802,
+      "word": "negotiate",
+      "meaning_ja": "交渉する；を（交渉して）取り決める"
+    },
+    {
+      "no": 803,
+      "word": "nerve",
+      "meaning_ja": "神経；〔～s〕神経過敏；（...する）度胸（to do）"
+    },
+    {
+      "no": 804,
+      "word": "neutral",
+      "meaning_ja": "中立の；（特徴・表情などが）はっきりしない"
+    },
+    {
+      "no": 805,
+      "word": "nevertheless",
+      "meaning_ja": "それにもかかわらず（≒ nonetheless）"
+    },
+    {
+      "no": 806,
+      "word": "nod",
+      "meaning_ja": "うなずく；会釈する；うとうとする"
+    },
+    {
+      "no": 807,
+      "word": "nonetheless",
+      "meaning_ja": "それにもかかわらず，それでもなお（≒ nevertheless）"
+    },
+    {
+      "no": 808,
+      "word": "norm",
+      "meaning_ja": "規範；標準"
+    },
+    {
+      "no": 809,
+      "word": "notion",
+      "meaning_ja": "概念，観念；見解；意向"
+    },
+    {
+      "no": 810,
+      "word": "notorious",
+      "meaning_ja": "悪名高い（≒ infamous）"
+    },
+    {
+      "no": 811,
+      "word": "nourish",
+      "meaning_ja": "に栄養を与える；をはぐくむ"
+    },
+    {
+      "no": 812,
+      "word": "novel",
+      "meaning_ja": "斬新な，目新しい"
+    },
+    {
+      "no": 813,
+      "word": "nuclear",
+      "meaning_ja": "核の，原子力の"
+    },
+    {
+      "no": 814,
+      "word": "numerous",
+      "meaning_ja": "非常に数の多い"
+    },
+    {
+      "no": 815,
+      "word": "nurture",
+      "meaning_ja": "をはぐくむ；を養成する"
+    },
+    {
+      "no": 816,
+      "word": "nutrition",
+      "meaning_ja": "栄養（の摂取）"
+    },
+    {
+      "no": 817,
+      "word": "obese",
+      "meaning_ja": "肥満した"
+    },
+    {
+      "no": 818,
+      "word": "obey",
+      "meaning_ja": "に従う；に服従する"
+    },
+    {
+      "no": 819,
+      "word": "object",
+      "meaning_ja": "反対する；（...）と言って反対する（that節）"
+    },
+    {
+      "no": 820,
+      "word": "oblige",
+      "meaning_ja": "に義務づける；に恩恵を施す"
+    },
+    {
+      "no": 821,
+      "word": "obscure",
+      "meaning_ja": "（世に）知られていない；不明瞭な"
+    },
+    {
+      "no": 822,
+      "word": "observe",
+      "meaning_ja": "に気づく；を観察する；を遵守する"
+    },
+    {
+      "no": 823,
+      "word": "obsolete",
+      "meaning_ja": "廃れた，使われなくなった；古くなった"
+    },
+    {
+      "no": 824,
+      "word": "obstacle",
+      "meaning_ja": "（～に対する）障害（物）（to）"
+    },
+    {
+      "no": 825,
+      "word": "obtain",
+      "meaning_ja": "を得る"
+    },
+    {
+      "no": 826,
+      "word": "obvious",
+      "meaning_ja": "明らかな（≒ clear）"
+    },
+    {
+      "no": 827,
+      "word": "occasion",
+      "meaning_ja": "場合，時；行事；機会"
+    },
+    {
+      "no": 828,
+      "word": "occupy",
+      "meaning_ja": "（空間・時間）を占める；を占領する"
+    },
+    {
+      "no": 829,
+      "word": "occur",
+      "meaning_ja": "起こる；心に浮かぶ；現れる"
+    },
+    {
+      "no": 830,
+      "word": "odd",
+      "meaning_ja": "奇妙な（≒ strange）；奇数の"
+    },
+    {
+      "no": 831,
+      "word": "odor",
+      "meaning_ja": "におい；気配"
+    },
+    {
+      "no": 832,
+      "word": "offend",
+      "meaning_ja": "の気分を害する；（に）違反する"
+    },
+    {
+      "no": 833,
+      "word": "offer",
+      "meaning_ja": "を提供する，申し出る"
+    },
+    {
+      "no": 834,
+      "word": "official",
+      "meaning_ja": "公用の；公式の；役所の"
+    },
+    {
+      "no": 835,
+      "word": "offspring",
+      "meaning_ja": "子孫，子；成果"
+    },
+    {
+      "no": 836,
+      "word": "operate",
+      "meaning_ja": "を操作する；機能する；手術する"
+    },
+    {
+      "no": 837,
+      "word": "opportunity",
+      "meaning_ja": "機会（≒ chance）"
+    },
+    {
+      "no": 838,
+      "word": "oppose",
+      "meaning_ja": "に反対する；を対抗［対比］させる"
+    },
+    {
+      "no": 839,
+      "word": "oppress",
+      "meaning_ja": "を抑圧［迫害］する；を悩ませる"
+    },
+    {
+      "no": 840,
+      "word": "optimistic",
+      "meaning_ja": "楽観的な（⇔ pessimistic）"
+    },
+    {
+      "no": 841,
+      "word": "option",
+      "meaning_ja": "選択（の自由）；選択肢"
+    },
+    {
+      "no": 842,
+      "word": "oral",
+      "meaning_ja": "口頭の"
+    },
+    {
+      "no": 843,
+      "word": "orbit",
+      "meaning_ja": "軌道；（活動・勢力などの）範囲"
+    },
+    {
+      "no": 844,
+      "word": "ordinary",
+      "meaning_ja": "一般の，普通の；並の"
+    },
+    {
+      "no": 845,
+      "word": "organize",
+      "meaning_ja": "を準備する；を組織する"
+    },
+    {
+      "no": 846,
+      "word": "origin",
+      "meaning_ja": "起源；源"
+    },
+    {
+      "no": 847,
+      "word": "outcome",
+      "meaning_ja": "結果（≒ result）；成果"
+    },
+    {
+      "no": 848,
+      "word": "outlook",
+      "meaning_ja": "見解；見通し；眺め"
+    },
+    {
+      "no": 849,
+      "word": "overall",
+      "meaning_ja": "総合的な；全体的な"
+    },
+    {
+      "no": 850,
+      "word": "overcome",
+      "meaning_ja": "を克服する"
+    },
+    {
+      "no": 851,
+      "word": "overlook",
+      "meaning_ja": "を見落とす；を大目に見る；を見渡す"
+    },
+    {
+      "no": 852,
+      "word": "overtake",
+      "meaning_ja": "を追い抜く；に追いつく（≒ catch up with）；（災難・強い感情などが）を襲う"
+    },
+    {
+      "no": 853,
+      "word": "overwhelm",
+      "meaning_ja": "を圧倒する；を（精神的に）打ちのめす"
+    },
+    {
+      "no": 854,
+      "word": "owe",
+      "meaning_ja": "に借りがある；のおかげである"
+    },
+    {
+      "no": 855,
+      "word": "paradox",
+      "meaning_ja": "逆説；矛盾"
+    },
+    {
+      "no": 856,
+      "word": "parallel",
+      "meaning_ja": "（～と）平行［並行］の（to）；類似した"
+    },
+    {
+      "no": 857,
+      "word": "parliament",
+      "meaning_ja": "（英国などの）議会；国会議員（団）"
+    },
+    {
+      "no": 858,
+      "word": "partial",
+      "meaning_ja": "部分的な；不公平な（⇔impartial 公平な）"
+    },
+    {
+      "no": 859,
+      "word": "participate",
+      "meaning_ja": "参加する"
+    },
+    {
+      "no": 860,
+      "word": "particle",
+      "meaning_ja": "（微）粒子；ほんのわずか"
+    },
+    {
+      "no": 861,
+      "word": "particular",
+      "meaning_ja": "特定の；特別の；（～について）やかましい（about）"
+    },
+    {
+      "no": 862,
+      "word": "passion",
+      "meaning_ja": "情熱；熱中；激怒"
+    },
+    {
+      "no": 863,
+      "word": "passive",
+      "meaning_ja": "受動的な；消極的な"
+    },
+    {
+      "no": 864,
+      "word": "patent",
+      "meaning_ja": "特許（権）；特許品"
+    },
+    {
+      "no": 865,
+      "word": "patient",
+      "meaning_ja": "忍耐強い；勤勉な"
+    },
+    {
+      "no": 866,
+      "word": "pause",
+      "meaning_ja": "（一時的に）中止する；（一瞬）立ち止まる"
+    },
+    {
+      "no": 867,
+      "word": "peculiar",
+      "meaning_ja": "特有の；特異な"
+    },
+    {
+      "no": 868,
+      "word": "pedestrian",
+      "meaning_ja": "歩行者"
+    },
+    {
+      "no": 869,
+      "word": "peer",
+      "meaning_ja": "（～を）じっと見る（at / into）"
+    },
+    {
+      "no": 870,
+      "word": "penalty",
+      "meaning_ja": "（刑）罰；罰金；ペナルティー"
+    },
+    {
+      "no": 871,
+      "word": "penetrate",
+      "meaning_ja": "（に）浸透する；（に）進出する；（を）貫く；（を）見抜く"
+    },
+    {
+      "no": 872,
+      "word": "pension",
+      "meaning_ja": "年金"
+    },
+    {
+      "no": 873,
+      "word": "perceive",
+      "meaning_ja": "に気づく；を知覚する；を理解する"
+    },
+    {
+      "no": 874,
+      "word": "perform",
+      "meaning_ja": "（を）行う；（を）演じる，（を）演奏する"
+    },
+    {
+      "no": 875,
+      "word": "permanent",
+      "meaning_ja": "永続的な（⇔ temporary）"
+    },
+    {
+      "no": 876,
+      "word": "permit",
+      "meaning_ja": "を許可する（≒ allow）（⇔ forbid）"
+    },
+    {
+      "no": 877,
+      "word": "perpetual",
+      "meaning_ja": "永続的な；ひっきりなしの"
+    },
+    {
+      "no": 878,
+      "word": "persist",
+      "meaning_ja": "続く；固執する"
+    },
+    {
+      "no": 879,
+      "word": "personnel",
+      "meaning_ja": "〔集合的に〕職員，社員"
+    },
+    {
+      "no": 880,
+      "word": "perspective",
+      "meaning_ja": "観点，見方；大局観；遠近法"
+    },
+    {
+      "no": 881,
+      "word": "persuade",
+      "meaning_ja": "を説得する；に確信させる"
+    },
+    {
+      "no": 882,
+      "word": "pessimistic",
+      "meaning_ja": "悲観的な（⇔ optimistic）"
+    },
+    {
+      "no": 883,
+      "word": "phase",
+      "meaning_ja": "段階，局面；側面"
+    },
+    {
+      "no": 884,
+      "word": "phenomenon",
+      "meaning_ja": "現象"
+    },
+    {
+      "no": 885,
+      "word": "philosophy",
+      "meaning_ja": "哲学；原理；人生観"
+    },
+    {
+      "no": 886,
+      "word": "physical",
+      "meaning_ja": "身体の（⇔ mental）；物質的な；物理学の"
+    },
+    {
+      "no": 887,
+      "word": "pile",
+      "meaning_ja": "を積み重ねる；積み重なる"
+    },
+    {
+      "no": 888,
+      "word": "pity",
+      "meaning_ja": "残念なこと；哀れみ"
+    },
+    {
+      "no": 889,
+      "word": "plague",
+      "meaning_ja": "疫病；（害虫などの）異常発生"
+    },
+    {
+      "no": 890,
+      "word": "plausible",
+      "meaning_ja": "もっともらしい"
+    },
+    {
+      "no": 891,
+      "word": "pledge",
+      "meaning_ja": "を誓う，約束する；を与えることを約束する"
+    },
+    {
+      "no": 892,
+      "word": "plot",
+      "meaning_ja": "（小説などの）筋；陰謀"
+    },
+    {
+      "no": 893,
+      "word": "plunge",
+      "meaning_ja": "（～に）（を）突っ込む（into）；没頭する；陥る"
+    },
+    {
+      "no": 894,
+      "word": "policy",
+      "meaning_ja": "政策，方針；（個人の）主義"
+    },
+    {
+      "no": 895,
+      "word": "poll",
+      "meaning_ja": "世論調査；投票（数）"
+    },
+    {
+      "no": 896,
+      "word": "portion",
+      "meaning_ja": "部分；1人前；割り当て"
+    },
+    {
+      "no": 897,
+      "word": "pose",
+      "meaning_ja": "（危険）を引き起こす；（問題など）を提起する；ポーズをとる；（～を）装う（as）"
+    },
+    {
+      "no": 898,
+      "word": "positive",
+      "meaning_ja": "肯定的な；積極的な；確信して；（検査結果が）陽性の"
+    },
+    {
+      "no": 899,
+      "word": "possess",
+      "meaning_ja": "を所有している；の心をとらえる"
+    },
+    {
+      "no": 900,
+      "word": "postpone",
+      "meaning_ja": "を延期する（≒ put off）"
+    },
+    {
+      "no": 901,
+      "word": "potential",
+      "meaning_ja": "潜在的な；可能性を秘めた"
+    },
+    {
+      "no": 902,
+      "word": "pour",
+      "meaning_ja": "を注ぐ；激しく降る；押し寄せる"
+    },
+    {
+      "no": 903,
+      "word": "practice",
+      "meaning_ja": "実践，実行；（社会の）慣習；練習"
+    },
+    {
+      "no": 904,
+      "word": "praise",
+      "meaning_ja": "を（～のことで）賞賛する（for）；賛美する"
+    },
+    {
+      "no": 905,
+      "word": "pray",
+      "meaning_ja": "（を）祈る"
+    },
+    {
+      "no": 906,
+      "word": "precede",
+      "meaning_ja": "に先行する；に優先する"
+    },
+    {
+      "no": 907,
+      "word": "precise",
+      "meaning_ja": "正確な（≒ exact）；精密な；まさにその"
+    },
+    {
+      "no": 908,
+      "word": "predict",
+      "meaning_ja": "を予言［予測］する"
+    },
+    {
+      "no": 909,
+      "word": "prefer",
+      "meaning_ja": "のほうを好む"
+    },
+    {
+      "no": 910,
+      "word": "pregnant",
+      "meaning_ja": "妊娠した；（～で）満ちている（with）"
+    },
+    {
+      "no": 911,
+      "word": "prejudice",
+      "meaning_ja": "（～に対する）偏見（against）（≒ bias）"
+    },
+    {
+      "no": 912,
+      "word": "preliminary",
+      "meaning_ja": "予備の，準備の"
+    },
+    {
+      "no": 913,
+      "word": "premise",
+      "meaning_ja": "前提；〔～s〕（建物を含めた）構内、敷地"
+    },
+    {
+      "no": 914,
+      "word": "prescribe",
+      "meaning_ja": "（薬など）を処方する；を規定する"
+    },
+    {
+      "no": 915,
+      "word": "preserve",
+      "meaning_ja": "を保存する；を保持する；を保護する"
+    },
+    {
+      "no": 916,
+      "word": "prestige",
+      "meaning_ja": "名声；〔形容詞的に〕名声のある"
+    },
+    {
+      "no": 917,
+      "word": "pretend",
+      "meaning_ja": "（の）ふりをする"
+    },
+    {
+      "no": 918,
+      "word": "prevail",
+      "meaning_ja": "普及している；支配的である；（～に）打ち勝つ（over）"
+    },
+    {
+      "no": 919,
+      "word": "prevent",
+      "meaning_ja": "を妨げる；を防ぐ"
+    },
+    {
+      "no": 920,
+      "word": "previous",
+      "meaning_ja": "以前の，前の"
+    },
+    {
+      "no": 921,
+      "word": "prey",
+      "meaning_ja": "獲物；犠牲者"
+    },
+    {
+      "no": 922,
+      "word": "priest",
+      "meaning_ja": "聖職者"
+    },
+    {
+      "no": 923,
+      "word": "primate",
+      "meaning_ja": "霊長目の動物"
+    },
+    {
+      "no": 924,
+      "word": "primitive",
+      "meaning_ja": "原始的な；未開の"
+    },
+    {
+      "no": 925,
+      "word": "principle",
+      "meaning_ja": "原則，原理；主義，信条"
+    },
+    {
+      "no": 926,
+      "word": "privilege",
+      "meaning_ja": "特権，特典"
+    },
+    {
+      "no": 927,
+      "word": "probable",
+      "meaning_ja": "十分にありそうな"
+    },
+    {
+      "no": 928,
+      "word": "probe",
+      "meaning_ja": "（無人）宇宙探査機；（～の）精査（into）；探り針"
+    },
+    {
+      "no": 929,
+      "word": "proceed",
+      "meaning_ja": "進む，進行する；（～を）続行する（with）"
+    },
+    {
+      "no": 930,
+      "word": "produce",
+      "meaning_ja": "を生産する；を取り出す"
+    },
+    {
+      "no": 931,
+      "word": "profession",
+      "meaning_ja": "職業；専門職；同業者仲間"
+    },
+    {
+      "no": 932,
+      "word": "profit",
+      "meaning_ja": "利益；収益（率）；得"
+    },
+    {
+      "no": 933,
+      "word": "profound",
+      "meaning_ja": "重大な；深い；難解な"
+    },
+    {
+      "no": 934,
+      "word": "progress",
+      "meaning_ja": "進歩；前進"
+    },
+    {
+      "no": 935,
+      "word": "prohibit",
+      "meaning_ja": "を禁止する"
+    },
+    {
+      "no": 936,
+      "word": "project",
+      "meaning_ja": "計画；事業；研究計画"
+    },
+    {
+      "no": 937,
+      "word": "prolong",
+      "meaning_ja": "を長引かせる"
+    },
+    {
+      "no": 938,
+      "word": "prominent",
+      "meaning_ja": "卓越した；目立つ"
+    },
+    {
+      "no": 939,
+      "word": "promote",
+      "meaning_ja": "を促進する；〔通例受身形で〕昇進する"
+    },
+    {
+      "no": 940,
+      "word": "prompt",
+      "meaning_ja": "即座の，迅速な"
+    },
+    {
+      "no": 941,
+      "word": "prone",
+      "meaning_ja": "（～に）なりやすい（to）；（...する）傾向がある（to do）"
+    },
+    {
+      "no": 942,
+      "word": "pronounce",
+      "meaning_ja": "を発音する；を宣言する"
+    },
+    {
+      "no": 943,
+      "word": "proper",
+      "meaning_ja": "適切な；正式の；〔名詞の後ろで〕主要な；（～に）固有の（to）"
+    },
+    {
+      "no": 944,
+      "word": "proportion",
+      "meaning_ja": "割合；部分；釣り合い"
+    },
+    {
+      "no": 945,
+      "word": "propose",
+      "meaning_ja": "を提案する；をもくろむ；結婚を申し込む"
+    },
+    {
+      "no": 946,
+      "word": "prospect",
+      "meaning_ja": "見込み；〔～s〕（未来への）展望；有望な人"
+    },
+    {
+      "no": 947,
+      "word": "prosper",
+      "meaning_ja": "栄える，成功する；繁殖する"
+    },
+    {
+      "no": 948,
+      "word": "protest",
+      "meaning_ja": "（に）抗議する；を主張する"
+    },
+    {
+      "no": 949,
+      "word": "prove",
+      "meaning_ja": "を証明する；判明する，わかる"
+    },
+    {
+      "no": 950,
+      "word": "proverb",
+      "meaning_ja": "ことわざ（≒ saying）"
+    },
+    {
+      "no": 951,
+      "word": "province",
+      "meaning_ja": "州，省；〔the ～s〕地方；分野"
+    },
+    {
+      "no": 952,
+      "word": "provoke",
+      "meaning_ja": "（感情・行動など）を引き起こす；を挑発する"
+    },
+    {
+      "no": 953,
+      "word": "psychology",
+      "meaning_ja": "心理学；心理（状態）"
+    },
+    {
+      "no": 954,
+      "word": "publish",
+      "meaning_ja": "を出版する；を公表する"
+    },
+    {
+      "no": 955,
+      "word": "punctual",
+      "meaning_ja": "時間を守る"
+    },
+    {
+      "no": 956,
+      "word": "punish",
+      "meaning_ja": "を罰する；に損傷を与える"
+    },
+    {
+      "no": 957,
+      "word": "purchase",
+      "meaning_ja": "を購入する"
+    },
+    {
+      "no": 958,
+      "word": "pursue",
+      "meaning_ja": "を追求する；に従事する"
+    },
+    {
+      "no": 959,
+      "word": "puzzle",
+      "meaning_ja": "を当惑させる"
+    },
+    {
+      "no": 960,
+      "word": "qualify",
+      "meaning_ja": "（人）に資格を与える；資格がある"
+    },
+    {
+      "no": 961,
+      "word": "quality",
+      "meaning_ja": "質（⇔ quantity）；特質"
+    },
+    {
+      "no": 962,
+      "word": "quantity",
+      "meaning_ja": "量（⇔ quality）；分量"
+    },
+    {
+      "no": 963,
+      "word": "questionnaire",
+      "meaning_ja": "アンケート"
+    },
+    {
+      "no": 964,
+      "word": "queue",
+      "meaning_ja": "【英】（順番を待つ）列"
+    },
+    {
+      "no": 965,
+      "word": "quit",
+      "meaning_ja": "をやめる；（場所）を去る"
+    },
+    {
+      "no": 966,
+      "word": "quote",
+      "meaning_ja": "を引用する；を引き合いに出す"
+    },
+    {
+      "no": 967,
+      "word": "race",
+      "meaning_ja": "人種；民族；競争"
+    },
+    {
+      "no": 968,
+      "word": "radiation",
+      "meaning_ja": "放射能，放射線"
+    },
+    {
+      "no": 969,
+      "word": "radical",
+      "meaning_ja": "急進的な；根本的な"
+    },
+    {
+      "no": 970,
+      "word": "rage",
+      "meaning_ja": "激怒；猛威"
+    },
+    {
+      "no": 971,
+      "word": "random",
+      "meaning_ja": "無作為の；手当たり次第の"
+    },
+    {
+      "no": 972,
+      "word": "range",
+      "meaning_ja": "範囲；射程距離；（同類の）組"
+    },
+    {
+      "no": 973,
+      "word": "rank",
+      "meaning_ja": "を位置づける，評価する；（ある地位に）位置する"
+    },
+    {
+      "no": 974,
+      "word": "rare",
+      "meaning_ja": "まれな，珍しい；希少な"
+    },
+    {
+      "no": 975,
+      "word": "ratio",
+      "meaning_ja": "比率"
+    },
+    {
+      "no": 976,
+      "word": "rational",
+      "meaning_ja": "理性的な；合理的な"
+    },
+    {
+      "no": 977,
+      "word": "raw",
+      "meaning_ja": "生の；未加工の"
+    },
+    {
+      "no": 978,
+      "word": "ray",
+      "meaning_ja": "光線；ひらめき、一筋の光明"
+    },
+    {
+      "no": 979,
+      "word": "react",
+      "meaning_ja": "反応する；化学反応を起こす"
+    },
+    {
+      "no": 980,
+      "word": "realm",
+      "meaning_ja": "領域；領土"
+    },
+    {
+      "no": 981,
+      "word": "rear",
+      "meaning_ja": "（人・動物・植物）を育てる（≒ raise）"
+    },
+    {
+      "no": 982,
+      "word": "reason",
+      "meaning_ja": "理由；（...する）根拠（to do）；理性；分別"
+    },
+    {
+      "no": 983,
+      "word": "reassure",
+      "meaning_ja": "を安心させる"
+    },
+    {
+      "no": 984,
+      "word": "rebel",
+      "meaning_ja": "反逆者"
+    },
+    {
+      "no": 985,
+      "word": "recall",
+      "meaning_ja": "を思い出す；を呼び戻す"
+    },
+    {
+      "no": 986,
+      "word": "recession",
+      "meaning_ja": "不況；後退"
+    },
+    {
+      "no": 987,
+      "word": "recipe",
+      "meaning_ja": "調理法，レシピ；手順；秘訣"
+    },
+    {
+      "no": 988,
+      "word": "reckless",
+      "meaning_ja": "無謀な；（～を）顧みない（of）"
+    },
+    {
+      "no": 989,
+      "word": "recognize",
+      "meaning_ja": "を識別できる；を認める"
+    },
+    {
+      "no": 990,
+      "word": "reconcile",
+      "meaning_ja": "を（～と）一致させる（with）；を和解させる"
+    },
+    {
+      "no": 991,
+      "word": "recover",
+      "meaning_ja": "回復する；を取り戻す"
+    },
+    {
+      "no": 992,
+      "word": "reduce",
+      "meaning_ja": "を減らす；を（～に）変える（to）"
+    },
+    {
+      "no": 993,
+      "word": "refer",
+      "meaning_ja": "言及する，関連する；参照する"
+    },
+    {
+      "no": 994,
+      "word": "reflect",
+      "meaning_ja": "を反映する；（を）反射する；（を）熟考する"
+    },
+    {
+      "no": 995,
+      "word": "reform",
+      "meaning_ja": "を改革する；を改心させる"
+    },
+    {
+      "no": 996,
+      "word": "refrain",
+      "meaning_ja": "控える"
+    },
+    {
+      "no": 997,
+      "word": "refuge",
+      "meaning_ja": "避難（所）；保護"
+    },
+    {
+      "no": 998,
+      "word": "refuse",
+      "meaning_ja": "を拒む；を断る；拒絶する"
+    },
+    {
+      "no": 999,
+      "word": "regard",
+      "meaning_ja": "を見なす；を見る；を評価する"
+    },
+    {
+      "no": 1000,
+      "word": "regime",
+      "meaning_ja": "政権，政体；体制"
+    },
+    {
+      "no": 1001,
+      "word": "region",
+      "meaning_ja": "地域；領域；部位"
+    },
+    {
+      "no": 1002,
+      "word": "register",
+      "meaning_ja": "を記録する，登録する；（～に）登録する（for）"
+    },
+    {
+      "no": 1003,
+      "word": "regret",
+      "meaning_ja": "を後悔する"
+    },
+    {
+      "no": 1004,
+      "word": "regulate",
+      "meaning_ja": "を規制する；を調整する"
+    },
+    {
+      "no": 1005,
+      "word": "reign",
+      "meaning_ja": "治世；統治"
+    },
+    {
+      "no": 1006,
+      "word": "reject",
+      "meaning_ja": "を拒否する"
+    },
+    {
+      "no": 1007,
+      "word": "relate",
+      "meaning_ja": "を関連づける；（～に）関連する（to）"
+    },
+    {
+      "no": 1008,
+      "word": "relax",
+      "meaning_ja": "くつろぐ；緩む；をくつろがせる；を緩める"
+    },
+    {
+      "no": 1009,
+      "word": "release",
+      "meaning_ja": "を放出する；を解放する；を発表する"
+    },
+    {
+      "no": 1010,
+      "word": "relevant",
+      "meaning_ja": "関係がある；適切な"
+    },
+    {
+      "no": 1011,
+      "word": "relieve",
+      "meaning_ja": "を和らげる；〔受身形で〕（...して）安心する（to do）；を解放する"
+    },
+    {
+      "no": 1012,
+      "word": "religion",
+      "meaning_ja": "宗教；信条；信仰（心）"
+    },
+    {
+      "no": 1013,
+      "word": "reluctant",
+      "meaning_ja": "気が進まない，嫌がる（⇔ willing）"
+    },
+    {
+      "no": 1014,
+      "word": "rely",
+      "meaning_ja": "頼る（≒ depend）"
+    },
+    {
+      "no": 1015,
+      "word": "remark",
+      "meaning_ja": "と述べる；（～について）意見を述べる（on / upon）"
+    },
+    {
+      "no": 1016,
+      "word": "remind",
+      "meaning_ja": "に思い出させる"
+    },
+    {
+      "no": 1017,
+      "word": "remote",
+      "meaning_ja": "（～から）遠く離れた（from）；かけ離れた"
+    },
+    {
+      "no": 1018,
+      "word": "remove",
+      "meaning_ja": "を取り除く；を解雇する"
+    },
+    {
+      "no": 1019,
+      "word": "render",
+      "meaning_ja": "を（ある状態に）する；（援助など）を与える"
+    },
+    {
+      "no": 1020,
+      "word": "replace",
+      "meaning_ja": "に取って代わる；を取り替える"
+    },
+    {
+      "no": 1021,
+      "word": "represent",
+      "meaning_ja": "を表す；を代表する；に相当する"
+    },
+    {
+      "no": 1022,
+      "word": "republic",
+      "meaning_ja": "共和国；共和制"
+    },
+    {
+      "no": 1023,
+      "word": "reputation",
+      "meaning_ja": "評判；名声"
+    },
+    {
+      "no": 1024,
+      "word": "require",
+      "meaning_ja": "を要求する；を必要とする"
+    },
+    {
+      "no": 1025,
+      "word": "research",
+      "meaning_ja": "（～についての）研究，調査（into / on / in）"
+    },
+    {
+      "no": 1026,
+      "word": "resemble",
+      "meaning_ja": "に似ている"
+    },
+    {
+      "no": 1027,
+      "word": "resent",
+      "meaning_ja": "に憤慨する"
+    },
+    {
+      "no": 1028,
+      "word": "resign",
+      "meaning_ja": "（を）辞任する；を放棄する"
+    },
+    {
+      "no": 1029,
+      "word": "resist",
+      "meaning_ja": "に抵抗する；〔通例否定文で〕を我慢する"
+    },
+    {
+      "no": 1030,
+      "word": "resolve",
+      "meaning_ja": "を解決する；を決意する；を議決する"
+    },
+    {
+      "no": 1031,
+      "word": "resort",
+      "meaning_ja": "（好ましくない手段に）訴える，頼る（to）"
+    },
+    {
+      "no": 1032,
+      "word": "resource",
+      "meaning_ja": "〔通例～s〕資源；〔通例～s〕資金；才覚"
+    },
+    {
+      "no": 1033,
+      "word": "respect",
+      "meaning_ja": "を尊敬する；を尊重する"
+    },
+    {
+      "no": 1034,
+      "word": "respond",
+      "meaning_ja": "反応する；答える"
+    },
+    {
+      "no": 1035,
+      "word": "restore",
+      "meaning_ja": "を回復させる；を修復する"
+    },
+    {
+      "no": 1036,
+      "word": "restrain",
+      "meaning_ja": "を制止する；を規制する"
+    },
+    {
+      "no": 1037,
+      "word": "restrict",
+      "meaning_ja": "を制限する"
+    },
+    {
+      "no": 1038,
+      "word": "resume",
+      "meaning_ja": "（を）再開する；を取り戻す"
+    },
+    {
+      "no": 1039,
+      "word": "retail",
+      "meaning_ja": "小売り（⇔ wholesale 卸売り）"
+    },
+    {
+      "no": 1040,
+      "word": "retire",
+      "meaning_ja": "（～から）引退する，退職する（from）；退く"
+    },
+    {
+      "no": 1041,
+      "word": "retreat",
+      "meaning_ja": "後退，退却；（計画・決定などの）撤回"
+    },
+    {
+      "no": 1042,
+      "word": "retrieve",
+      "meaning_ja": "（情報）を検索する；を取り戻す；を回復する"
+    },
+    {
+      "no": 1043,
+      "word": "reunion",
+      "meaning_ja": "再会（の集い）；再結合"
+    },
+    {
+      "no": 1044,
+      "word": "reveal",
+      "meaning_ja": "を明らかにする；を見せる"
+    },
+    {
+      "no": 1045,
+      "word": "revenue",
+      "meaning_ja": "歳入（⇔ expenditure 歳出）；収益"
+    },
+    {
+      "no": 1046,
+      "word": "reverse",
+      "meaning_ja": "を逆転させる；を反対にする"
+    },
+    {
+      "no": 1047,
+      "word": "review",
+      "meaning_ja": "（書物などの）論評；再調査；【米】復習"
+    },
+    {
+      "no": 1048,
+      "word": "revise",
+      "meaning_ja": "を修正する；を改訂する"
+    },
+    {
+      "no": 1049,
+      "word": "revive",
+      "meaning_ja": "を復活させる；復活する"
+    },
+    {
+      "no": 1050,
+      "word": "revolution",
+      "meaning_ja": "革命；回転；（天体の）公転（⇔ rotation 自転）"
+    },
+    {
+      "no": 1051,
+      "word": "reward",
+      "meaning_ja": "報酬；報い"
+    },
+    {
+      "no": 1052,
+      "word": "rhetoric",
+      "meaning_ja": "修辞（法）；美辞麗句"
+    },
+    {
+      "no": 1053,
+      "word": "ridiculous",
+      "meaning_ja": "ばかげた；法外な"
+    },
+    {
+      "no": 1054,
+      "word": "rigid",
+      "meaning_ja": "厳しい；硬直した"
+    },
+    {
+      "no": 1055,
+      "word": "ripe",
+      "meaning_ja": "熟した；成熟した"
+    },
+    {
+      "no": 1056,
+      "word": "ritual",
+      "meaning_ja": "儀式；（日常の）習慣的行為"
+    },
+    {
+      "no": 1057,
+      "word": "roam",
+      "meaning_ja": "（を）歩き回る；放浪する"
+    },
+    {
+      "no": 1058,
+      "word": "roar",
+      "meaning_ja": "うなる，ほえる；大笑いする"
+    },
+    {
+      "no": 1059,
+      "word": "rob",
+      "meaning_ja": "から（金品を）奪う"
+    },
+    {
+      "no": 1060,
+      "word": "role",
+      "meaning_ja": "役割；（俳優などの）役"
+    },
+    {
+      "no": 1061,
+      "word": "rotate",
+      "meaning_ja": "回転する；循環する；を回転させる"
+    },
+    {
+      "no": 1062,
+      "word": "routine",
+      "meaning_ja": "決まり切った仕事；いつもの手順"
+    },
+    {
+      "no": 1063,
+      "word": "rub",
+      "meaning_ja": "（を）こする；（～に）を塗る（on / over）"
+    },
+    {
+      "no": 1064,
+      "word": "rubbish",
+      "meaning_ja": "【英】 ごみ（≒ 【米】garbage）；つまらないもの"
+    },
+    {
+      "no": 1065,
+      "word": "ruin",
+      "meaning_ja": "をだめにする；を破滅させる；破滅する"
+    },
+    {
+      "no": 1066,
+      "word": "rumor",
+      "meaning_ja": "うわさ"
+    },
+    {
+      "no": 1067,
+      "word": "rural",
+      "meaning_ja": "田舎の（⇔ urban），田園の"
+    },
+    {
+      "no": 1068,
+      "word": "sacred",
+      "meaning_ja": "神聖な（≒holy）；宗教的な；厳粛な"
+    },
+    {
+      "no": 1069,
+      "word": "sacrifice",
+      "meaning_ja": "犠牲；いけにえ"
+    },
+    {
+      "no": 1070,
+      "word": "sake",
+      "meaning_ja": "〔for the ～ ofで〕のために，の目的で；に免じて"
+    },
+    {
+      "no": 1071,
+      "word": "satisfy",
+      "meaning_ja": "を満足させる；（条件など）を満たす"
+    },
+    {
+      "no": 1072,
+      "word": "scarce",
+      "meaning_ja": "乏しい；珍しい"
+    },
+    {
+      "no": 1073,
+      "word": "scare",
+      "meaning_ja": "をおびえさせる；を脅す"
+    },
+    {
+      "no": 1074,
+      "word": "scatter",
+      "meaning_ja": "をまき散らす；分散する"
+    },
+    {
+      "no": 1075,
+      "word": "scent",
+      "meaning_ja": "（よい）香り；香水"
+    },
+    {
+      "no": 1076,
+      "word": "scheme",
+      "meaning_ja": "計画（≒plan）；体系；陰謀"
+    },
+    {
+      "no": 1077,
+      "word": "scope",
+      "meaning_ja": "（活動・能力などの）範囲；余地"
+    },
+    {
+      "no": 1078,
+      "word": "scratch",
+      "meaning_ja": "を引っかく；を取り消す，削除する"
+    },
+    {
+      "no": 1079,
+      "word": "search",
+      "meaning_ja": "捜す；を捜索する；を詳しく調べる"
+    },
+    {
+      "no": 1080,
+      "word": "sector",
+      "meaning_ja": "（社会・経済などの）部門，セクター；（都市内の）地域"
+    },
+    {
+      "no": 1081,
+      "word": "seek",
+      "meaning_ja": "を追い求める；（助けなど）を要請する"
+    },
+    {
+      "no": 1082,
+      "word": "seize",
+      "meaning_ja": "をつかむ；を奪い取る；を没収する"
+    },
+    {
+      "no": 1083,
+      "word": "semester",
+      "meaning_ja": "【主に米】 （2学期制の）学期"
+    },
+    {
+      "no": 1084,
+      "word": "sensation",
+      "meaning_ja": "感覚；大評判"
+    },
+    {
+      "no": 1085,
+      "word": "sensible",
+      "meaning_ja": "賢明な；実用的な；顕著な"
+    },
+    {
+      "no": 1086,
+      "word": "sensitive",
+      "meaning_ja": "敏感な；神経質な；微妙な"
+    },
+    {
+      "no": 1087,
+      "word": "settle",
+      "meaning_ja": "を解決する；（に）移り住む；を落ち着かせる"
+    },
+    {
+      "no": 1088,
+      "word": "severe",
+      "meaning_ja": "（人・規律・事態・天気などが）厳しい；猛烈な"
+    },
+    {
+      "no": 1089,
+      "word": "sewage",
+      "meaning_ja": "下水"
+    },
+    {
+      "no": 1090,
+      "word": "shallow",
+      "meaning_ja": "浅い（⇔deep 深い）；浅薄な"
+    },
+    {
+      "no": 1091,
+      "word": "shame",
+      "meaning_ja": "恥；残念なこと"
+    },
+    {
+      "no": 1092,
+      "word": "shed",
+      "meaning_ja": "を捨て去る；（光など）を放つ；（涙・血）を流す"
+    },
+    {
+      "no": 1093,
+      "word": "sheer",
+      "meaning_ja": "純然たる，真の；すごい；（布が）薄地の"
+    },
+    {
+      "no": 1094,
+      "word": "shelter",
+      "meaning_ja": "避難（所），保護"
+    },
+    {
+      "no": 1095,
+      "word": "shift",
+      "meaning_ja": "を変える，移す；変わる；移動する"
+    },
+    {
+      "no": 1096,
+      "word": "shrink",
+      "meaning_ja": "縮む，縮小する；減少する；ひるむ"
+    },
+    {
+      "no": 1097,
+      "word": "sibling",
+      "meaning_ja": "きょうだい（の1人）"
+    },
+    {
+      "no": 1098,
+      "word": "sigh",
+      "meaning_ja": "ため息をつく"
+    },
+    {
+      "no": 1099,
+      "word": "sight",
+      "meaning_ja": "光景；〔the ～s〕名所；見（え）ること；視野；視力"
+    },
+    {
+      "no": 1100,
+      "word": "sincere",
+      "meaning_ja": "心からの；誠実な"
+    },
+    {
+      "no": 1101,
+      "word": "site",
+      "meaning_ja": "用地，場所；跡地；（ウェブ）サイト"
+    },
+    {
+      "no": 1102,
+      "word": "situation",
+      "meaning_ja": "状況；（人の置かれた）立場"
+    },
+    {
+      "no": 1103,
+      "word": "skeptical",
+      "meaning_ja": "（～に）懐疑的な（of, about）"
+    },
+    {
+      "no": 1104,
+      "word": "skill",
+      "meaning_ja": "技能；熟練"
+    },
+    {
+      "no": 1105,
+      "word": "slight",
+      "meaning_ja": "わずかな；取るに足らない"
+    },
+    {
+      "no": 1106,
+      "word": "sneeze",
+      "meaning_ja": "くしゃみをする"
+    },
+    {
+      "no": 1107,
+      "word": "soak",
+      "meaning_ja": "を浸す；をずぶぬれにする；浸る"
+    },
+    {
+      "no": 1108,
+      "word": "soar",
+      "meaning_ja": "急上昇する；空高く飛ぶ"
+    },
+    {
+      "no": 1109,
+      "word": "soil",
+      "meaning_ja": "土地，土壌；（悪事などの）温床"
+    },
+    {
+      "no": 1110,
+      "word": "sole",
+      "meaning_ja": "唯一の；単独の；独占的な"
+    },
+    {
+      "no": 1111,
+      "word": "solid",
+      "meaning_ja": "しっかりした；硬い；固体の"
+    },
+    {
+      "no": 1112,
+      "word": "solitude",
+      "meaning_ja": "ひとりでいること；孤独"
+    },
+    {
+      "no": 1113,
+      "word": "solve",
+      "meaning_ja": "を解く，解明する；（困難など）を解決する"
+    },
+    {
+      "no": 1114,
+      "word": "somewhat",
+      "meaning_ja": "いくぶん，多少"
+    },
+    {
+      "no": 1115,
+      "word": "soothe",
+      "meaning_ja": "をなだめる；を和らげる"
+    },
+    {
+      "no": 1116,
+      "word": "sophisticated",
+      "meaning_ja": "高性能の，精巧な；洗練された"
+    },
+    {
+      "no": 1117,
+      "word": "sore",
+      "meaning_ja": "痛い；腹が立って"
+    },
+    {
+      "no": 1118,
+      "word": "sorrow",
+      "meaning_ja": "悲しみ"
+    },
+    {
+      "no": 1119,
+      "word": "sort",
+      "meaning_ja": "を（～に）分類する（into）；を（～から）えり分ける（from）"
+    },
+    {
+      "no": 1120,
+      "word": "soul",
+      "meaning_ja": "精神；魂，霊魂；生気"
+    },
+    {
+      "no": 1121,
+      "word": "spare",
+      "meaning_ja": "余分の，予備の"
+    },
+    {
+      "no": 1122,
+      "word": "specialize",
+      "meaning_ja": "専門とする；【英】（～を）専攻する（in）（≒ 【米】major）"
+    },
+    {
+      "no": 1123,
+      "word": "species",
+      "meaning_ja": "（生物の）種；種類"
+    },
+    {
+      "no": 1124,
+      "word": "specimen",
+      "meaning_ja": "標本；実例"
+    },
+    {
+      "no": 1125,
+      "word": "speculate",
+      "meaning_ja": "（と）推測する；投機する"
+    },
+    {
+      "no": 1126,
+      "word": "spell",
+      "meaning_ja": "（語）をつづる；という語になる"
+    },
+    {
+      "no": 1127,
+      "word": "spill",
+      "meaning_ja": "をこぼす；こぼれる"
+    },
+    {
+      "no": 1128,
+      "word": "spoil",
+      "meaning_ja": "を台無しにする；を甘やかす；だめになる"
+    },
+    {
+      "no": 1129,
+      "word": "spontaneous",
+      "meaning_ja": "自然発生的な；自発的な"
+    },
+    {
+      "no": 1130,
+      "word": "spouse",
+      "meaning_ja": "配偶者"
+    },
+    {
+      "no": 1131,
+      "word": "spread",
+      "meaning_ja": "を広める；広がる"
+    },
+    {
+      "no": 1132,
+      "word": "squeeze",
+      "meaning_ja": "押し入る；を押し込む；（を）搾る；（を）強く押す"
+    },
+    {
+      "no": 1133,
+      "word": "stable",
+      "meaning_ja": "安定した（⇔ unstable 不安定な）；動じない"
+    },
+    {
+      "no": 1134,
+      "word": "stare",
+      "meaning_ja": "じっと見る；を見つめる"
+    },
+    {
+      "no": 1135,
+      "word": "startle",
+      "meaning_ja": "をびっくりさせる（≒ surprise）"
+    },
+    {
+      "no": 1136,
+      "word": "starve",
+      "meaning_ja": "飢える；（～を）渇望する（for）；を飢えさせる"
+    },
+    {
+      "no": 1137,
+      "word": "static",
+      "meaning_ja": "静的な（⇔ dynamic）；動きのない"
+    },
+    {
+      "no": 1138,
+      "word": "statistics",
+      "meaning_ja": "統計；統計学"
+    },
+    {
+      "no": 1139,
+      "word": "status",
+      "meaning_ja": "地位；状態"
+    },
+    {
+      "no": 1140,
+      "word": "steady",
+      "meaning_ja": "着実な，一定の；安定した"
+    },
+    {
+      "no": 1141,
+      "word": "steep",
+      "meaning_ja": "（傾斜が）急な；急激な；法外な"
+    },
+    {
+      "no": 1142,
+      "word": "stem",
+      "meaning_ja": "（草木の）茎，幹"
+    },
+    {
+      "no": 1143,
+      "word": "stereotype",
+      "meaning_ja": "固定観念；決まり文句"
+    },
+    {
+      "no": 1144,
+      "word": "stern",
+      "meaning_ja": "厳しい；いかめしい"
+    },
+    {
+      "no": 1145,
+      "word": "stick",
+      "meaning_ja": "を動けなくする；を突き刺す；（～に）くっつく（to / on）"
+    },
+    {
+      "no": 1146,
+      "word": "stiff",
+      "meaning_ja": "硬直した，凝った；堅い"
+    },
+    {
+      "no": 1147,
+      "word": "stimulate",
+      "meaning_ja": "を刺激する"
+    },
+    {
+      "no": 1148,
+      "word": "stir",
+      "meaning_ja": "をかき回す；を揺り動かす"
+    },
+    {
+      "no": 1149,
+      "word": "stock",
+      "meaning_ja": "在庫品；蓄え；株"
+    },
+    {
+      "no": 1150,
+      "word": "strain",
+      "meaning_ja": "に負担をかける；を緊張させる；を漉す"
+    },
+    {
+      "no": 1151,
+      "word": "strategy",
+      "meaning_ja": "戦略"
+    },
+    {
+      "no": 1152,
+      "word": "stress",
+      "meaning_ja": "ストレス；圧力；強調"
+    },
+    {
+      "no": 1153,
+      "word": "stretch",
+      "meaning_ja": "を伸ばす；を広げる；伸びる；及ぶ"
+    },
+    {
+      "no": 1154,
+      "word": "strict",
+      "meaning_ja": "（規則などが）厳しい；厳格な"
+    },
+    {
+      "no": 1155,
+      "word": "strike",
+      "meaning_ja": "の心を打つ；を襲う；を打つ；（に）ぶつかる"
+    },
+    {
+      "no": 1156,
+      "word": "strip",
+      "meaning_ja": "を［から］取り去る；を裸にする"
+    },
+    {
+      "no": 1157,
+      "word": "strive",
+      "meaning_ja": "努力する；争う"
+    },
+    {
+      "no": 1158,
+      "word": "stroke",
+      "meaning_ja": "脳卒中；（ボールを）打つこと；（雷などの）一撃"
+    },
+    {
+      "no": 1159,
+      "word": "structure",
+      "meaning_ja": "構造；体系；構造物"
+    },
+    {
+      "no": 1160,
+      "word": "struggle",
+      "meaning_ja": "闘い；懸命の努力"
+    },
+    {
+      "no": 1161,
+      "word": "stubborn",
+      "meaning_ja": "頑固な，強情な（≒ obstinate）；手に負えない"
+    },
+    {
+      "no": 1162,
+      "word": "stuff",
+      "meaning_ja": "（漠然と）物；素材；素質"
+    },
+    {
+      "no": 1163,
+      "word": "stumble",
+      "meaning_ja": "よろけながら歩く；（～に）つまずく（on / over）"
+    },
+    {
+      "no": 1164,
+      "word": "subject",
+      "meaning_ja": "話題；科目；主題；被験者"
+    },
+    {
+      "no": 1165,
+      "word": "submit",
+      "meaning_ja": "を提出する；〔submit oneselfで〕（～に）従う（to）"
+    },
+    {
+      "no": 1166,
+      "word": "subordinate",
+      "meaning_ja": "（～より）下位の（to）；副次的な"
+    },
+    {
+      "no": 1167,
+      "word": "subsequent",
+      "meaning_ja": "その後の"
+    },
+    {
+      "no": 1168,
+      "word": "subsidy",
+      "meaning_ja": "補助金；報奨金"
+    },
+    {
+      "no": 1169,
+      "word": "substance",
+      "meaning_ja": "物質；実体；趣旨"
+    },
+    {
+      "no": 1170,
+      "word": "substitute",
+      "meaning_ja": "を代わりに使う；（～の）代理をする（for）"
+    },
+    {
+      "no": 1171,
+      "word": "subtle",
+      "meaning_ja": "微妙な；（気体などが）希薄な"
+    },
+    {
+      "no": 1172,
+      "word": "succeed",
+      "meaning_ja": "（～に）成功する（in）；（～を）継承する（to）"
+    },
+    {
+      "no": 1173,
+      "word": "sue",
+      "meaning_ja": "を告訴する；（～を求めて）訴訟を起こす（for）"
+    },
+    {
+      "no": 1174,
+      "word": "suffer",
+      "meaning_ja": "苦しむ；患う；（苦痛など）を経験する"
+    },
+    {
+      "no": 1175,
+      "word": "sufficient",
+      "meaning_ja": "（～に；...するのに）十分な（for；to do）"
+    },
+    {
+      "no": 1176,
+      "word": "suggest",
+      "meaning_ja": "を提案する；を暗示する"
+    },
+    {
+      "no": 1177,
+      "word": "sum",
+      "meaning_ja": "（金）額；合計；要点"
+    },
+    {
+      "no": 1178,
+      "word": "superficial",
+      "meaning_ja": "表面的な"
+    },
+    {
+      "no": 1179,
+      "word": "superior",
+      "meaning_ja": "よりすぐれた（⇔ inferior）"
+    },
+    {
+      "no": 1180,
+      "word": "superstition",
+      "meaning_ja": "迷信"
+    },
+    {
+      "no": 1181,
+      "word": "supplement",
+      "meaning_ja": "栄養補助剤，サプリメント；補足"
+    },
+    {
+      "no": 1182,
+      "word": "supply",
+      "meaning_ja": "を供給する"
+    },
+    {
+      "no": 1183,
+      "word": "suppose",
+      "meaning_ja": "と思う；と仮定する"
+    },
+    {
+      "no": 1184,
+      "word": "suppress",
+      "meaning_ja": "を抑える；を抑圧する"
+    },
+    {
+      "no": 1185,
+      "word": "surface",
+      "meaning_ja": "表面；〔the ～〕外見"
+    },
+    {
+      "no": 1186,
+      "word": "surge",
+      "meaning_ja": "殺到する；（感情が）こみ上げる；急騰する"
+    },
+    {
+      "no": 1187,
+      "word": "surgery",
+      "meaning_ja": "（外科）手術；外科，外科医学"
+    },
+    {
+      "no": 1188,
+      "word": "surpass",
+      "meaning_ja": "を上回る"
+    },
+    {
+      "no": 1189,
+      "word": "surrender",
+      "meaning_ja": "を放棄する，引き渡す；（～に）屈する（to）"
+    },
+    {
+      "no": 1190,
+      "word": "surround",
+      "meaning_ja": "を取り巻く；にまつわる"
+    },
+    {
+      "no": 1191,
+      "word": "survey",
+      "meaning_ja": "を調査する；をじろじろ見る；を概観する"
+    },
+    {
+      "no": 1192,
+      "word": "survive",
+      "meaning_ja": "を切り抜けて生き残る；より長生きする；生き延びる"
+    },
+    {
+      "no": 1193,
+      "word": "susceptible",
+      "meaning_ja": "（～の）影響を受けやすい（to）；感染しやすい"
+    },
+    {
+      "no": 1194,
+      "word": "suspect",
+      "meaning_ja": "ではないかと思う；（人）を疑う"
+    },
+    {
+      "no": 1195,
+      "word": "suspend",
+      "meaning_ja": "を停職［停学，出場停止］にする；を一時的に中断する"
+    },
+    {
+      "no": 1196,
+      "word": "sustain",
+      "meaning_ja": "を持続させる；を支える"
+    },
+    {
+      "no": 1197,
+      "word": "swallow",
+      "meaning_ja": "（を）飲み込む；をうのみにする；に耐える"
+    },
+    {
+      "no": 1198,
+      "word": "swear",
+      "meaning_ja": "（～を）ののしる（at）；（を）誓う（≒ vow）"
+    },
+    {
+      "no": 1199,
+      "word": "swell",
+      "meaning_ja": "膨張する，腫れる；を膨らませる"
+    },
+    {
+      "no": 1200,
+      "word": "symbol",
+      "meaning_ja": "象徴，シンボル；記号；標章"
+    },
+    {
+      "no": 1201,
+      "word": "symmetry",
+      "meaning_ja": "（左右）対称（⇔ asymmetry 非対称）；調和"
+    },
+    {
+      "no": 1202,
+      "word": "sympathy",
+      "meaning_ja": "同情；（～に対する）共感（with/for）"
+    },
+    {
+      "no": 1203,
+      "word": "symptom",
+      "meaning_ja": "症状；兆候（≒ sign）"
+    },
+    {
+      "no": 1204,
+      "word": "tackle",
+      "meaning_ja": "に取り組む；と（～のことで）話をつける（about / on）"
+    },
+    {
+      "no": 1205,
+      "word": "tactics",
+      "meaning_ja": "作戦，方策；戦術，戦法"
+    },
+    {
+      "no": 1206,
+      "word": "tame",
+      "meaning_ja": "飼いならされた，人に慣れた；退屈な"
+    },
+    {
+      "no": 1207,
+      "word": "task",
+      "meaning_ja": "（課せられた）仕事，作業；課題；タスク"
+    },
+    {
+      "no": 1208,
+      "word": "tear",
+      "meaning_ja": "を引き裂く；裂ける"
+    },
+    {
+      "no": 1209,
+      "word": "tease",
+      "meaning_ja": "（を）からかう；をいじめる"
+    },
+    {
+      "no": 1210,
+      "word": "technique",
+      "meaning_ja": "技術；技巧；手法"
+    },
+    {
+      "no": 1211,
+      "word": "technology",
+      "meaning_ja": "科学技術；応用技術"
+    },
+    {
+      "no": 1212,
+      "word": "temper",
+      "meaning_ja": "気質，気性；機嫌；かんしゃく"
+    },
+    {
+      "no": 1213,
+      "word": "temporary",
+      "meaning_ja": "一時的な（⇔ permanent）"
+    },
+    {
+      "no": 1214,
+      "word": "tempt",
+      "meaning_ja": "を（...する）気にさせる（to do）；を引きつける"
+    },
+    {
+      "no": 1215,
+      "word": "tend",
+      "meaning_ja": "傾向がある；を世話する"
+    },
+    {
+      "no": 1216,
+      "word": "tense",
+      "meaning_ja": "張り詰めた，緊張した"
+    },
+    {
+      "no": 1217,
+      "word": "term",
+      "meaning_ja": "（専門）用語；〔～s〕条件；〔～s〕間柄；学期"
+    },
+    {
+      "no": 1218,
+      "word": "territory",
+      "meaning_ja": "領土；（活動の）領域；（動物の）テリトリー"
+    },
+    {
+      "no": 1219,
+      "word": "theory",
+      "meaning_ja": "学説；理論；原理；推測"
+    },
+    {
+      "no": 1220,
+      "word": "thesis",
+      "meaning_ja": "論文；命題，テーゼ"
+    },
+    {
+      "no": 1221,
+      "word": "thirst",
+      "meaning_ja": "（のどの）渇き；（～に対する）渇望（for）"
+    },
+    {
+      "no": 1222,
+      "word": "thorough",
+      "meaning_ja": "徹底的な；まったくの"
+    },
+    {
+      "no": 1223,
+      "word": "thread",
+      "meaning_ja": "糸；（議論などの）筋道"
+    },
+    {
+      "no": 1224,
+      "word": "threat",
+      "meaning_ja": "脅威；（悪い）兆し；脅迫"
+    },
+    {
+      "no": 1225,
+      "word": "thrill",
+      "meaning_ja": "をぞくぞくさせる；わくわくする"
+    },
+    {
+      "no": 1226,
+      "word": "thrive",
+      "meaning_ja": "繁栄する，うまくいく；繁茂する"
+    },
+    {
+      "no": 1227,
+      "word": "thrust",
+      "meaning_ja": "を押しつける；を突き刺す；押し進む"
+    },
+    {
+      "no": 1228,
+      "word": "tidy",
+      "meaning_ja": "きちんとした，整頓された；相当の"
+    },
+    {
+      "no": 1229,
+      "word": "timid",
+      "meaning_ja": "臆病な；内気な"
+    },
+    {
+      "no": 1230,
+      "word": "tissue",
+      "meaning_ja": "（生物の）組織；ティッシュペーパー"
+    },
+    {
+      "no": 1231,
+      "word": "tolerate",
+      "meaning_ja": "を許容する，我慢する（≒ put up with）"
+    },
+    {
+      "no": 1232,
+      "word": "toll",
+      "meaning_ja": "損害（の程度）；死傷者数；通行料"
+    },
+    {
+      "no": 1233,
+      "word": "tomb",
+      "meaning_ja": "墓"
+    },
+    {
+      "no": 1234,
+      "word": "torture",
+      "meaning_ja": "を拷問にかける；を苦しめる"
+    },
+    {
+      "no": 1235,
+      "word": "toxic",
+      "meaning_ja": "有毒な；中毒性の"
+    },
+    {
+      "no": 1236,
+      "word": "trace",
+      "meaning_ja": "（足跡・起源など）をたどる；を捜し出す"
+    },
+    {
+      "no": 1237,
+      "word": "trade",
+      "meaning_ja": "貿易；商売，取引"
+    },
+    {
+      "no": 1238,
+      "word": "tragedy",
+      "meaning_ja": "悲劇（的な事態）（⇔ comedy 喜劇）"
+    },
+    {
+      "no": 1239,
+      "word": "trait",
+      "meaning_ja": "特性（≒ feature）"
+    },
+    {
+      "no": 1240,
+      "word": "transfer",
+      "meaning_ja": "を移す；を伝える；移る；乗り換える"
+    },
+    {
+      "no": 1241,
+      "word": "transform",
+      "meaning_ja": "を変える；変わる"
+    },
+    {
+      "no": 1242,
+      "word": "transition",
+      "meaning_ja": "移り変わり；過渡期"
+    },
+    {
+      "no": 1243,
+      "word": "translate",
+      "meaning_ja": "を翻訳する；を（～に）変える（into）"
+    },
+    {
+      "no": 1244,
+      "word": "transmit",
+      "meaning_ja": "を伝える；（電波・信号など）を送る"
+    },
+    {
+      "no": 1245,
+      "word": "transparent",
+      "meaning_ja": "透明な；明快な"
+    },
+    {
+      "no": 1246,
+      "word": "transplant",
+      "meaning_ja": "を移植する；を移住させる"
+    },
+    {
+      "no": 1247,
+      "word": "transport",
+      "meaning_ja": "を輸送する；を運ぶ"
+    },
+    {
+      "no": 1248,
+      "word": "treasure",
+      "meaning_ja": "宝物，財宝；財産"
+    },
+    {
+      "no": 1249,
+      "word": "treat",
+      "meaning_ja": "を扱う；を治療する"
+    },
+    {
+      "no": 1250,
+      "word": "treaty",
+      "meaning_ja": "（国家間の）条約；協定"
+    },
+    {
+      "no": 1251,
+      "word": "tremendous",
+      "meaning_ja": "途方もない、莫大な；すばらしい"
+    },
+    {
+      "no": 1252,
+      "word": "trend",
+      "meaning_ja": "（～への）傾向（toward）；流行"
+    },
+    {
+      "no": 1253,
+      "word": "trial",
+      "meaning_ja": "試み，（品質・性能などの）試験；裁判；試用期間"
+    },
+    {
+      "no": 1254,
+      "word": "tribe",
+      "meaning_ja": "部族；仲間"
+    },
+    {
+      "no": 1255,
+      "word": "trigger",
+      "meaning_ja": "を引き起こす；のきっかけとなる"
+    },
+    {
+      "no": 1256,
+      "word": "triumph",
+      "meaning_ja": "勝利；勝利の喜び；偉業"
+    },
+    {
+      "no": 1257,
+      "word": "trivial",
+      "meaning_ja": "ささいな，取るに足りない"
+    },
+    {
+      "no": 1258,
+      "word": "troop",
+      "meaning_ja": "〔～s〕軍隊；集団"
+    },
+    {
+      "no": 1259,
+      "word": "trust",
+      "meaning_ja": "を信頼する；を（信頼して）託す"
+    },
+    {
+      "no": 1260,
+      "word": "tuition",
+      "meaning_ja": "【主に米】 授業料（＝ 【英】tuition fees）；（個人）指導"
+    },
+    {
+      "no": 1261,
+      "word": "tumor",
+      "meaning_ja": "腫瘍；腫れ物"
+    },
+    {
+      "no": 1262,
+      "word": "twist",
+      "meaning_ja": "をねじる，ひねる；を歪曲する"
+    },
+    {
+      "no": 1263,
+      "word": "typical",
+      "meaning_ja": "典型的な；（～に）特有の（of）"
+    },
+    {
+      "no": 1264,
+      "word": "ultimate",
+      "meaning_ja": "究極の"
+    },
+    {
+      "no": 1265,
+      "word": "undergo",
+      "meaning_ja": "を経験する；（手術など）を受ける；に耐える"
+    },
+    {
+      "no": 1266,
+      "word": "undermine",
+      "meaning_ja": "を徐々にむしばむ；を侵食する"
+    },
+    {
+      "no": 1267,
+      "word": "undertake",
+      "meaning_ja": "を引き受ける；を保証する；に着手する"
+    },
+    {
+      "no": 1268,
+      "word": "uneasy",
+      "meaning_ja": "不安な；落ち着かない；ぎこちない"
+    },
+    {
+      "no": 1269,
+      "word": "unite",
+      "meaning_ja": "を団結させる；（を）結合する；団結する"
+    },
+    {
+      "no": 1270,
+      "word": "universal",
+      "meaning_ja": "普遍的な；宇宙の；万能の"
+    },
+    {
+      "no": 1271,
+      "word": "upset",
+      "meaning_ja": "を動揺させる；をだめにする"
+    },
+    {
+      "no": 1272,
+      "word": "urban",
+      "meaning_ja": "都市の；都会的な（⇔ rural）"
+    },
+    {
+      "no": 1273,
+      "word": "urge",
+      "meaning_ja": "に（強く）促す；を強く主張する；を駆り立てる"
+    },
+    {
+      "no": 1274,
+      "word": "utter",
+      "meaning_ja": "（声）を発する；（考えなど）を述べる"
+    },
+    {
+      "no": 1275,
+      "word": "vacant",
+      "meaning_ja": "空いている"
+    },
+    {
+      "no": 1276,
+      "word": "vaccine",
+      "meaning_ja": "ワクチン"
+    },
+    {
+      "no": 1277,
+      "word": "vague",
+      "meaning_ja": "漠然とした，あいまいな；おぼろげな"
+    },
+    {
+      "no": 1278,
+      "word": "vain",
+      "meaning_ja": "無駄な；うぬぼれた"
+    },
+    {
+      "no": 1279,
+      "word": "valid",
+      "meaning_ja": "妥当な；有効な"
+    },
+    {
+      "no": 1280,
+      "word": "value",
+      "meaning_ja": "価値；価格；評価；〔～s〕価値観"
+    },
+    {
+      "no": 1281,
+      "word": "vanish",
+      "meaning_ja": "消える（≒ disappear）"
+    },
+    {
+      "no": 1282,
+      "word": "vary",
+      "meaning_ja": "さまざまである；変わる；を変える"
+    },
+    {
+      "no": 1283,
+      "word": "vast",
+      "meaning_ja": "莫大な；広大な"
+    },
+    {
+      "no": 1284,
+      "word": "verify",
+      "meaning_ja": "の正しさを証明［確認］する"
+    },
+    {
+      "no": 1285,
+      "word": "verse",
+      "meaning_ja": "韻文（⇔ prose 散文）；詩"
+    },
+    {
+      "no": 1286,
+      "word": "vertical",
+      "meaning_ja": "垂直の（⇔ horizontal 水平な）；縦方向の"
+    },
+    {
+      "no": 1287,
+      "word": "vice",
+      "meaning_ja": "（道徳上の）悪（⇔ virtue）；欠点"
+    },
+    {
+      "no": 1288,
+      "word": "victim",
+      "meaning_ja": "犠牲（者），被害者"
+    },
+    {
+      "no": 1289,
+      "word": "view",
+      "meaning_ja": "（～についての）見解（on / about）；（～に対する）（特定の）見方（of）；眺め"
+    },
+    {
+      "no": 1290,
+      "word": "violate",
+      "meaning_ja": "（法律・規則など）に違反する；を侵害する"
+    },
+    {
+      "no": 1291,
+      "word": "virtual",
+      "meaning_ja": "仮想の；事実上の"
+    },
+    {
+      "no": 1292,
+      "word": "virtue",
+      "meaning_ja": "美徳（⇔vice 悪）；長所；効能"
+    },
+    {
+      "no": 1293,
+      "word": "virus",
+      "meaning_ja": "ウイルス；（感染症の）病原体"
+    },
+    {
+      "no": 1294,
+      "word": "visible",
+      "meaning_ja": "（目に）見える（⇔ invisible 見えない）；明白な"
+    },
+    {
+      "no": 1295,
+      "word": "visual",
+      "meaning_ja": "視覚の；目に見える"
+    },
+    {
+      "no": 1296,
+      "word": "vital",
+      "meaning_ja": "必要不可欠な；活気のある；生命にかかわる"
+    },
+    {
+      "no": 1297,
+      "word": "vivid",
+      "meaning_ja": "鮮やかな；生き生きとした"
+    },
+    {
+      "no": 1298,
+      "word": "vocabulary",
+      "meaning_ja": "語彙"
+    },
+    {
+      "no": 1299,
+      "word": "voluntary",
+      "meaning_ja": "自発的な（⇔ compulsory）；無償の"
+    },
+    {
+      "no": 1300,
+      "word": "vote",
+      "meaning_ja": "投票；投票結果；〔the ～〕選挙権"
+    },
+    {
+      "no": 1301,
+      "word": "vulnerable",
+      "meaning_ja": "（攻撃などに）弱い，もろい；傷つきやすい"
+    },
+    {
+      "no": 1302,
+      "word": "wander",
+      "meaning_ja": "歩き回る；それる；はぐれる"
+    },
+    {
+      "no": 1303,
+      "word": "waste",
+      "meaning_ja": "を浪費する，無駄にする"
+    },
+    {
+      "no": 1304,
+      "word": "wealth",
+      "meaning_ja": "富；資源；富裕"
+    },
+    {
+      "no": 1305,
+      "word": "weapon",
+      "meaning_ja": "兵器，武器（≒ arms）"
+    },
+    {
+      "no": 1306,
+      "word": "weary",
+      "meaning_ja": "疲れ果てた；（～に）うんざりした（of）"
+    },
+    {
+      "no": 1307,
+      "word": "weave",
+      "meaning_ja": "を織る；（計画・物語など）を作り上げる"
+    },
+    {
+      "no": 1308,
+      "word": "web",
+      "meaning_ja": "〔the W-〕ウェブ；（クモの）巣"
+    },
+    {
+      "no": 1309,
+      "word": "weird",
+      "meaning_ja": "異様な（≒ bizarre），奇妙な"
+    },
+    {
+      "no": 1310,
+      "word": "welfare",
+      "meaning_ja": "福祉，幸福"
+    },
+    {
+      "no": 1311,
+      "word": "whereas",
+      "meaning_ja": "～するのに（対し），～する一方"
+    },
+    {
+      "no": 1312,
+      "word": "whisper",
+      "meaning_ja": "（を）ささやく"
+    },
+    {
+      "no": 1313,
+      "word": "willing",
+      "meaning_ja": "いとわない，かまわないと思う"
+    },
+    {
+      "no": 1314,
+      "word": "wind",
+      "meaning_ja": "（ねじなど）を巻く；（道などが）曲がりくねる；巻きつく"
+    },
+    {
+      "no": 1315,
+      "word": "wisdom",
+      "meaning_ja": "知恵；賢明さ；学識"
+    },
+    {
+      "no": 1316,
+      "word": "withdraw",
+      "meaning_ja": "を引き出す；を撤回する；撤退する"
+    },
+    {
+      "no": 1317,
+      "word": "withstand",
+      "meaning_ja": "に耐える"
+    },
+    {
+      "no": 1318,
+      "word": "witness",
+      "meaning_ja": "目撃者（≒ eyewitness）；証人；証拠，証言"
+    },
+    {
+      "no": 1319,
+      "word": "worship",
+      "meaning_ja": "崇拝，礼拝（式）；賛美"
+    },
+    {
+      "no": 1320,
+      "word": "worth",
+      "meaning_ja": "（...する）に値する（doing）；の価値がある"
+    },
+    {
+      "no": 1321,
+      "word": "wound",
+      "meaning_ja": "（銃弾・刃物などによる）傷；痛手"
+    },
+    {
+      "no": 1322,
+      "word": "yawn",
+      "meaning_ja": "あくびをする"
+    },
+    {
+      "no": 1323,
+      "word": "yell",
+      "meaning_ja": "叫ぶ，どなる"
+    },
+    {
+      "no": 1324,
+      "word": "yield",
+      "meaning_ja": "をもたらす；を（～に）譲る（to）；（～に）屈する（to）"
+    }
+  ]
+}

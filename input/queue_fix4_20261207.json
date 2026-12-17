@@ -1,0 +1,462 @@
+[
+  {
+    "sentence": "We have the power to extinguish in an astronomical instant species that took billions of years to evolve.",
+    "level": "high",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      [
+        "We have the power to extinguish",
+        "yellow"
+      ],
+      [
+        "in an astronomical instant",
+        "cyan"
+      ],
+      [
+        "species that took billions",
+        "white"
+      ],
+      [
+        "of years to evolve.",
+        "white"
+      ]
+    ],
+    "natural_translation": "私たちには、進化するのに何十億年もかかった生物種を、天文学的な一瞬のうちに絶滅させる力がある。",
+    "literal_translation": "私たちは天文学的な一瞬で絶滅させる力を持っている、進化するのに何十億年もかかった種を。",
+    "translation_lines": [
+      [
+        "進化に何十億年もかかった生物種を、",
+        "white"
+      ],
+      [
+        "天文学的な一瞬のうちに絶滅させる力を",
+        "cyan"
+      ],
+      [
+        "私たち人間は持っている。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "extinguish [M] species（目的語が長いため前置詞句が先行挿入）",
+    "answer_narration": "進化に何十億年もかかった生物種を、天文学的な一瞬のうちに絶滅させる力を私たちは持っている、です。",
+    "grammar_summary": "他動詞 extinguish の目的語は後ろの species that took billions of years to evolve。目的語が関係詞節を伴って長いため、修飾語句 in an astronomical instant が先に割り込んでいる。",
+    "core_phrase": "extinguish ... species",
+    "core_meaning": "（修飾句を挟んで）〜な種を絶滅させる",
+    "key_points": [
+      "V + [M] + 長いO の語順（in an astronomical instant が挿入）",
+      "extinguish：火を消す → 生物種を絶滅させる",
+      "astronomical instant：天文学的な一瞬（宇宙規模の時間の短さ）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / V + [M] + O",
+        "stamp": "目的語が後ろ",
+        "focus_phrase": "extinguish in an astronomical instant species",
+        "main_lines": [
+          [
+            "V：extinguish（絶滅させる）",
+            "yellow"
+          ],
+          [
+            "M：[in an astronomical instant]",
+            "cyan"
+          ],
+          [
+            "O：species that took ... to evolve",
+            "white"
+          ]
+        ],
+        "sub_text": "Oが長いと修飾語MがVとOの間に割り込む",
+        "narration": "extinguish の目的語は後ろの species。長い目的語を後回しにするため前置詞句が割り込んでいます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / CONTRAST",
+        "stamp": "一瞬と何十億年",
+        "focus_phrase": "in an astronomical instant / billions of years",
+        "main_lines": [
+          [
+            "astronomical instant ＝ 天文学的な一瞬",
+            "yellow"
+          ],
+          [
+            "took billions of years ＝ 何十億年もかかった",
+            "cyan"
+          ],
+          [
+            "→ 壮大な進化と一瞬の絶滅を対比",
+            "white"
+          ]
+        ],
+        "sub_text": "extinguish は「（火を）消す・絶滅させる」",
+        "narration": "天文学的な一瞬と何十億年という鮮やかな対比。extinguish は絶滅させるという意味です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "NUANCE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "V + [前置詞句] + 長いO の語順を見抜く",
+        "yellow"
+      ],
+      [
+        "extinguish ＝ 絶滅させる・消し去る",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "VとOの間の割り込みは長文の定番。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "In the beginning, we humans did not settle away from each other.",
+    "level": "standard",
+    "question_format": "translation",
+    "display_chunks": [
+      [
+        "In the beginning,",
+        "white"
+      ],
+      [
+        "we humans",
+        "yellow"
+      ],
+      [
+        "did not settle away from each other.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "その昔、私たち人間は互いに離れて定住したわけではなかった。",
+    "literal_translation": "初めに、私たち人間は互いから離れて定住しなかった。",
+    "translation_lines": [
+      [
+        "その昔、私たち人間は",
+        "yellow"
+      ],
+      [
+        "互いに離れて定住したわけではなかった。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "we humans（同格：私たち人間）＋ settle away from ~（離れて定住する）",
+    "answer_narration": "その昔、私たち人間は互いに離れて定住したわけではなかった、です。",
+    "grammar_summary": "we humans は「代名詞＋名詞」の同格で「私たち人間」。settle は自動詞で「定住する・居を構える」を意味し、away from each other と結びついて「互いに離れた場所に定住する」を表す。",
+    "core_phrase": "settle away from ~",
+    "core_meaning": "〜から離れて定住する",
+    "key_points": [
+      "we humans：私たち人間（代名詞＋名詞の同格表現）",
+      "settle（自動詞）：定住する・居を構える",
+      "In the beginning：その昔・人類の始まりの頃"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / APPOSITION",
+        "stamp": "同格のwe",
+        "focus_phrase": "we humans",
+        "main_lines": [
+          [
+            "代名詞（we / you）＋ 複数名詞",
+            "yellow"
+          ],
+          [
+            "we humans ＝ 私たち人間",
+            "cyan"
+          ],
+          [
+            "例：you students（君たち学生）",
+            "white"
+          ]
+        ],
+        "sub_text": "主語なので us ではなく主格の we",
+        "narration": "we humans は代名詞と名詞の同格表現で「私たち人間」。主語の位置なので主格の we を使います。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      },
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 02 / SETTLE",
+        "stamp": "定住する",
+        "focus_phrase": "settle away from each other",
+        "main_lines": [
+          [
+            "settle ＝ 定住する・腰を落ち着ける",
+            "yellow"
+          ],
+          [
+            "away from each other ＝ 互いに離れて",
+            "cyan"
+          ],
+          [
+            "→ 孤立せず集まって暮らしていたという含み",
+            "white"
+          ]
+        ],
+        "sub_text": "settle は「解決する」だけでなく「定住する」も頻出",
+        "narration": "ここでの settle は「定住する」。互いに離れて住んだわけではない、つまり集まって暮らしたという意味です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCAB",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "we ＋ 複数名詞 ＝ 私たち〜（同格）",
+        "yellow"
+      ],
+      [
+        "settle away from ~ ＝ 〜から離れて定住する",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "短い文ほど動詞の意味を正確に押さえよう。復習用に、いいねと保存をしてね。"
+  },
+  {
+    "sentence": "Depending on the moral understanding of the viewer, the picture may represent the tragic or the merely unfortunate, constitute an \"argument\" against any offshore oil drilling or for safer offshore drilling, or be met with plain indifference.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      [
+        "Depending on the moral understanding",
+        "white"
+      ],
+      [
+        "of the viewer, the picture may represent",
+        "yellow"
+      ],
+      [
+        "the tragic or the merely unfortunate,",
+        "white"
+      ],
+      [
+        "constitute an \"argument\" against any",
+        "cyan"
+      ],
+      [
+        "offshore oil drilling or for safer",
+        "cyan"
+      ],
+      [
+        "offshore oil drilling, or be met with",
+        "yellow"
+      ],
+      [
+        "plain indifference.",
+        "yellow"
+      ]
+    ],
+    "natural_translation": "見る人の道徳的理解次第で、その写真は悲劇的なものとも単なる不運とも捉えられ得るし、あらゆる海底油田掘削への反対論や、より安全な掘削を求める「主張」にもなり得るし、あるいは全くの無関心で迎えられることもある。",
+    "literal_translation": "見る人の道徳的理解に応じて、その写真は悲劇的なものあるいは単なる不運なものを表すかもしれないし、あらゆる沖合石油掘削に対するまたはより安全な沖合石油掘削のための「議論」を構成するかもしれないし、あるいは全くの無関心で迎えられるかもしれない。",
+    "translation_lines": [
+      [
+        "見る人の道徳観次第で、その写真は①悲劇や不運を表し、",
+        "yellow"
+      ],
+      [
+        "②海底油田掘削への反対や安全化への主張となり、",
+        "cyan"
+      ],
+      [
+        "③全くの無関心で迎えられることもある。",
+        "white"
+      ]
+    ],
+    "translation_sub_text": "may ①represent ..., ②constitute ..., or ③be met with ...（3動詞並列）",
+    "answer_narration": "見る人の道徳観次第で、その写真は悲劇や単なる不運を表すことも、海底油田掘削への反対や安全化への主張となることも、全くの無関心で迎えられることもある、です。",
+    "grammar_summary": "長い文だが骨格は the picture may [① represent ...], [② constitute ...], or [③ be met with ...] の3並列。the tragic / the merely unfortunate は「the＋形容詞＝〜なもの」。be met with ~ は「〜で迎えられる」。",
+    "core_phrase": "be met with plain indifference",
+    "core_meaning": "〜を表す・〜を構成する・〜で迎えられる（3動詞並列）",
+    "key_points": [
+      "may ①represent, ②constitute, or ③be met with の3並列を見抜く",
+      "the tragic / the merely unfortunate：the＋形容詞で抽象名詞「〜なもの」",
+      "be met with plain indifference：全くの無関心で迎えられる"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / 3-VERB PARALLEL",
+        "stamp": "mayの3並列",
+        "focus_phrase": "may represent ..., constitute ..., or be met with ...",
+        "main_lines": [
+          [
+            "the picture may に動詞が3つ並列！",
+            "white"
+          ],
+          [
+            "① represent（表す） ② constitute（構成する）",
+            "yellow"
+          ],
+          [
+            "③ or be met with（〜で迎えられる）",
+            "cyan"
+          ]
+        ],
+        "sub_text": "コンマ＋動詞原形を見つけたら may の並列",
+        "narration": "37語の長文ですが、骨格は may に3つの動詞句が並ぶだけ。represent、constitute、be met with です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / THE + ADJ",
+        "stamp": "抽象名詞化",
+        "focus_phrase": "the tragic or the merely unfortunate / plain indifference",
+        "main_lines": [
+          [
+            "the ＋ 形容詞 ＝ 抽象的な「〜なもの」",
+            "yellow"
+          ],
+          [
+            "against A or for B ＝ A反対・B賛成の主張",
+            "cyan"
+          ],
+          [
+            "plain indifference ＝ 全くの無関心",
+            "white"
+          ]
+        ],
+        "sub_text": "plain ＝ 全くの・紛れもない（強調）",
+        "narration": "the tragic は「悲劇的なもの」。plain indifference は「全くの無関心」という意味になります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "NUANCE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "長文は「助動詞＋動詞原形の並列」で骨格を切る",
+        "yellow"
+      ],
+      [
+        "be met with ~ ＝ 〜で迎えられる・〜を招く",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "37語の長文も並列が見えれば一瞬で整理できます。いいねと保存で復習してね。"
+  },
+  {
+    "sentence": "There will also be gaps where the old joinings and the new ones do not match.",
+    "level": "standard",
+    "question_format": "translation",
+    "display_chunks": [
+      [
+        "There will also be gaps",
+        "yellow"
+      ],
+      [
+        "where the old joinings and the new ones",
+        "cyan"
+      ],
+      [
+        "do not match.",
+        "white"
+      ]
+    ],
+    "natural_translation": "また、古い継ぎ目と新しい継ぎ目がかみ合わない隙間も生じるだろう。",
+    "literal_translation": "古い接合部と新しいものが一致しない隙間もまたあるだろう。",
+    "translation_lines": [
+      [
+        "また、古い継ぎ目と新しい継ぎ目が",
+        "cyan"
+      ],
+      [
+        "かみ合わない隙間も生じるだろう。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "gaps where ~（抽象的な場所の関係副詞）＋ ones ＝ joinings",
+    "answer_narration": "また、古い継ぎ目と新しい継ぎ目がかみ合わない隙間も生じるだろう、です。",
+    "grammar_summary": "where は物理的な場所だけでなく gaps（隙間・ずれ）のような抽象的な「箇所・点」も先行詞に取れる関係副詞。the new ones の ones は直前の複数名詞 joinings（継ぎ目・接合部）を指す代名詞。",
+    "core_phrase": "gaps where ~ / the new ones",
+    "core_meaning": "〜する隙間・箇所 ／ 新しい継ぎ目",
+    "key_points": [
+      "gaps where ~：〜するような隙間・ずれ（関係副詞 where）",
+      "the new ones ＝ the new joinings（複数名詞の反復回避）",
+      "do not match：一致しない・かみ合わない"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / WHERE",
+        "stamp": "関係副詞where",
+        "focus_phrase": "gaps where the old joinings and the new ones do not match",
+        "main_lines": [
+          [
+            "where ＝ 場所だけでなく「箇所・隙間・場面」",
+            "yellow"
+          ],
+          [
+            "gaps where S V ＝ SがVする隙間",
+            "cyan"
+          ],
+          [
+            "後ろに完全な文（S+V）が続く！",
+            "white"
+          ]
+        ],
+        "sub_text": "in which の言い換えと考えるとスッキリ",
+        "narration": "関係副詞 where は gaps のような「箇所・隙間」も先行詞に取れます。後ろには完全な文が続きます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      },
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 02 / ONES",
+        "stamp": "指示語の確認",
+        "focus_phrase": "the old joinings and the new ones",
+        "main_lines": [
+          [
+            "the new ones の ones ＝ joinings",
+            "yellow"
+          ],
+          [
+            "joining ＝ 継ぎ目・接合部",
+            "cyan"
+          ],
+          [
+            "do not match ＝ かみ合わない・一致しない",
+            "white"
+          ]
+        ],
+        "sub_text": "複数名詞の繰り返しを避ける代名詞 ones",
+        "narration": "ones は直前の joinings（継ぎ目）を指します。古い継ぎ目と新しい継ぎ目がかみ合わない、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "REFERENCE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "gaps where ~ ＝ 〜する隙間・ずれ",
+        "yellow"
+      ],
+      [
+        "ones ＝ 直前の複数名詞（joinings）の言い換え",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "関係副詞 where と代名詞 ones をセットで押さえよう。いいねと保存で復習してね。"
+  }
+]

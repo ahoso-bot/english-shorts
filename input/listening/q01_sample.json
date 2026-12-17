@@ -1,0 +1,43 @@
+{
+  "id": "listening_q01",
+  "question_number": 1,
+  "theme": "客室タイプ（和室／洋室）",
+  "format_label": "共通テスト・リスニング｜対話選択",
+  "image_path": "input/listening/images/q01.jpg",
+  "question_en": "Which room will the woman reserve?",
+  "question_ja": "女性はどの部屋を予約しますか？",
+  "hook_ja": "共通テスト・リスニングに挑戦！音声を聞いて、1番から4番から選んでね。",
+  "dialogue": [
+    {
+      "speaker": "Man",
+      "text": "Good afternoon, Sakura Inn. How may I help you?"
+    },
+    {
+      "speaker": "Woman",
+      "text": "Hi. I'm booking a room for my sister and me for Saturday night. Do you have a Western-style room with two beds?"
+    },
+    {
+      "speaker": "Man",
+      "text": "I'm afraid our Western-style twin rooms are all taken that night. We have a Western-style room with one bed, or a Japanese-style room with tatami mats and two futons."
+    },
+    {
+      "speaker": "Woman",
+      "text": "Hmm, two beds in a Western room would've been convenient, but we really don't want to share a bed. Let's take the Japanese-style room instead."
+    },
+    {
+      "speaker": "Question",
+      "text": "Question. Which room will the woman reserve?"
+    }
+  ],
+  "answer": 2,
+  "answer_label_ja": "布団2組の和室",
+  "reveal_ja": "正解は、2番！布団が2組ある和室です。",
+  "explanation_ja": "洋室ツインは満室で、ベッドを一緒に使いたくないため和室を選びました。オール・テイクンで満室、インステッドで代わりに、が聞き取りのカギです。",
+  "explanation_card": {
+    "key_quote": "\"...all taken that night.\" → \"Let's take the Japanese-style room instead.\"",
+    "basis": "寝る場所を分けられる「布団2組の和室」を最終的に選択",
+    "trap": "冒頭の「洋室ツイン④」は満室、「洋室1ベッド③」は条件外",
+    "vocab": "all taken（満室） / share a bed（ベッドを共有） / instead（代わりに）"
+  },
+  "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+}

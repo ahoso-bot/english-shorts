@@ -1,0 +1,365 @@
+[
+  {
+    "sentence": "Not even the best of schools can educate a child whose will to work has not first been learnt at home.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["Not even the best of schools", "yellow"],
+      ["can educate a child", "white"],
+      ["whose will to work", "cyan"],
+      ["has not first been learnt", "cyan"],
+      ["at home.", "white"]
+    ],
+    "natural_translation": "勉強しようという意志をまず家庭で身につけていない子どもは、どんなに優れた学校でも教育することはできない。",
+    "literal_translation": "最高の学校でさえ、その勉強する意志が最初に家庭で学ばれていない子どもを教育することはできない。",
+    "translation_lines": [
+      ["学ぶ意志をまず家庭で", "white"],
+      ["身につけていない子は", "white"],
+      ["最高の学校でも教育できない。", "yellow"]
+    ],
+    "translation_sub_text": "Not even A can ~（Aでさえ〜できない）",
+    "answer_narration": "つなげると、学ぶ意志をまず家庭で身につけていない子は、最高の学校でも教育できない、となります。",
+    "grammar_summary": "Not even A can ~ は『Aでさえ〜できない』という強い否定の主語。a child を所有格の関係代名詞 whose 節が修飾し、whose will to work（その子の勉強する意志）が節内の主語になっている。",
+    "core_phrase": "Not even A can ~",
+    "core_meaning": "Aでさえ〜できない",
+    "key_points": [
+      "Not even the best of schools：最高の学校でさえ〜ない",
+      "whose will to work：その子の勉強しようという意志（所有格関係代名詞）",
+      "will to work：不定詞の形容詞的用法（働こう・学ぼうとする意志）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / NOT EVEN",
+        "stamp": "否定の主語",
+        "focus_phrase": "Not even the best of schools can",
+        "main_lines": [
+          ["× 最高の学校ではない", "strike"],
+          ["Not even A can ~", "yellow"],
+          ["＝ Aでさえ〜できない", "cyan"]
+        ],
+        "sub_text": "否定語が主語に付く強い否定",
+        "narration": "Not even が主語に付くと、最高の学校でさえ〜できない、という強い否定になります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "NEGATION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / WHOSE",
+        "stamp": "所有格の whose",
+        "focus_phrase": "a child whose will to work",
+        "main_lines": [
+          ["a child ← whose will to work ...", "white"],
+          ["whose ＝ その子の", "yellow"],
+          ["＝ 学ぶ意志を家庭で得ていない子", "cyan"]
+        ],
+        "sub_text": "will to work ＝ 学ぼうとする意志",
+        "narration": "whose はその子の、という所有格。学ぶ意志をまず家庭で身につけていない子、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "RELATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["Not even A can ~", "yellow"],
+      ["＝ Aでさえ〜できない", "cyan"]
+    ],
+    "cta_narration": "Not even はでさえない、whose はその子の。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "If numbers carry any weight, the railroads of Japan certainly qualify as the world's most remarkable mass movers, transporting an incredible 10 billion passengers a year.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["If numbers carry any weight,", "white"],
+      ["the railroads of Japan", "yellow"],
+      ["certainly qualify as", "yellow"],
+      ["the world's most remarkable mass movers,", "white"],
+      ["transporting an incredible", "cyan"],
+      ["10 billion passengers a year.", "cyan"]
+    ],
+    "natural_translation": "数字に意味があるとすれば、日本の鉄道は年間なんと100億人もの乗客を運んでおり、まさに世界で最も驚くべき大量輸送機関と言える。",
+    "literal_translation": "もし数字が何らかの重みを持つなら、日本の鉄道は確かに世界で最も注目すべき大量輸送者としての資格があり、年間信じられない100億人の乗客を運んでいる。",
+    "translation_lines": [
+      ["数字に意味があるなら、", "white"],
+      ["年100億人を運ぶ日本の鉄道は", "white"],
+      ["世界一の大量輸送機関と言える。", "yellow"]
+    ],
+    "translation_sub_text": "qualify as ~（〜としての資格がある・〜と言える）",
+    "answer_narration": "つなげると、数字に意味があるなら、年に百億人を運ぶ日本の鉄道は、世界一の大量輸送機関と言える、となります。",
+    "grammar_summary": "qualify as ~ は『〜としての資格がある・〜と見なせる』。文末の transporting ~ は付帯状況・理由を表す分詞構文で、主語 the railroads of Japan の行為を補足する。carry weight は『重みがある・説得力を持つ』。",
+    "core_phrase": "qualify as ~",
+    "core_meaning": "〜と呼ぶにふさわしい",
+    "key_points": [
+      "If numbers carry any weight：数字に意味（説得力）があるなら",
+      "qualify as ~：〜としての資格がある",
+      ", transporting ~：分詞構文（主語は the railroads of Japan）"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / QUALIFY AS",
+        "stamp": "qualify as の意味",
+        "focus_phrase": "certainly qualify as",
+        "main_lines": [
+          ["× 資格を取る", "strike"],
+          ["qualify as ~ ＝ 〜と呼ぶに値する", "yellow"],
+          ["＝ 世界一の大量輸送機関と言える", "cyan"]
+        ],
+        "sub_text": "carry weight ＝ 重みを持つ",
+        "narration": "qualify as は、〜と呼ぶにふさわしい。日本の鉄道は世界一の大量輸送機関と言える、という意味です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCABULARY",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 02 / PARTICIPLE",
+        "stamp": "文末の分詞構文",
+        "focus_phrase": ", transporting 10 billion passengers",
+        "main_lines": [
+          ["S ＝ the railroads of Japan", "white"],
+          [", transporting ~ ＝ 運んでいて", "yellow"],
+          ["＝ 年100億人を運んでいる", "cyan"]
+        ],
+        "sub_text": "分詞の主語は文の主語",
+        "narration": "コンマ後の transporting は分詞構文で、主語は鉄道。年に百億人を運んでいる、と補足します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PARTICIPLE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["qualify as ~", "yellow"],
+      ["＝ 〜と呼ぶにふさわしい", "cyan"]
+    ],
+    "cta_narration": "qualify as はふさわしい、文末 ing は分詞構文。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "If automobile manufacturers were to advertise a \"solar car\", their showrooms would be flocked by potential buyers for whom the term evokes the happy vision of a vehicle bearing an exotic device.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["If automobile manufacturers were to advertise", "yellow"],
+      ["a \"solar car\",", "white"],
+      ["their showrooms would be flocked", "yellow"],
+      ["by potential buyers", "white"],
+      ["for whom the term evokes the happy vision", "cyan"],
+      ["of a vehicle bearing an exotic device.", "white"]
+    ],
+    "natural_translation": "仮に自動車メーカーが「ソーラーカー」を宣伝したら、その言葉から珍しい装置を備えた車という楽しい姿を思い描く購入希望者がショールームに押し寄せるだろう。",
+    "literal_translation": "もし自動車製造業者が「ソーラーカー」を宣伝するとしたら、彼らのショールームは、その用語が珍しい装置を搭載した車の幸せな光景を呼び起こす潜在的購入者たちで群がられるだろう。",
+    "translation_lines": [
+      ["仮にソーラーカーを宣伝したら、", "white"],
+      ["珍しい装置付きの車を思い描く客が", "white"],
+      ["ショールームに押し寄せるだろう。", "yellow"]
+    ],
+    "translation_sub_text": "If S were to do ~, S would ...（仮に〜したら…だろう）",
+    "answer_narration": "つなげると、仮にソーラーカーを宣伝したら、珍しい装置付きの車を思い描く客が、ショールームに押し寄せるだろう、となります。",
+    "grammar_summary": "If S were to do は未来の実現性の低い仮定（仮に〜したら）で、帰結節は would + 原形。for whom 以下は potential buyers を先行詞とする前置詞＋関係代名詞で、『その人たちにとってその言葉は〜を呼び起こす』。",
+    "core_phrase": "If S were to do ~",
+    "core_meaning": "仮に〜するとしたら",
+    "key_points": [
+      "If S were to do ~, S would ...：仮に〜したら…だろう（仮定法未来）",
+      "be flocked by ~：〜が押し寄せる",
+      "for whom ＝ その客たちにとって（先行詞 potential buyers）",
+      "evoke：（イメージを）呼び起こす / bearing：〜を備えた"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / WERE TO",
+        "stamp": "仮定法 were to",
+        "focus_phrase": "If ... were to advertise ... would be",
+        "main_lines": [
+          ["If S were to do ~,", "white"],
+          ["S would ＋ 原形 ...", "yellow"],
+          ["＝ 仮に〜したら…だろう", "cyan"]
+        ],
+        "sub_text": "未来の実現性が低い仮定",
+        "narration": "If S were to は、仮に〜したら、という仮定法。ショールームに客が押し寄せるだろう、と続きます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SUBJUNCTIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / FOR WHOM",
+        "stamp": "for whom の先行詞",
+        "focus_phrase": "potential buyers for whom the term evokes",
+        "main_lines": [
+          ["for them, the term evokes ...", "white"],
+          ["for whom ＝ その客にとって", "yellow"],
+          ["＝ 言葉から楽しい姿を思い描く客", "cyan"]
+        ],
+        "sub_text": "evoke ＝ 呼び起こす",
+        "narration": "for whom の先行詞は buyers。その言葉から、珍しい装置付きの車を思い描く客、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "RELATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["If S were to do, S would ~", "yellow"],
+      ["＝ 仮に〜したら…だろう", "cyan"]
+    ],
+    "cta_narration": "were to は仮に〜したら、for whom はその客にとって。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Language exists in order that people may communicate with one another.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["Language exists", "yellow"],
+      ["in order that", "cyan"],
+      ["people may communicate", "white"],
+      ["with one another.", "white"]
+    ],
+    "natural_translation": "言語は、人々が互いに意思を伝え合えるように存在している。",
+    "literal_translation": "言語は、人々がお互いに意思疎通をすることができるように存在する。",
+    "translation_lines": [
+      ["言語は、人々が", "white"],
+      ["互いに意思を伝え合えるように", "white"],
+      ["存在している。", "yellow"]
+    ],
+    "translation_sub_text": "in order that S may do（Sが〜できるように）",
+    "answer_narration": "つなげると、言語は、人々が互いに意思を伝え合えるように存在している、となります。",
+    "grammar_summary": "in order that S may / can ~ は『Sが〜できるように』という目的を表す接続詞句で、so that S may ~ とほぼ同義。in order to do の節バージョン。one another は『お互い』。",
+    "core_phrase": "in order that S may ~",
+    "core_meaning": "Sが〜できるように",
+    "key_points": [
+      "in order that S may ~：Sが〜できるように（目的）",
+      "in order to do の節版、so that S may ~ とほぼ同じ",
+      "communicate with one another：互いに意思疎通する"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / PURPOSE",
+        "stamp": "目的の in order that",
+        "focus_phrase": "in order that people may",
+        "main_lines": [
+          ["× 秩序の中で人々は", "strike"],
+          ["in order that S may ~", "yellow"],
+          ["＝ Sが〜できるように", "cyan"]
+        ],
+        "sub_text": "order を『秩序』と訳さない",
+        "narration": "in order that は秩序ではなく目的。人々が伝え合えるように、言語は存在する、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PURPOSE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PARAPHRASE",
+        "stamp": "言い換えで定着",
+        "focus_phrase": "in order that = so that",
+        "main_lines": [
+          ["in order that S may ~", "white"],
+          ["＝ so that S can ~", "yellow"],
+          ["≒ in order for S to do", "cyan"]
+        ],
+        "sub_text": "節には S＋助動詞が入る",
+        "narration": "in order that は so that とほぼ同じ。節の中には may や can などの助動詞が入ります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PARAPHRASE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["in order that S may ~", "yellow"],
+      ["＝ Sが〜できるように", "cyan"]
+    ],
+    "cta_narration": "in order that は目的、so that とほぼ同じ。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "In any society where people frequently move from one place to another, friendships can be close and strong for a while and then disappear when the individuals move away from each other.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["In any society", "white"],
+      ["where people frequently move", "cyan"],
+      ["from one place to another,", "cyan"],
+      ["friendships can be close and strong", "yellow"],
+      ["for a while and then disappear", "yellow"],
+      ["when the individuals move away from each other.", "white"]
+    ],
+    "natural_translation": "人々が頻繁に移り住むような社会ではどこでも、友情はしばらくの間は親密で強くても、互いが離れていくと消えてしまうことがある。",
+    "literal_translation": "人々がある場所から別の場所へ頻繁に移動するどんな社会においても、友情はしばらくの間親密で強固であり、それから個人が互いに離れて引っ越すと消えることがある。",
+    "translation_lines": [
+      ["人がよく移り住む社会では、", "white"],
+      ["友情はしばらく親密でも", "white"],
+      ["離れると消えることがある。", "yellow"]
+    ],
+    "translation_sub_text": "場所＋where S V（SがVする場所）",
+    "answer_narration": "つなげると、人がよく移り住む社会では、友情はしばらく親密でも、離れ離れになると消えることがある、となります。",
+    "grammar_summary": "関係副詞 where が先行詞 any society を修飾（社会を場所として捉える）。主節は friendships can be close and strong ... and then disappear で、can が be と disappear の両方にかかる。can は『〜することがある』という可能性。",
+    "core_phrase": "society where S V",
+    "core_meaning": "SがVする社会",
+    "key_points": [
+      "In any society where ~：〜するどんな社会でも（関係副詞 where）",
+      "can be ... and then disappear：can が両方の動詞にかかる",
+      "can ＝ 〜することがある（可能性）"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / WHERE",
+        "stamp": "関係副詞 where",
+        "focus_phrase": "any society where people move",
+        "main_lines": [
+          ["any society ← where S V", "white"],
+          ["where ＝ その社会では", "yellow"],
+          ["＝ 人がよく移り住む社会", "cyan"]
+        ],
+        "sub_text": "society を場所として捉える",
+        "narration": "where の先行詞は society。社会も場所として扱えます。人がよく移り住む社会では、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "RELATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 02 / CAN",
+        "stamp": "can は2つにかかる",
+        "focus_phrase": "can be close ... and then disappear",
+        "main_lines": [
+          ["can [be close] and then [disappear]", "white"],
+          ["can ＝ 〜することがある", "yellow"],
+          ["＝ 親密でも消えることがある", "cyan"]
+        ],
+        "sub_text": "可能性の can",
+        "narration": "can は be と disappear の両方にかかる。しばらく親密でも、離れると消えることがある、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["名詞＋where S V", "yellow"],
+      ["＝ SがVする〜", "cyan"]
+    ],
+    "cta_narration": "where の先行詞は社会、can は2つの動詞にかかる。復習用に、いいねと保存をして覚えてね。"
+  }
+]

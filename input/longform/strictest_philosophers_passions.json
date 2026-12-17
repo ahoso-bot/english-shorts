@@ -1,0 +1,176 @@
+{
+  "mode": "lecture",
+  "title": "「retirement＝退職」と訳すな！仮定法×関係代名詞省略の難関和訳を完全解剖",
+  "subtitle": "5秒チャレンジ付き｜厳格な哲学者の「表と裏」を読み解く東大・京大レベル和訳",
+  "level": "expert",
+  "thumbnail_headline": "「retirement」を誤訳するな！",
+  "thumbnail_sub": "仮定法過去 × 関係代名詞省略 × 抽象名詞の難関和訳",
+  "thumbnail_sample_en": "find perpetual returns of those passions they so artfully conceal",
+  "intro_narration": "今回は、東大・京大レベルの難関和訳に挑戦します。多義語 retirement の意味、抽象名詞 returns の自然な訳し方、そして目的格関係代名詞の省略を見抜けるか、まずは制限時間5秒で試してみてください。",
+  "sections": [
+    {
+      "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+      "chapter_subtitle": "仮定法過去と関係代名詞の省略を見抜く",
+      "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の構文と日本語訳を頭の中で組み立ててみてください。",
+      "slides": [
+        {
+          "layout": "question",
+          "badge": "問① / 英文和訳",
+          "sentence": "If we had an opportunity of examining the retirement of the strictest philosophers, no doubt we would find perpetual returns of those passions they so artfully conceal from the public.",
+          "english_audio": "If we had an opportunity of examining the retirement of the strictest philosophers, no doubt we would find perpetual returns of those passions they so artfully conceal from the public.",
+          "sub_text": "（注）retirement：隠遁生活・私生活 ／ perpetual：絶え間ない ／ passion：激情 ／ artfully：巧みに",
+          "skip_shorts": true
+        },
+        {
+          "layout": "countdown",
+          "badge": "THINK TIME (5s)",
+          "fixed_duration": 5.0,
+          "sfx": "timer_5s",
+          "sentence": "If we had an opportunity of examining the retirement of the strictest philosophers, no doubt we would find perpetual returns of those passions they so artfully conceal from the public.",
+          "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+          "skip_shorts": true
+        },
+        {
+          "layout": "comparison",
+          "badge": "TRAP CHECK",
+          "title": "こう訳したら即減点！よくある誤訳の罠",
+          "left_title": "NG 減点される誤訳",
+          "left_lines": [
+            "① 最も厳しい哲学者の「定年退職」を調べる",
+            "（retirement の文脈上の意味を見落とし）",
+            "② 永遠の帰還を見つけて、彼らは巧みに隠す",
+            "（returns の直訳＋関係代名詞の省略を見落とし）"
+          ],
+          "right_title": "CHECK 見るべき3つの急所",
+          "right_lines": [
+            "① If we had ... , we would find ...",
+            "→ 仮定法過去「もし〜する機会があるとしたら」",
+            "② perpetual returns of those passions",
+            "→ 抽象名詞を動詞的に「激情が絶え間なくぶり返すこと」",
+            "③ passions (which) they so artfully conceal from B",
+            "→ 目的格関係代名詞の省略＋conceal A from B"
+          ],
+          "narration": "いかがでしたか？retirement を「定年退職」と訳したり、passions の直後に続く they のつながりを見失ったりした方は要注意です。ここから前半・後半の構文と「表と裏」の対比をスッキリ解剖していきましょう。"
+        }
+      ]
+    },
+    {
+      "chapter_title": "前半を解剖：仮定法過去と retirement の意味",
+      "chapter_subtitle": "If we had an opportunity of ~ing の骨格",
+      "chapter_narration": "第2章、カンマより前の前半部分を解剖します。仮定法過去と名詞の訳し方がカギです。",
+      "slides": [
+        {
+          "layout": "concept",
+          "badge": "GRAMMAR 01",
+          "title": "仮定法過去＋opportunity of ~ing の処理",
+          "bullets": [
+            "If we had ... , we would find ... ＝ 仮定法過去（現実とは異なる仮定）",
+            "an opportunity of examining ～ ＝「〜を詳しく調べる機会」（同格の of）",
+            "retirement ＝「隠遁生活、人目を離れた私生活」（定年退職ではない）"
+          ],
+          "callout": "the strictest philosophers ＝ 最も厳格な（禁欲的な）哲学者たち",
+          "narration": "前半は If we had と主節の would find が呼応する仮定法過去です。opportunity of examining で「詳しく調べる機会」となり、retirement は世間から距離を置いた「隠遁生活・人目を離れた私生活」を指します。"
+        },
+        {
+          "layout": "example",
+          "badge": "FIRST HALF",
+          "title": "前半の自然な和訳：厳格な哲学者の私生活を覗く",
+          "sentence": "If we had an opportunity of examining the retirement of the strictest philosophers,",
+          "english_audio": "If we had an opportunity of examining the retirement of the strictest philosophers.",
+          "translation": "もし私たちが最も厳格な哲学者たちの人目を離れた私生活を詳しく調べる機会があるとしたら、",
+          "focus_phrase": "examining the retirement of the strictest philosophers",
+          "core_phrase": "an opportunity of ~ing",
+          "core_meaning": "〜する機会（同格の of＋動名詞）",
+          "note": "retirement＝隠遁生活・人目を離れた私生活。後半の the public（世間）と対比される。",
+          "narration": "直訳を避けて整えると、「もし私たちが最も厳格な哲学者たちの人目を離れた私生活を詳しく調べる機会があるとしたら」となります。この retirement が後半の the public、つまり世間と鮮やかな対比を作ります。"
+        }
+      ]
+    },
+    {
+      "chapter_title": "後半を解剖：抽象名詞 returns と関係代名詞の省略",
+      "chapter_subtitle": "perpetual returns と conceal A from B",
+      "chapter_narration": "第3章、後半部分を解剖します。ここが最大の得点ポイントなので、構造を丁寧に分解しましょう。",
+      "slides": [
+        {
+          "layout": "concept",
+          "badge": "GRAMMAR 02",
+          "title": "名詞 returns の動詞化と目的格関係代名詞の省略",
+          "bullets": [
+            "no doubt ＝「間違いなく、きっと」（文頭・文中の挿入表現）",
+            "perpetual returns of those passions ＝「あの激情が絶え間なくぶり返すこと」",
+            "passions (which) they so artfully conceal from the public ＝ 目的格関係代名詞の省略"
+          ],
+          "callout": "conceal A from B ＝ AをBから隠す（A＝those passions が先行詞）",
+          "narration": "perpetual returns of those passions は「絶え間ない戻り」と直訳せず、「激情が絶え間なくぶり返していること」と動詞的に訳すのがコツです。さらに passions と they の間に目的格の関係代名詞が省略されており、conceal の目的語が抜けていることを見抜きましょう。"
+        },
+        {
+          "layout": "example",
+          "badge": "SECOND HALF",
+          "title": "後半の自然な和訳：世間から隠した激情のぶり返し",
+          "sentence": "no doubt we would find perpetual returns of those passions they so artfully conceal from the public.",
+          "english_audio": "no doubt we would find perpetual returns of those passions they so artfully conceal from the public.",
+          "translation": "彼らが世間からあれほど巧みに隠しているあの激情が、絶え間なくぶり返しているのを間違いなく見出すだろう。",
+          "focus_phrase": "perpetual returns of those passions they so artfully conceal",
+          "core_phrase": "conceal A from B",
+          "core_meaning": "AをBから隠す（artfully＝巧みに、老獪に）",
+          "note": "perpetual＝絶え間ない。passion＝激情（欲望や怒りなどの強い感情）。",
+          "narration": "関係詞節を前からかけて整えると、「彼らが世間からあれほど巧みに隠しているあの激情が、絶え間なくぶり返しているのを間違いなく見出すだろう」と、皮肉の効いた自然な日本語になります。"
+        }
+      ]
+    },
+    {
+      "chapter_title": "対比構造の整理と満点レベルの模範和訳",
+      "chapter_subtitle": "「世間の目」と「人目を離れた私生活」のコントラスト",
+      "chapter_narration": "第4章、文全体の対比構造を整理して、満点レベルの模範和訳を仕上げます。",
+      "slides": [
+        {
+          "layout": "comparison",
+          "badge": "STRUCTURE",
+          "title": "厳格な哲学者の「表の顔」と「裏の顔」",
+          "left_title": "表の顔：the public（世間の前）",
+          "left_lines": [
+            "the strictest philosophers",
+            "最も厳格で冷静な哲学者として振る舞い",
+            "激情をあれほど巧みに（artfully）隠している"
+          ],
+          "right_title": "裏の顔：retirement（私生活・隠遁）",
+          "right_lines": [
+            "perpetual returns of those passions",
+            "人目を離れた私生活を詳しく調べれば",
+            "欲望や怒りなどの激情が絶え間なくぶり返している"
+          ],
+          "narration": "文全体を俯瞰すると、世間の前では厳格さを装い激情を巧みに隠している哲学者も、人目を離れた私生活ではその激情がひっきりなしにぶり返している、という鋭い人間観察の対比が浮かび上がります。"
+        },
+        {
+          "layout": "answer",
+          "badge": "MODEL ANSWER",
+          "stamp": "満点レベルの模範和訳",
+          "sentence": "If we had an opportunity of examining the retirement of the strictest philosophers, no doubt we would find perpetual returns of those passions they so artfully conceal from the public.",
+          "translation": "もし私たちが最も厳格な哲学者たちの人目を離れた私生活を詳しく調べる機会があるとしたら、彼らが世間からあれほど巧みに隠しているあの激情が、絶え間なくぶり返しているのを間違いなく見出すだろう。",
+          "core_phrase": "仮定法過去 ＋ 抽象名詞の動詞訳 ＋ 関係代名詞の省略",
+          "core_meaning": "retirement と the public の対比を活かして自然な日本語に",
+          "sub_text": "3つの急所と語彙のニュアンスを押さえれば記述答案でも確実に満点",
+          "narration": "以上を踏まえた模範和訳です。もし私たちが最も厳格な哲学者たちの人目を離れた私生活を詳しく調べる機会があるとしたら、彼らが世間からあれほど巧みに隠しているあの激情が、絶え間なくぶり返しているのを間違いなく見出すだろう。3つの急所を押さえれば満点レベルです。"
+        }
+      ]
+    }
+  ],
+  "summary_items": [
+    {
+      "label": "01",
+      "phrase": "If we had ... , we would find ...",
+      "meaning": "仮定法過去「もし〜する機会があるとしたら、見出すだろう」"
+    },
+    {
+      "label": "02",
+      "phrase": "perpetual returns of those passions",
+      "meaning": "抽象名詞 returns を動詞的に「あの激情が絶え間なくぶり返すこと」"
+    },
+    {
+      "label": "03",
+      "phrase": "passions (which) they so artfully conceal from the public",
+      "meaning": "目的格関係代名詞の省略＋conceal A from B「AをBから隠す」"
+    }
+  ],
+  "outro_narration": "お疲れさまでした。retirement の意味と returns の訳し方、そして関係代名詞の省略は見抜けましたか？次に解説してほしい長文和訳や過去問があれば、ぜひコメント欄で教えてください。高評価とチャンネル登録もよろしくお願いします。"
+}

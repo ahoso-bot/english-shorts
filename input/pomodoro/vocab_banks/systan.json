@@ -1,0 +1,10143 @@
+{
+  "bank": "systan",
+  "label": "共通テスト・MARCH・国公立 頻出英単語",
+  "source_url": "https://ukaru-eigo.com/systan-word-list/",
+  "count": 2027,
+  "entries": [
+    {
+      "no": 1,
+      "word": "follow",
+      "meaning_ja": "～の後に続く、～に従う"
+    },
+    {
+      "no": 2,
+      "word": "consider",
+      "meaning_ja": "～を考慮する"
+    },
+    {
+      "no": 3,
+      "word": "increase",
+      "meaning_ja": "増える、～を増やす"
+    },
+    {
+      "no": 4,
+      "word": "expect",
+      "meaning_ja": "～を予期する"
+    },
+    {
+      "no": 5,
+      "word": "decide",
+      "meaning_ja": "～することを決意する"
+    },
+    {
+      "no": 6,
+      "word": "develop",
+      "meaning_ja": "発達する、～を発達させる"
+    },
+    {
+      "no": 7,
+      "word": "provide",
+      "meaning_ja": "～を供給する、与える"
+    },
+    {
+      "no": 8,
+      "word": "continue",
+      "meaning_ja": "続く、～を続ける"
+    },
+    {
+      "no": 9,
+      "word": "include",
+      "meaning_ja": "～を含む、含める"
+    },
+    {
+      "no": 10,
+      "word": "remain",
+      "meaning_ja": "ままでいる"
+    },
+    {
+      "no": 11,
+      "word": "reach",
+      "meaning_ja": "～に着く、～に達する"
+    },
+    {
+      "no": 12,
+      "word": "allow",
+      "meaning_ja": "～を許可する"
+    },
+    {
+      "no": 13,
+      "word": "force",
+      "meaning_ja": "～を強制する"
+    },
+    {
+      "no": 14,
+      "word": "offer",
+      "meaning_ja": "～を申し出る"
+    },
+    {
+      "no": 15,
+      "word": "realize",
+      "meaning_ja": "～を悟る"
+    },
+    {
+      "no": 16,
+      "word": "suggest",
+      "meaning_ja": "～と提案する、～をほのめかす"
+    },
+    {
+      "no": 17,
+      "word": "require",
+      "meaning_ja": "～を必要とする"
+    },
+    {
+      "no": 18,
+      "word": "worry",
+      "meaning_ja": "心配する"
+    },
+    {
+      "no": 19,
+      "word": "wonder",
+      "meaning_ja": "～かと疑問に思う"
+    },
+    {
+      "no": 20,
+      "word": "cost",
+      "meaning_ja": "～を要する"
+    },
+    {
+      "no": 21,
+      "word": "tend",
+      "meaning_ja": "～する傾向がある、～しがちである"
+    },
+    {
+      "no": 22,
+      "word": "depend",
+      "meaning_ja": "～に依存する、～しだいで決まる"
+    },
+    {
+      "no": 23,
+      "word": "share",
+      "meaning_ja": "～を分け合う、共有する"
+    },
+    {
+      "no": 24,
+      "word": "demand",
+      "meaning_ja": "～を要求する"
+    },
+    {
+      "no": 25,
+      "word": "support",
+      "meaning_ja": "～を支持する"
+    },
+    {
+      "no": 26,
+      "word": "hire",
+      "meaning_ja": "～を雇う"
+    },
+    {
+      "no": 27,
+      "word": "regard",
+      "meaning_ja": "AをBだと思う、みなす"
+    },
+    {
+      "no": 28,
+      "word": "base",
+      "meaning_ja": "AがBに基づいている"
+    },
+    {
+      "no": 29,
+      "word": "improve",
+      "meaning_ja": "～を向上させる"
+    },
+    {
+      "no": 30,
+      "word": "recognize",
+      "meaning_ja": "～を認める"
+    },
+    {
+      "no": 31,
+      "word": "notice",
+      "meaning_ja": "～に気づく"
+    },
+    {
+      "no": 32,
+      "word": "suppose",
+      "meaning_ja": "～だと思う"
+    },
+    {
+      "no": 33,
+      "word": "raise",
+      "meaning_ja": "～を上げる、～を育てる"
+    },
+    {
+      "no": 34,
+      "word": "prefer",
+      "meaning_ja": "～をより好む"
+    },
+    {
+      "no": 35,
+      "word": "cheer",
+      "meaning_ja": "～を励ます"
+    },
+    {
+      "no": 36,
+      "word": "suffer",
+      "meaning_ja": "～を経験する、受ける、苦しむ"
+    },
+    {
+      "no": 37,
+      "word": "describe",
+      "meaning_ja": "～を描写する、～の特徴を説明する"
+    },
+    {
+      "no": 38,
+      "word": "prevent",
+      "meaning_ja": "～をさまたげる"
+    },
+    {
+      "no": 39,
+      "word": "reduce",
+      "meaning_ja": "～を減らす"
+    },
+    {
+      "no": 40,
+      "word": "mistake",
+      "meaning_ja": "～を誤解する、まちがえる"
+    },
+    {
+      "no": 41,
+      "word": "prepare",
+      "meaning_ja": "～の準備をする"
+    },
+    {
+      "no": 42,
+      "word": "encourage",
+      "meaning_ja": "はげます"
+    },
+    {
+      "no": 43,
+      "word": "prove",
+      "meaning_ja": "～だとわかる"
+    },
+    {
+      "no": 44,
+      "word": "treat",
+      "meaning_ja": "～をあつかう"
+    },
+    {
+      "no": 45,
+      "word": "establish",
+      "meaning_ja": "～を設立する、創立する"
+    },
+    {
+      "no": 46,
+      "word": "relate",
+      "meaning_ja": "関係がある"
+    },
+    {
+      "no": 47,
+      "word": "compare",
+      "meaning_ja": "～を比較する、～をたとえる"
+    },
+    {
+      "no": 48,
+      "word": "spread",
+      "meaning_ja": "～を広げる；広がる"
+    },
+    {
+      "no": 49,
+      "word": "refer",
+      "meaning_ja": "～を指示する"
+    },
+    {
+      "no": 50,
+      "word": "supply",
+      "meaning_ja": "～を供給する"
+    },
+    {
+      "no": 51,
+      "word": "gain",
+      "meaning_ja": "～を得る"
+    },
+    {
+      "no": 52,
+      "word": "destroy",
+      "meaning_ja": "～を破壊する"
+    },
+    {
+      "no": 53,
+      "word": "apply",
+      "meaning_ja": "当てはまる、申し込む"
+    },
+    {
+      "no": 54,
+      "word": "seek",
+      "meaning_ja": "～を求める"
+    },
+    {
+      "no": 55,
+      "word": "search",
+      "meaning_ja": "～を捜す"
+    },
+    {
+      "no": 56,
+      "word": "claim",
+      "meaning_ja": "～と主張する"
+    },
+    {
+      "no": 57,
+      "word": "draw",
+      "meaning_ja": "～を引っぱる"
+    },
+    {
+      "no": 58,
+      "word": "refuse",
+      "meaning_ja": "～を断る"
+    },
+    {
+      "no": 59,
+      "word": "respond",
+      "meaning_ja": "～に返答する"
+    },
+    {
+      "no": 60,
+      "word": "mention",
+      "meaning_ja": "～について述べる"
+    },
+    {
+      "no": 61,
+      "word": "judge",
+      "meaning_ja": "～を判断する"
+    },
+    {
+      "no": 62,
+      "word": "approach",
+      "meaning_ja": "～に接近する；～に取り組む；方法"
+    },
+    {
+      "no": 63,
+      "word": "admit",
+      "meaning_ja": "～を認める"
+    },
+    {
+      "no": 64,
+      "word": "reflect",
+      "meaning_ja": "～を反映する、～を反射する"
+    },
+    {
+      "no": 65,
+      "word": "perform",
+      "meaning_ja": "～を行う、～を遂行する"
+    },
+    {
+      "no": 66,
+      "word": "bore",
+      "meaning_ja": "～をうんざりさせる"
+    },
+    {
+      "no": 67,
+      "word": "survive",
+      "meaning_ja": "生き残る"
+    },
+    {
+      "no": 68,
+      "word": "represent",
+      "meaning_ja": "～を表す"
+    },
+    {
+      "no": 69,
+      "word": "argue",
+      "meaning_ja": "～と主張する"
+    },
+    {
+      "no": 70,
+      "word": "grant",
+      "meaning_ja": "～を認める、～を与える"
+    },
+    {
+      "no": 71,
+      "word": "indicate",
+      "meaning_ja": "～を指し示す"
+    },
+    {
+      "no": 72,
+      "word": "belong",
+      "meaning_ja": "所属している"
+    },
+    {
+      "no": 73,
+      "word": "acquire",
+      "meaning_ja": "～を習得する"
+    },
+    {
+      "no": 74,
+      "word": "reply",
+      "meaning_ja": "返事をする"
+    },
+    {
+      "no": 75,
+      "word": "feed",
+      "meaning_ja": "～にエサをやる"
+    },
+    {
+      "no": 76,
+      "word": "escape",
+      "meaning_ja": "逃げる"
+    },
+    {
+      "no": 77,
+      "word": "replace",
+      "meaning_ja": "～に取って代わる、～を取り替える"
+    },
+    {
+      "no": 78,
+      "word": "reveal",
+      "meaning_ja": "～を明らかにする"
+    },
+    {
+      "no": 79,
+      "word": "surround",
+      "meaning_ja": "～を取り囲む"
+    },
+    {
+      "no": 80,
+      "word": "suit",
+      "meaning_ja": "～に合う"
+    },
+    {
+      "no": 81,
+      "word": "estimate",
+      "meaning_ja": "～を推定する"
+    },
+    {
+      "no": 82,
+      "word": "aim",
+      "meaning_ja": "～をねらう"
+    },
+    {
+      "no": 83,
+      "word": "earn",
+      "meaning_ja": "～をもうける、かせぐ"
+    },
+    {
+      "no": 84,
+      "word": "decline",
+      "meaning_ja": "衰退する、低下する、～を辞退する"
+    },
+    {
+      "no": 85,
+      "word": "afford",
+      "meaning_ja": "～をする余裕がある"
+    },
+    {
+      "no": 86,
+      "word": "confuse",
+      "meaning_ja": "～を当惑させる"
+    },
+    {
+      "no": 87,
+      "word": "graduate",
+      "meaning_ja": "～を卒業する"
+    },
+    {
+      "no": 88,
+      "word": "vary",
+      "meaning_ja": "変わる、さまざまである"
+    },
+    {
+      "no": 89,
+      "word": "remove",
+      "meaning_ja": "～を移す、取り去る"
+    },
+    {
+      "no": 90,
+      "word": "insist",
+      "meaning_ja": "～と主張する、言い張る"
+    },
+    {
+      "no": 91,
+      "word": "examine",
+      "meaning_ja": "～を調査する"
+    },
+    {
+      "no": 92,
+      "word": "remind",
+      "meaning_ja": "ＡにＢを思い出させる"
+    },
+    {
+      "no": 93,
+      "word": "contribute",
+      "meaning_ja": "～に貢献する、～の一因となる、AをBに寄付する"
+    },
+    {
+      "no": 94,
+      "word": "warn",
+      "meaning_ja": "～に警告する"
+    },
+    {
+      "no": 95,
+      "word": "connect",
+      "meaning_ja": "～をつなぐ"
+    },
+    {
+      "no": 96,
+      "word": "match",
+      "meaning_ja": "～に匹敵する、～に調和する"
+    },
+    {
+      "no": 97,
+      "word": "focus",
+      "meaning_ja": "焦点を合わせる"
+    },
+    {
+      "no": 98,
+      "word": "reject",
+      "meaning_ja": "～を断る"
+    },
+    {
+      "no": 99,
+      "word": "convince",
+      "meaning_ja": "～を納得させる、確信させる"
+    },
+    {
+      "no": 100,
+      "word": "associate",
+      "meaning_ja": "AをBに関連づける、AからBを連想する"
+    },
+    {
+      "no": 101,
+      "word": "rush",
+      "meaning_ja": "急いで行く"
+    },
+    {
+      "no": 102,
+      "word": "stress",
+      "meaning_ja": "～を強調する"
+    },
+    {
+      "no": 103,
+      "word": "attract",
+      "meaning_ja": "～を引きつける"
+    },
+    {
+      "no": 104,
+      "word": "rely",
+      "meaning_ja": "Aに頼る"
+    },
+    {
+      "no": 105,
+      "word": "regret",
+      "meaning_ja": "～を後悔する"
+    },
+    {
+      "no": 106,
+      "word": "adopt",
+      "meaning_ja": "～を採用する"
+    },
+    {
+      "no": 107,
+      "word": "shake",
+      "meaning_ja": "～を振る"
+    },
+    {
+      "no": 108,
+      "word": "hurt",
+      "meaning_ja": "～を傷つける"
+    },
+    {
+      "no": 109,
+      "word": "operate",
+      "meaning_ja": "作動する、～を操作する、手術する"
+    },
+    {
+      "no": 110,
+      "word": "extend",
+      "meaning_ja": "～を広げる、延長する"
+    },
+    {
+      "no": 111,
+      "word": "blame",
+      "meaning_ja": "～を非難する、～のせいにする"
+    },
+    {
+      "no": 112,
+      "word": "consist",
+      "meaning_ja": "Aで構成されている"
+    },
+    {
+      "no": 113,
+      "word": "persuade",
+      "meaning_ja": "～を説得する"
+    },
+    {
+      "no": 114,
+      "word": "admire",
+      "meaning_ja": "～に感心する"
+    },
+    {
+      "no": 115,
+      "word": "disappoint",
+      "meaning_ja": "～を失望させる"
+    },
+    {
+      "no": 116,
+      "word": "expand",
+      "meaning_ja": "拡大する"
+    },
+    {
+      "no": 117,
+      "word": "preserve",
+      "meaning_ja": "～を保護する"
+    },
+    {
+      "no": 118,
+      "word": "struggle",
+      "meaning_ja": "苦闘する、もがく"
+    },
+    {
+      "no": 119,
+      "word": "arrange",
+      "meaning_ja": "～の手はずを整える、～を配列する"
+    },
+    {
+      "no": 120,
+      "word": "disturb",
+      "meaning_ja": "～を妨げる"
+    },
+    {
+      "no": 121,
+      "word": "employ",
+      "meaning_ja": "～を雇う、～を用いる"
+    },
+    {
+      "no": 122,
+      "word": "engage",
+      "meaning_ja": "Aに従事する、Aを行う"
+    },
+    {
+      "no": 123,
+      "word": "abandon",
+      "meaning_ja": "～を捨てる"
+    },
+    {
+      "no": 124,
+      "word": "display",
+      "meaning_ja": "～を展示する、～を表す"
+    },
+    {
+      "no": 125,
+      "word": "encounter",
+      "meaning_ja": "～に偶然出会う"
+    },
+    {
+      "no": 126,
+      "word": "amuse",
+      "meaning_ja": "～を楽しませる"
+    },
+    {
+      "no": 127,
+      "word": "bother",
+      "meaning_ja": "～に面倒をかける、困らせる"
+    },
+    {
+      "no": 128,
+      "word": "concentrate",
+      "meaning_ja": "集中する"
+    },
+    {
+      "no": 129,
+      "word": "adapt",
+      "meaning_ja": "～を適応させる、適応する"
+    },
+    {
+      "no": 130,
+      "word": "puzzle",
+      "meaning_ja": "～を当惑させる"
+    },
+    {
+      "no": 131,
+      "word": "appeal",
+      "meaning_ja": "Aに訴える、～を引きつける"
+    },
+    {
+      "no": 132,
+      "word": "combine",
+      "meaning_ja": "～を結合させる"
+    },
+    {
+      "no": 133,
+      "word": "delay",
+      "meaning_ja": "～を遅らせる"
+    },
+    {
+      "no": 134,
+      "word": "repair",
+      "meaning_ja": "～を修理する"
+    },
+    {
+      "no": 135,
+      "word": "fascinate",
+      "meaning_ja": "～を夢中にさせる"
+    },
+    {
+      "no": 136,
+      "word": "pardon",
+      "meaning_ja": "～を許す"
+    },
+    {
+      "no": 137,
+      "word": "import",
+      "meaning_ja": "～を輸入する"
+    },
+    {
+      "no": 138,
+      "word": "remark",
+      "meaning_ja": "述べる"
+    },
+    {
+      "no": 139,
+      "word": "reserve",
+      "meaning_ja": "～を予約する、～を取っておく"
+    },
+    {
+      "no": 140,
+      "word": "amaze",
+      "meaning_ja": "～を驚嘆させる"
+    },
+    {
+      "no": 141,
+      "word": "frighten",
+      "meaning_ja": "～をおびえさせる"
+    },
+    {
+      "no": 142,
+      "word": "release",
+      "meaning_ja": "～を解放する、～を発表する"
+    },
+    {
+      "no": 143,
+      "word": "rent",
+      "meaning_ja": "～を賃借りする"
+    },
+    {
+      "no": 144,
+      "word": "recover",
+      "meaning_ja": "Aから回復する"
+    },
+    {
+      "no": 145,
+      "word": "suspect",
+      "meaning_ja": "～ではないかと思う、～を疑う"
+    },
+    {
+      "no": 146,
+      "word": "deliver",
+      "meaning_ja": "～を配達する、渡す、～をする"
+    },
+    {
+      "no": 147,
+      "word": "identify",
+      "meaning_ja": "～の正体をつきとめる、Aと共感する"
+    },
+    {
+      "no": 148,
+      "word": "locate",
+      "meaning_ja": "位置する"
+    },
+    {
+      "no": 149,
+      "word": "manufacture",
+      "meaning_ja": "～を製造する"
+    },
+    {
+      "no": 150,
+      "word": "occupy",
+      "meaning_ja": "～を占める"
+    },
+    {
+      "no": 151,
+      "word": "own",
+      "meaning_ja": "～を所有している"
+    },
+    {
+      "no": 152,
+      "word": "expose",
+      "meaning_ja": "ＡをＢにさらす"
+    },
+    {
+      "no": 153,
+      "word": "translate",
+      "meaning_ja": "～を翻訳する"
+    },
+    {
+      "no": 154,
+      "word": "cure",
+      "meaning_ja": "～を治療する"
+    },
+    {
+      "no": 155,
+      "word": "perceive",
+      "meaning_ja": "～を知覚する"
+    },
+    {
+      "no": 156,
+      "word": "adjust",
+      "meaning_ja": "～に慣れる、調節して合わせる"
+    },
+    {
+      "no": 157,
+      "word": "alarm",
+      "meaning_ja": "～をぎょっとさせる、おびえさせる"
+    },
+    {
+      "no": 158,
+      "word": "assist",
+      "meaning_ja": "～を助ける、～を手伝う"
+    },
+    {
+      "no": 159,
+      "word": "freeze",
+      "meaning_ja": "凍りつく"
+    },
+    {
+      "no": 160,
+      "word": "spoil",
+      "meaning_ja": "～を台無しにする"
+    },
+    {
+      "no": 161,
+      "word": "shift",
+      "meaning_ja": "～を変える"
+    },
+    {
+      "no": 162,
+      "word": "embarrass",
+      "meaning_ja": "～を困惑させる、～に恥ずかしい思いをさせる"
+    },
+    {
+      "no": 163,
+      "word": "approve",
+      "meaning_ja": "賛成する；～を承認する"
+    },
+    {
+      "no": 164,
+      "word": "weigh",
+      "meaning_ja": "～の重さがある、～を比較検討する、よく考える"
+    },
+    {
+      "no": 165,
+      "word": "stretch",
+      "meaning_ja": "～を広げる"
+    },
+    {
+      "no": 166,
+      "word": "participate",
+      "meaning_ja": "Aに参加する"
+    },
+    {
+      "no": 167,
+      "word": "exhibit",
+      "meaning_ja": "～を展示する"
+    },
+    {
+      "no": 168,
+      "word": "owe",
+      "meaning_ja": "AのことはBのおかげだ"
+    },
+    {
+      "no": 169,
+      "word": "celebrate",
+      "meaning_ja": "～を祝う"
+    },
+    {
+      "no": 170,
+      "word": "decorate",
+      "meaning_ja": "～を装飾する"
+    },
+    {
+      "no": 171,
+      "word": "forgive",
+      "meaning_ja": "～を許す"
+    },
+    {
+      "no": 172,
+      "word": "seat",
+      "meaning_ja": "(be seated)座っている"
+    },
+    {
+      "no": 173,
+      "word": "injure",
+      "meaning_ja": "～を傷つける"
+    },
+    {
+      "no": 174,
+      "word": "sew",
+      "meaning_ja": "～を縫う"
+    },
+    {
+      "no": 175,
+      "word": "result",
+      "meaning_ja": "結果"
+    },
+    {
+      "no": 176,
+      "word": "feature",
+      "meaning_ja": "特徴"
+    },
+    {
+      "no": 177,
+      "word": "society",
+      "meaning_ja": "社会、協会、団体"
+    },
+    {
+      "no": 178,
+      "word": "wheel",
+      "meaning_ja": "車輪、ハンドル"
+    },
+    {
+      "no": 179,
+      "word": "value",
+      "meaning_ja": "価値"
+    },
+    {
+      "no": 180,
+      "word": "effect",
+      "meaning_ja": "効果、影響、結果"
+    },
+    {
+      "no": 181,
+      "word": "individual",
+      "meaning_ja": "個人"
+    },
+    {
+      "no": 182,
+      "word": "influence",
+      "meaning_ja": "影響"
+    },
+    {
+      "no": 183,
+      "word": "fee",
+      "meaning_ja": "謝礼、料金"
+    },
+    {
+      "no": 184,
+      "word": "rate",
+      "meaning_ja": "割合、速度"
+    },
+    {
+      "no": 185,
+      "word": "sign",
+      "meaning_ja": "印、兆候"
+    },
+    {
+      "no": 186,
+      "word": "service",
+      "meaning_ja": "公共事業、業務"
+    },
+    {
+      "no": 187,
+      "word": "advance",
+      "meaning_ja": "前進、進歩"
+    },
+    {
+      "no": 188,
+      "word": "laughter",
+      "meaning_ja": "笑い"
+    },
+    {
+      "no": 189,
+      "word": "material",
+      "meaning_ja": "物質"
+    },
+    {
+      "no": 190,
+      "word": "industry",
+      "meaning_ja": "工業"
+    },
+    {
+      "no": 191,
+      "word": "attempt",
+      "meaning_ja": "試み"
+    },
+    {
+      "no": 192,
+      "word": "trade",
+      "meaning_ja": "貿易"
+    },
+    {
+      "no": 193,
+      "word": "progress",
+      "meaning_ja": "進歩、前進"
+    },
+    {
+      "no": 194,
+      "word": "excuse",
+      "meaning_ja": "言い訳"
+    },
+    {
+      "no": 195,
+      "word": "custom",
+      "meaning_ja": "習慣、税関"
+    },
+    {
+      "no": 196,
+      "word": "passage",
+      "meaning_ja": "一節、経過、通行"
+    },
+    {
+      "no": 197,
+      "word": "economy",
+      "meaning_ja": "経済"
+    },
+    {
+      "no": 198,
+      "word": "track",
+      "meaning_ja": "小道、足跡"
+    },
+    {
+      "no": 199,
+      "word": "transportation",
+      "meaning_ja": "交通機関、輸送"
+    },
+    {
+      "no": 200,
+      "word": "official",
+      "meaning_ja": "役人"
+    },
+    {
+      "no": 201,
+      "word": "sight",
+      "meaning_ja": "見ること、光景、視力"
+    },
+    {
+      "no": 202,
+      "word": "taste",
+      "meaning_ja": "味、好み"
+    },
+    {
+      "no": 203,
+      "word": "range",
+      "meaning_ja": "範囲"
+    },
+    {
+      "no": 204,
+      "word": "appointment",
+      "meaning_ja": "約束、予約"
+    },
+    {
+      "no": 205,
+      "word": "patient",
+      "meaning_ja": "患者、忍耐強い"
+    },
+    {
+      "no": 206,
+      "word": "project",
+      "meaning_ja": "計画"
+    },
+    {
+      "no": 207,
+      "word": "favor",
+      "meaning_ja": "好意"
+    },
+    {
+      "no": 208,
+      "word": "appearance",
+      "meaning_ja": "外見、様子、出現"
+    },
+    {
+      "no": 209,
+      "word": "risk",
+      "meaning_ja": "危険"
+    },
+    {
+      "no": 210,
+      "word": "benefit",
+      "meaning_ja": "利益"
+    },
+    {
+      "no": 211,
+      "word": "resident",
+      "meaning_ja": "住民"
+    },
+    {
+      "no": 212,
+      "word": "relative",
+      "meaning_ja": "親族、親戚"
+    },
+    {
+      "no": 213,
+      "word": "region",
+      "meaning_ja": "地域"
+    },
+    {
+      "no": 214,
+      "word": "characteristic",
+      "meaning_ja": "特徴"
+    },
+    {
+      "no": 215,
+      "word": "pain",
+      "meaning_ja": "苦痛"
+    },
+    {
+      "no": 216,
+      "word": "twin",
+      "meaning_ja": "双子の一方、双生児"
+    },
+    {
+      "no": 217,
+      "word": "occasion",
+      "meaning_ja": "場合、機会"
+    },
+    {
+      "no": 218,
+      "word": "principle",
+      "meaning_ja": "原理、原則"
+    },
+    {
+      "no": 219,
+      "word": "department",
+      "meaning_ja": "部門、学科"
+    },
+    {
+      "no": 220,
+      "word": "duty",
+      "meaning_ja": "義務、関税"
+    },
+    {
+      "no": 221,
+      "word": "scene",
+      "meaning_ja": "場面、現場"
+    },
+    {
+      "no": 222,
+      "word": "jam",
+      "meaning_ja": "渋滞"
+    },
+    {
+      "no": 223,
+      "word": "spirit",
+      "meaning_ja": "精神"
+    },
+    {
+      "no": 224,
+      "word": "medium",
+      "meaning_ja": "手段"
+    },
+    {
+      "no": 225,
+      "word": "mass",
+      "meaning_ja": "一般大衆、多くの"
+    },
+    {
+      "no": 226,
+      "word": "audience",
+      "meaning_ja": "聴衆、観客"
+    },
+    {
+      "no": 227,
+      "word": "element",
+      "meaning_ja": "要素、元素"
+    },
+    {
+      "no": 228,
+      "word": "climate",
+      "meaning_ja": "気候"
+    },
+    {
+      "no": 229,
+      "word": "revolution",
+      "meaning_ja": "革命"
+    },
+    {
+      "no": 230,
+      "word": "quarter",
+      "meaning_ja": "4分の1"
+    },
+    {
+      "no": 231,
+      "word": "furniture",
+      "meaning_ja": "家具"
+    },
+    {
+      "no": 232,
+      "word": "brain",
+      "meaning_ja": "脳"
+    },
+    {
+      "no": 233,
+      "word": "atmosphere",
+      "meaning_ja": "大気、雰囲気"
+    },
+    {
+      "no": 234,
+      "word": "property",
+      "meaning_ja": "財産"
+    },
+    {
+      "no": 235,
+      "word": "reward",
+      "meaning_ja": "報酬"
+    },
+    {
+      "no": 236,
+      "word": "security",
+      "meaning_ja": "安全"
+    },
+    {
+      "no": 237,
+      "word": "delight",
+      "meaning_ja": "大喜び"
+    },
+    {
+      "no": 238,
+      "word": "desert",
+      "meaning_ja": "砂漠"
+    },
+    {
+      "no": 239,
+      "word": "background",
+      "meaning_ja": "背景、生い立ち、経歴"
+    },
+    {
+      "no": 240,
+      "word": "trend",
+      "meaning_ja": "傾向"
+    },
+    {
+      "no": 241,
+      "word": "vote",
+      "meaning_ja": "投票"
+    },
+    {
+      "no": 242,
+      "word": "impact",
+      "meaning_ja": "影響、衝撃"
+    },
+    {
+      "no": 243,
+      "word": "institution",
+      "meaning_ja": "機関、制度"
+    },
+    {
+      "no": 244,
+      "word": "interaction",
+      "meaning_ja": "交流"
+    },
+    {
+      "no": 245,
+      "word": "alternative",
+      "meaning_ja": "代わりのもの"
+    },
+    {
+      "no": 246,
+      "word": "harm",
+      "meaning_ja": "害"
+    },
+    {
+      "no": 247,
+      "word": "agency",
+      "meaning_ja": "機関、代理店"
+    },
+    {
+      "no": 248,
+      "word": "capacity",
+      "meaning_ja": "能力"
+    },
+    {
+      "no": 249,
+      "word": "minister",
+      "meaning_ja": "大臣"
+    },
+    {
+      "no": 250,
+      "word": "volunteer",
+      "meaning_ja": "ボランティア"
+    },
+    {
+      "no": 251,
+      "word": "access",
+      "meaning_ja": "利用する権利"
+    },
+    {
+      "no": 252,
+      "word": "quantity",
+      "meaning_ja": "量"
+    },
+    {
+      "no": 253,
+      "word": "branch",
+      "meaning_ja": "枝、支店、支局、部門、分野"
+    },
+    {
+      "no": 254,
+      "word": "common",
+      "meaning_ja": "共通の、普通の"
+    },
+    {
+      "no": 255,
+      "word": "rough",
+      "meaning_ja": "荒い、大雑把な"
+    },
+    {
+      "no": 256,
+      "word": "likely",
+      "meaning_ja": "ありそうな、～する可能性が高い"
+    },
+    {
+      "no": 257,
+      "word": "serious",
+      "meaning_ja": "深刻な"
+    },
+    {
+      "no": 258,
+      "word": "particular",
+      "meaning_ja": "ある特定の、特有の"
+    },
+    {
+      "no": 259,
+      "word": "available",
+      "meaning_ja": "手に入る、利用できる"
+    },
+    {
+      "no": 260,
+      "word": "bilingual",
+      "meaning_ja": "二言語使用の"
+    },
+    {
+      "no": 261,
+      "word": "ready",
+      "meaning_ja": "用意ができた"
+    },
+    {
+      "no": 262,
+      "word": "correct",
+      "meaning_ja": "正しい"
+    },
+    {
+      "no": 263,
+      "word": "familiar",
+      "meaning_ja": "熟知している、くわしい"
+    },
+    {
+      "no": 264,
+      "word": "physical",
+      "meaning_ja": "身体の、肉体の"
+    },
+    {
+      "no": 265,
+      "word": "worth",
+      "meaning_ja": "～の価値がある"
+    },
+    {
+      "no": 266,
+      "word": "involved",
+      "meaning_ja": "～に関係している、参加している"
+    },
+    {
+      "no": 267,
+      "word": "fantastic",
+      "meaning_ja": "すばらしい"
+    },
+    {
+      "no": 268,
+      "word": "private",
+      "meaning_ja": "個人の、私的な"
+    },
+    {
+      "no": 269,
+      "word": "obvious",
+      "meaning_ja": "明白な"
+    },
+    {
+      "no": 270,
+      "word": "native",
+      "meaning_ja": "母国の"
+    },
+    {
+      "no": 271,
+      "word": "complex",
+      "meaning_ja": "複雑な"
+    },
+    {
+      "no": 272,
+      "word": "willing",
+      "meaning_ja": "～する気がある、～してもかまわない"
+    },
+    {
+      "no": 273,
+      "word": "current",
+      "meaning_ja": "最新の"
+    },
+    {
+      "no": 274,
+      "word": "male",
+      "meaning_ja": "男の"
+    },
+    {
+      "no": 275,
+      "word": "proper",
+      "meaning_ja": "適切な"
+    },
+    {
+      "no": 276,
+      "word": "capable",
+      "meaning_ja": "～する能力がある"
+    },
+    {
+      "no": 277,
+      "word": "independent",
+      "meaning_ja": "独立した"
+    },
+    {
+      "no": 278,
+      "word": "positive",
+      "meaning_ja": "積極的な"
+    },
+    {
+      "no": 279,
+      "word": "pleasant",
+      "meaning_ja": "楽しい"
+    },
+    {
+      "no": 280,
+      "word": "significant",
+      "meaning_ja": "重要な"
+    },
+    {
+      "no": 281,
+      "word": "former",
+      "meaning_ja": "前の"
+    },
+    {
+      "no": 282,
+      "word": "chemical",
+      "meaning_ja": "化学的な"
+    },
+    {
+      "no": 283,
+      "word": "upset",
+      "meaning_ja": "動揺している"
+    },
+    {
+      "no": 284,
+      "word": "previous",
+      "meaning_ja": "前の"
+    },
+    {
+      "no": 285,
+      "word": "calm",
+      "meaning_ja": "冷静な"
+    },
+    {
+      "no": 286,
+      "word": "specific",
+      "meaning_ja": "特定の"
+    },
+    {
+      "no": 287,
+      "word": "conscious",
+      "meaning_ja": "意識している"
+    },
+    {
+      "no": 288,
+      "word": "superior",
+      "meaning_ja": "よりすぐれている"
+    },
+    {
+      "no": 289,
+      "word": "efficient",
+      "meaning_ja": "効率がいい"
+    },
+    {
+      "no": 290,
+      "word": "fundamental",
+      "meaning_ja": "基本的な"
+    },
+    {
+      "no": 291,
+      "word": "narrow",
+      "meaning_ja": "狭い"
+    },
+    {
+      "no": 292,
+      "word": "reasonable",
+      "meaning_ja": "理にかなった"
+    },
+    {
+      "no": 293,
+      "word": "nervous",
+      "meaning_ja": "神経質な、不安な"
+    },
+    {
+      "no": 294,
+      "word": "alike",
+      "meaning_ja": "似ている"
+    },
+    {
+      "no": 295,
+      "word": "domestic",
+      "meaning_ja": "家庭の、国内の"
+    },
+    {
+      "no": 296,
+      "word": "negative",
+      "meaning_ja": "否定の"
+    },
+    {
+      "no": 297,
+      "word": "moral",
+      "meaning_ja": "道徳的な"
+    },
+    {
+      "no": 298,
+      "word": "eager",
+      "meaning_ja": "熱望している"
+    },
+    {
+      "no": 299,
+      "word": "remarkable",
+      "meaning_ja": "すばらしい"
+    },
+    {
+      "no": 300,
+      "word": "evil",
+      "meaning_ja": "悪い"
+    },
+    {
+      "no": 301,
+      "word": "awake",
+      "meaning_ja": "目を覚まして"
+    },
+    {
+      "no": 302,
+      "word": "aged",
+      "meaning_ja": "年老いた"
+    },
+    {
+      "no": 303,
+      "word": "anxious",
+      "meaning_ja": "心配して、切望して"
+    },
+    {
+      "no": 304,
+      "word": "tough",
+      "meaning_ja": "たくましい、骨の折れる"
+    },
+    {
+      "no": 305,
+      "word": "nuclear",
+      "meaning_ja": "核の、原子力の"
+    },
+    {
+      "no": 306,
+      "word": "legal",
+      "meaning_ja": "合法の、法律の"
+    },
+    {
+      "no": 307,
+      "word": "curious",
+      "meaning_ja": "好奇心の強い"
+    },
+    {
+      "no": 308,
+      "word": "civil",
+      "meaning_ja": "一般市民の"
+    },
+    {
+      "no": 309,
+      "word": "recent",
+      "meaning_ja": "最近の"
+    },
+    {
+      "no": 310,
+      "word": "senior",
+      "meaning_ja": "上級の、先輩の"
+    },
+    {
+      "no": 311,
+      "word": "afterward",
+      "meaning_ja": "その後"
+    },
+    {
+      "no": 312,
+      "word": "nearly",
+      "meaning_ja": "ほとんど"
+    },
+    {
+      "no": 313,
+      "word": "therefore",
+      "meaning_ja": "それゆえに"
+    },
+    {
+      "no": 314,
+      "word": "exactly",
+      "meaning_ja": "正確に"
+    },
+    {
+      "no": 315,
+      "word": "possibly",
+      "meaning_ja": "ひょっとすると、どうしてもVできない"
+    },
+    {
+      "no": 316,
+      "word": "contrary",
+      "meaning_ja": "反対に"
+    },
+    {
+      "no": 317,
+      "word": "occasionally",
+      "meaning_ja": "時々"
+    },
+    {
+      "no": 318,
+      "word": "somehow",
+      "meaning_ja": "どういうわけか、なぜか"
+    },
+    {
+      "no": 319,
+      "word": "seldom",
+      "meaning_ja": "めったに～ない"
+    },
+    {
+      "no": 320,
+      "word": "thus",
+      "meaning_ja": "それゆえ、そのように"
+    },
+    {
+      "no": 321,
+      "word": "throughout",
+      "meaning_ja": "いたる所に"
+    },
+    {
+      "no": 322,
+      "word": "unlike",
+      "meaning_ja": "～と違って"
+    },
+    {
+      "no": 323,
+      "word": "besides",
+      "meaning_ja": "～に加えて"
+    },
+    {
+      "no": 324,
+      "word": "beyond",
+      "meaning_ja": "～の向こうに；～できる範囲をこえて"
+    },
+    {
+      "no": 325,
+      "word": "within",
+      "meaning_ja": "～以内で"
+    },
+    {
+      "no": 326,
+      "word": "nor",
+      "meaning_ja": "～もない"
+    },
+    {
+      "no": 327,
+      "word": "unless",
+      "meaning_ja": "～しない限り"
+    },
+    {
+      "no": 328,
+      "word": "except",
+      "meaning_ja": "～を除いて"
+    },
+    {
+      "no": 329,
+      "word": "ought",
+      "meaning_ja": "～すべきである"
+    },
+    {
+      "no": 330,
+      "word": "in spite of",
+      "meaning_ja": "～にもかかわらず"
+    },
+    {
+      "no": 331,
+      "word": "whether",
+      "meaning_ja": "～かどうか、～であろうとなかろうと"
+    },
+    {
+      "no": 332,
+      "word": "explain",
+      "meaning_ja": "～を説明する"
+    },
+    {
+      "no": 333,
+      "word": "accept",
+      "meaning_ja": "～を受け入れる"
+    },
+    {
+      "no": 334,
+      "word": "produce",
+      "meaning_ja": "～を生産する"
+    },
+    {
+      "no": 335,
+      "word": "exist",
+      "meaning_ja": "存在する"
+    },
+    {
+      "no": 336,
+      "word": "express",
+      "meaning_ja": "～を表現する"
+    },
+    {
+      "no": 337,
+      "word": "add",
+      "meaning_ja": "～を加える"
+    },
+    {
+      "no": 338,
+      "word": "avoid",
+      "meaning_ja": "～を避ける"
+    },
+    {
+      "no": 339,
+      "word": "marry",
+      "meaning_ja": "～と結婚する"
+    },
+    {
+      "no": 340,
+      "word": "protect",
+      "meaning_ja": "～を守る"
+    },
+    {
+      "no": 341,
+      "word": "affect",
+      "meaning_ja": "～に影響する"
+    },
+    {
+      "no": 342,
+      "word": "determine",
+      "meaning_ja": "～を決定する"
+    },
+    {
+      "no": 343,
+      "word": "solve",
+      "meaning_ja": "～を解決する"
+    },
+    {
+      "no": 344,
+      "word": "contain",
+      "meaning_ja": "～を含んでいる"
+    },
+    {
+      "no": 345,
+      "word": "discuss",
+      "meaning_ja": "～を議論する"
+    },
+    {
+      "no": 346,
+      "word": "ignore",
+      "meaning_ja": "～を無視する"
+    },
+    {
+      "no": 347,
+      "word": "guess",
+      "meaning_ja": "～を推測する"
+    },
+    {
+      "no": 348,
+      "word": "exchange",
+      "meaning_ja": "交換する"
+    },
+    {
+      "no": 349,
+      "word": "satisfy",
+      "meaning_ja": "～を満たす"
+    },
+    {
+      "no": 350,
+      "word": "complain",
+      "meaning_ja": "苦情を言う"
+    },
+    {
+      "no": 351,
+      "word": "achieve",
+      "meaning_ja": "～を達成する"
+    },
+    {
+      "no": 352,
+      "word": "enable",
+      "meaning_ja": "～を可能にする"
+    },
+    {
+      "no": 353,
+      "word": "intend",
+      "meaning_ja": "つもりだ"
+    },
+    {
+      "no": 354,
+      "word": "obtain",
+      "meaning_ja": "～を得る"
+    },
+    {
+      "no": 355,
+      "word": "divide",
+      "meaning_ja": "分割する"
+    },
+    {
+      "no": 356,
+      "word": "annoy",
+      "meaning_ja": "～をいらいらさせる"
+    },
+    {
+      "no": 357,
+      "word": "differ",
+      "meaning_ja": "異なる"
+    },
+    {
+      "no": 358,
+      "word": "educate",
+      "meaning_ja": "～を教育する"
+    },
+    {
+      "no": 359,
+      "word": "borrow",
+      "meaning_ja": "～を借りる"
+    },
+    {
+      "no": 360,
+      "word": "invent",
+      "meaning_ja": "～を発明する"
+    },
+    {
+      "no": 361,
+      "word": "promote",
+      "meaning_ja": "～を促進する"
+    },
+    {
+      "no": 362,
+      "word": "advise",
+      "meaning_ja": "～に忠告する"
+    },
+    {
+      "no": 363,
+      "word": "retire",
+      "meaning_ja": "辞める"
+    },
+    {
+      "no": 364,
+      "word": "permit",
+      "meaning_ja": "～を許す"
+    },
+    {
+      "no": 365,
+      "word": "recommend",
+      "meaning_ja": "～を勧める"
+    },
+    {
+      "no": 366,
+      "word": "apologize",
+      "meaning_ja": "謝る"
+    },
+    {
+      "no": 367,
+      "word": "inform",
+      "meaning_ja": "～に知らせる"
+    },
+    {
+      "no": 368,
+      "word": "oppose",
+      "meaning_ja": "～に反対する"
+    },
+    {
+      "no": 369,
+      "word": "trust",
+      "meaning_ja": "～を信用する"
+    },
+    {
+      "no": 370,
+      "word": "select",
+      "meaning_ja": "～を選ぶ"
+    },
+    {
+      "no": 371,
+      "word": "praise",
+      "meaning_ja": "～をほめる"
+    },
+    {
+      "no": 372,
+      "word": "handle",
+      "meaning_ja": "～に対処する"
+    },
+    {
+      "no": 373,
+      "word": "propose",
+      "meaning_ja": "～を提案する"
+    },
+    {
+      "no": 374,
+      "word": "breathe",
+      "meaning_ja": "～を呼吸する"
+    },
+    {
+      "no": 375,
+      "word": "criticize",
+      "meaning_ja": "～を非難する"
+    },
+    {
+      "no": 376,
+      "word": "overcome",
+      "meaning_ja": "～に打ち勝つ"
+    },
+    {
+      "no": 377,
+      "word": "possess",
+      "meaning_ja": "～を持っている"
+    },
+    {
+      "no": 378,
+      "word": "predict",
+      "meaning_ja": "～を予言する"
+    },
+    {
+      "no": 379,
+      "word": "publish",
+      "meaning_ja": "～を出版する"
+    },
+    {
+      "no": 380,
+      "word": "floating",
+      "meaning_ja": "浮かぶ"
+    },
+    {
+      "no": 381,
+      "word": "recall",
+      "meaning_ja": "～を思い出す"
+    },
+    {
+      "no": 382,
+      "word": "explore",
+      "meaning_ja": "～を探検する"
+    },
+    {
+      "no": 383,
+      "word": "pretend",
+      "meaning_ja": "ふりをする"
+    },
+    {
+      "no": 384,
+      "word": "absorb",
+      "meaning_ja": "～を吸収する"
+    },
+    {
+      "no": 385,
+      "word": "resemble",
+      "meaning_ja": "～に似ている"
+    },
+    {
+      "no": 386,
+      "word": "tear",
+      "meaning_ja": "～を引き裂く"
+    },
+    {
+      "no": 387,
+      "word": "consume",
+      "meaning_ja": "～を消費する"
+    },
+    {
+      "no": 388,
+      "word": "compete",
+      "meaning_ja": "競争する"
+    },
+    {
+      "no": 389,
+      "word": "quit",
+      "meaning_ja": "～をやめる"
+    },
+    {
+      "no": 390,
+      "word": "announce",
+      "meaning_ja": "～を発表する"
+    },
+    {
+      "no": 391,
+      "word": "react",
+      "meaning_ja": "反応する"
+    },
+    {
+      "no": 392,
+      "word": "wander",
+      "meaning_ja": "歩き回る"
+    },
+    {
+      "no": 393,
+      "word": "text",
+      "meaning_ja": "メールを送る"
+    },
+    {
+      "no": 394,
+      "word": "generate",
+      "meaning_ja": "～を生み出す"
+    },
+    {
+      "no": 395,
+      "word": "score",
+      "meaning_ja": "～を取る"
+    },
+    {
+      "no": 396,
+      "word": "government",
+      "meaning_ja": "政府"
+    },
+    {
+      "no": 397,
+      "word": "knowledge",
+      "meaning_ja": "知識"
+    },
+    {
+      "no": 398,
+      "word": "nation",
+      "meaning_ja": "国"
+    },
+    {
+      "no": 399,
+      "word": "effort",
+      "meaning_ja": "努力"
+    },
+    {
+      "no": 400,
+      "word": "period",
+      "meaning_ja": "時代"
+    },
+    {
+      "no": 401,
+      "word": "population",
+      "meaning_ja": "人口"
+    },
+    {
+      "no": 402,
+      "word": "purpose",
+      "meaning_ja": "目的"
+    },
+    {
+      "no": 403,
+      "word": "behavior",
+      "meaning_ja": "行動"
+    },
+    {
+      "no": 404,
+      "word": "lack",
+      "meaning_ja": "不足"
+    },
+    {
+      "no": 405,
+      "word": "skill",
+      "meaning_ja": "技術"
+    },
+    {
+      "no": 406,
+      "word": "quality",
+      "meaning_ja": "質"
+    },
+    {
+      "no": 407,
+      "word": "environment",
+      "meaning_ja": "環境"
+    },
+    {
+      "no": 408,
+      "word": "role",
+      "meaning_ja": "役割"
+    },
+    {
+      "no": 409,
+      "word": "attitude",
+      "meaning_ja": "態度"
+    },
+    {
+      "no": 410,
+      "word": "author",
+      "meaning_ja": "筆者"
+    },
+    {
+      "no": 411,
+      "word": "research",
+      "meaning_ja": "研究"
+    },
+    {
+      "no": 412,
+      "word": "opportunity",
+      "meaning_ja": "機会"
+    },
+    {
+      "no": 413,
+      "word": "source",
+      "meaning_ja": "源"
+    },
+    {
+      "no": 414,
+      "word": "carbon",
+      "meaning_ja": "炭素"
+    },
+    {
+      "no": 415,
+      "word": "shape",
+      "meaning_ja": "形"
+    },
+    {
+      "no": 416,
+      "word": "advantage",
+      "meaning_ja": "利点"
+    },
+    {
+      "no": 417,
+      "word": "method",
+      "meaning_ja": "方法"
+    },
+    {
+      "no": 418,
+      "word": "habit",
+      "meaning_ja": "習慣"
+    },
+    {
+      "no": 419,
+      "word": "detail",
+      "meaning_ja": "細部"
+    },
+    {
+      "no": 420,
+      "word": "distance",
+      "meaning_ja": "距離"
+    },
+    {
+      "no": 421,
+      "word": "crowd",
+      "meaning_ja": "群衆"
+    },
+    {
+      "no": 422,
+      "word": "instance",
+      "meaning_ja": "例"
+    },
+    {
+      "no": 423,
+      "word": "desire",
+      "meaning_ja": "願望"
+    },
+    {
+      "no": 424,
+      "word": "standard",
+      "meaning_ja": "水準"
+    },
+    {
+      "no": 425,
+      "word": "task",
+      "meaning_ja": "仕事"
+    },
+    {
+      "no": 426,
+      "word": "generation",
+      "meaning_ja": "世代"
+    },
+    {
+      "no": 427,
+      "word": "responsibility",
+      "meaning_ja": "責任"
+    },
+    {
+      "no": 428,
+      "word": "experiment",
+      "meaning_ja": "実験"
+    },
+    {
+      "no": 429,
+      "word": "athlete",
+      "meaning_ja": "運動選手"
+    },
+    {
+      "no": 430,
+      "word": "decade",
+      "meaning_ja": "10年"
+    },
+    {
+      "no": 431,
+      "word": "loss",
+      "meaning_ja": "損失"
+    },
+    {
+      "no": 432,
+      "word": "fever",
+      "meaning_ja": "熱"
+    },
+    {
+      "no": 433,
+      "word": "theory",
+      "meaning_ja": "理論"
+    },
+    {
+      "no": 434,
+      "word": "statement",
+      "meaning_ja": "記述"
+    },
+    {
+      "no": 435,
+      "word": "professor",
+      "meaning_ja": "教授"
+    },
+    {
+      "no": 436,
+      "word": "function",
+      "meaning_ja": "機能"
+    },
+    {
+      "no": 437,
+      "word": "surface",
+      "meaning_ja": "表面"
+    },
+    {
+      "no": 438,
+      "word": "envelope",
+      "meaning_ja": "封筒"
+    },
+    {
+      "no": 439,
+      "word": "organization",
+      "meaning_ja": "組織"
+    },
+    {
+      "no": 440,
+      "word": "policy",
+      "meaning_ja": "政策"
+    },
+    {
+      "no": 441,
+      "word": "resource",
+      "meaning_ja": "資源"
+    },
+    {
+      "no": 442,
+      "word": "contrast",
+      "meaning_ja": "対比"
+    },
+    {
+      "no": 443,
+      "word": "flood",
+      "meaning_ja": "洪水"
+    },
+    {
+      "no": 444,
+      "word": "mate",
+      "meaning_ja": "連れ合い"
+    },
+    {
+      "no": 445,
+      "word": "goods",
+      "meaning_ja": "商品"
+    },
+    {
+      "no": 446,
+      "word": "creature",
+      "meaning_ja": "動物"
+    },
+    {
+      "no": 447,
+      "word": "structure",
+      "meaning_ja": "構造"
+    },
+    {
+      "no": 448,
+      "word": "tradition",
+      "meaning_ja": "伝統"
+    },
+    {
+      "no": 449,
+      "word": "weight",
+      "meaning_ja": "体重"
+    },
+    {
+      "no": 450,
+      "word": "charity",
+      "meaning_ja": "慈善"
+    },
+    {
+      "no": 451,
+      "word": "citizen",
+      "meaning_ja": "市民"
+    },
+    {
+      "no": 452,
+      "word": "impression",
+      "meaning_ja": "印象"
+    },
+    {
+      "no": 453,
+      "word": "cartoon",
+      "meaning_ja": "マンガ"
+    },
+    {
+      "no": 454,
+      "word": "career",
+      "meaning_ja": "経歴"
+    },
+    {
+      "no": 455,
+      "word": "site",
+      "meaning_ja": "用地"
+    },
+    {
+      "no": 456,
+      "word": "passenger",
+      "meaning_ja": "乗客"
+    },
+    {
+      "no": 457,
+      "word": "violence",
+      "meaning_ja": "暴力"
+    },
+    {
+      "no": 458,
+      "word": "income",
+      "meaning_ja": "所得"
+    },
+    {
+      "no": 459,
+      "word": "temperature",
+      "meaning_ja": "気温"
+    },
+    {
+      "no": 460,
+      "word": "majority",
+      "meaning_ja": "大多数"
+    },
+    {
+      "no": 461,
+      "word": "origin",
+      "meaning_ja": "起源"
+    },
+    {
+      "no": 462,
+      "word": "literature",
+      "meaning_ja": "文学"
+    },
+    {
+      "no": 463,
+      "word": "equipment",
+      "meaning_ja": "設備"
+    },
+    {
+      "no": 464,
+      "word": "stranger",
+      "meaning_ja": "見知らぬ人"
+    },
+    {
+      "no": 465,
+      "word": "strength",
+      "meaning_ja": "強さ"
+    },
+    {
+      "no": 466,
+      "word": "planet",
+      "meaning_ja": "惑星"
+    },
+    {
+      "no": 467,
+      "word": "fiction",
+      "meaning_ja": "小説"
+    },
+    {
+      "no": 468,
+      "word": "religion",
+      "meaning_ja": "宗教"
+    },
+    {
+      "no": 469,
+      "word": "pollution",
+      "meaning_ja": "汚染"
+    },
+    {
+      "no": 470,
+      "word": "wealth",
+      "meaning_ja": "富"
+    },
+    {
+      "no": 471,
+      "word": "document",
+      "meaning_ja": "文書"
+    },
+    {
+      "no": 472,
+      "word": "profit",
+      "meaning_ja": "もうけ"
+    },
+    {
+      "no": 473,
+      "word": "technique",
+      "meaning_ja": "技術"
+    },
+    {
+      "no": 474,
+      "word": "emotion",
+      "meaning_ja": "感情"
+    },
+    {
+      "no": 475,
+      "word": "phenomenon",
+      "meaning_ja": "現象"
+    },
+    {
+      "no": 476,
+      "word": "horror",
+      "meaning_ja": "恐怖"
+    },
+    {
+      "no": 477,
+      "word": "ladder",
+      "meaning_ja": "はしご"
+    },
+    {
+      "no": 478,
+      "word": "billion",
+      "meaning_ja": "十億"
+    },
+    {
+      "no": 479,
+      "word": "status",
+      "meaning_ja": "地位"
+    },
+    {
+      "no": 480,
+      "word": "youth",
+      "meaning_ja": "若者"
+    },
+    {
+      "no": 481,
+      "word": "confidence",
+      "meaning_ja": "自信"
+    },
+    {
+      "no": 482,
+      "word": "edge",
+      "meaning_ja": "周辺"
+    },
+    {
+      "no": 483,
+      "word": "household",
+      "meaning_ja": "家庭"
+    },
+    {
+      "no": 484,
+      "word": "scholar",
+      "meaning_ja": "学者"
+    },
+    {
+      "no": 485,
+      "word": "survey",
+      "meaning_ja": "調査"
+    },
+    {
+      "no": 486,
+      "word": "vocabulary",
+      "meaning_ja": "語彙"
+    },
+    {
+      "no": 487,
+      "word": "enemy",
+      "meaning_ja": "敵"
+    },
+    {
+      "no": 488,
+      "word": "construction",
+      "meaning_ja": "建設"
+    },
+    {
+      "no": 489,
+      "word": "lecture",
+      "meaning_ja": "講義"
+    },
+    {
+      "no": 490,
+      "word": "instruction",
+      "meaning_ja": "指示"
+    },
+    {
+      "no": 491,
+      "word": "crisis",
+      "meaning_ja": "危機"
+    },
+    {
+      "no": 492,
+      "word": "instrument",
+      "meaning_ja": "器具"
+    },
+    {
+      "no": 493,
+      "word": "crop",
+      "meaning_ja": "作物"
+    },
+    {
+      "no": 494,
+      "word": "weapon",
+      "meaning_ja": "兵器"
+    },
+    {
+      "no": 495,
+      "word": "device",
+      "meaning_ja": "装置"
+    },
+    {
+      "no": 496,
+      "word": "path",
+      "meaning_ja": "道"
+    },
+    {
+      "no": 497,
+      "word": "earthquake",
+      "meaning_ja": "地震"
+    },
+    {
+      "no": 498,
+      "word": "stream",
+      "meaning_ja": "小川"
+    },
+    {
+      "no": 499,
+      "word": "notion",
+      "meaning_ja": "概念"
+    },
+    {
+      "no": 500,
+      "word": "yard",
+      "meaning_ja": "庭"
+    },
+    {
+      "no": 501,
+      "word": "victim",
+      "meaning_ja": "犠牲者"
+    },
+    {
+      "no": 502,
+      "word": "fuel",
+      "meaning_ja": "燃料"
+    },
+    {
+      "no": 503,
+      "word": "ancestor",
+      "meaning_ja": "祖先"
+    },
+    {
+      "no": 504,
+      "word": "soil",
+      "meaning_ja": "土壌"
+    },
+    {
+      "no": 505,
+      "word": "debate",
+      "meaning_ja": "討論"
+    },
+    {
+      "no": 506,
+      "word": "crime",
+      "meaning_ja": "犯罪"
+    },
+    {
+      "no": 507,
+      "word": "colleague",
+      "meaning_ja": "同僚"
+    },
+    {
+      "no": 508,
+      "word": "shelf",
+      "meaning_ja": "棚"
+    },
+    {
+      "no": 509,
+      "word": "analysis",
+      "meaning_ja": "分析"
+    },
+    {
+      "no": 510,
+      "word": "universe",
+      "meaning_ja": "宇宙"
+    },
+    {
+      "no": 511,
+      "word": "electricity",
+      "meaning_ja": "電気"
+    },
+    {
+      "no": 512,
+      "word": "insect",
+      "meaning_ja": "昆虫"
+    },
+    {
+      "no": 513,
+      "word": "web",
+      "meaning_ja": "巣"
+    },
+    {
+      "no": 514,
+      "word": "storm",
+      "meaning_ja": "嵐"
+    },
+    {
+      "no": 515,
+      "word": "plenty",
+      "meaning_ja": "十分な"
+    },
+    {
+      "no": 516,
+      "word": "agriculture",
+      "meaning_ja": "農業"
+    },
+    {
+      "no": 517,
+      "word": "gene",
+      "meaning_ja": "遺伝子"
+    },
+    {
+      "no": 518,
+      "word": "evidence",
+      "meaning_ja": "証拠"
+    },
+    {
+      "no": 519,
+      "word": "consequence",
+      "meaning_ja": "結果"
+    },
+    {
+      "no": 520,
+      "word": "infant",
+      "meaning_ja": "幼児"
+    },
+    {
+      "no": 521,
+      "word": "leisure",
+      "meaning_ja": "暇"
+    },
+    {
+      "no": 522,
+      "word": "cell",
+      "meaning_ja": "細胞"
+    },
+    {
+      "no": 523,
+      "word": "talent",
+      "meaning_ja": "才能"
+    },
+    {
+      "no": 524,
+      "word": "advertising",
+      "meaning_ja": "広告"
+    },
+    {
+      "no": 525,
+      "word": "extent",
+      "meaning_ja": "程度"
+    },
+    {
+      "no": 526,
+      "word": "garbage",
+      "meaning_ja": "ごみ"
+    },
+    {
+      "no": 527,
+      "word": "general",
+      "meaning_ja": "一般"
+    },
+    {
+      "no": 528,
+      "word": "various",
+      "meaning_ja": "さまざまな"
+    },
+    {
+      "no": 529,
+      "word": "similar",
+      "meaning_ja": "似ている"
+    },
+    {
+      "no": 530,
+      "word": "complete",
+      "meaning_ja": "完全な"
+    },
+    {
+      "no": 531,
+      "word": "sharp",
+      "meaning_ja": "急激な"
+    },
+    {
+      "no": 532,
+      "word": "expensive",
+      "meaning_ja": "高価な"
+    },
+    {
+      "no": 533,
+      "word": "political",
+      "meaning_ja": "政治的な"
+    },
+    {
+      "no": 534,
+      "word": "aware",
+      "meaning_ja": "気づいている"
+    },
+    {
+      "no": 535,
+      "word": "ancient",
+      "meaning_ja": "古代の"
+    },
+    {
+      "no": 536,
+      "word": "medical",
+      "meaning_ja": "医学の"
+    },
+    {
+      "no": 537,
+      "word": "essential",
+      "meaning_ja": "不可欠だ"
+    },
+    {
+      "no": 538,
+      "word": "huge",
+      "meaning_ja": "巨大な"
+    },
+    {
+      "no": 539,
+      "word": "terrible",
+      "meaning_ja": "ひどい"
+    },
+    {
+      "no": 540,
+      "word": "practical",
+      "meaning_ja": "実用的な"
+    },
+    {
+      "no": 541,
+      "word": "entire",
+      "meaning_ja": "全"
+    },
+    {
+      "no": 542,
+      "word": "favorite",
+      "meaning_ja": "いちばん好きな"
+    },
+    {
+      "no": 543,
+      "word": "comfortable",
+      "meaning_ja": "快適な"
+    },
+    {
+      "no": 544,
+      "word": "minor",
+      "meaning_ja": "小さい"
+    },
+    {
+      "no": 545,
+      "word": "typical",
+      "meaning_ja": "典型的な"
+    },
+    {
+      "no": 546,
+      "word": "ideal",
+      "meaning_ja": "理想的な"
+    },
+    {
+      "no": 547,
+      "word": "principal",
+      "meaning_ja": "主要な"
+    },
+    {
+      "no": 548,
+      "word": "appropriate",
+      "meaning_ja": "適切な"
+    },
+    {
+      "no": 549,
+      "word": "empty",
+      "meaning_ja": "からの"
+    },
+    {
+      "no": 550,
+      "word": "rapid",
+      "meaning_ja": "急速な"
+    },
+    {
+      "no": 551,
+      "word": "mental",
+      "meaning_ja": "精神の"
+    },
+    {
+      "no": 552,
+      "word": "excellent",
+      "meaning_ja": "すばらしい"
+    },
+    {
+      "no": 553,
+      "word": "convenient",
+      "meaning_ja": "都合がいい"
+    },
+    {
+      "no": 554,
+      "word": "potential",
+      "meaning_ja": "潜在的な"
+    },
+    {
+      "no": 555,
+      "word": "financial",
+      "meaning_ja": "財政的な"
+    },
+    {
+      "no": 556,
+      "word": "enormous",
+      "meaning_ja": "莫大な"
+    },
+    {
+      "no": 557,
+      "word": "rare",
+      "meaning_ja": "珍しい"
+    },
+    {
+      "no": 558,
+      "word": "artificial",
+      "meaning_ja": "人工"
+    },
+    {
+      "no": 559,
+      "word": "tiny",
+      "meaning_ja": "ちっちゃな"
+    },
+    {
+      "no": 560,
+      "word": "considerable",
+      "meaning_ja": "かなりの"
+    },
+    {
+      "no": 561,
+      "word": "sensitive",
+      "meaning_ja": "敏感な"
+    },
+    {
+      "no": 562,
+      "word": "intellectual",
+      "meaning_ja": "知的な"
+    },
+    {
+      "no": 563,
+      "word": "thirsty",
+      "meaning_ja": "のどが渇く"
+    },
+    {
+      "no": 564,
+      "word": "polite",
+      "meaning_ja": "礼儀正しい"
+    },
+    {
+      "no": 565,
+      "word": "accurate",
+      "meaning_ja": "正確な"
+    },
+    {
+      "no": 566,
+      "word": "rude",
+      "meaning_ja": "失礼な"
+    },
+    {
+      "no": 567,
+      "word": "sufficient",
+      "meaning_ja": "十分な"
+    },
+    {
+      "no": 568,
+      "word": "urban",
+      "meaning_ja": "都会の"
+    },
+    {
+      "no": 569,
+      "word": "temporary",
+      "meaning_ja": "一時的な"
+    },
+    {
+      "no": 570,
+      "word": "primitive",
+      "meaning_ja": "原始的な"
+    },
+    {
+      "no": 571,
+      "word": "permanent",
+      "meaning_ja": "永久"
+    },
+    {
+      "no": 572,
+      "word": "elderly",
+      "meaning_ja": "高齢の"
+    },
+    {
+      "no": 573,
+      "word": "severe",
+      "meaning_ja": "厳しい"
+    },
+    {
+      "no": 574,
+      "word": "brief",
+      "meaning_ja": "簡潔な"
+    },
+    {
+      "no": 575,
+      "word": "mobile",
+      "meaning_ja": "流動的な"
+    },
+    {
+      "no": 576,
+      "word": "latest",
+      "meaning_ja": "最新の"
+    },
+    {
+      "no": 577,
+      "word": "military",
+      "meaning_ja": "軍事的な"
+    },
+    {
+      "no": 578,
+      "word": "strict",
+      "meaning_ja": "厳しい"
+    },
+    {
+      "no": 579,
+      "word": "solid",
+      "meaning_ja": "固体の"
+    },
+    {
+      "no": 580,
+      "word": "stupid",
+      "meaning_ja": "ばかな"
+    },
+    {
+      "no": 581,
+      "word": "biological",
+      "meaning_ja": "生物"
+    },
+    {
+      "no": 582,
+      "word": "probably",
+      "meaning_ja": "おそらく"
+    },
+    {
+      "no": 583,
+      "word": "hardly",
+      "meaning_ja": "ほとんど～ない"
+    },
+    {
+      "no": 584,
+      "word": "immediately",
+      "meaning_ja": "すぐに"
+    },
+    {
+      "no": 585,
+      "word": "eventually",
+      "meaning_ja": "ついに"
+    },
+    {
+      "no": 586,
+      "word": "frequently",
+      "meaning_ja": "しばしば"
+    },
+    {
+      "no": 587,
+      "word": "extremely",
+      "meaning_ja": "非常に"
+    },
+    {
+      "no": 588,
+      "word": "gradually",
+      "meaning_ja": "だんだん"
+    },
+    {
+      "no": 589,
+      "word": "instantly",
+      "meaning_ja": "すぐに"
+    },
+    {
+      "no": 590,
+      "word": "nevertheless",
+      "meaning_ja": "それにもかかわらず"
+    },
+    {
+      "no": 591,
+      "word": "moreover",
+      "meaning_ja": "その上"
+    },
+    {
+      "no": 592,
+      "word": "relatively",
+      "meaning_ja": "比較的"
+    },
+    {
+      "no": 593,
+      "word": "apparently",
+      "meaning_ja": "一見"
+    },
+    {
+      "no": 594,
+      "word": "definitely",
+      "meaning_ja": "絶対"
+    },
+    {
+      "no": 595,
+      "word": "largely",
+      "meaning_ja": "主に"
+    },
+    {
+      "no": 596,
+      "word": "mostly",
+      "meaning_ja": "大部分は"
+    },
+    {
+      "no": 597,
+      "word": "approximately",
+      "meaning_ja": "およそ"
+    },
+    {
+      "no": 598,
+      "word": "overnight",
+      "meaning_ja": "一晩"
+    },
+    {
+      "no": 599,
+      "word": "accidentally",
+      "meaning_ja": "偶然"
+    },
+    {
+      "no": 600,
+      "word": "despite",
+      "meaning_ja": "にもかかわらず"
+    },
+    {
+      "no": 601,
+      "word": "proceed",
+      "meaning_ja": "進む"
+    },
+    {
+      "no": 602,
+      "word": "ensure",
+      "meaning_ja": "～を確実にする"
+    },
+    {
+      "no": 603,
+      "word": "interpret",
+      "meaning_ja": "～を解釈する"
+    },
+    {
+      "no": 604,
+      "word": "cease",
+      "meaning_ja": "～しなくなる"
+    },
+    {
+      "no": 605,
+      "word": "ban",
+      "meaning_ja": "（公式に）～を禁止する"
+    },
+    {
+      "no": 606,
+      "word": "obey",
+      "meaning_ja": "～に従う"
+    },
+    {
+      "no": 607,
+      "word": "eliminate",
+      "meaning_ja": "(不要なもの)を除去する"
+    },
+    {
+      "no": 608,
+      "word": "resist",
+      "meaning_ja": "～に抵抗する"
+    },
+    {
+      "no": 609,
+      "word": "accompany",
+      "meaning_ja": "〈人〉に同伴する"
+    },
+    {
+      "no": 610,
+      "word": "commit",
+      "meaning_ja": "〈罪など〉を犯す、～をゆだねる、委任する、(本気で)取り組む"
+    },
+    {
+      "no": 611,
+      "word": "pursue",
+      "meaning_ja": "～を追求する"
+    },
+    {
+      "no": 612,
+      "word": "demonstrate",
+      "meaning_ja": "(証明などが)～を明らかに示す"
+    },
+    {
+      "no": 613,
+      "word": "bet",
+      "meaning_ja": "きっと～だと思う"
+    },
+    {
+      "no": 614,
+      "word": "ruin",
+      "meaning_ja": "～を台無しにする、破滅させる"
+    },
+    {
+      "no": 615,
+      "word": "threaten",
+      "meaning_ja": "～を脅迫する"
+    },
+    {
+      "no": 616,
+      "word": "attach",
+      "meaning_ja": "AをBにくっつける"
+    },
+    {
+      "no": 617,
+      "word": "reverse",
+      "meaning_ja": "～を反対にする、逆転する"
+    },
+    {
+      "no": 618,
+      "word": "restrict",
+      "meaning_ja": "～を制限する"
+    },
+    {
+      "no": 619,
+      "word": "compose",
+      "meaning_ja": "～を組み立てる"
+    },
+    {
+      "no": 620,
+      "word": "lean",
+      "meaning_ja": "よりかかる、もたれる"
+    },
+    {
+      "no": 621,
+      "word": "substitute",
+      "meaning_ja": "～を代わりに用いる"
+    },
+    {
+      "no": 622,
+      "word": "trace",
+      "meaning_ja": "～の跡をたどる"
+    },
+    {
+      "no": 623,
+      "word": "interrupt",
+      "meaning_ja": "～を妨げる"
+    },
+    {
+      "no": 624,
+      "word": "confront",
+      "meaning_ja": "～の前に立ちふさがる、～に立ち向かう"
+    },
+    {
+      "no": 625,
+      "word": "illustrate",
+      "meaning_ja": "～を（例で）示す"
+    },
+    {
+      "no": 626,
+      "word": "arrest",
+      "meaning_ja": "～を逮捕する"
+    },
+    {
+      "no": 627,
+      "word": "stimulate",
+      "meaning_ja": "～を刺激する"
+    },
+    {
+      "no": 628,
+      "word": "assure",
+      "meaning_ja": "（～を）保証する"
+    },
+    {
+      "no": 629,
+      "word": "consult",
+      "meaning_ja": "～に相談する、～を参照する"
+    },
+    {
+      "no": 630,
+      "word": "depress",
+      "meaning_ja": "～を憂鬱にさせる"
+    },
+    {
+      "no": 631,
+      "word": "crash",
+      "meaning_ja": "激突する"
+    },
+    {
+      "no": 632,
+      "word": "inspire",
+      "meaning_ja": "～を奮起させる、やる気にさせる"
+    },
+    {
+      "no": 633,
+      "word": "specialize",
+      "meaning_ja": "Aを専門にする、専攻する"
+    },
+    {
+      "no": 634,
+      "word": "cultivate",
+      "meaning_ja": "(植物)を栽培する、(感情・能力などを)育む"
+    },
+    {
+      "no": 635,
+      "word": "fulfill",
+      "meaning_ja": "(約束・夢など)を果たす"
+    },
+    {
+      "no": 636,
+      "word": "transmit",
+      "meaning_ja": "～を送る、伝える"
+    },
+    {
+      "no": 637,
+      "word": "found",
+      "meaning_ja": "～を創立する、設立する"
+    },
+    {
+      "no": 638,
+      "word": "clap",
+      "meaning_ja": "(手など)をたたく"
+    },
+    {
+      "no": 639,
+      "word": "burst",
+      "meaning_ja": "破裂する、突然～しだす"
+    },
+    {
+      "no": 640,
+      "word": "bow",
+      "meaning_ja": "おじぎする"
+    },
+    {
+      "no": 641,
+      "word": "dismiss",
+      "meaning_ja": "(考えなど)を無視する、(人)を解雇する、解散する"
+    },
+    {
+      "no": 642,
+      "word": "breed",
+      "meaning_ja": "～を繁殖させる、繁殖する"
+    },
+    {
+      "no": 643,
+      "word": "prohibit",
+      "meaning_ja": "〈法・団体が〉～を禁じる"
+    },
+    {
+      "no": 644,
+      "word": "oblige",
+      "meaning_ja": "～に強いる"
+    },
+    {
+      "no": 645,
+      "word": "qualify",
+      "meaning_ja": "Aに適任である"
+    },
+    {
+      "no": 646,
+      "word": "invest",
+      "meaning_ja": "（金）を投資する"
+    },
+    {
+      "no": 647,
+      "word": "grasp",
+      "meaning_ja": "～を理解する"
+    },
+    {
+      "no": 648,
+      "word": "collapse",
+      "meaning_ja": "崩壊する"
+    },
+    {
+      "no": 649,
+      "word": "overlook",
+      "meaning_ja": "～を見落とす、～を見逃す"
+    },
+    {
+      "no": 650,
+      "word": "accuse",
+      "meaning_ja": "～を非難する"
+    },
+    {
+      "no": 651,
+      "word": "frustrate",
+      "meaning_ja": "〈人〉を欲求不満にさせる"
+    },
+    {
+      "no": 652,
+      "word": "deprive",
+      "meaning_ja": "AからBを奪う"
+    },
+    {
+      "no": 653,
+      "word": "astonish",
+      "meaning_ja": "～を驚嘆させる"
+    },
+    {
+      "no": 654,
+      "word": "register",
+      "meaning_ja": "～を登録する"
+    },
+    {
+      "no": 655,
+      "word": "correspond",
+      "meaning_ja": "一致する"
+    },
+    {
+      "no": 656,
+      "word": "cast",
+      "meaning_ja": "～を投げる"
+    },
+    {
+      "no": 657,
+      "word": "attribute",
+      "meaning_ja": "AはBのおかげだと思う"
+    },
+    {
+      "no": 658,
+      "word": "neglect",
+      "meaning_ja": "～を無視する、怠る"
+    },
+    {
+      "no": 659,
+      "word": "starve",
+      "meaning_ja": "飢える"
+    },
+    {
+      "no": 660,
+      "word": "resolve",
+      "meaning_ja": "(問題など)を解決する"
+    },
+    {
+      "no": 661,
+      "word": "impose",
+      "meaning_ja": "AをBに課す、押し付ける"
+    },
+    {
+      "no": 662,
+      "word": "convert",
+      "meaning_ja": "～を転換する"
+    },
+    {
+      "no": 663,
+      "word": "scare",
+      "meaning_ja": "～をおびえさせる"
+    },
+    {
+      "no": 664,
+      "word": "constitute",
+      "meaning_ja": "～を構成する、占める、～である"
+    },
+    {
+      "no": 665,
+      "word": "appoint",
+      "meaning_ja": "～を任命する"
+    },
+    {
+      "no": 666,
+      "word": "imply",
+      "meaning_ja": "～を(暗に)意味する"
+    },
+    {
+      "no": 667,
+      "word": "assign",
+      "meaning_ja": "(仕事・物)を割り当てる"
+    },
+    {
+      "no": 668,
+      "word": "nod",
+      "meaning_ja": "うなずく"
+    },
+    {
+      "no": 669,
+      "word": "elect",
+      "meaning_ja": "～を選挙で選ぶ"
+    },
+    {
+      "no": 670,
+      "word": "transfer",
+      "meaning_ja": "～を移す"
+    },
+    {
+      "no": 671,
+      "word": "rob",
+      "meaning_ja": "AからBを奪う"
+    },
+    {
+      "no": 672,
+      "word": "capture",
+      "meaning_ja": "～を捕らえる"
+    },
+    {
+      "no": 673,
+      "word": "undertake",
+      "meaning_ja": "（仕事など）を引き受ける"
+    },
+    {
+      "no": 674,
+      "word": "drown",
+      "meaning_ja": "おぼれ死ぬ"
+    },
+    {
+      "no": 675,
+      "word": "split",
+      "meaning_ja": "～を割る、分裂する"
+    },
+    {
+      "no": 676,
+      "word": "resort",
+      "meaning_ja": "Aに訴える"
+    },
+    {
+      "no": 677,
+      "word": "descend",
+      "meaning_ja": "下る、降りる"
+    },
+    {
+      "no": 678,
+      "word": "irritate",
+      "meaning_ja": "～をいらだたせる"
+    },
+    {
+      "no": 679,
+      "word": "pronounce",
+      "meaning_ja": "〈単語など〉を発音する"
+    },
+    {
+      "no": 680,
+      "word": "equip",
+      "meaning_ja": "～を装備させる"
+    },
+    {
+      "no": 681,
+      "word": "cheat",
+      "meaning_ja": "いかさまをする"
+    },
+    {
+      "no": 682,
+      "word": "emerge",
+      "meaning_ja": "〈隠れていたものが〉現れる"
+    },
+    {
+      "no": 683,
+      "word": "devote",
+      "meaning_ja": "～をささげる"
+    },
+    {
+      "no": 684,
+      "word": "heal",
+      "meaning_ja": "〈けがなど〉を治す、治る"
+    },
+    {
+      "no": 685,
+      "word": "urge",
+      "meaning_ja": "～に強く迫る、～を説得する"
+    },
+    {
+      "no": 686,
+      "word": "envy",
+      "meaning_ja": "～をうらやむ"
+    },
+    {
+      "no": 687,
+      "word": "chase",
+      "meaning_ja": "～を追いかける"
+    },
+    {
+      "no": 688,
+      "word": "prompt",
+      "meaning_ja": "～を促す"
+    },
+    {
+      "no": 689,
+      "word": "withdraw",
+      "meaning_ja": "～を引っ込める、引きこもる、退く、(預金など)を引き出す"
+    },
+    {
+      "no": 690,
+      "word": "detect",
+      "meaning_ja": "～を探知する、～を発見する"
+    },
+    {
+      "no": 691,
+      "word": "interfere",
+      "meaning_ja": "Aを邪魔する"
+    },
+    {
+      "no": 692,
+      "word": "kid",
+      "meaning_ja": "冗談を言う、からかう"
+    },
+    {
+      "no": 693,
+      "word": "launch",
+      "meaning_ja": "(ロケットなど)を打ち上げる"
+    },
+    {
+      "no": 694,
+      "word": "endanger",
+      "meaning_ja": "～を危険にさらす"
+    },
+    {
+      "no": 695,
+      "word": "foster",
+      "meaning_ja": "～を促進する、育成する"
+    },
+    {
+      "no": 696,
+      "word": "diminish",
+      "meaning_ja": "減少する、衰える、～を減らす"
+    },
+    {
+      "no": 697,
+      "word": "spill",
+      "meaning_ja": "～をこぼす"
+    },
+    {
+      "no": 698,
+      "word": "infect",
+      "meaning_ja": "〈人〉に感染する"
+    },
+    {
+      "no": 699,
+      "word": "stem",
+      "meaning_ja": "Aから生じる、Aに由来する"
+    },
+    {
+      "no": 700,
+      "word": "tap",
+      "meaning_ja": "～を軽くたたく"
+    },
+    {
+      "no": 701,
+      "word": "embrace",
+      "meaning_ja": "受け入れる、含む"
+    },
+    {
+      "no": 702,
+      "word": "proportion",
+      "meaning_ja": "比率"
+    },
+    {
+      "no": 703,
+      "word": "contract",
+      "meaning_ja": "契約"
+    },
+    {
+      "no": 704,
+      "word": "chest",
+      "meaning_ja": "胸"
+    },
+    {
+      "no": 705,
+      "word": "treasure",
+      "meaning_ja": "財宝"
+    },
+    {
+      "no": 706,
+      "word": "stock",
+      "meaning_ja": "株(式)"
+    },
+    {
+      "no": 707,
+      "word": "facility",
+      "meaning_ja": "設備、施設"
+    },
+    {
+      "no": 708,
+      "word": "sum",
+      "meaning_ja": "金額、合計、要約"
+    },
+    {
+      "no": 709,
+      "word": "rank",
+      "meaning_ja": "地位"
+    },
+    {
+      "no": 710,
+      "word": "democracy",
+      "meaning_ja": "民主主義、民主国家"
+    },
+    {
+      "no": 711,
+      "word": "emergency",
+      "meaning_ja": "緊急事態"
+    },
+    {
+      "no": 712,
+      "word": "protest",
+      "meaning_ja": "抗議"
+    },
+    {
+      "no": 713,
+      "word": "immigrant",
+      "meaning_ja": "移民"
+    },
+    {
+      "no": 714,
+      "word": "vehicle",
+      "meaning_ja": "車、乗り物、手段"
+    },
+    {
+      "no": 715,
+      "word": "routine",
+      "meaning_ja": "決まりきった仕事、日課"
+    },
+    {
+      "no": 716,
+      "word": "stuff",
+      "meaning_ja": "物"
+    },
+    {
+      "no": 717,
+      "word": "row",
+      "meaning_ja": "列"
+    },
+    {
+      "no": 718,
+      "word": "profile",
+      "meaning_ja": "プロフィール、人物紹介、横顔"
+    },
+    {
+      "no": 719,
+      "word": "dawn",
+      "meaning_ja": "夜明け"
+    },
+    {
+      "no": 720,
+      "word": "welfare",
+      "meaning_ja": "福祉"
+    },
+    {
+      "no": 721,
+      "word": "perspective",
+      "meaning_ja": "見方"
+    },
+    {
+      "no": 722,
+      "word": "enthusiasm",
+      "meaning_ja": "熱意、情熱"
+    },
+    {
+      "no": 723,
+      "word": "faith",
+      "meaning_ja": "信頼"
+    },
+    {
+      "no": 724,
+      "word": "occupation",
+      "meaning_ja": "職業、占領"
+    },
+    {
+      "no": 725,
+      "word": "witness",
+      "meaning_ja": "証人、目撃者"
+    },
+    {
+      "no": 726,
+      "word": "kingdom",
+      "meaning_ja": "王国"
+    },
+    {
+      "no": 727,
+      "word": "equivalent",
+      "meaning_ja": "同等のもの、相当するもの"
+    },
+    {
+      "no": 728,
+      "word": "objective",
+      "meaning_ja": "目的、目標、客観的な"
+    },
+    {
+      "no": 729,
+      "word": "pile",
+      "meaning_ja": "積み重ね"
+    },
+    {
+      "no": 730,
+      "word": "shelter",
+      "meaning_ja": "避難(所)"
+    },
+    {
+      "no": 731,
+      "word": "trial",
+      "meaning_ja": "試み、裁判"
+    },
+    {
+      "no": 732,
+      "word": "honor",
+      "meaning_ja": "名誉"
+    },
+    {
+      "no": 733,
+      "word": "territory",
+      "meaning_ja": "領土、なわ張り"
+    },
+    {
+      "no": 734,
+      "word": "frame",
+      "meaning_ja": "わく"
+    },
+    {
+      "no": 735,
+      "word": "border",
+      "meaning_ja": "国境地帯"
+    },
+    {
+      "no": 736,
+      "word": "statistics",
+      "meaning_ja": "統計(学)"
+    },
+    {
+      "no": 737,
+      "word": "enterprise",
+      "meaning_ja": "企業、事業"
+    },
+    {
+      "no": 738,
+      "word": "context",
+      "meaning_ja": "文脈、状況"
+    },
+    {
+      "no": 739,
+      "word": "load",
+      "meaning_ja": "荷物"
+    },
+    {
+      "no": 740,
+      "word": "grain",
+      "meaning_ja": "穀物"
+    },
+    {
+      "no": 741,
+      "word": "review",
+      "meaning_ja": "再検討"
+    },
+    {
+      "no": 742,
+      "word": "prejudice",
+      "meaning_ja": "偏見"
+    },
+    {
+      "no": 743,
+      "word": "strain",
+      "meaning_ja": "負担"
+    },
+    {
+      "no": 744,
+      "word": "trap",
+      "meaning_ja": "わな、閉じ込められる、わなにかける"
+    },
+    {
+      "no": 745,
+      "word": "temper",
+      "meaning_ja": "気性"
+    },
+    {
+      "no": 746,
+      "word": "slave",
+      "meaning_ja": "奴隷"
+    },
+    {
+      "no": 747,
+      "word": "wound",
+      "meaning_ja": "傷"
+    },
+    {
+      "no": 748,
+      "word": "divorce",
+      "meaning_ja": "離婚"
+    },
+    {
+      "no": 749,
+      "word": "tune",
+      "meaning_ja": "曲"
+    },
+    {
+      "no": 750,
+      "word": "height",
+      "meaning_ja": "高さ、最盛期"
+    },
+    {
+      "no": 751,
+      "word": "faculty",
+      "meaning_ja": "学部、能力"
+    },
+    {
+      "no": 752,
+      "word": "span",
+      "meaning_ja": "期間"
+    },
+    {
+      "no": 753,
+      "word": "dimension",
+      "meaning_ja": "側面、要素、次元"
+    },
+    {
+      "no": 754,
+      "word": "version",
+      "meaning_ja": "型、...版、翻訳、説明"
+    },
+    {
+      "no": 755,
+      "word": "parallel",
+      "meaning_ja": "類似(物)、匹敵するもの"
+    },
+    {
+      "no": 756,
+      "word": "horizon",
+      "meaning_ja": "地平線"
+    },
+    {
+      "no": 757,
+      "word": "acquaintance",
+      "meaning_ja": "知人"
+    },
+    {
+      "no": 758,
+      "word": "burden",
+      "meaning_ja": "重荷"
+    },
+    {
+      "no": 759,
+      "word": "basis",
+      "meaning_ja": "基礎、根拠、方式、やり方"
+    },
+    {
+      "no": 760,
+      "word": "poison",
+      "meaning_ja": "毒"
+    },
+    {
+      "no": 761,
+      "word": "constitution",
+      "meaning_ja": "憲法"
+    },
+    {
+      "no": 762,
+      "word": "administration",
+      "meaning_ja": "経営、行政"
+    },
+    {
+      "no": 763,
+      "word": "charm",
+      "meaning_ja": "魅力"
+    },
+    {
+      "no": 764,
+      "word": "organ",
+      "meaning_ja": "臓器、器官"
+    },
+    {
+      "no": 765,
+      "word": "prey",
+      "meaning_ja": "獲物、えじき"
+    },
+    {
+      "no": 766,
+      "word": "venture",
+      "meaning_ja": "冒険的事業"
+    },
+    {
+      "no": 767,
+      "word": "mission",
+      "meaning_ja": "使命、任務"
+    },
+    {
+      "no": 768,
+      "word": "inquiry",
+      "meaning_ja": "調査、質問、問い合わせ"
+    },
+    {
+      "no": 769,
+      "word": "award",
+      "meaning_ja": "賞"
+    },
+    {
+      "no": 770,
+      "word": "strip",
+      "meaning_ja": "細長い一片"
+    },
+    {
+      "no": 771,
+      "word": "distress",
+      "meaning_ja": "苦しみ、悲嘆、苦難"
+    },
+    {
+      "no": 772,
+      "word": "circulation",
+      "meaning_ja": "循環、流通、発行部数"
+    },
+    {
+      "no": 773,
+      "word": "shade",
+      "meaning_ja": "陰、日陰"
+    },
+    {
+      "no": 774,
+      "word": "stereotype",
+      "meaning_ja": "典型的なイメージ、類型、固定観念"
+    },
+    {
+      "no": 775,
+      "word": "client",
+      "meaning_ja": "依頼人"
+    },
+    {
+      "no": 776,
+      "word": "output",
+      "meaning_ja": "生産高"
+    },
+    {
+      "no": 777,
+      "word": "lord",
+      "meaning_ja": "神"
+    },
+    {
+      "no": 778,
+      "word": "convention",
+      "meaning_ja": "慣習、しきたり、会議、大会"
+    },
+    {
+      "no": 779,
+      "word": "mine",
+      "meaning_ja": "鉱山"
+    },
+    {
+      "no": 780,
+      "word": "craft",
+      "meaning_ja": "工芸、技術、巧みに作る"
+    },
+    {
+      "no": 781,
+      "word": "core",
+      "meaning_ja": "中心、核心"
+    },
+    {
+      "no": 782,
+      "word": "stroke",
+      "meaning_ja": "脳卒中、発作、打撃、一撃、なでる"
+    },
+    {
+      "no": 783,
+      "word": "frontier",
+      "meaning_ja": "国境"
+    },
+    {
+      "no": 784,
+      "word": "peer",
+      "meaning_ja": "同僚、じっと見る"
+    },
+    {
+      "no": 785,
+      "word": "vessel",
+      "meaning_ja": "血管、船、器"
+    },
+    {
+      "no": 786,
+      "word": "disability",
+      "meaning_ja": "障害"
+    },
+    {
+      "no": 787,
+      "word": "gravity",
+      "meaning_ja": "重力"
+    },
+    {
+      "no": 788,
+      "word": "ethic",
+      "meaning_ja": "倫理(学)"
+    },
+    {
+      "no": 789,
+      "word": "terminal",
+      "meaning_ja": "終点"
+    },
+    {
+      "no": 790,
+      "word": "tide",
+      "meaning_ja": "潮流、潮の干満"
+    },
+    {
+      "no": 791,
+      "word": "abuse",
+      "meaning_ja": "虐待"
+    },
+    {
+      "no": 792,
+      "word": "guilty",
+      "meaning_ja": "有罪の、罪の意識がある"
+    },
+    {
+      "no": 793,
+      "word": "vital",
+      "meaning_ja": "きわめて重要な、必要な、活気のある"
+    },
+    {
+      "no": 794,
+      "word": "fellow",
+      "meaning_ja": "仲間の"
+    },
+    {
+      "no": 795,
+      "word": "contemporary",
+      "meaning_ja": "現代の"
+    },
+    {
+      "no": 796,
+      "word": "annual",
+      "meaning_ja": "年に１度の、１年間の"
+    },
+    {
+      "no": 797,
+      "word": "accustomed",
+      "meaning_ja": "慣れた"
+    },
+    {
+      "no": 798,
+      "word": "steady",
+      "meaning_ja": "しっかりした"
+    },
+    {
+      "no": 799,
+      "word": "dull",
+      "meaning_ja": "退屈させる"
+    },
+    {
+      "no": 800,
+      "word": "keen",
+      "meaning_ja": "熱望して、鋭い"
+    },
+    {
+      "no": 801,
+      "word": "loose",
+      "meaning_ja": "ゆるい"
+    },
+    {
+      "no": 802,
+      "word": "delicate",
+      "meaning_ja": "繊細な、微妙で難しい"
+    },
+    {
+      "no": 803,
+      "word": "internal",
+      "meaning_ja": "内部の、国内の"
+    },
+    {
+      "no": 804,
+      "word": "casual",
+      "meaning_ja": "形式ばらない、気楽な"
+    },
+    {
+      "no": 805,
+      "word": "mature",
+      "meaning_ja": "成熟した"
+    },
+    {
+      "no": 806,
+      "word": "concrete",
+      "meaning_ja": "具体的な"
+    },
+    {
+      "no": 807,
+      "word": "awful",
+      "meaning_ja": "ひどい"
+    },
+    {
+      "no": 808,
+      "word": "exhausted",
+      "meaning_ja": "疲れ切っている"
+    },
+    {
+      "no": 809,
+      "word": "overall",
+      "meaning_ja": "全面的な、全体的な"
+    },
+    {
+      "no": 810,
+      "word": "tight",
+      "meaning_ja": "引き締まった、きつい"
+    },
+    {
+      "no": 811,
+      "word": "prime",
+      "meaning_ja": "最も重要な、主要な"
+    },
+    {
+      "no": 812,
+      "word": "genuine",
+      "meaning_ja": "本物の、真の、心からの"
+    },
+    {
+      "no": 813,
+      "word": "modest",
+      "meaning_ja": "控えめな、謙虚な、わずかな"
+    },
+    {
+      "no": 814,
+      "word": "intimate",
+      "meaning_ja": "親密な"
+    },
+    {
+      "no": 815,
+      "word": "minimum",
+      "meaning_ja": "最小限の"
+    },
+    {
+      "no": 816,
+      "word": "sophisticated",
+      "meaning_ja": "高度な"
+    },
+    {
+      "no": 817,
+      "word": "latter",
+      "meaning_ja": "後者の"
+    },
+    {
+      "no": 818,
+      "word": "bitter",
+      "meaning_ja": "苦い、つらい、腹を立てた"
+    },
+    {
+      "no": 819,
+      "word": "peculiar",
+      "meaning_ja": "独特の、固有の"
+    },
+    {
+      "no": 820,
+      "word": "passive",
+      "meaning_ja": "受動的な、消極的な"
+    },
+    {
+      "no": 821,
+      "word": "ethnic",
+      "meaning_ja": "民族的な、民族の"
+    },
+    {
+      "no": 822,
+      "word": "noble",
+      "meaning_ja": "高貴な"
+    },
+    {
+      "no": 823,
+      "word": "vain",
+      "meaning_ja": "むだな"
+    },
+    {
+      "no": 824,
+      "word": "innocent",
+      "meaning_ja": "無罪の、罪のない、無邪気な"
+    },
+    {
+      "no": 825,
+      "word": "underlying",
+      "meaning_ja": "根本的な"
+    },
+    {
+      "no": 826,
+      "word": "alien",
+      "meaning_ja": "外国の、異質な"
+    },
+    {
+      "no": 827,
+      "word": "relevant",
+      "meaning_ja": "関連のある"
+    },
+    {
+      "no": 828,
+      "word": "inclined",
+      "meaning_ja": "Ｖする傾向がある、Ｖしたい気がある"
+    },
+    {
+      "no": 829,
+      "word": "awkward",
+      "meaning_ja": "気まずい"
+    },
+    {
+      "no": 830,
+      "word": "brilliant",
+      "meaning_ja": "すばらしい"
+    },
+    {
+      "no": 831,
+      "word": "desperate",
+      "meaning_ja": "必死の"
+    },
+    {
+      "no": 832,
+      "word": "refreshing",
+      "meaning_ja": "さわやかな"
+    },
+    {
+      "no": 833,
+      "word": "thrilled",
+      "meaning_ja": "とてもうれしい"
+    },
+    {
+      "no": 834,
+      "word": "inner",
+      "meaning_ja": "内側の"
+    },
+    {
+      "no": 835,
+      "word": "consistent",
+      "meaning_ja": "矛盾のない、一致した"
+    },
+    {
+      "no": 836,
+      "word": "plain",
+      "meaning_ja": "明白な、わかりやすい"
+    },
+    {
+      "no": 837,
+      "word": "vivid",
+      "meaning_ja": "鮮やかな"
+    },
+    {
+      "no": 838,
+      "word": "miserable",
+      "meaning_ja": "惨めな"
+    },
+    {
+      "no": 839,
+      "word": "substantial",
+      "meaning_ja": "相当な、多大な"
+    },
+    {
+      "no": 840,
+      "word": "fond",
+      "meaning_ja": "Aが好きだ"
+    },
+    {
+      "no": 841,
+      "word": "false",
+      "meaning_ja": "まちがいの"
+    },
+    {
+      "no": 842,
+      "word": "lazy",
+      "meaning_ja": "怠惰な"
+    },
+    {
+      "no": 843,
+      "word": "precisely",
+      "meaning_ja": "正確に、まさに、ちょうど"
+    },
+    {
+      "no": 844,
+      "word": "meanwhile",
+      "meaning_ja": "その間に"
+    },
+    {
+      "no": 845,
+      "word": "altogether",
+      "meaning_ja": "完全に"
+    },
+    {
+      "no": 846,
+      "word": "lately",
+      "meaning_ja": "最近"
+    },
+    {
+      "no": 847,
+      "word": "barely",
+      "meaning_ja": "かろうじて"
+    },
+    {
+      "no": 848,
+      "word": "scarcely",
+      "meaning_ja": "ほとんど～ない"
+    },
+    {
+      "no": 849,
+      "word": "accordingly",
+      "meaning_ja": "それ相応に"
+    },
+    {
+      "no": 850,
+      "word": "deliberately",
+      "meaning_ja": "わざと"
+    },
+    {
+      "no": 851,
+      "word": "beneath",
+      "meaning_ja": "～の下で"
+    },
+    {
+      "no": 852,
+      "word": "whereas",
+      "meaning_ja": "～だが一方"
+    },
+    {
+      "no": 853,
+      "word": "declare",
+      "meaning_ja": "～を宣言する"
+    },
+    {
+      "no": 854,
+      "word": "alter",
+      "meaning_ja": "～を変える"
+    },
+    {
+      "no": 855,
+      "word": "arise",
+      "meaning_ja": "生じる"
+    },
+    {
+      "no": 856,
+      "word": "transform",
+      "meaning_ja": "変える"
+    },
+    {
+      "no": 857,
+      "word": "defeat",
+      "meaning_ja": "～を打ち負かす"
+    },
+    {
+      "no": 858,
+      "word": "investigate",
+      "meaning_ja": "～を調査する"
+    },
+    {
+      "no": 859,
+      "word": "distinguish",
+      "meaning_ja": "～を見分ける"
+    },
+    {
+      "no": 860,
+      "word": "bury",
+      "meaning_ja": "～を埋める"
+    },
+    {
+      "no": 861,
+      "word": "cope",
+      "meaning_ja": "うまく対処する"
+    },
+    {
+      "no": 862,
+      "word": "occur",
+      "meaning_ja": "起こる"
+    },
+    {
+      "no": 863,
+      "word": "accomplish",
+      "meaning_ja": "～をやりとげる"
+    },
+    {
+      "no": 864,
+      "word": "hesitate",
+      "meaning_ja": "ためらう"
+    },
+    {
+      "no": 865,
+      "word": "endure",
+      "meaning_ja": "～に耐える"
+    },
+    {
+      "no": 866,
+      "word": "conclude",
+      "meaning_ja": "～と結論づける"
+    },
+    {
+      "no": 867,
+      "word": "guarantee",
+      "meaning_ja": "～を保証する"
+    },
+    {
+      "no": 868,
+      "word": "dominate",
+      "meaning_ja": "～を支配する"
+    },
+    {
+      "no": 869,
+      "word": "confirm",
+      "meaning_ja": "～を裏付ける"
+    },
+    {
+      "no": 870,
+      "word": "greet",
+      "meaning_ja": "～にあいさつする"
+    },
+    {
+      "no": 871,
+      "word": "entertain",
+      "meaning_ja": "～を楽しませる"
+    },
+    {
+      "no": 872,
+      "word": "defend",
+      "meaning_ja": "～を守る"
+    },
+    {
+      "no": 873,
+      "word": "forbid",
+      "meaning_ja": "～を禁じる"
+    },
+    {
+      "no": 874,
+      "word": "broadcast",
+      "meaning_ja": "～を放送する"
+    },
+    {
+      "no": 875,
+      "word": "sacrifice",
+      "meaning_ja": "～を犠牲にする"
+    },
+    {
+      "no": 876,
+      "word": "punish",
+      "meaning_ja": "～を罰する"
+    },
+    {
+      "no": 877,
+      "word": "glance",
+      "meaning_ja": "ちらりと見る"
+    },
+    {
+      "no": 878,
+      "word": "retain",
+      "meaning_ja": "～を保持する"
+    },
+    {
+      "no": 879,
+      "word": "calculate",
+      "meaning_ja": "～を計算する"
+    },
+    {
+      "no": 880,
+      "word": "sinking",
+      "meaning_ja": "沈む"
+    },
+    {
+      "no": 881,
+      "word": "rescue",
+      "meaning_ja": "～を救助する"
+    },
+    {
+      "no": 882,
+      "word": "beg",
+      "meaning_ja": "～と乞う"
+    },
+    {
+      "no": 883,
+      "word": "define",
+      "meaning_ja": "定義する"
+    },
+    {
+      "no": 884,
+      "word": "deceive",
+      "meaning_ja": "～をだます"
+    },
+    {
+      "no": 885,
+      "word": "convey",
+      "meaning_ja": "～を伝える"
+    },
+    {
+      "no": 886,
+      "word": "sustain",
+      "meaning_ja": "～を維持する"
+    },
+    {
+      "no": 887,
+      "word": "purchase",
+      "meaning_ja": "～を購入する"
+    },
+    {
+      "no": 888,
+      "word": "fade",
+      "meaning_ja": "薄れる"
+    },
+    {
+      "no": 889,
+      "word": "regulate",
+      "meaning_ja": "～を規制する"
+    },
+    {
+      "no": 890,
+      "word": "distribute",
+      "meaning_ja": "～を分配する"
+    },
+    {
+      "no": 891,
+      "word": "enhance",
+      "meaning_ja": "～を向上させる"
+    },
+    {
+      "no": 892,
+      "word": "chat",
+      "meaning_ja": "おしゃべりする"
+    },
+    {
+      "no": 893,
+      "word": "exceed",
+      "meaning_ja": "～を超える"
+    },
+    {
+      "no": 894,
+      "word": "wipe",
+      "meaning_ja": "～をふく"
+    },
+    {
+      "no": 895,
+      "word": "cooperate",
+      "meaning_ja": "協力する"
+    },
+    {
+      "no": 896,
+      "word": "inherit",
+      "meaning_ja": "～を受け継ぐ"
+    },
+    {
+      "no": 897,
+      "word": "unite",
+      "meaning_ja": "～を団結させる"
+    },
+    {
+      "no": 898,
+      "word": "leap",
+      "meaning_ja": "跳ぶ"
+    },
+    {
+      "no": 899,
+      "word": "exaggerate",
+      "meaning_ja": "～を誇張する"
+    },
+    {
+      "no": 900,
+      "word": "conquer",
+      "meaning_ja": "～を征服する"
+    },
+    {
+      "no": 901,
+      "word": "melt",
+      "meaning_ja": "溶ける"
+    },
+    {
+      "no": 902,
+      "word": "invade",
+      "meaning_ja": "～に侵入する"
+    },
+    {
+      "no": 903,
+      "word": "modify",
+      "meaning_ja": "～を修正する"
+    },
+    {
+      "no": 904,
+      "word": "scatter",
+      "meaning_ja": "～をばらまく"
+    },
+    {
+      "no": 905,
+      "word": "undergo",
+      "meaning_ja": "～を経験する"
+    },
+    {
+      "no": 906,
+      "word": "evaluate",
+      "meaning_ja": "～を評価する"
+    },
+    {
+      "no": 907,
+      "word": "bend",
+      "meaning_ja": "身をかがめる"
+    },
+    {
+      "no": 908,
+      "word": "derive",
+      "meaning_ja": "由来する"
+    },
+    {
+      "no": 909,
+      "word": "screaming",
+      "meaning_ja": "悲鳴をあげる"
+    },
+    {
+      "no": 910,
+      "word": "gaze",
+      "meaning_ja": "見つめる"
+    },
+    {
+      "no": 911,
+      "word": "pray",
+      "meaning_ja": "祈る"
+    },
+    {
+      "no": 912,
+      "word": "polish",
+      "meaning_ja": "～を磨く"
+    },
+    {
+      "no": 913,
+      "word": "classify",
+      "meaning_ja": "分類する"
+    },
+    {
+      "no": 914,
+      "word": "assert",
+      "meaning_ja": "～と主張する"
+    },
+    {
+      "no": 915,
+      "word": "grab",
+      "meaning_ja": "～をつかむ"
+    },
+    {
+      "no": 916,
+      "word": "fold",
+      "meaning_ja": "～を折りたたむ"
+    },
+    {
+      "no": 917,
+      "word": "sweep",
+      "meaning_ja": "～を掃く"
+    },
+    {
+      "no": 918,
+      "word": "whisper",
+      "meaning_ja": "ささやく"
+    },
+    {
+      "no": 919,
+      "word": "imitate",
+      "meaning_ja": "～をまねる"
+    },
+    {
+      "no": 920,
+      "word": "stare",
+      "meaning_ja": "じっと見る"
+    },
+    {
+      "no": 921,
+      "word": "emphasize",
+      "meaning_ja": "～を強調する"
+    },
+    {
+      "no": 922,
+      "word": "rid",
+      "meaning_ja": "～を取り除く"
+    },
+    {
+      "no": 923,
+      "word": "pour",
+      "meaning_ja": "～を注ぐ"
+    },
+    {
+      "no": 924,
+      "word": "vanish",
+      "meaning_ja": "消える"
+    },
+    {
+      "no": 925,
+      "word": "restore",
+      "meaning_ja": "～を修復する"
+    },
+    {
+      "no": 926,
+      "word": "deserve",
+      "meaning_ja": "当然だ"
+    },
+    {
+      "no": 927,
+      "word": "laboratory",
+      "meaning_ja": "研究所"
+    },
+    {
+      "no": 928,
+      "word": "conference",
+      "meaning_ja": "会議"
+    },
+    {
+      "no": 929,
+      "word": "continent",
+      "meaning_ja": "大陸"
+    },
+    {
+      "no": 930,
+      "word": "insurance",
+      "meaning_ja": "保険"
+    },
+    {
+      "no": 931,
+      "word": "crew",
+      "meaning_ja": "乗組員たち"
+    },
+    {
+      "no": 932,
+      "word": "poverty",
+      "meaning_ja": "貧乏"
+    },
+    {
+      "no": 933,
+      "word": "shortage",
+      "meaning_ja": "不足"
+    },
+    {
+      "no": 934,
+      "word": "affair",
+      "meaning_ja": "情勢"
+    },
+    {
+      "no": 935,
+      "word": "exception",
+      "meaning_ja": "例外"
+    },
+    {
+      "no": 936,
+      "word": "wage",
+      "meaning_ja": "賃金"
+    },
+    {
+      "no": 937,
+      "word": "wisdom",
+      "meaning_ja": "知恵"
+    },
+    {
+      "no": 938,
+      "word": "tax",
+      "meaning_ja": "税金"
+    },
+    {
+      "no": 939,
+      "word": "evolution",
+      "meaning_ja": "進化"
+    },
+    {
+      "no": 940,
+      "word": "barrier",
+      "meaning_ja": "壁"
+    },
+    {
+      "no": 941,
+      "word": "category",
+      "meaning_ja": "範ちゅう"
+    },
+    {
+      "no": 942,
+      "word": "unit",
+      "meaning_ja": "単位"
+    },
+    {
+      "no": 943,
+      "word": "reputation",
+      "meaning_ja": "評判"
+    },
+    {
+      "no": 944,
+      "word": "virtue",
+      "meaning_ja": "美徳"
+    },
+    {
+      "no": 945,
+      "word": "courage",
+      "meaning_ja": "勇気"
+    },
+    {
+      "no": 946,
+      "word": "sympathy",
+      "meaning_ja": "同情"
+    },
+    {
+      "no": 947,
+      "word": "union",
+      "meaning_ja": "組合"
+    },
+    {
+      "no": 948,
+      "word": "civilization",
+      "meaning_ja": "文明"
+    },
+    {
+      "no": 949,
+      "word": "volume",
+      "meaning_ja": "冊"
+    },
+    {
+      "no": 950,
+      "word": "blossom",
+      "meaning_ja": "花"
+    },
+    {
+      "no": 951,
+      "word": "era",
+      "meaning_ja": "時代"
+    },
+    {
+      "no": 952,
+      "word": "dispute",
+      "meaning_ja": "紛争"
+    },
+    {
+      "no": 953,
+      "word": "tourism",
+      "meaning_ja": "観光"
+    },
+    {
+      "no": 954,
+      "word": "mankind",
+      "meaning_ja": "人類"
+    },
+    {
+      "no": 955,
+      "word": "murder",
+      "meaning_ja": "殺人"
+    },
+    {
+      "no": 956,
+      "word": "landscape",
+      "meaning_ja": "風景"
+    },
+    {
+      "no": 957,
+      "word": "destination",
+      "meaning_ja": "目的地"
+    },
+    {
+      "no": 958,
+      "word": "tale",
+      "meaning_ja": "話"
+    },
+    {
+      "no": 959,
+      "word": "reform",
+      "meaning_ja": "改革"
+    },
+    {
+      "no": 960,
+      "word": "muscle",
+      "meaning_ja": "筋肉"
+    },
+    {
+      "no": 961,
+      "word": "prospect",
+      "meaning_ja": "見通し"
+    },
+    {
+      "no": 962,
+      "word": "corporation",
+      "meaning_ja": "企業"
+    },
+    {
+      "no": 963,
+      "word": "colony",
+      "meaning_ja": "植民地"
+    },
+    {
+      "no": 964,
+      "word": "quarrel",
+      "meaning_ja": "口論"
+    },
+    {
+      "no": 965,
+      "word": "profession",
+      "meaning_ja": "職業"
+    },
+    {
+      "no": 966,
+      "word": "aspect",
+      "meaning_ja": "側面"
+    },
+    {
+      "no": 967,
+      "word": "pause",
+      "meaning_ja": "休止"
+    },
+    {
+      "no": 968,
+      "word": "conflict",
+      "meaning_ja": "対立"
+    },
+    {
+      "no": 969,
+      "word": "privilege",
+      "meaning_ja": "特権"
+    },
+    {
+      "no": 970,
+      "word": "prosperity",
+      "meaning_ja": "繁栄"
+    },
+    {
+      "no": 971,
+      "word": "genius",
+      "meaning_ja": "天才"
+    },
+    {
+      "no": 972,
+      "word": "seed",
+      "meaning_ja": "種"
+    },
+    {
+      "no": 973,
+      "word": "symptom",
+      "meaning_ja": "症状"
+    },
+    {
+      "no": 974,
+      "word": "merit",
+      "meaning_ja": "長所"
+    },
+    {
+      "no": 975,
+      "word": "layer",
+      "meaning_ja": "層"
+    },
+    {
+      "no": 976,
+      "word": "clue",
+      "meaning_ja": "手がかり"
+    },
+    {
+      "no": 977,
+      "word": "circumstances",
+      "meaning_ja": "状況"
+    },
+    {
+      "no": 978,
+      "word": "district",
+      "meaning_ja": "地区"
+    },
+    {
+      "no": 979,
+      "word": "prison",
+      "meaning_ja": "刑務所"
+    },
+    {
+      "no": 980,
+      "word": "companion",
+      "meaning_ja": "仲間"
+    },
+    {
+      "no": 981,
+      "word": "executive",
+      "meaning_ja": "重役"
+    },
+    {
+      "no": 982,
+      "word": "justice",
+      "meaning_ja": "正義"
+    },
+    {
+      "no": 983,
+      "word": "procedure",
+      "meaning_ja": "手続き"
+    },
+    {
+      "no": 984,
+      "word": "ray",
+      "meaning_ja": "光線"
+    },
+    {
+      "no": 985,
+      "word": "heaven",
+      "meaning_ja": "天国"
+    },
+    {
+      "no": 986,
+      "word": "luxury",
+      "meaning_ja": "贅沢"
+    },
+    {
+      "no": 987,
+      "word": "oxygen",
+      "meaning_ja": "酸素"
+    },
+    {
+      "no": 988,
+      "word": "fund",
+      "meaning_ja": "資金"
+    },
+    {
+      "no": 989,
+      "word": "theme",
+      "meaning_ja": "主題、テーマ"
+    },
+    {
+      "no": 990,
+      "word": "boundary",
+      "meaning_ja": "境界"
+    },
+    {
+      "no": 991,
+      "word": "ambition",
+      "meaning_ja": "熱望"
+    },
+    {
+      "no": 992,
+      "word": "forecast",
+      "meaning_ja": "予報"
+    },
+    {
+      "no": 993,
+      "word": "psychology",
+      "meaning_ja": "心理学"
+    },
+    {
+      "no": 994,
+      "word": "labor",
+      "meaning_ja": "労働"
+    },
+    {
+      "no": 995,
+      "word": "committee",
+      "meaning_ja": "委員会"
+    },
+    {
+      "no": 996,
+      "word": "physician",
+      "meaning_ja": "医者"
+    },
+    {
+      "no": 997,
+      "word": "philosophy",
+      "meaning_ja": "哲学"
+    },
+    {
+      "no": 998,
+      "word": "affection",
+      "meaning_ja": "愛情"
+    },
+    {
+      "no": 999,
+      "word": "candidate",
+      "meaning_ja": "候補"
+    },
+    {
+      "no": 1000,
+      "word": "bomb",
+      "meaning_ja": "爆弾"
+    },
+    {
+      "no": 1001,
+      "word": "priority",
+      "meaning_ja": "優先"
+    },
+    {
+      "no": 1002,
+      "word": "obstacle",
+      "meaning_ja": "障害"
+    },
+    {
+      "no": 1003,
+      "word": "appetite",
+      "meaning_ja": "食欲"
+    },
+    {
+      "no": 1004,
+      "word": "tension",
+      "meaning_ja": "緊張"
+    },
+    {
+      "no": 1005,
+      "word": "tribe",
+      "meaning_ja": "部族"
+    },
+    {
+      "no": 1006,
+      "word": "budget",
+      "meaning_ja": "予算"
+    },
+    {
+      "no": 1007,
+      "word": "campaign",
+      "meaning_ja": "運動、キャンペーン"
+    },
+    {
+      "no": 1008,
+      "word": "sorrow",
+      "meaning_ja": "悲しみ"
+    },
+    {
+      "no": 1009,
+      "word": "satellite",
+      "meaning_ja": "衛星"
+    },
+    {
+      "no": 1010,
+      "word": "insight",
+      "meaning_ja": "洞察"
+    },
+    {
+      "no": 1011,
+      "word": "cough",
+      "meaning_ja": "せき"
+    },
+    {
+      "no": 1012,
+      "word": "fate",
+      "meaning_ja": "運命"
+    },
+    {
+      "no": 1013,
+      "word": "scheme",
+      "meaning_ja": "計画"
+    },
+    {
+      "no": 1014,
+      "word": "insult",
+      "meaning_ja": "侮辱"
+    },
+    {
+      "no": 1015,
+      "word": "inhabitant",
+      "meaning_ja": "住民"
+    },
+    {
+      "no": 1016,
+      "word": "fossil",
+      "meaning_ja": "化石"
+    },
+    {
+      "no": 1017,
+      "word": "motive",
+      "meaning_ja": "動機"
+    },
+    {
+      "no": 1018,
+      "word": "instinct",
+      "meaning_ja": "本能"
+    },
+    {
+      "no": 1019,
+      "word": "legend",
+      "meaning_ja": "伝説"
+    },
+    {
+      "no": 1020,
+      "word": "empire",
+      "meaning_ja": "帝国"
+    },
+    {
+      "no": 1021,
+      "word": "suburb",
+      "meaning_ja": "郊外"
+    },
+    {
+      "no": 1022,
+      "word": "architecture",
+      "meaning_ja": "建築"
+    },
+    {
+      "no": 1023,
+      "word": "passion",
+      "meaning_ja": "情熱"
+    },
+    {
+      "no": 1024,
+      "word": "cancer",
+      "meaning_ja": "ガン"
+    },
+    {
+      "no": 1025,
+      "word": "logic",
+      "meaning_ja": "論理"
+    },
+    {
+      "no": 1026,
+      "word": "dozen",
+      "meaning_ja": "ダース"
+    },
+    {
+      "no": 1027,
+      "word": "harvest",
+      "meaning_ja": "収穫"
+    },
+    {
+      "no": 1028,
+      "word": "ingredient",
+      "meaning_ja": "材料"
+    },
+    {
+      "no": 1029,
+      "word": "hypothesis",
+      "meaning_ja": "仮説"
+    },
+    {
+      "no": 1030,
+      "word": "voyage",
+      "meaning_ja": "航海"
+    },
+    {
+      "no": 1031,
+      "word": "editor",
+      "meaning_ja": "編集者"
+    },
+    {
+      "no": 1032,
+      "word": "option",
+      "meaning_ja": "選択の自由"
+    },
+    {
+      "no": 1033,
+      "word": "hemisphere",
+      "meaning_ja": "半球"
+    },
+    {
+      "no": 1034,
+      "word": "mechanism",
+      "meaning_ja": "仕組み"
+    },
+    {
+      "no": 1035,
+      "word": "anthropologist",
+      "meaning_ja": "人類学者"
+    },
+    {
+      "no": 1036,
+      "word": "tragedy",
+      "meaning_ja": "悲劇"
+    },
+    {
+      "no": 1037,
+      "word": "antibiotic",
+      "meaning_ja": "抗生物質"
+    },
+    {
+      "no": 1038,
+      "word": "fare",
+      "meaning_ja": "運賃"
+    },
+    {
+      "no": 1039,
+      "word": "debt",
+      "meaning_ja": "借金"
+    },
+    {
+      "no": 1040,
+      "word": "curriculum",
+      "meaning_ja": "教育課程"
+    },
+    {
+      "no": 1041,
+      "word": "component",
+      "meaning_ja": "構成要素"
+    },
+    {
+      "no": 1042,
+      "word": "wheat",
+      "meaning_ja": "小麦"
+    },
+    {
+      "no": 1043,
+      "word": "usage",
+      "meaning_ja": "語法"
+    },
+    {
+      "no": 1044,
+      "word": "castle",
+      "meaning_ja": "城"
+    },
+    {
+      "no": 1045,
+      "word": "famine",
+      "meaning_ja": "飢饉"
+    },
+    {
+      "no": 1046,
+      "word": "extinction",
+      "meaning_ja": "絶滅"
+    },
+    {
+      "no": 1047,
+      "word": "purse",
+      "meaning_ja": "財布"
+    },
+    {
+      "no": 1048,
+      "word": "folk",
+      "meaning_ja": "民族"
+    },
+    {
+      "no": 1049,
+      "word": "explosion",
+      "meaning_ja": "爆発"
+    },
+    {
+      "no": 1050,
+      "word": "portion",
+      "meaning_ja": "部分"
+    },
+    {
+      "no": 1051,
+      "word": "organism",
+      "meaning_ja": "生物"
+    },
+    {
+      "no": 1052,
+      "word": "merchant",
+      "meaning_ja": "商人"
+    },
+    {
+      "no": 1053,
+      "word": "myth",
+      "meaning_ja": "神話"
+    },
+    {
+      "no": 1054,
+      "word": "incident",
+      "meaning_ja": "出来事"
+    },
+    {
+      "no": 1055,
+      "word": "wildlife",
+      "meaning_ja": "野生生物"
+    },
+    {
+      "no": 1056,
+      "word": "congress",
+      "meaning_ja": "議会"
+    },
+    {
+      "no": 1057,
+      "word": "bay",
+      "meaning_ja": "湾"
+    },
+    {
+      "no": 1058,
+      "word": "penalty",
+      "meaning_ja": "刑"
+    },
+    {
+      "no": 1059,
+      "word": "heritage",
+      "meaning_ja": "遺産"
+    },
+    {
+      "no": 1060,
+      "word": "diversity",
+      "meaning_ja": "多様性"
+    },
+    {
+      "no": 1061,
+      "word": "thumb",
+      "meaning_ja": "親指"
+    },
+    {
+      "no": 1062,
+      "word": "geography",
+      "meaning_ja": "地理"
+    },
+    {
+      "no": 1063,
+      "word": "factor",
+      "meaning_ja": "要因"
+    },
+    {
+      "no": 1064,
+      "word": "discrimination",
+      "meaning_ja": "差別"
+    },
+    {
+      "no": 1065,
+      "word": "virus",
+      "meaning_ja": "ウイルス"
+    },
+    {
+      "no": 1066,
+      "word": "statue",
+      "meaning_ja": "像"
+    },
+    {
+      "no": 1067,
+      "word": "priest",
+      "meaning_ja": "神父"
+    },
+    {
+      "no": 1068,
+      "word": "pioneer",
+      "meaning_ja": "先駆者"
+    },
+    {
+      "no": 1069,
+      "word": "trait",
+      "meaning_ja": "特徴"
+    },
+    {
+      "no": 1070,
+      "word": "bond",
+      "meaning_ja": "きずな"
+    },
+    {
+      "no": 1071,
+      "word": "grocery",
+      "meaning_ja": "食料品"
+    },
+    {
+      "no": 1072,
+      "word": "secretary",
+      "meaning_ja": "秘書"
+    },
+    {
+      "no": 1073,
+      "word": "dialect",
+      "meaning_ja": "方言"
+    },
+    {
+      "no": 1074,
+      "word": "astronomy",
+      "meaning_ja": "天文学"
+    },
+    {
+      "no": 1075,
+      "word": "youngster",
+      "meaning_ja": "子供"
+    },
+    {
+      "no": 1076,
+      "word": "substance",
+      "meaning_ja": "物質"
+    },
+    {
+      "no": 1077,
+      "word": "finding",
+      "meaning_ja": "発見"
+    },
+    {
+      "no": 1078,
+      "word": "strategy",
+      "meaning_ja": "戦略"
+    },
+    {
+      "no": 1079,
+      "word": "lung",
+      "meaning_ja": "肺"
+    },
+    {
+      "no": 1080,
+      "word": "opponent",
+      "meaning_ja": "敵"
+    },
+    {
+      "no": 1081,
+      "word": "ritual",
+      "meaning_ja": "儀式"
+    },
+    {
+      "no": 1082,
+      "word": "outcome",
+      "meaning_ja": "結果"
+    },
+    {
+      "no": 1083,
+      "word": "conservation",
+      "meaning_ja": "環境保護"
+    },
+    {
+      "no": 1084,
+      "word": "mammal",
+      "meaning_ja": "哺乳類"
+    },
+    {
+      "no": 1085,
+      "word": "telescope",
+      "meaning_ja": "望遠鏡"
+    },
+    {
+      "no": 1086,
+      "word": "refugee",
+      "meaning_ja": "難民"
+    },
+    {
+      "no": 1087,
+      "word": "code",
+      "meaning_ja": "規則"
+    },
+    {
+      "no": 1088,
+      "word": "flavor",
+      "meaning_ja": "風味"
+    },
+    {
+      "no": 1089,
+      "word": "particle",
+      "meaning_ja": "粒子"
+    },
+    {
+      "no": 1090,
+      "word": "nursing",
+      "meaning_ja": "看護"
+    },
+    {
+      "no": 1091,
+      "word": "suicide",
+      "meaning_ja": "自殺"
+    },
+    {
+      "no": 1092,
+      "word": "habitat",
+      "meaning_ja": "生息地"
+    },
+    {
+      "no": 1093,
+      "word": "bullying",
+      "meaning_ja": "いじめ"
+    },
+    {
+      "no": 1094,
+      "word": "dinosaur",
+      "meaning_ja": "恐竜"
+    },
+    {
+      "no": 1095,
+      "word": "council",
+      "meaning_ja": "議会"
+    },
+    {
+      "no": 1096,
+      "word": "gender",
+      "meaning_ja": "性別"
+    },
+    {
+      "no": 1097,
+      "word": "surgery",
+      "meaning_ja": "手術"
+    },
+    {
+      "no": 1098,
+      "word": "innovation",
+      "meaning_ja": "革新"
+    },
+    {
+      "no": 1099,
+      "word": "protein",
+      "meaning_ja": "タンパク質"
+    },
+    {
+      "no": 1100,
+      "word": "nutrition",
+      "meaning_ja": "栄養"
+    },
+    {
+      "no": 1101,
+      "word": "disaster",
+      "meaning_ja": "災害"
+    },
+    {
+      "no": 1102,
+      "word": "emission",
+      "meaning_ja": "排出"
+    },
+    {
+      "no": 1103,
+      "word": "ape",
+      "meaning_ja": "類人猿"
+    },
+    {
+      "no": 1104,
+      "word": "molecule",
+      "meaning_ja": "分子"
+    },
+    {
+      "no": 1105,
+      "word": "sweat",
+      "meaning_ja": "汗"
+    },
+    {
+      "no": 1106,
+      "word": "transplant",
+      "meaning_ja": "移植"
+    },
+    {
+      "no": 1107,
+      "word": "species",
+      "meaning_ja": "種"
+    },
+    {
+      "no": 1108,
+      "word": "tip",
+      "meaning_ja": "先"
+    },
+    {
+      "no": 1109,
+      "word": "cattle",
+      "meaning_ja": "牛"
+    },
+    {
+      "no": 1110,
+      "word": "density",
+      "meaning_ja": "密度"
+    },
+    {
+      "no": 1111,
+      "word": "concept",
+      "meaning_ja": "概念"
+    },
+    {
+      "no": 1112,
+      "word": "pale",
+      "meaning_ja": "青白い"
+    },
+    {
+      "no": 1113,
+      "word": "precious",
+      "meaning_ja": "貴重な"
+    },
+    {
+      "no": 1114,
+      "word": "loyal",
+      "meaning_ja": "忠実な"
+    },
+    {
+      "no": 1115,
+      "word": "isolated",
+      "meaning_ja": "孤立している"
+    },
+    {
+      "no": 1116,
+      "word": "generous",
+      "meaning_ja": "気前のよい"
+    },
+    {
+      "no": 1117,
+      "word": "tropical",
+      "meaning_ja": "熱帯"
+    },
+    {
+      "no": 1118,
+      "word": "reluctant",
+      "meaning_ja": "したがらない"
+    },
+    {
+      "no": 1119,
+      "word": "vague",
+      "meaning_ja": "漠然とした"
+    },
+    {
+      "no": 1120,
+      "word": "vast",
+      "meaning_ja": "広大な"
+    },
+    {
+      "no": 1121,
+      "word": "numerous",
+      "meaning_ja": "たくさんの"
+    },
+    {
+      "no": 1122,
+      "word": "rural",
+      "meaning_ja": "田舎の"
+    },
+    {
+      "no": 1123,
+      "word": "widespread",
+      "meaning_ja": "広まっている"
+    },
+    {
+      "no": 1124,
+      "word": "complicated",
+      "meaning_ja": "複雑な"
+    },
+    {
+      "no": 1125,
+      "word": "visible",
+      "meaning_ja": "目に見える"
+    },
+    {
+      "no": 1126,
+      "word": "raw",
+      "meaning_ja": "生の"
+    },
+    {
+      "no": 1127,
+      "word": "remote",
+      "meaning_ja": "へんぴな"
+    },
+    {
+      "no": 1128,
+      "word": "urgent",
+      "meaning_ja": "緊急の"
+    },
+    {
+      "no": 1129,
+      "word": "silly",
+      "meaning_ja": "ばかな"
+    },
+    {
+      "no": 1130,
+      "word": "striking",
+      "meaning_ja": "いちじるしい"
+    },
+    {
+      "no": 1131,
+      "word": "adequate",
+      "meaning_ja": "十分な"
+    },
+    {
+      "no": 1132,
+      "word": "extraordinary",
+      "meaning_ja": "並外れた"
+    },
+    {
+      "no": 1133,
+      "word": "odd",
+      "meaning_ja": "おかしな"
+    },
+    {
+      "no": 1134,
+      "word": "abstract",
+      "meaning_ja": "抽象的な"
+    },
+    {
+      "no": 1135,
+      "word": "mutual",
+      "meaning_ja": "相互の"
+    },
+    {
+      "no": 1136,
+      "word": "excessive",
+      "meaning_ja": "過度の"
+    },
+    {
+      "no": 1137,
+      "word": "ashamed",
+      "meaning_ja": "恥ずかしい"
+    },
+    {
+      "no": 1138,
+      "word": "tremendous",
+      "meaning_ja": "とてつもない"
+    },
+    {
+      "no": 1139,
+      "word": "inevitable",
+      "meaning_ja": "避けられない"
+    },
+    {
+      "no": 1140,
+      "word": "pure",
+      "meaning_ja": "純"
+    },
+    {
+      "no": 1141,
+      "word": "stable",
+      "meaning_ja": "安定した"
+    },
+    {
+      "no": 1142,
+      "word": "indifferent",
+      "meaning_ja": "無関心だ"
+    },
+    {
+      "no": 1143,
+      "word": "aggressive",
+      "meaning_ja": "攻撃的な"
+    },
+    {
+      "no": 1144,
+      "word": "ultimate",
+      "meaning_ja": "究極の"
+    },
+    {
+      "no": 1145,
+      "word": "shy",
+      "meaning_ja": "内気な"
+    },
+    {
+      "no": 1146,
+      "word": "solar",
+      "meaning_ja": "太陽"
+    },
+    {
+      "no": 1147,
+      "word": "profound",
+      "meaning_ja": "深い"
+    },
+    {
+      "no": 1148,
+      "word": "subtle",
+      "meaning_ja": "微妙な"
+    },
+    {
+      "no": 1149,
+      "word": "conservative",
+      "meaning_ja": "保守"
+    },
+    {
+      "no": 1150,
+      "word": "brave",
+      "meaning_ja": "勇敢な"
+    },
+    {
+      "no": 1151,
+      "word": "intense",
+      "meaning_ja": "強烈な"
+    },
+    {
+      "no": 1152,
+      "word": "alcoholic",
+      "meaning_ja": "アルコールの"
+    },
+    {
+      "no": 1153,
+      "word": "manual",
+      "meaning_ja": "手を使う"
+    },
+    {
+      "no": 1154,
+      "word": "cruel",
+      "meaning_ja": "残酷な"
+    },
+    {
+      "no": 1155,
+      "word": "rational",
+      "meaning_ja": "理性的な"
+    },
+    {
+      "no": 1156,
+      "word": "initial",
+      "meaning_ja": "最初の"
+    },
+    {
+      "no": 1157,
+      "word": "immune",
+      "meaning_ja": "免疫"
+    },
+    {
+      "no": 1158,
+      "word": "linguistic",
+      "meaning_ja": "言語の"
+    },
+    {
+      "no": 1159,
+      "word": "crucial",
+      "meaning_ja": "重大な"
+    },
+    {
+      "no": 1160,
+      "word": "verbal",
+      "meaning_ja": "言葉による"
+    },
+    {
+      "no": 1161,
+      "word": "optimistic",
+      "meaning_ja": "楽観的な"
+    },
+    {
+      "no": 1162,
+      "word": "flexible",
+      "meaning_ja": "柔軟な"
+    },
+    {
+      "no": 1163,
+      "word": "grateful",
+      "meaning_ja": "感謝している"
+    },
+    {
+      "no": 1164,
+      "word": "lively",
+      "meaning_ja": "生き生きとした"
+    },
+    {
+      "no": 1165,
+      "word": "overwhelming",
+      "meaning_ja": "圧倒的な"
+    },
+    {
+      "no": 1166,
+      "word": "abundant",
+      "meaning_ja": "豊富な"
+    },
+    {
+      "no": 1167,
+      "word": "selfish",
+      "meaning_ja": "利己的な"
+    },
+    {
+      "no": 1168,
+      "word": "ugly",
+      "meaning_ja": "みにくい"
+    },
+    {
+      "no": 1169,
+      "word": "racial",
+      "meaning_ja": "人種の"
+    },
+    {
+      "no": 1170,
+      "word": "prominent",
+      "meaning_ja": "有名な"
+    },
+    {
+      "no": 1171,
+      "word": "controversial",
+      "meaning_ja": "物議を呼ぶ"
+    },
+    {
+      "no": 1172,
+      "word": "federal",
+      "meaning_ja": "連邦の"
+    },
+    {
+      "no": 1173,
+      "word": "ridiculous",
+      "meaning_ja": "ばかげた"
+    },
+    {
+      "no": 1174,
+      "word": "imaginary",
+      "meaning_ja": "架空の"
+    },
+    {
+      "no": 1175,
+      "word": "harsh",
+      "meaning_ja": "厳しい"
+    },
+    {
+      "no": 1176,
+      "word": "random",
+      "meaning_ja": "無作為な"
+    },
+    {
+      "no": 1177,
+      "word": "adolescent",
+      "meaning_ja": "思春期の"
+    },
+    {
+      "no": 1178,
+      "word": "up-to-date",
+      "meaning_ja": "最新の"
+    },
+    {
+      "no": 1179,
+      "word": "liberal",
+      "meaning_ja": "自由主義の"
+    },
+    {
+      "no": 1180,
+      "word": "prior",
+      "meaning_ja": "前の"
+    },
+    {
+      "no": 1181,
+      "word": "moderate",
+      "meaning_ja": "適度な"
+    },
+    {
+      "no": 1182,
+      "word": "fluent",
+      "meaning_ja": "流ちょうな"
+    },
+    {
+      "no": 1183,
+      "word": "elaborate",
+      "meaning_ja": "手の込んだ"
+    },
+    {
+      "no": 1184,
+      "word": "incredible",
+      "meaning_ja": "信じられない"
+    },
+    {
+      "no": 1185,
+      "word": "radical",
+      "meaning_ja": "根本的な"
+    },
+    {
+      "no": 1186,
+      "word": "acid",
+      "meaning_ja": "酸性の"
+    },
+    {
+      "no": 1187,
+      "word": "deaf",
+      "meaning_ja": "耳が不自由な"
+    },
+    {
+      "no": 1188,
+      "word": "medieval",
+      "meaning_ja": "中世の"
+    },
+    {
+      "no": 1189,
+      "word": "ecological",
+      "meaning_ja": "生態"
+    },
+    {
+      "no": 1190,
+      "word": "slight",
+      "meaning_ja": "少しの"
+    },
+    {
+      "no": 1191,
+      "word": "ignorant",
+      "meaning_ja": "無知な"
+    },
+    {
+      "no": 1192,
+      "word": "cognitive",
+      "meaning_ja": "認知"
+    },
+    {
+      "no": 1193,
+      "word": "absolutely",
+      "meaning_ja": "絶対に"
+    },
+    {
+      "no": 1194,
+      "word": "virtually",
+      "meaning_ja": "ほとんど"
+    },
+    {
+      "no": 1195,
+      "word": "somewhat",
+      "meaning_ja": "多少"
+    },
+    {
+      "no": 1196,
+      "word": "merely",
+      "meaning_ja": "単に"
+    },
+    {
+      "no": 1197,
+      "word": "literally",
+      "meaning_ja": "文字通り"
+    },
+    {
+      "no": 1198,
+      "word": "seemingly",
+      "meaning_ja": "一見"
+    },
+    {
+      "no": 1199,
+      "word": "regardless",
+      "meaning_ja": "関係なく"
+    },
+    {
+      "no": 1200,
+      "word": "thoroughly",
+      "meaning_ja": "徹底的に"
+    },
+    {
+      "no": 1201,
+      "word": "submit",
+      "meaning_ja": "Aに服従する、提出する"
+    },
+    {
+      "no": 1202,
+      "word": "tempt",
+      "meaning_ja": "誘惑する、する気にさせる"
+    },
+    {
+      "no": 1203,
+      "word": "resign",
+      "meaning_ja": "辞職する"
+    },
+    {
+      "no": 1204,
+      "word": "conform",
+      "meaning_ja": "従う"
+    },
+    {
+      "no": 1205,
+      "word": "confine",
+      "meaning_ja": "限定する"
+    },
+    {
+      "no": 1206,
+      "word": "assemble",
+      "meaning_ja": "組み立てる"
+    },
+    {
+      "no": 1207,
+      "word": "dedicate",
+      "meaning_ja": "ささげる"
+    },
+    {
+      "no": 1208,
+      "word": "advocate",
+      "meaning_ja": "主張する"
+    },
+    {
+      "no": 1209,
+      "word": "thrive",
+      "meaning_ja": "繁栄する"
+    },
+    {
+      "no": 1210,
+      "word": "provoke",
+      "meaning_ja": "引き起こす"
+    },
+    {
+      "no": 1211,
+      "word": "dictate",
+      "meaning_ja": "命じる、要求する、決定する"
+    },
+    {
+      "no": 1212,
+      "word": "exploit",
+      "meaning_ja": "利用する、開発する"
+    },
+    {
+      "no": 1213,
+      "word": "surrender",
+      "meaning_ja": "降伏する"
+    },
+    {
+      "no": 1214,
+      "word": "reproduce",
+      "meaning_ja": "再生する、複製する、繁殖する[させる]"
+    },
+    {
+      "no": 1215,
+      "word": "acknowledge",
+      "meaning_ja": "認める"
+    },
+    {
+      "no": 1216,
+      "word": "swell",
+      "meaning_ja": "ふくらむ"
+    },
+    {
+      "no": 1217,
+      "word": "shed",
+      "meaning_ja": "落とす"
+    },
+    {
+      "no": 1218,
+      "word": "wind",
+      "meaning_ja": "曲がる"
+    },
+    {
+      "no": 1219,
+      "word": "cite",
+      "meaning_ja": "引き合いに出す"
+    },
+    {
+      "no": 1220,
+      "word": "digest",
+      "meaning_ja": "消化する"
+    },
+    {
+      "no": 1221,
+      "word": "skip",
+      "meaning_ja": "とばす、抜かす"
+    },
+    {
+      "no": 1222,
+      "word": "bind",
+      "meaning_ja": "縛る、束縛する"
+    },
+    {
+      "no": 1223,
+      "word": "dissolve",
+      "meaning_ja": "溶解する"
+    },
+    {
+      "no": 1224,
+      "word": "implement",
+      "meaning_ja": "実行する"
+    },
+    {
+      "no": 1225,
+      "word": "steer",
+      "meaning_ja": "操縦する"
+    },
+    {
+      "no": 1226,
+      "word": "congratulate",
+      "meaning_ja": "祝福する"
+    },
+    {
+      "no": 1227,
+      "word": "designate",
+      "meaning_ja": "指定する"
+    },
+    {
+      "no": 1228,
+      "word": "violate",
+      "meaning_ja": "破る、違反する"
+    },
+    {
+      "no": 1229,
+      "word": "presume",
+      "meaning_ja": "推定する、思う"
+    },
+    {
+      "no": 1230,
+      "word": "recruit",
+      "meaning_ja": "（新人を）入れる"
+    },
+    {
+      "no": 1231,
+      "word": "coincide",
+      "meaning_ja": "同時に起きる、重なる"
+    },
+    {
+      "no": 1232,
+      "word": "enforce",
+      "meaning_ja": "施行する"
+    },
+    {
+      "no": 1233,
+      "word": "displace",
+      "meaning_ja": "とってかわる、故郷から追い出す"
+    },
+    {
+      "no": 1234,
+      "word": "shrink",
+      "meaning_ja": "縮む、縮ませる、減る"
+    },
+    {
+      "no": 1235,
+      "word": "betray",
+      "meaning_ja": "裏切る、もらす"
+    },
+    {
+      "no": 1236,
+      "word": "comprise",
+      "meaning_ja": "構成される、構成する、占める"
+    },
+    {
+      "no": 1237,
+      "word": "indulge",
+      "meaning_ja": "ふける"
+    },
+    {
+      "no": 1238,
+      "word": "penetrate",
+      "meaning_ja": "入り込む"
+    },
+    {
+      "no": 1239,
+      "word": "devastate",
+      "meaning_ja": "壊滅させる"
+    },
+    {
+      "no": 1240,
+      "word": "plunge",
+      "meaning_ja": "突っ込む"
+    },
+    {
+      "no": 1241,
+      "word": "bounce",
+      "meaning_ja": "はね返る"
+    },
+    {
+      "no": 1242,
+      "word": "contradict",
+      "meaning_ja": "矛盾する"
+    },
+    {
+      "no": 1243,
+      "word": "prescribe",
+      "meaning_ja": "処方する"
+    },
+    {
+      "no": 1244,
+      "word": "oppress",
+      "meaning_ja": "しいたげる"
+    },
+    {
+      "no": 1245,
+      "word": "cherish",
+      "meaning_ja": "胸に抱く"
+    },
+    {
+      "no": 1246,
+      "word": "illuminate",
+      "meaning_ja": "照らす、解明する"
+    },
+    {
+      "no": 1247,
+      "word": "trigger",
+      "meaning_ja": "きっかけになる"
+    },
+    {
+      "no": 1248,
+      "word": "commute",
+      "meaning_ja": "通勤する、通学する"
+    },
+    {
+      "no": 1249,
+      "word": "induce",
+      "meaning_ja": "誘う"
+    },
+    {
+      "no": 1250,
+      "word": "utilize",
+      "meaning_ja": "利用する"
+    },
+    {
+      "no": 1251,
+      "word": "snap",
+      "meaning_ja": "ポキンと折れる、ポキンと折る"
+    },
+    {
+      "no": 1252,
+      "word": "donate",
+      "meaning_ja": "提供する"
+    },
+    {
+      "no": 1253,
+      "word": "hatch",
+      "meaning_ja": "（卵?ヒナ）かえす、かえる"
+    },
+    {
+      "no": 1254,
+      "word": "enclose",
+      "meaning_ja": "囲む"
+    },
+    {
+      "no": 1255,
+      "word": "prevail",
+      "meaning_ja": "普及している、広まる"
+    },
+    {
+      "no": 1256,
+      "word": "sigh",
+      "meaning_ja": "ため息をつく"
+    },
+    {
+      "no": 1257,
+      "word": "leak",
+      "meaning_ja": "漏れる、漏らす"
+    },
+    {
+      "no": 1258,
+      "word": "compel",
+      "meaning_ja": "強制する"
+    },
+    {
+      "no": 1259,
+      "word": "crush",
+      "meaning_ja": "押しつぶす"
+    },
+    {
+      "no": 1260,
+      "word": "comprehend",
+      "meaning_ja": "理解する"
+    },
+    {
+      "no": 1261,
+      "word": "negotiate",
+      "meaning_ja": "交渉する"
+    },
+    {
+      "no": 1262,
+      "word": "persist",
+      "meaning_ja": "持続する、残る"
+    },
+    {
+      "no": 1263,
+      "word": "multiply",
+      "meaning_ja": "増やす、増える、掛ける"
+    },
+    {
+      "no": 1264,
+      "word": "conceive",
+      "meaning_ja": "想像する"
+    },
+    {
+      "no": 1265,
+      "word": "compensate",
+      "meaning_ja": "埋め合わせる"
+    },
+    {
+      "no": 1266,
+      "word": "suspend",
+      "meaning_ja": "中止する、つるす"
+    },
+    {
+      "no": 1267,
+      "word": "stir",
+      "meaning_ja": "かきたてる"
+    },
+    {
+      "no": 1268,
+      "word": "soak",
+      "meaning_ja": "浸す、びしょぬれにする、吸収する"
+    },
+    {
+      "no": 1269,
+      "word": "refine",
+      "meaning_ja": "洗練する、磨きをかける"
+    },
+    {
+      "no": 1270,
+      "word": "arouse",
+      "meaning_ja": "刺激する、かき立てる"
+    },
+    {
+      "no": 1271,
+      "word": "precede",
+      "meaning_ja": "先行する"
+    },
+    {
+      "no": 1272,
+      "word": "render",
+      "meaning_ja": "OをCにする、変える"
+    },
+    {
+      "no": 1273,
+      "word": "mount",
+      "meaning_ja": "すえつける、乗る"
+    },
+    {
+      "no": 1274,
+      "word": "retreat",
+      "meaning_ja": "退く"
+    },
+    {
+      "no": 1275,
+      "word": "startle",
+      "meaning_ja": "驚かせる"
+    },
+    {
+      "no": 1276,
+      "word": "dare",
+      "meaning_ja": "する勇気がある"
+    },
+    {
+      "no": 1277,
+      "word": "sphere",
+      "meaning_ja": "領域、範囲"
+    },
+    {
+      "no": 1278,
+      "word": "sequence",
+      "meaning_ja": "連続、順番、順序"
+    },
+    {
+      "no": 1279,
+      "word": "deposit",
+      "meaning_ja": "預金、頭金、堆積物"
+    },
+    {
+      "no": 1280,
+      "word": "poll",
+      "meaning_ja": "世論調査、投票"
+    },
+    {
+      "no": 1281,
+      "word": "caution",
+      "meaning_ja": "用心"
+    },
+    {
+      "no": 1282,
+      "word": "rage",
+      "meaning_ja": "激怒、怒り"
+    },
+    {
+      "no": 1283,
+      "word": "formula",
+      "meaning_ja": "式、公式、方法、秘訣、解決策"
+    },
+    {
+      "no": 1284,
+      "word": "plot",
+      "meaning_ja": "筋、たくらみ、陰謀"
+    },
+    {
+      "no": 1285,
+      "word": "scope",
+      "meaning_ja": "範囲"
+    },
+    {
+      "no": 1286,
+      "word": "norm",
+      "meaning_ja": "規範"
+    },
+    {
+      "no": 1287,
+      "word": "disgust",
+      "meaning_ja": "嫌悪"
+    },
+    {
+      "no": 1288,
+      "word": "compromise",
+      "meaning_ja": "妥協"
+    },
+    {
+      "no": 1289,
+      "word": "supervisor",
+      "meaning_ja": "監督者"
+    },
+    {
+      "no": 1290,
+      "word": "paradox",
+      "meaning_ja": "逆説"
+    },
+    {
+      "no": 1291,
+      "word": "tissue",
+      "meaning_ja": "（生物の）組織；ティッシュペーパー"
+    },
+    {
+      "no": 1292,
+      "word": "breakdown",
+      "meaning_ja": "崩壊"
+    },
+    {
+      "no": 1293,
+      "word": "initiative",
+      "meaning_ja": "構想、主導権、"
+    },
+    {
+      "no": 1294,
+      "word": "fabric",
+      "meaning_ja": "織物、布"
+    },
+    {
+      "no": 1295,
+      "word": "publicity",
+      "meaning_ja": "宣伝、広告"
+    },
+    {
+      "no": 1296,
+      "word": "summit",
+      "meaning_ja": "頂上、頂点、首脳会議"
+    },
+    {
+      "no": 1297,
+      "word": "flock",
+      "meaning_ja": "群れ"
+    },
+    {
+      "no": 1298,
+      "word": "plague",
+      "meaning_ja": "疫病"
+    },
+    {
+      "no": 1299,
+      "word": "haste",
+      "meaning_ja": "急ぐこと"
+    },
+    {
+      "no": 1300,
+      "word": "nap",
+      "meaning_ja": "うたた寝"
+    },
+    {
+      "no": 1301,
+      "word": "ally",
+      "meaning_ja": "同盟国"
+    },
+    {
+      "no": 1302,
+      "word": "draft",
+      "meaning_ja": "下書き、草稿"
+    },
+    {
+      "no": 1303,
+      "word": "spectacle",
+      "meaning_ja": "光景"
+    },
+    {
+      "no": 1304,
+      "word": "premise",
+      "meaning_ja": "前提"
+    },
+    {
+      "no": 1305,
+      "word": "asset",
+      "meaning_ja": "財産"
+    },
+    {
+      "no": 1306,
+      "word": "lag",
+      "meaning_ja": "遅れ"
+    },
+    {
+      "no": 1307,
+      "word": "therapy",
+      "meaning_ja": "療法、治療法"
+    },
+    {
+      "no": 1308,
+      "word": "reception",
+      "meaning_ja": "もてなし"
+    },
+    {
+      "no": 1309,
+      "word": "compound",
+      "meaning_ja": "化合物"
+    },
+    {
+      "no": 1310,
+      "word": "blessing",
+      "meaning_ja": "ありがたいもの、恵み"
+    },
+    {
+      "no": 1311,
+      "word": "sensation",
+      "meaning_ja": "感覚、感じ"
+    },
+    {
+      "no": 1312,
+      "word": "recession",
+      "meaning_ja": "不景気、不況"
+    },
+    {
+      "no": 1313,
+      "word": "pole",
+      "meaning_ja": "棒、極"
+    },
+    {
+      "no": 1314,
+      "word": "outlook",
+      "meaning_ja": "態度、考え方、見通し、見込み"
+    },
+    {
+      "no": 1315,
+      "word": "endeavor",
+      "meaning_ja": "活動"
+    },
+    {
+      "no": 1316,
+      "word": "mercy",
+      "meaning_ja": "慈悲、情け"
+    },
+    {
+      "no": 1317,
+      "word": "counterpart",
+      "meaning_ja": "相当するもの"
+    },
+    {
+      "no": 1318,
+      "word": "session",
+      "meaning_ja": "期間、討論"
+    },
+    {
+      "no": 1319,
+      "word": "spectrum",
+      "meaning_ja": "変動範囲、領域"
+    },
+    {
+      "no": 1320,
+      "word": "junk",
+      "meaning_ja": "くず、がらくた"
+    },
+    {
+      "no": 1321,
+      "word": "worship",
+      "meaning_ja": "崇拝"
+    },
+    {
+      "no": 1322,
+      "word": "apt",
+      "meaning_ja": "しがちである、する傾向がある"
+    },
+    {
+      "no": 1323,
+      "word": "humble",
+      "meaning_ja": "謙虚な、粗末な"
+    },
+    {
+      "no": 1324,
+      "word": "entitled",
+      "meaning_ja": "得る権利がある、題された"
+    },
+    {
+      "no": 1325,
+      "word": "valid",
+      "meaning_ja": "妥当な、正当な"
+    },
+    {
+      "no": 1326,
+      "word": "faint",
+      "meaning_ja": "かすかな"
+    },
+    {
+      "no": 1327,
+      "word": "stiff",
+      "meaning_ja": "堅い"
+    },
+    {
+      "no": 1328,
+      "word": "obscure",
+      "meaning_ja": "わかりにくい"
+    },
+    {
+      "no": 1329,
+      "word": "fierce",
+      "meaning_ja": "激しい"
+    },
+    {
+      "no": 1330,
+      "word": "acute",
+      "meaning_ja": "（問題が）深刻な、（感覚・痛みが）鋭い"
+    },
+    {
+      "no": 1331,
+      "word": "idle",
+      "meaning_ja": "（仕事がなくて）何もしていない"
+    },
+    {
+      "no": 1332,
+      "word": "crude",
+      "meaning_ja": "粗末な、粗野な"
+    },
+    {
+      "no": 1333,
+      "word": "jealous",
+      "meaning_ja": "嫉妬深い、羨ましい"
+    },
+    {
+      "no": 1334,
+      "word": "pregnant",
+      "meaning_ja": "妊娠している"
+    },
+    {
+      "no": 1335,
+      "word": "liable",
+      "meaning_ja": "しがちである、可能性が高い"
+    },
+    {
+      "no": 1336,
+      "word": "stubborn",
+      "meaning_ja": "頑固な"
+    },
+    {
+      "no": 1337,
+      "word": "decent",
+      "meaning_ja": "まともな"
+    },
+    {
+      "no": 1338,
+      "word": "marvelous",
+      "meaning_ja": "驚くべき"
+    },
+    {
+      "no": 1339,
+      "word": "misleading",
+      "meaning_ja": "誤解を招く"
+    },
+    {
+      "no": 1340,
+      "word": "synthetic",
+      "meaning_ja": "合成の"
+    },
+    {
+      "no": 1341,
+      "word": "classical",
+      "meaning_ja": "クラシックの"
+    },
+    {
+      "no": 1342,
+      "word": "Muslim",
+      "meaning_ja": "イスラム教の"
+    },
+    {
+      "no": 1343,
+      "word": "anticipate",
+      "meaning_ja": "予想する"
+    },
+    {
+      "no": 1344,
+      "word": "rub",
+      "meaning_ja": "こする"
+    },
+    {
+      "no": 1345,
+      "word": "dispose",
+      "meaning_ja": "処理する"
+    },
+    {
+      "no": 1346,
+      "word": "refrain",
+      "meaning_ja": "控える"
+    },
+    {
+      "no": 1347,
+      "word": "accumulate",
+      "meaning_ja": "蓄積する"
+    },
+    {
+      "no": 1348,
+      "word": "boost",
+      "meaning_ja": "活気づける"
+    },
+    {
+      "no": 1349,
+      "word": "drag",
+      "meaning_ja": "引きずる"
+    },
+    {
+      "no": 1350,
+      "word": "revise",
+      "meaning_ja": "修正する"
+    },
+    {
+      "no": 1351,
+      "word": "scratch",
+      "meaning_ja": "かく"
+    },
+    {
+      "no": 1352,
+      "word": "roar",
+      "meaning_ja": "ほえる"
+    },
+    {
+      "no": 1353,
+      "word": "quote",
+      "meaning_ja": "引用する"
+    },
+    {
+      "no": 1354,
+      "word": "bloom",
+      "meaning_ja": "咲く"
+    },
+    {
+      "no": 1355,
+      "word": "insert",
+      "meaning_ja": "差し込む"
+    },
+    {
+      "no": 1356,
+      "word": "awaiting",
+      "meaning_ja": "待つ"
+    },
+    {
+      "no": 1357,
+      "word": "dread",
+      "meaning_ja": "恐れる"
+    },
+    {
+      "no": 1358,
+      "word": "conceal",
+      "meaning_ja": "隠す"
+    },
+    {
+      "no": 1359,
+      "word": "enrich",
+      "meaning_ja": "豊かにする"
+    },
+    {
+      "no": 1360,
+      "word": "cling",
+      "meaning_ja": "固執する"
+    },
+    {
+      "no": 1361,
+      "word": "surpass",
+      "meaning_ja": "まさる"
+    },
+    {
+      "no": 1362,
+      "word": "suppress",
+      "meaning_ja": "抑える"
+    },
+    {
+      "no": 1363,
+      "word": "portray",
+      "meaning_ja": "描く"
+    },
+    {
+      "no": 1364,
+      "word": "soaring",
+      "meaning_ja": "急上昇する"
+    },
+    {
+      "no": 1365,
+      "word": "drain",
+      "meaning_ja": "排出する"
+    },
+    {
+      "no": 1366,
+      "word": "glow",
+      "meaning_ja": "ボーッと光る"
+    },
+    {
+      "no": 1367,
+      "word": "migrate",
+      "meaning_ja": "移住する"
+    },
+    {
+      "no": 1368,
+      "word": "exclaim",
+      "meaning_ja": "叫ぶ"
+    },
+    {
+      "no": 1369,
+      "word": "exert",
+      "meaning_ja": "及ぼす"
+    },
+    {
+      "no": 1370,
+      "word": "disguise",
+      "meaning_ja": "隠す"
+    },
+    {
+      "no": 1371,
+      "word": "accelerate",
+      "meaning_ja": "加速する"
+    },
+    {
+      "no": 1372,
+      "word": "dwell",
+      "meaning_ja": "住む"
+    },
+    {
+      "no": 1373,
+      "word": "integrate",
+      "meaning_ja": "融けこませる"
+    },
+    {
+      "no": 1374,
+      "word": "weep",
+      "meaning_ja": "泣く"
+    },
+    {
+      "no": 1375,
+      "word": "reassure",
+      "meaning_ja": "安心させる"
+    },
+    {
+      "no": 1376,
+      "word": "crawl",
+      "meaning_ja": "はって進む"
+    },
+    {
+      "no": 1377,
+      "word": "restrain",
+      "meaning_ja": "抑制する"
+    },
+    {
+      "no": 1378,
+      "word": "resent",
+      "meaning_ja": "腹を立てる"
+    },
+    {
+      "no": 1379,
+      "word": "yell",
+      "meaning_ja": "大声で叫ぶ"
+    },
+    {
+      "no": 1380,
+      "word": "assess",
+      "meaning_ja": "評価する"
+    },
+    {
+      "no": 1381,
+      "word": "carve",
+      "meaning_ja": "彫る"
+    },
+    {
+      "no": 1382,
+      "word": "halt",
+      "meaning_ja": "止める"
+    },
+    {
+      "no": 1383,
+      "word": "inspect",
+      "meaning_ja": "検査する"
+    },
+    {
+      "no": 1384,
+      "word": "tackle",
+      "meaning_ja": "取り組む"
+    },
+    {
+      "no": 1385,
+      "word": "omit",
+      "meaning_ja": "省く"
+    },
+    {
+      "no": 1386,
+      "word": "chew",
+      "meaning_ja": "かむ"
+    },
+    {
+      "no": 1387,
+      "word": "resume",
+      "meaning_ja": "再開する"
+    },
+    {
+      "no": 1388,
+      "word": "mold",
+      "meaning_ja": "作る"
+    },
+    {
+      "no": 1389,
+      "word": "accommodate",
+      "meaning_ja": "収容できる"
+    },
+    {
+      "no": 1390,
+      "word": "erase",
+      "meaning_ja": "消す"
+    },
+    {
+      "no": 1391,
+      "word": "inferred",
+      "meaning_ja": "推量する"
+    },
+    {
+      "no": 1392,
+      "word": "revive",
+      "meaning_ja": "生き返らせる"
+    },
+    {
+      "no": 1393,
+      "word": "contemplate",
+      "meaning_ja": "考える"
+    },
+    {
+      "no": 1394,
+      "word": "rotate",
+      "meaning_ja": "回転する"
+    },
+    {
+      "no": 1395,
+      "word": "disrupt",
+      "meaning_ja": "かき乱す"
+    },
+    {
+      "no": 1396,
+      "word": "navigate",
+      "meaning_ja": "進路を決める"
+    },
+    {
+      "no": 1397,
+      "word": "ache",
+      "meaning_ja": "痛む"
+    },
+    {
+      "no": 1398,
+      "word": "discard",
+      "meaning_ja": "捨てる"
+    },
+    {
+      "no": 1399,
+      "word": "incorporate",
+      "meaning_ja": "取り入れる"
+    },
+    {
+      "no": 1400,
+      "word": "overtake",
+      "meaning_ja": "追い越す"
+    },
+    {
+      "no": 1401,
+      "word": "supplement",
+      "meaning_ja": "補う"
+    },
+    {
+      "no": 1402,
+      "word": "manipulate",
+      "meaning_ja": "操作する"
+    },
+    {
+      "no": 1403,
+      "word": "nourish",
+      "meaning_ja": "養う"
+    },
+    {
+      "no": 1404,
+      "word": "squeeze",
+      "meaning_ja": "しぼる"
+    },
+    {
+      "no": 1405,
+      "word": "depict",
+      "meaning_ja": "描く"
+    },
+    {
+      "no": 1406,
+      "word": "distract",
+      "meaning_ja": "そらす"
+    },
+    {
+      "no": 1407,
+      "word": "disclose",
+      "meaning_ja": "暴露する"
+    },
+    {
+      "no": 1408,
+      "word": "enroll",
+      "meaning_ja": "入学する"
+    },
+    {
+      "no": 1409,
+      "word": "nurture",
+      "meaning_ja": "育てる"
+    },
+    {
+      "no": 1410,
+      "word": "speculate",
+      "meaning_ja": "推測する"
+    },
+    {
+      "no": 1411,
+      "word": "prolong",
+      "meaning_ja": "延ばす"
+    },
+    {
+      "no": 1412,
+      "word": "execute",
+      "meaning_ja": "処刑する"
+    },
+    {
+      "no": 1413,
+      "word": "uncover",
+      "meaning_ja": "明らかにする"
+    },
+    {
+      "no": 1414,
+      "word": "tremble",
+      "meaning_ja": "震える"
+    },
+    {
+      "no": 1415,
+      "word": "seize",
+      "meaning_ja": "つかむ"
+    },
+    {
+      "no": 1416,
+      "word": "abolish",
+      "meaning_ja": "廃止する"
+    },
+    {
+      "no": 1417,
+      "word": "scold",
+      "meaning_ja": "しかる"
+    },
+    {
+      "no": 1418,
+      "word": "attain",
+      "meaning_ja": "達成する"
+    },
+    {
+      "no": 1419,
+      "word": "utter",
+      "meaning_ja": "発する"
+    },
+    {
+      "no": 1420,
+      "word": "flee",
+      "meaning_ja": "逃げる"
+    },
+    {
+      "no": 1421,
+      "word": "offending",
+      "meaning_ja": "怒らせる"
+    },
+    {
+      "no": 1422,
+      "word": "confess",
+      "meaning_ja": "告白する"
+    },
+    {
+      "no": 1423,
+      "word": "postpone",
+      "meaning_ja": "延期する"
+    },
+    {
+      "no": 1424,
+      "word": "drift",
+      "meaning_ja": "漂う"
+    },
+    {
+      "no": 1425,
+      "word": "weave",
+      "meaning_ja": "織る"
+    },
+    {
+      "no": 1426,
+      "word": "install",
+      "meaning_ja": "備えつける"
+    },
+    {
+      "no": 1427,
+      "word": "twist",
+      "meaning_ja": "ねじ曲げる"
+    },
+    {
+      "no": 1428,
+      "word": "extract",
+      "meaning_ja": "取り出す"
+    },
+    {
+      "no": 1429,
+      "word": "bump",
+      "meaning_ja": "ぶつかる"
+    },
+    {
+      "no": 1430,
+      "word": "despise",
+      "meaning_ja": "軽蔑する"
+    },
+    {
+      "no": 1431,
+      "word": "tolerate",
+      "meaning_ja": "我慢する"
+    },
+    {
+      "no": 1432,
+      "word": "boast",
+      "meaning_ja": "自慢する"
+    },
+    {
+      "no": 1433,
+      "word": "flourishing",
+      "meaning_ja": "栄えている"
+    },
+    {
+      "no": 1434,
+      "word": "disregard",
+      "meaning_ja": "無視する"
+    },
+    {
+      "no": 1435,
+      "word": "tease",
+      "meaning_ja": "からかう"
+    },
+    {
+      "no": 1436,
+      "word": "reinforce",
+      "meaning_ja": "強める"
+    },
+    {
+      "no": 1437,
+      "word": "strive",
+      "meaning_ja": "努力する"
+    },
+    {
+      "no": 1438,
+      "word": "coordinate",
+      "meaning_ja": "合わせる"
+    },
+    {
+      "no": 1439,
+      "word": "yawn",
+      "meaning_ja": "あくびをする"
+    },
+    {
+      "no": 1440,
+      "word": "hug",
+      "meaning_ja": "抱きしめる"
+    },
+    {
+      "no": 1441,
+      "word": "combat",
+      "meaning_ja": "戦う"
+    },
+    {
+      "no": 1442,
+      "word": "knit",
+      "meaning_ja": "編む"
+    },
+    {
+      "no": 1443,
+      "word": "fatigue",
+      "meaning_ja": "疲労"
+    },
+    {
+      "no": 1444,
+      "word": "fame",
+      "meaning_ja": "名声"
+    },
+    {
+      "no": 1445,
+      "word": "mess",
+      "meaning_ja": "めちゃくちゃ"
+    },
+    {
+      "no": 1446,
+      "word": "dignity",
+      "meaning_ja": "尊厳"
+    },
+    {
+      "no": 1447,
+      "word": "canal",
+      "meaning_ja": "運河"
+    },
+    {
+      "no": 1448,
+      "word": "drought",
+      "meaning_ja": "干ばつ"
+    },
+    {
+      "no": 1449,
+      "word": "despair",
+      "meaning_ja": "絶望"
+    },
+    {
+      "no": 1450,
+      "word": "interval",
+      "meaning_ja": "間隔"
+    },
+    {
+      "no": 1451,
+      "word": "luggage",
+      "meaning_ja": "荷物"
+    },
+    {
+      "no": 1452,
+      "word": "behalf",
+      "meaning_ja": "代表して"
+    },
+    {
+      "no": 1453,
+      "word": "impulse",
+      "meaning_ja": "衝動"
+    },
+    {
+      "no": 1454,
+      "word": "debris",
+      "meaning_ja": "破片"
+    },
+    {
+      "no": 1455,
+      "word": "beast",
+      "meaning_ja": "野獣"
+    },
+    {
+      "no": 1456,
+      "word": "superstition",
+      "meaning_ja": "迷信"
+    },
+    {
+      "no": 1457,
+      "word": "illusion",
+      "meaning_ja": "幻想、錯覚"
+    },
+    {
+      "no": 1458,
+      "word": "thread",
+      "meaning_ja": "糸"
+    },
+    {
+      "no": 1459,
+      "word": "intake",
+      "meaning_ja": "摂取量"
+    },
+    {
+      "no": 1460,
+      "word": "feast",
+      "meaning_ja": "宴会"
+    },
+    {
+      "no": 1461,
+      "word": "transition",
+      "meaning_ja": "移り変わり"
+    },
+    {
+      "no": 1462,
+      "word": "misery",
+      "meaning_ja": "悲惨さ"
+    },
+    {
+      "no": 1463,
+      "word": "radiation",
+      "meaning_ja": "放射線"
+    },
+    {
+      "no": 1464,
+      "word": "log",
+      "meaning_ja": "丸太"
+    },
+    {
+      "no": 1465,
+      "word": "consensus",
+      "meaning_ja": "合意"
+    },
+    {
+      "no": 1466,
+      "word": "deed",
+      "meaning_ja": "行い"
+    },
+    {
+      "no": 1467,
+      "word": "proverb",
+      "meaning_ja": "ことわざ"
+    },
+    {
+      "no": 1468,
+      "word": "compliment",
+      "meaning_ja": "ほめ言葉"
+    },
+    {
+      "no": 1469,
+      "word": "flame",
+      "meaning_ja": "炎"
+    },
+    {
+      "no": 1470,
+      "word": "anniversary",
+      "meaning_ja": "記念日"
+    },
+    {
+      "no": 1471,
+      "word": "conscience",
+      "meaning_ja": "良心"
+    },
+    {
+      "no": 1472,
+      "word": "expedition",
+      "meaning_ja": "探検"
+    },
+    {
+      "no": 1473,
+      "word": "offspring",
+      "meaning_ja": "子孫"
+    },
+    {
+      "no": 1474,
+      "word": "allowance",
+      "meaning_ja": "こづかい"
+    },
+    {
+      "no": 1475,
+      "word": "headline",
+      "meaning_ja": "大見出し"
+    },
+    {
+      "no": 1476,
+      "word": "treaty",
+      "meaning_ja": "条約"
+    },
+    {
+      "no": 1477,
+      "word": "monument",
+      "meaning_ja": "記念碑"
+    },
+    {
+      "no": 1478,
+      "word": "worm",
+      "meaning_ja": "虫"
+    },
+    {
+      "no": 1479,
+      "word": "remedy",
+      "meaning_ja": "治療法"
+    },
+    {
+      "no": 1480,
+      "word": "encyclopedia",
+      "meaning_ja": "百科事典"
+    },
+    {
+      "no": 1481,
+      "word": "glimpse",
+      "meaning_ja": "ちらり"
+    },
+    {
+      "no": 1482,
+      "word": "personnel",
+      "meaning_ja": "職員"
+    },
+    {
+      "no": 1483,
+      "word": "triumph",
+      "meaning_ja": "勝利"
+    },
+    {
+      "no": 1484,
+      "word": "arithmetic",
+      "meaning_ja": "算数"
+    },
+    {
+      "no": 1485,
+      "word": "self-esteem",
+      "meaning_ja": "自尊心"
+    },
+    {
+      "no": 1486,
+      "word": "microbe",
+      "meaning_ja": "微生物"
+    },
+    {
+      "no": 1487,
+      "word": "odds",
+      "meaning_ja": "可能性"
+    },
+    {
+      "no": 1488,
+      "word": "chaos",
+      "meaning_ja": "混沌"
+    },
+    {
+      "no": 1489,
+      "word": "destiny",
+      "meaning_ja": "運命"
+    },
+    {
+      "no": 1490,
+      "word": "diameter",
+      "meaning_ja": "直径"
+    },
+    {
+      "no": 1491,
+      "word": "lottery",
+      "meaning_ja": "宝くじ"
+    },
+    {
+      "no": 1492,
+      "word": "souvenir",
+      "meaning_ja": "みやげ物"
+    },
+    {
+      "no": 1493,
+      "word": "trail",
+      "meaning_ja": "小道"
+    },
+    {
+      "no": 1494,
+      "word": "ratio",
+      "meaning_ja": "比率"
+    },
+    {
+      "no": 1495,
+      "word": "sword",
+      "meaning_ja": "剣"
+    },
+    {
+      "no": 1496,
+      "word": "whistle",
+      "meaning_ja": "笛"
+    },
+    {
+      "no": 1497,
+      "word": "sentiment",
+      "meaning_ja": "感情"
+    },
+    {
+      "no": 1498,
+      "word": "chore",
+      "meaning_ja": "雑用"
+    },
+    {
+      "no": 1499,
+      "word": "courtesy",
+      "meaning_ja": "礼儀"
+    },
+    {
+      "no": 1500,
+      "word": "mayor",
+      "meaning_ja": "市長"
+    },
+    {
+      "no": 1501,
+      "word": "surveillance",
+      "meaning_ja": "監視、見張り"
+    },
+    {
+      "no": 1502,
+      "word": "trash",
+      "meaning_ja": "ごみ"
+    },
+    {
+      "no": 1503,
+      "word": "prestige",
+      "meaning_ja": "名声"
+    },
+    {
+      "no": 1504,
+      "word": "headquarters",
+      "meaning_ja": "本部、本社"
+    },
+    {
+      "no": 1505,
+      "word": "wilderness",
+      "meaning_ja": "荒野"
+    },
+    {
+      "no": 1506,
+      "word": "orbit",
+      "meaning_ja": "軌道"
+    },
+    {
+      "no": 1507,
+      "word": "bias",
+      "meaning_ja": "偏見"
+    },
+    {
+      "no": 1508,
+      "word": "republic",
+      "meaning_ja": "共和国"
+    },
+    {
+      "no": 1509,
+      "word": "bargain",
+      "meaning_ja": "掘り出し物"
+    },
+    {
+      "no": 1510,
+      "word": "domain",
+      "meaning_ja": "領域"
+    },
+    {
+      "no": 1511,
+      "word": "fragment",
+      "meaning_ja": "破片"
+    },
+    {
+      "no": 1512,
+      "word": "galaxy",
+      "meaning_ja": "星雲"
+    },
+    {
+      "no": 1513,
+      "word": "lap",
+      "meaning_ja": "ひざ"
+    },
+    {
+      "no": 1514,
+      "word": "deadline",
+      "meaning_ja": "締め切り"
+    },
+    {
+      "no": 1515,
+      "word": "bullet",
+      "meaning_ja": "弾丸"
+    },
+    {
+      "no": 1516,
+      "word": "pedestrian",
+      "meaning_ja": "歩行者"
+    },
+    {
+      "no": 1517,
+      "word": "wit",
+      "meaning_ja": "機知"
+    },
+    {
+      "no": 1518,
+      "word": "nuisance",
+      "meaning_ja": "迷惑"
+    },
+    {
+      "no": 1519,
+      "word": "criteria",
+      "meaning_ja": "基準"
+    },
+    {
+      "no": 1520,
+      "word": "hardship",
+      "meaning_ja": "苦難"
+    },
+    {
+      "no": 1521,
+      "word": "glory",
+      "meaning_ja": "栄光"
+    },
+    {
+      "no": 1522,
+      "word": "pavement",
+      "meaning_ja": "歩道"
+    },
+    {
+      "no": 1523,
+      "word": "navy",
+      "meaning_ja": "海軍"
+    },
+    {
+      "no": 1524,
+      "word": "script",
+      "meaning_ja": "台本"
+    },
+    {
+      "no": 1525,
+      "word": "pension",
+      "meaning_ja": "年金"
+    },
+    {
+      "no": 1526,
+      "word": "province",
+      "meaning_ja": "州"
+    },
+    {
+      "no": 1527,
+      "word": "surplus",
+      "meaning_ja": "余剰"
+    },
+    {
+      "no": 1528,
+      "word": "moisture",
+      "meaning_ja": "水分"
+    },
+    {
+      "no": 1529,
+      "word": "patch",
+      "meaning_ja": "あて布"
+    },
+    {
+      "no": 1530,
+      "word": "altitude",
+      "meaning_ja": "高度、標高"
+    },
+    {
+      "no": 1531,
+      "word": "thermometer",
+      "meaning_ja": "温度計"
+    },
+    {
+      "no": 1532,
+      "word": "tuition",
+      "meaning_ja": "授業料"
+    },
+    {
+      "no": 1533,
+      "word": "troop",
+      "meaning_ja": "軍隊"
+    },
+    {
+      "no": 1534,
+      "word": "primate",
+      "meaning_ja": "霊長類"
+    },
+    {
+      "no": 1535,
+      "word": "flaw",
+      "meaning_ja": "欠陥"
+    },
+    {
+      "no": 1536,
+      "word": "nephew",
+      "meaning_ja": "甥"
+    },
+    {
+      "no": 1537,
+      "word": "garment",
+      "meaning_ja": "衣服、衣類"
+    },
+    {
+      "no": 1538,
+      "word": "diagnosis",
+      "meaning_ja": "診断"
+    },
+    {
+      "no": 1539,
+      "word": "commerce",
+      "meaning_ja": "商業"
+    },
+    {
+      "no": 1540,
+      "word": "antiquity",
+      "meaning_ja": "古代、古物"
+    },
+    {
+      "no": 1541,
+      "word": "fraction",
+      "meaning_ja": "ほんの一部"
+    },
+    {
+      "no": 1542,
+      "word": "irony",
+      "meaning_ja": "皮肉"
+    },
+    {
+      "no": 1543,
+      "word": "nightmare",
+      "meaning_ja": "悪夢"
+    },
+    {
+      "no": 1544,
+      "word": "defect",
+      "meaning_ja": "欠陥"
+    },
+    {
+      "no": 1545,
+      "word": "certificate",
+      "meaning_ja": "証明書"
+    },
+    {
+      "no": 1546,
+      "word": "decay",
+      "meaning_ja": "腐敗"
+    },
+    {
+      "no": 1547,
+      "word": "erosion",
+      "meaning_ja": "浸食"
+    },
+    {
+      "no": 1548,
+      "word": "recipe",
+      "meaning_ja": "秘けつ"
+    },
+    {
+      "no": 1549,
+      "word": "skeleton",
+      "meaning_ja": "骨格"
+    },
+    {
+      "no": 1550,
+      "word": "grace",
+      "meaning_ja": "優雅さ"
+    },
+    {
+      "no": 1551,
+      "word": "landmark",
+      "meaning_ja": "名所"
+    },
+    {
+      "no": 1552,
+      "word": "dementia",
+      "meaning_ja": "認知症"
+    },
+    {
+      "no": 1553,
+      "word": "flesh",
+      "meaning_ja": "肉"
+    },
+    {
+      "no": 1554,
+      "word": "collision",
+      "meaning_ja": "衝突、対立"
+    },
+    {
+      "no": 1555,
+      "word": "hazard",
+      "meaning_ja": "危険なもの"
+    },
+    {
+      "no": 1556,
+      "word": "tomb",
+      "meaning_ja": "墓"
+    },
+    {
+      "no": 1557,
+      "word": "injection",
+      "meaning_ja": "注射"
+    },
+    {
+      "no": 1558,
+      "word": "breakthrough",
+      "meaning_ja": "飛躍的進歩"
+    },
+    {
+      "no": 1559,
+      "word": "leather",
+      "meaning_ja": "革"
+    },
+    {
+      "no": 1560,
+      "word": "jewelry",
+      "meaning_ja": "宝石"
+    },
+    {
+      "no": 1561,
+      "word": "cue",
+      "meaning_ja": "合図"
+    },
+    {
+      "no": 1562,
+      "word": "ambulance",
+      "meaning_ja": "救急車"
+    },
+    {
+      "no": 1563,
+      "word": "estate",
+      "meaning_ja": "不動産"
+    },
+    {
+      "no": 1564,
+      "word": "commodity",
+      "meaning_ja": "商品"
+    },
+    {
+      "no": 1565,
+      "word": "departure",
+      "meaning_ja": "出発"
+    },
+    {
+      "no": 1566,
+      "word": "phase",
+      "meaning_ja": "段階"
+    },
+    {
+      "no": 1567,
+      "word": "thief",
+      "meaning_ja": "泥棒"
+    },
+    {
+      "no": 1568,
+      "word": "saint",
+      "meaning_ja": "聖"
+    },
+    {
+      "no": 1569,
+      "word": "sculpture",
+      "meaning_ja": "彫刻"
+    },
+    {
+      "no": 1570,
+      "word": "grief",
+      "meaning_ja": "悲しみ"
+    },
+    {
+      "no": 1571,
+      "word": "lane",
+      "meaning_ja": "車線"
+    },
+    {
+      "no": 1572,
+      "word": "predator",
+      "meaning_ja": "捕食動物"
+    },
+    {
+      "no": 1573,
+      "word": "fluid",
+      "meaning_ja": "流体"
+    },
+    {
+      "no": 1574,
+      "word": "incentive",
+      "meaning_ja": "はげみ"
+    },
+    {
+      "no": 1575,
+      "word": "bride",
+      "meaning_ja": "花嫁"
+    },
+    {
+      "no": 1576,
+      "word": "intervention",
+      "meaning_ja": "介入"
+    },
+    {
+      "no": 1577,
+      "word": "margin",
+      "meaning_ja": "差"
+    },
+    {
+      "no": 1578,
+      "word": "biography",
+      "meaning_ja": "伝記"
+    },
+    {
+      "no": 1579,
+      "word": "consent",
+      "meaning_ja": "同意"
+    },
+    {
+      "no": 1580,
+      "word": "volcano",
+      "meaning_ja": "火山"
+    },
+    {
+      "no": 1581,
+      "word": "rebel",
+      "meaning_ja": "反逆者"
+    },
+    {
+      "no": 1582,
+      "word": "metaphor",
+      "meaning_ja": "比喩"
+    },
+    {
+      "no": 1583,
+      "word": "legislation",
+      "meaning_ja": "法律"
+    },
+    {
+      "no": 1584,
+      "word": "lightning",
+      "meaning_ja": "雷"
+    },
+    {
+      "no": 1585,
+      "word": "pesticide",
+      "meaning_ja": "殺虫剤"
+    },
+    {
+      "no": 1586,
+      "word": "column",
+      "meaning_ja": "コラム"
+    },
+    {
+      "no": 1587,
+      "word": "rumor",
+      "meaning_ja": "うわさ"
+    },
+    {
+      "no": 1588,
+      "word": "dust",
+      "meaning_ja": "ほこり"
+    },
+    {
+      "no": 1589,
+      "word": "dialogue",
+      "meaning_ja": "対話"
+    },
+    {
+      "no": 1590,
+      "word": "kindergarten",
+      "meaning_ja": "幼稚園"
+    },
+    {
+      "no": 1591,
+      "word": "diabetes",
+      "meaning_ja": "糖尿病"
+    },
+    {
+      "no": 1592,
+      "word": "obesity",
+      "meaning_ja": "肥満"
+    },
+    {
+      "no": 1593,
+      "word": "patent",
+      "meaning_ja": "特許"
+    },
+    {
+      "no": 1594,
+      "word": "chapter",
+      "meaning_ja": "章"
+    },
+    {
+      "no": 1595,
+      "word": "palace",
+      "meaning_ja": "宮殿"
+    },
+    {
+      "no": 1596,
+      "word": "laundry",
+      "meaning_ja": "洗濯"
+    },
+    {
+      "no": 1597,
+      "word": "ward",
+      "meaning_ja": "病棟"
+    },
+    {
+      "no": 1598,
+      "word": "outbreak",
+      "meaning_ja": "ぼっ発"
+    },
+    {
+      "no": 1599,
+      "word": "equation",
+      "meaning_ja": "方程式"
+    },
+    {
+      "no": 1600,
+      "word": "archaeologist",
+      "meaning_ja": "考古学者"
+    },
+    {
+      "no": 1601,
+      "word": "corruption",
+      "meaning_ja": "腐敗"
+    },
+    {
+      "no": 1602,
+      "word": "germ",
+      "meaning_ja": "細菌"
+    },
+    {
+      "no": 1603,
+      "word": "revenue",
+      "meaning_ja": "収入"
+    },
+    {
+      "no": 1604,
+      "word": "spouse",
+      "meaning_ja": "配偶者"
+    },
+    {
+      "no": 1605,
+      "word": "epidemic",
+      "meaning_ja": "流行"
+    },
+    {
+      "no": 1606,
+      "word": "mortality",
+      "meaning_ja": "死亡"
+    },
+    {
+      "no": 1607,
+      "word": "syndrome",
+      "meaning_ja": "症候群"
+    },
+    {
+      "no": 1608,
+      "word": "retail",
+      "meaning_ja": "小売り"
+    },
+    {
+      "no": 1609,
+      "word": "dose",
+      "meaning_ja": "量"
+    },
+    {
+      "no": 1610,
+      "word": "beverage",
+      "meaning_ja": "飲み物"
+    },
+    {
+      "no": 1611,
+      "word": "metabolism",
+      "meaning_ja": "新陳代謝"
+    },
+    {
+      "no": 1612,
+      "word": "hybrid",
+      "meaning_ja": "交配種"
+    },
+    {
+      "no": 1613,
+      "word": "scent",
+      "meaning_ja": "香り"
+    },
+    {
+      "no": 1614,
+      "word": "inflammation",
+      "meaning_ja": "炎症"
+    },
+    {
+      "no": 1615,
+      "word": "pill",
+      "meaning_ja": "薬"
+    },
+    {
+      "no": 1616,
+      "word": "grave",
+      "meaning_ja": "重大な"
+    },
+    {
+      "no": 1617,
+      "word": "fertile",
+      "meaning_ja": "肥えた"
+    },
+    {
+      "no": 1618,
+      "word": "hostile",
+      "meaning_ja": "反感を持つ"
+    },
+    {
+      "no": 1619,
+      "word": "indispensable",
+      "meaning_ja": "不可欠な"
+    },
+    {
+      "no": 1620,
+      "word": "oriented",
+      "meaning_ja": "志向の"
+    },
+    {
+      "no": 1621,
+      "word": "splendid",
+      "meaning_ja": "すばらしい"
+    },
+    {
+      "no": 1622,
+      "word": "competent",
+      "meaning_ja": "有能な"
+    },
+    {
+      "no": 1623,
+      "word": "supreme",
+      "meaning_ja": "最高の"
+    },
+    {
+      "no": 1624,
+      "word": "straightforward",
+      "meaning_ja": "わかりやすい"
+    },
+    {
+      "no": 1625,
+      "word": "sacred",
+      "meaning_ja": "聖"
+    },
+    {
+      "no": 1626,
+      "word": "bold",
+      "meaning_ja": "大胆な"
+    },
+    {
+      "no": 1627,
+      "word": "uneasy",
+      "meaning_ja": "不安な"
+    },
+    {
+      "no": 1628,
+      "word": "neat",
+      "meaning_ja": "きちんとした"
+    },
+    {
+      "no": 1629,
+      "word": "shallow",
+      "meaning_ja": "浅い"
+    },
+    {
+      "no": 1630,
+      "word": "fake",
+      "meaning_ja": "偽物の"
+    },
+    {
+      "no": 1631,
+      "word": "superficial",
+      "meaning_ja": "表面的な"
+    },
+    {
+      "no": 1632,
+      "word": "absurd",
+      "meaning_ja": "ばかげた"
+    },
+    {
+      "no": 1633,
+      "word": "fragile",
+      "meaning_ja": "壊れやすい"
+    },
+    {
+      "no": 1634,
+      "word": "respectable",
+      "meaning_ja": "ちゃんとした"
+    },
+    {
+      "no": 1635,
+      "word": "magnificent",
+      "meaning_ja": "すばらしい"
+    },
+    {
+      "no": 1636,
+      "word": "infinite",
+      "meaning_ja": "無限の"
+    },
+    {
+      "no": 1637,
+      "word": "comprehensive",
+      "meaning_ja": "包括的な"
+    },
+    {
+      "no": 1638,
+      "word": "steep",
+      "meaning_ja": "険しい"
+    },
+    {
+      "no": 1639,
+      "word": "gross",
+      "meaning_ja": "総"
+    },
+    {
+      "no": 1640,
+      "word": "subsequent",
+      "meaning_ja": "次に起こる"
+    },
+    {
+      "no": 1641,
+      "word": "sincere",
+      "meaning_ja": "心からの"
+    },
+    {
+      "no": 1642,
+      "word": "toxic",
+      "meaning_ja": "有毒な"
+    },
+    {
+      "no": 1643,
+      "word": "neutral",
+      "meaning_ja": "中立の"
+    },
+    {
+      "no": 1644,
+      "word": "diligent",
+      "meaning_ja": "勤勉な"
+    },
+    {
+      "no": 1645,
+      "word": "sore",
+      "meaning_ja": "痛い"
+    },
+    {
+      "no": 1646,
+      "word": "contaminated",
+      "meaning_ja": "汚染された"
+    },
+    {
+      "no": 1647,
+      "word": "ambiguous",
+      "meaning_ja": "あいまいな"
+    },
+    {
+      "no": 1648,
+      "word": "oral",
+      "meaning_ja": "口述の"
+    },
+    {
+      "no": 1649,
+      "word": "restless",
+      "meaning_ja": "落ち着かない"
+    },
+    {
+      "no": 1650,
+      "word": "rotten",
+      "meaning_ja": "腐った"
+    },
+    {
+      "no": 1651,
+      "word": "vigorous",
+      "meaning_ja": "精力的な"
+    },
+    {
+      "no": 1652,
+      "word": "immense",
+      "meaning_ja": "莫大な"
+    },
+    {
+      "no": 1653,
+      "word": "metropolitan",
+      "meaning_ja": "大都市の"
+    },
+    {
+      "no": 1654,
+      "word": "punctual",
+      "meaning_ja": "時間をきっちり守る"
+    },
+    {
+      "no": 1655,
+      "word": "solitary",
+      "meaning_ja": "孤独な"
+    },
+    {
+      "no": 1656,
+      "word": "collective",
+      "meaning_ja": "集団"
+    },
+    {
+      "no": 1657,
+      "word": "diplomatic",
+      "meaning_ja": "外交の"
+    },
+    {
+      "no": 1658,
+      "word": "nasty",
+      "meaning_ja": "不快な"
+    },
+    {
+      "no": 1659,
+      "word": "helpless",
+      "meaning_ja": "無力な"
+    },
+    {
+      "no": 1660,
+      "word": "explicit",
+      "meaning_ja": "明確な、はっきりした"
+    },
+    {
+      "no": 1661,
+      "word": "bankrupt",
+      "meaning_ja": "破産した"
+    },
+    {
+      "no": 1662,
+      "word": "eternal",
+      "meaning_ja": "永遠の"
+    },
+    {
+      "no": 1663,
+      "word": "sole",
+      "meaning_ja": "唯一の"
+    },
+    {
+      "no": 1664,
+      "word": "sour",
+      "meaning_ja": "すっぱい"
+    },
+    {
+      "no": 1665,
+      "word": "notable",
+      "meaning_ja": "注目すべき"
+    },
+    {
+      "no": 1666,
+      "word": "affluent",
+      "meaning_ja": "裕福な"
+    },
+    {
+      "no": 1667,
+      "word": "naked",
+      "meaning_ja": "裸の"
+    },
+    {
+      "no": 1668,
+      "word": "vocal",
+      "meaning_ja": "発声"
+    },
+    {
+      "no": 1669,
+      "word": "feminine",
+      "meaning_ja": "女性の"
+    },
+    {
+      "no": 1670,
+      "word": "vacant",
+      "meaning_ja": "空いている"
+    },
+    {
+      "no": 1671,
+      "word": "exotic",
+      "meaning_ja": "外来の"
+    },
+    {
+      "no": 1672,
+      "word": "rigid",
+      "meaning_ja": "厳格な"
+    },
+    {
+      "no": 1673,
+      "word": "humid",
+      "meaning_ja": "蒸し暑い"
+    },
+    {
+      "no": 1674,
+      "word": "outstanding",
+      "meaning_ja": "傑出した"
+    },
+    {
+      "no": 1675,
+      "word": "addicted",
+      "meaning_ja": "中毒である"
+    },
+    {
+      "no": 1676,
+      "word": "vulnerable",
+      "meaning_ja": "受けやすい"
+    },
+    {
+      "no": 1677,
+      "word": "spontaneous",
+      "meaning_ja": "自然に起こる"
+    },
+    {
+      "no": 1678,
+      "word": "greedy",
+      "meaning_ja": "貪欲な"
+    },
+    {
+      "no": 1679,
+      "word": "trivial",
+      "meaning_ja": "ささいな"
+    },
+    {
+      "no": 1680,
+      "word": "per capita",
+      "meaning_ja": "一人当たりの"
+    },
+    {
+      "no": 1681,
+      "word": "inherent",
+      "meaning_ja": "元から伴う"
+    },
+    {
+      "no": 1682,
+      "word": "promising",
+      "meaning_ja": "前途有望な"
+    },
+    {
+      "no": 1683,
+      "word": "physiological",
+      "meaning_ja": "生理的な"
+    },
+    {
+      "no": 1684,
+      "word": "clinical",
+      "meaning_ja": "臨床"
+    },
+    {
+      "no": 1685,
+      "word": "chronic",
+      "meaning_ja": "慢性の"
+    },
+    {
+      "no": 1686,
+      "word": "geological",
+      "meaning_ja": "地質学的な"
+    },
+    {
+      "no": 1687,
+      "word": "countless",
+      "meaning_ja": "無数の"
+    },
+    {
+      "no": 1688,
+      "word": "innate",
+      "meaning_ja": "先天的な"
+    },
+    {
+      "no": 1689,
+      "word": "alert",
+      "meaning_ja": "用心する"
+    },
+    {
+      "no": 1690,
+      "word": "autonomous",
+      "meaning_ja": "自動運転"
+    },
+    {
+      "no": 1691,
+      "word": "simultaneously",
+      "meaning_ja": "同時に"
+    },
+    {
+      "no": 1692,
+      "word": "utterly",
+      "meaning_ja": "まったく"
+    },
+    {
+      "no": 1693,
+      "word": "drastically",
+      "meaning_ja": "劇的に"
+    },
+    {
+      "no": 1694,
+      "word": "necessarily",
+      "meaning_ja": "必ずしも"
+    },
+    {
+      "no": 1695,
+      "word": "thereby",
+      "meaning_ja": "そうすることで"
+    },
+    {
+      "no": 1696,
+      "word": "frankly",
+      "meaning_ja": "率直に"
+    },
+    {
+      "no": 1697,
+      "word": "namely",
+      "meaning_ja": "すなわち"
+    },
+    {
+      "no": 1698,
+      "word": "hence",
+      "meaning_ja": "だから"
+    },
+    {
+      "no": 1699,
+      "word": "via",
+      "meaning_ja": "経由で"
+    },
+    {
+      "no": 1700,
+      "word": "owing",
+      "meaning_ja": "のために"
+    },
+    {
+      "no": 1701,
+      "word": "clarify",
+      "meaning_ja": "明らかにする"
+    },
+    {
+      "no": 1702,
+      "word": "smash",
+      "meaning_ja": "粉々に砕く"
+    },
+    {
+      "no": 1703,
+      "word": "mourn",
+      "meaning_ja": "悲しむ"
+    },
+    {
+      "no": 1704,
+      "word": "summon",
+      "meaning_ja": "呼ぶ"
+    },
+    {
+      "no": 1705,
+      "word": "shatter",
+      "meaning_ja": "粉々にする"
+    },
+    {
+      "no": 1706,
+      "word": "linger",
+      "meaning_ja": "残る"
+    },
+    {
+      "no": 1707,
+      "word": "lament",
+      "meaning_ja": "嘆く"
+    },
+    {
+      "no": 1708,
+      "word": "endowed",
+      "meaning_ja": "恵まれる"
+    },
+    {
+      "no": 1709,
+      "word": "rejoice",
+      "meaning_ja": "喜ぶ"
+    },
+    {
+      "no": 1710,
+      "word": "allocate",
+      "meaning_ja": "配分する"
+    },
+    {
+      "no": 1711,
+      "word": "slap",
+      "meaning_ja": "ピシャリと打つ"
+    },
+    {
+      "no": 1712,
+      "word": "contend",
+      "meaning_ja": "主張する"
+    },
+    {
+      "no": 1713,
+      "word": "swear",
+      "meaning_ja": "誓う"
+    },
+    {
+      "no": 1714,
+      "word": "discern",
+      "meaning_ja": "識別する"
+    },
+    {
+      "no": 1715,
+      "word": "degrade",
+      "meaning_ja": "悪化させる"
+    },
+    {
+      "no": 1716,
+      "word": "erect",
+      "meaning_ja": "築く"
+    },
+    {
+      "no": 1717,
+      "word": "testify",
+      "meaning_ja": "証言する"
+    },
+    {
+      "no": 1718,
+      "word": "spur",
+      "meaning_ja": "駆りたてる"
+    },
+    {
+      "no": 1719,
+      "word": "roam",
+      "meaning_ja": "歩き回る"
+    },
+    {
+      "no": 1720,
+      "word": "frown",
+      "meaning_ja": "まゆをひそめる"
+    },
+    {
+      "no": 1721,
+      "word": "lure",
+      "meaning_ja": "呼び込む"
+    },
+    {
+      "no": 1722,
+      "word": "defy",
+      "meaning_ja": "逆らう"
+    },
+    {
+      "no": 1723,
+      "word": "stroll",
+      "meaning_ja": "ぶらつく"
+    },
+    {
+      "no": 1724,
+      "word": "rattle",
+      "meaning_ja": "がたがた鳴らす"
+    },
+    {
+      "no": 1725,
+      "word": "reconcile",
+      "meaning_ja": "調和させる"
+    },
+    {
+      "no": 1726,
+      "word": "blur",
+      "meaning_ja": "ぼやかす"
+    },
+    {
+      "no": 1727,
+      "word": "soothe",
+      "meaning_ja": "なだめる"
+    },
+    {
+      "no": 1728,
+      "word": "impair",
+      "meaning_ja": "低下させる"
+    },
+    {
+      "no": 1729,
+      "word": "comply",
+      "meaning_ja": "従う"
+    },
+    {
+      "no": 1730,
+      "word": "pierce",
+      "meaning_ja": "穴をあける"
+    },
+    {
+      "no": 1731,
+      "word": "stumble",
+      "meaning_ja": "つまずく"
+    },
+    {
+      "no": 1732,
+      "word": "hinder",
+      "meaning_ja": "さまたげる"
+    },
+    {
+      "no": 1733,
+      "word": "mock",
+      "meaning_ja": "あざける"
+    },
+    {
+      "no": 1734,
+      "word": "embody",
+      "meaning_ja": "具現する"
+    },
+    {
+      "no": 1735,
+      "word": "stalk",
+      "meaning_ja": "忍び寄る"
+    },
+    {
+      "no": 1736,
+      "word": "proclaim",
+      "meaning_ja": "宣言する"
+    },
+    {
+      "no": 1737,
+      "word": "applaud",
+      "meaning_ja": "拍手する"
+    },
+    {
+      "no": 1738,
+      "word": "inflict",
+      "meaning_ja": "与える"
+    },
+    {
+      "no": 1739,
+      "word": "merge",
+      "meaning_ja": "合併する"
+    },
+    {
+      "no": 1740,
+      "word": "evacuated",
+      "meaning_ja": "避難した"
+    },
+    {
+      "no": 1741,
+      "word": "undone",
+      "meaning_ja": "元に戻る"
+    },
+    {
+      "no": 1742,
+      "word": "poke",
+      "meaning_ja": "突く"
+    },
+    {
+      "no": 1743,
+      "word": "haunted",
+      "meaning_ja": "つきまとわれる"
+    },
+    {
+      "no": 1744,
+      "word": "adhere",
+      "meaning_ja": "固く守る"
+    },
+    {
+      "no": 1745,
+      "word": "compile",
+      "meaning_ja": "まとめる"
+    },
+    {
+      "no": 1746,
+      "word": "wither",
+      "meaning_ja": "しぼむ"
+    },
+    {
+      "no": 1747,
+      "word": "stun",
+      "meaning_ja": "びっくりさせる"
+    },
+    {
+      "no": 1748,
+      "word": "choke",
+      "meaning_ja": "のどがつまる"
+    },
+    {
+      "no": 1749,
+      "word": "deteriorate",
+      "meaning_ja": "悪化する"
+    },
+    {
+      "no": 1750,
+      "word": "dump",
+      "meaning_ja": "捨てる"
+    },
+    {
+      "no": 1751,
+      "word": "murmur",
+      "meaning_ja": "つぶやく"
+    },
+    {
+      "no": 1752,
+      "word": "delete",
+      "meaning_ja": "削除する"
+    },
+    {
+      "no": 1753,
+      "word": "inhibit",
+      "meaning_ja": "阻害する"
+    },
+    {
+      "no": 1754,
+      "word": "divert",
+      "meaning_ja": "そらす"
+    },
+    {
+      "no": 1755,
+      "word": "tame",
+      "meaning_ja": "飼いならす"
+    },
+    {
+      "no": 1756,
+      "word": "reap",
+      "meaning_ja": "手に入れる"
+    },
+    {
+      "no": 1757,
+      "word": "affirm",
+      "meaning_ja": "断言する"
+    },
+    {
+      "no": 1758,
+      "word": "immersed",
+      "meaning_ja": "浸る"
+    },
+    {
+      "no": 1759,
+      "word": "expire",
+      "meaning_ja": "期限が切れる"
+    },
+    {
+      "no": 1760,
+      "word": "embark",
+      "meaning_ja": "乗り出す"
+    },
+    {
+      "no": 1761,
+      "word": "vow",
+      "meaning_ja": "誓う"
+    },
+    {
+      "no": 1762,
+      "word": "foresee",
+      "meaning_ja": "予知する"
+    },
+    {
+      "no": 1763,
+      "word": "adore",
+      "meaning_ja": "崇拝する"
+    },
+    {
+      "no": 1764,
+      "word": "yearn",
+      "meaning_ja": "切望する"
+    },
+    {
+      "no": 1765,
+      "word": "undermine",
+      "meaning_ja": "弱める"
+    },
+    {
+      "no": 1766,
+      "word": "suck",
+      "meaning_ja": "吸う"
+    },
+    {
+      "no": 1767,
+      "word": "pledge",
+      "meaning_ja": "誓う"
+    },
+    {
+      "no": 1768,
+      "word": "intrude",
+      "meaning_ja": "立ち入る"
+    },
+    {
+      "no": 1769,
+      "word": "sue",
+      "meaning_ja": "訴える"
+    },
+    {
+      "no": 1770,
+      "word": "distort",
+      "meaning_ja": "歪曲する"
+    },
+    {
+      "no": 1771,
+      "word": "extinguish",
+      "meaning_ja": "消す"
+    },
+    {
+      "no": 1772,
+      "word": "preach",
+      "meaning_ja": "説教する"
+    },
+    {
+      "no": 1773,
+      "word": "curb",
+      "meaning_ja": "抑制する"
+    },
+    {
+      "no": 1774,
+      "word": "withstand",
+      "meaning_ja": "耐える"
+    },
+    {
+      "no": 1775,
+      "word": "dip",
+      "meaning_ja": "浸す"
+    },
+    {
+      "no": 1776,
+      "word": "recite",
+      "meaning_ja": "暗唱する"
+    },
+    {
+      "no": 1777,
+      "word": "thrust",
+      "meaning_ja": "押し込む"
+    },
+    {
+      "no": 1778,
+      "word": "plead",
+      "meaning_ja": "嘆願する"
+    },
+    {
+      "no": 1779,
+      "word": "humiliate",
+      "meaning_ja": "恥をかかせる"
+    },
+    {
+      "no": 1780,
+      "word": "discharge",
+      "meaning_ja": "放出する"
+    },
+    {
+      "no": 1781,
+      "word": "condemn",
+      "meaning_ja": "非難する"
+    },
+    {
+      "no": 1782,
+      "word": "retrieve",
+      "meaning_ja": "検索する"
+    },
+    {
+      "no": 1783,
+      "word": "shrug",
+      "meaning_ja": "肩をすくめる"
+    },
+    {
+      "no": 1784,
+      "word": "evoke",
+      "meaning_ja": "呼び起こす"
+    },
+    {
+      "no": 1785,
+      "word": "fetch",
+      "meaning_ja": "取ってくる"
+    },
+    {
+      "no": 1786,
+      "word": "flatter",
+      "meaning_ja": "お世辞を言う"
+    },
+    {
+      "no": 1787,
+      "word": "prose",
+      "meaning_ja": "散文"
+    },
+    {
+      "no": 1788,
+      "word": "textile",
+      "meaning_ja": "織物"
+    },
+    {
+      "no": 1789,
+      "word": "timber",
+      "meaning_ja": "材木"
+    },
+    {
+      "no": 1790,
+      "word": "masterpiece",
+      "meaning_ja": "傑作"
+    },
+    {
+      "no": 1791,
+      "word": "riot",
+      "meaning_ja": "暴動"
+    },
+    {
+      "no": 1792,
+      "word": "carriage",
+      "meaning_ja": "車両"
+    },
+    {
+      "no": 1793,
+      "word": "apparatus",
+      "meaning_ja": "装置"
+    },
+    {
+      "no": 1794,
+      "word": "fuss",
+      "meaning_ja": "大騒ぎ"
+    },
+    {
+      "no": 1795,
+      "word": "deficiency",
+      "meaning_ja": "欠乏"
+    },
+    {
+      "no": 1796,
+      "word": "heir",
+      "meaning_ja": "相続人"
+    },
+    {
+      "no": 1797,
+      "word": "equator",
+      "meaning_ja": "赤道"
+    },
+    {
+      "no": 1798,
+      "word": "petroleum",
+      "meaning_ja": "石油"
+    },
+    {
+      "no": 1799,
+      "word": "witch",
+      "meaning_ja": "魔女"
+    },
+    {
+      "no": 1800,
+      "word": "vapor",
+      "meaning_ja": "蒸気"
+    },
+    {
+      "no": 1801,
+      "word": "probe",
+      "meaning_ja": "探査機"
+    },
+    {
+      "no": 1802,
+      "word": "expertise",
+      "meaning_ja": "専門知識"
+    },
+    {
+      "no": 1803,
+      "word": "scorn",
+      "meaning_ja": "軽蔑"
+    },
+    {
+      "no": 1804,
+      "word": "prophet",
+      "meaning_ja": "預言者"
+    },
+    {
+      "no": 1805,
+      "word": "breeze",
+      "meaning_ja": "そよ風"
+    },
+    {
+      "no": 1806,
+      "word": "sin",
+      "meaning_ja": "罪"
+    },
+    {
+      "no": 1807,
+      "word": "surge",
+      "meaning_ja": "急増"
+    },
+    {
+      "no": 1808,
+      "word": "complement",
+      "meaning_ja": "補うもの"
+    },
+    {
+      "no": 1809,
+      "word": "queue",
+      "meaning_ja": "列"
+    },
+    {
+      "no": 1810,
+      "word": "stake",
+      "meaning_ja": "賭け金"
+    },
+    {
+      "no": 1811,
+      "word": "ambassador",
+      "meaning_ja": "大使"
+    },
+    {
+      "no": 1812,
+      "word": "jury",
+      "meaning_ja": "陪審員"
+    },
+    {
+      "no": 1813,
+      "word": "cluster",
+      "meaning_ja": "集団"
+    },
+    {
+      "no": 1814,
+      "word": "lump",
+      "meaning_ja": "こぶ"
+    },
+    {
+      "no": 1815,
+      "word": "meadow",
+      "meaning_ja": "牧草地"
+    },
+    {
+      "no": 1816,
+      "word": "feat",
+      "meaning_ja": "偉業"
+    },
+    {
+      "no": 1817,
+      "word": "temperament",
+      "meaning_ja": "気質"
+    },
+    {
+      "no": 1818,
+      "word": "chill",
+      "meaning_ja": "寒気"
+    },
+    {
+      "no": 1819,
+      "word": "appliance",
+      "meaning_ja": "器具"
+    },
+    {
+      "no": 1820,
+      "word": "predecessor",
+      "meaning_ja": "前任者"
+    },
+    {
+      "no": 1821,
+      "word": "entity",
+      "meaning_ja": "存在"
+    },
+    {
+      "no": 1822,
+      "word": "hospitality",
+      "meaning_ja": "もてなし"
+    },
+    {
+      "no": 1823,
+      "word": "narrative",
+      "meaning_ja": "話"
+    },
+    {
+      "no": 1824,
+      "word": "segment",
+      "meaning_ja": "部分、区分"
+    },
+    {
+      "no": 1825,
+      "word": "catastrophe",
+      "meaning_ja": "大災害"
+    },
+    {
+      "no": 1826,
+      "word": "monarch",
+      "meaning_ja": "君主、皇帝"
+    },
+    {
+      "no": 1827,
+      "word": "constraint",
+      "meaning_ja": "制約"
+    },
+    {
+      "no": 1828,
+      "word": "amendment",
+      "meaning_ja": "改正、修正"
+    },
+    {
+      "no": 1829,
+      "word": "cosmos",
+      "meaning_ja": "宇宙"
+    },
+    {
+      "no": 1830,
+      "word": "aisle",
+      "meaning_ja": "通路"
+    },
+    {
+      "no": 1831,
+      "word": "hierarchy",
+      "meaning_ja": "階級制度"
+    },
+    {
+      "no": 1832,
+      "word": "toll",
+      "meaning_ja": "通行料"
+    },
+    {
+      "no": 1833,
+      "word": "transaction",
+      "meaning_ja": "取引"
+    },
+    {
+      "no": 1834,
+      "word": "burglar",
+      "meaning_ja": "強盗"
+    },
+    {
+      "no": 1835,
+      "word": "tyranny",
+      "meaning_ja": "圧政"
+    },
+    {
+      "no": 1836,
+      "word": "parasite",
+      "meaning_ja": "寄生生物"
+    },
+    {
+      "no": 1837,
+      "word": "intuition",
+      "meaning_ja": "直感"
+    },
+    {
+      "no": 1838,
+      "word": "communist",
+      "meaning_ja": "共産主義の"
+    },
+    {
+      "no": 1839,
+      "word": "legacy",
+      "meaning_ja": "遺産"
+    },
+    {
+      "no": 1840,
+      "word": "vein",
+      "meaning_ja": "静脈"
+    },
+    {
+      "no": 1841,
+      "word": "discourse",
+      "meaning_ja": "論説"
+    },
+    {
+      "no": 1842,
+      "word": "dairy",
+      "meaning_ja": "乳製品、酪農"
+    },
+    {
+      "no": 1843,
+      "word": "artifact",
+      "meaning_ja": "工芸品"
+    },
+    {
+      "no": 1844,
+      "word": "outlet",
+      "meaning_ja": "はけ口"
+    },
+    {
+      "no": 1845,
+      "word": "apprehension",
+      "meaning_ja": "不安"
+    },
+    {
+      "no": 1846,
+      "word": "melancholy",
+      "meaning_ja": "憂うつ"
+    },
+    {
+      "no": 1847,
+      "word": "novelty",
+      "meaning_ja": "目新しさ"
+    },
+    {
+      "no": 1848,
+      "word": "specimen",
+      "meaning_ja": "標本"
+    },
+    {
+      "no": 1849,
+      "word": "hygiene",
+      "meaning_ja": "衛生"
+    },
+    {
+      "no": 1850,
+      "word": "tactics",
+      "meaning_ja": "戦術"
+    },
+    {
+      "no": 1851,
+      "word": "monopoly",
+      "meaning_ja": "独占"
+    },
+    {
+      "no": 1852,
+      "word": "token",
+      "meaning_ja": "印"
+    },
+    {
+      "no": 1853,
+      "word": "aristocracy",
+      "meaning_ja": "貴族階級"
+    },
+    {
+      "no": 1854,
+      "word": "revenge",
+      "meaning_ja": "復讐"
+    },
+    {
+      "no": 1855,
+      "word": "activist",
+      "meaning_ja": "活動家"
+    },
+    {
+      "no": 1856,
+      "word": "rhetoric",
+      "meaning_ja": "美辞麗句"
+    },
+    {
+      "no": 1857,
+      "word": "entrepreneur",
+      "meaning_ja": "起業家"
+    },
+    {
+      "no": 1858,
+      "word": "census",
+      "meaning_ja": "国勢調査"
+    },
+    {
+      "no": 1859,
+      "word": "verge",
+      "meaning_ja": "瀬戸際"
+    },
+    {
+      "no": 1860,
+      "word": "advent",
+      "meaning_ja": "出現、到来"
+    },
+    {
+      "no": 1861,
+      "word": "analogy",
+      "meaning_ja": "類似点"
+    },
+    {
+      "no": 1862,
+      "word": "irrigation",
+      "meaning_ja": "灌漑"
+    },
+    {
+      "no": 1863,
+      "word": "coverage",
+      "meaning_ja": "報道"
+    },
+    {
+      "no": 1864,
+      "word": "cuisine",
+      "meaning_ja": "料理"
+    },
+    {
+      "no": 1865,
+      "word": "menace",
+      "meaning_ja": "脅威"
+    },
+    {
+      "no": 1866,
+      "word": "peril",
+      "meaning_ja": "危険"
+    },
+    {
+      "no": 1867,
+      "word": "limb",
+      "meaning_ja": "手足"
+    },
+    {
+      "no": 1868,
+      "word": "assault",
+      "meaning_ja": "攻撃"
+    },
+    {
+      "no": 1869,
+      "word": "hatred",
+      "meaning_ja": "憎しみ"
+    },
+    {
+      "no": 1870,
+      "word": "autonomy",
+      "meaning_ja": "自主性"
+    },
+    {
+      "no": 1871,
+      "word": "cram",
+      "meaning_ja": "塾"
+    },
+    {
+      "no": 1872,
+      "word": "subsidy",
+      "meaning_ja": "補助金"
+    },
+    {
+      "no": 1873,
+      "word": "empathy",
+      "meaning_ja": "共感"
+    },
+    {
+      "no": 1874,
+      "word": "slang",
+      "meaning_ja": "俗語"
+    },
+    {
+      "no": 1875,
+      "word": "posture",
+      "meaning_ja": "姿勢"
+    },
+    {
+      "no": 1876,
+      "word": "ideology",
+      "meaning_ja": "イデオロギー"
+    },
+    {
+      "no": 1877,
+      "word": "curse",
+      "meaning_ja": "災いのもと"
+    },
+    {
+      "no": 1878,
+      "word": "tumor",
+      "meaning_ja": "腫瘍"
+    },
+    {
+      "no": 1879,
+      "word": "intersection",
+      "meaning_ja": "交差点"
+    },
+    {
+      "no": 1880,
+      "word": "duration",
+      "meaning_ja": "期間"
+    },
+    {
+      "no": 1881,
+      "word": "deforestation",
+      "meaning_ja": "森林破壊"
+    },
+    {
+      "no": 1882,
+      "word": "precaution",
+      "meaning_ja": "用心"
+    },
+    {
+      "no": 1883,
+      "word": "bunch",
+      "meaning_ja": "ひとたばの"
+    },
+    {
+      "no": 1884,
+      "word": "shortcoming",
+      "meaning_ja": "欠点"
+    },
+    {
+      "no": 1885,
+      "word": "aspiration",
+      "meaning_ja": "熱望"
+    },
+    {
+      "no": 1886,
+      "word": "psychiatrist",
+      "meaning_ja": "精神科医"
+    },
+    {
+      "no": 1887,
+      "word": "shipping",
+      "meaning_ja": "発送"
+    },
+    {
+      "no": 1888,
+      "word": "senator",
+      "meaning_ja": "上院議員"
+    },
+    {
+      "no": 1889,
+      "word": "statesman",
+      "meaning_ja": "政治家"
+    },
+    {
+      "no": 1890,
+      "word": "subordinate",
+      "meaning_ja": "部下"
+    },
+    {
+      "no": 1891,
+      "word": "vacuum",
+      "meaning_ja": "空白"
+    },
+    {
+      "no": 1892,
+      "word": "quest",
+      "meaning_ja": "探究"
+    },
+    {
+      "no": 1893,
+      "word": "meditation",
+      "meaning_ja": "瞑想"
+    },
+    {
+      "no": 1894,
+      "word": "subscriber",
+      "meaning_ja": "加入者"
+    },
+    {
+      "no": 1895,
+      "word": "riddle",
+      "meaning_ja": "謎"
+    },
+    {
+      "no": 1896,
+      "word": "rag",
+      "meaning_ja": "ぼろ"
+    },
+    {
+      "no": 1897,
+      "word": "rust",
+      "meaning_ja": "さび"
+    },
+    {
+      "no": 1898,
+      "word": "sanitation",
+      "meaning_ja": "衛生"
+    },
+    {
+      "no": 1899,
+      "word": "midst",
+      "meaning_ja": "まっただ中"
+    },
+    {
+      "no": 1900,
+      "word": "mischief",
+      "meaning_ja": "いたずら"
+    },
+    {
+      "no": 1901,
+      "word": "proficiency",
+      "meaning_ja": "検定"
+    },
+    {
+      "no": 1902,
+      "word": "recollection",
+      "meaning_ja": "記憶"
+    },
+    {
+      "no": 1903,
+      "word": "latitude",
+      "meaning_ja": "緯"
+    },
+    {
+      "no": 1904,
+      "word": "friction",
+      "meaning_ja": "摩擦"
+    },
+    {
+      "no": 1905,
+      "word": "botanist",
+      "meaning_ja": "植物学者"
+    },
+    {
+      "no": 1906,
+      "word": "heredity",
+      "meaning_ja": "遺伝"
+    },
+    {
+      "no": 1907,
+      "word": "contempt",
+      "meaning_ja": "軽蔑"
+    },
+    {
+      "no": 1908,
+      "word": "anatomy",
+      "meaning_ja": "構造"
+    },
+    {
+      "no": 1909,
+      "word": "integrity",
+      "meaning_ja": "誠実"
+    },
+    {
+      "no": 1910,
+      "word": "cargo",
+      "meaning_ja": "貨物"
+    },
+    {
+      "no": 1911,
+      "word": "bribe",
+      "meaning_ja": "わいろ"
+    },
+    {
+      "no": 1912,
+      "word": "eruption",
+      "meaning_ja": "噴火"
+    },
+    {
+      "no": 1913,
+      "word": "funeral",
+      "meaning_ja": "葬式"
+    },
+    {
+      "no": 1914,
+      "word": "deficit",
+      "meaning_ja": "赤字"
+    },
+    {
+      "no": 1915,
+      "word": "bulk",
+      "meaning_ja": "大部分"
+    },
+    {
+      "no": 1916,
+      "word": "millionaire",
+      "meaning_ja": "百万長者"
+    },
+    {
+      "no": 1917,
+      "word": "ash",
+      "meaning_ja": "灰"
+    },
+    {
+      "no": 1918,
+      "word": "realm",
+      "meaning_ja": "領域"
+    },
+    {
+      "no": 1919,
+      "word": "plantation",
+      "meaning_ja": "農園"
+    },
+    {
+      "no": 1920,
+      "word": "plow",
+      "meaning_ja": "すき"
+    },
+    {
+      "no": 1921,
+      "word": "vending",
+      "meaning_ja": "販売"
+    },
+    {
+      "no": 1922,
+      "word": "orphan",
+      "meaning_ja": "孤児"
+    },
+    {
+      "no": 1923,
+      "word": "neuron",
+      "meaning_ja": "神経細胞"
+    },
+    {
+      "no": 1924,
+      "word": "vegetation",
+      "meaning_ja": "植生"
+    },
+    {
+      "no": 1925,
+      "word": "warrior",
+      "meaning_ja": "戦士"
+    },
+    {
+      "no": 1926,
+      "word": "mutation",
+      "meaning_ja": "突然変異"
+    },
+    {
+      "no": 1927,
+      "word": "sewage",
+      "meaning_ja": "下水"
+    },
+    {
+      "no": 1928,
+      "word": "paradigm",
+      "meaning_ja": "理論的枠組"
+    },
+    {
+      "no": 1929,
+      "word": "protocol",
+      "meaning_ja": "議定書"
+    },
+    {
+      "no": 1930,
+      "word": "skyscraper",
+      "meaning_ja": "高層ビル"
+    },
+    {
+      "no": 1931,
+      "word": "accord",
+      "meaning_ja": "一致"
+    },
+    {
+      "no": 1932,
+      "word": "bureaucrat",
+      "meaning_ja": "官僚"
+    },
+    {
+      "no": 1933,
+      "word": "array",
+      "meaning_ja": "多彩"
+    },
+    {
+      "no": 1934,
+      "word": "clash",
+      "meaning_ja": "衝突"
+    },
+    {
+      "no": 1935,
+      "word": "torture",
+      "meaning_ja": "拷問"
+    },
+    {
+      "no": 1936,
+      "word": "reign",
+      "meaning_ja": "統治"
+    },
+    {
+      "no": 1937,
+      "word": "thesis",
+      "meaning_ja": "論文"
+    },
+    {
+      "no": 1938,
+      "word": "digit",
+      "meaning_ja": "桁"
+    },
+    {
+      "no": 1939,
+      "word": "agenda",
+      "meaning_ja": "課題"
+    },
+    {
+      "no": 1940,
+      "word": "onset",
+      "meaning_ja": "発症"
+    },
+    {
+      "no": 1941,
+      "word": "peasant",
+      "meaning_ja": "小作農"
+    },
+    {
+      "no": 1942,
+      "word": "ultraviolet",
+      "meaning_ja": "紫外"
+    },
+    {
+      "no": 1943,
+      "word": "renowned",
+      "meaning_ja": "有名な"
+    },
+    {
+      "no": 1944,
+      "word": "transparent",
+      "meaning_ja": "透き通った"
+    },
+    {
+      "no": 1945,
+      "word": "dim",
+      "meaning_ja": "薄暗い"
+    },
+    {
+      "no": 1946,
+      "word": "legitimate",
+      "meaning_ja": "正当な"
+    },
+    {
+      "no": 1947,
+      "word": "adverse",
+      "meaning_ja": "悪"
+    },
+    {
+      "no": 1948,
+      "word": "swift",
+      "meaning_ja": "すばやい"
+    },
+    {
+      "no": 1949,
+      "word": "naive",
+      "meaning_ja": "世間知らずの"
+    },
+    {
+      "no": 1950,
+      "word": "dumb",
+      "meaning_ja": "ばか"
+    },
+    {
+      "no": 1951,
+      "word": "gloomy",
+      "meaning_ja": "暗い"
+    },
+    {
+      "no": 1952,
+      "word": "furious",
+      "meaning_ja": "激怒した"
+    },
+    {
+      "no": 1953,
+      "word": "earnest",
+      "meaning_ja": "まじめな"
+    },
+    {
+      "no": 1954,
+      "word": "terrific",
+      "meaning_ja": "すばらしい"
+    },
+    {
+      "no": 1955,
+      "word": "vertical",
+      "meaning_ja": "垂直な"
+    },
+    {
+      "no": 1956,
+      "word": "wicked",
+      "meaning_ja": "邪悪な"
+    },
+    {
+      "no": 1957,
+      "word": "subjective",
+      "meaning_ja": "主観的な"
+    },
+    {
+      "no": 1958,
+      "word": "enlightened",
+      "meaning_ja": "進んだ考えの"
+    },
+    {
+      "no": 1959,
+      "word": "authentic",
+      "meaning_ja": "本物の"
+    },
+    {
+      "no": 1960,
+      "word": "brutal",
+      "meaning_ja": "残忍な"
+    },
+    {
+      "no": 1961,
+      "word": "dizzy",
+      "meaning_ja": "めまい"
+    },
+    {
+      "no": 1962,
+      "word": "sheer",
+      "meaning_ja": "まったくの"
+    },
+    {
+      "no": 1963,
+      "word": "naughty",
+      "meaning_ja": "いたずらな"
+    },
+    {
+      "no": 1964,
+      "word": "damp",
+      "meaning_ja": "湿った"
+    },
+    {
+      "no": 1965,
+      "word": "static",
+      "meaning_ja": "静的な"
+    },
+    {
+      "no": 1966,
+      "word": "doomed",
+      "meaning_ja": "運命にある"
+    },
+    {
+      "no": 1967,
+      "word": "respiratory",
+      "meaning_ja": "呼吸器に関する、呼吸の"
+    },
+    {
+      "no": 1968,
+      "word": "innumerable",
+      "meaning_ja": "無数の"
+    },
+    {
+      "no": 1969,
+      "word": "clumsy",
+      "meaning_ja": "不器用な"
+    },
+    {
+      "no": 1970,
+      "word": "aesthetic",
+      "meaning_ja": "美的"
+    },
+    {
+      "no": 1971,
+      "word": "obsessed",
+      "meaning_ja": "とりつかれている"
+    },
+    {
+      "no": 1972,
+      "word": "detached",
+      "meaning_ja": "切り離された"
+    },
+    {
+      "no": 1973,
+      "word": "wrecked",
+      "meaning_ja": "難破した"
+    },
+    {
+      "no": 1974,
+      "word": "reckless",
+      "meaning_ja": "無謀な"
+    },
+    {
+      "no": 1975,
+      "word": "arrogant",
+      "meaning_ja": "傲慢な"
+    },
+    {
+      "no": 1976,
+      "word": "preoccupied",
+      "meaning_ja": "頭がいっぱいだ"
+    },
+    {
+      "no": 1977,
+      "word": "gigantic",
+      "meaning_ja": "巨大な"
+    },
+    {
+      "no": 1978,
+      "word": "conspicuous",
+      "meaning_ja": "顕著な"
+    },
+    {
+      "no": 1979,
+      "word": "slender",
+      "meaning_ja": "すらりとした"
+    },
+    {
+      "no": 1980,
+      "word": "manifest",
+      "meaning_ja": "明らかな"
+    },
+    {
+      "no": 1981,
+      "word": "tidy",
+      "meaning_ja": "きちんと"
+    },
+    {
+      "no": 1982,
+      "word": "skeptical",
+      "meaning_ja": "懐疑的な"
+    },
+    {
+      "no": 1983,
+      "word": "notorious",
+      "meaning_ja": "悪名高い"
+    },
+    {
+      "no": 1984,
+      "word": "anonymous",
+      "meaning_ja": "匿名の"
+    },
+    {
+      "no": 1985,
+      "word": "monotonous",
+      "meaning_ja": "単調な"
+    },
+    {
+      "no": 1986,
+      "word": "ample",
+      "meaning_ja": "豊富に"
+    },
+    {
+      "no": 1987,
+      "word": "trim",
+      "meaning_ja": "こぎれいな"
+    },
+    {
+      "no": 1988,
+      "word": "savage",
+      "meaning_ja": "野蛮な"
+    },
+    {
+      "no": 1989,
+      "word": "coherent",
+      "meaning_ja": "一貫した"
+    },
+    {
+      "no": 1990,
+      "word": "eloquent",
+      "meaning_ja": "雄弁な"
+    },
+    {
+      "no": 1991,
+      "word": "foul",
+      "meaning_ja": "不快な"
+    },
+    {
+      "no": 1992,
+      "word": "juvenile",
+      "meaning_ja": "青少年の"
+    },
+    {
+      "no": 1993,
+      "word": "compulsory",
+      "meaning_ja": "義務的な"
+    },
+    {
+      "no": 1994,
+      "word": "prone",
+      "meaning_ja": "やすい"
+    },
+    {
+      "no": 1995,
+      "word": "arbitrary",
+      "meaning_ja": "勝手な"
+    },
+    {
+      "no": 1996,
+      "word": "ingenious",
+      "meaning_ja": "独創的な"
+    },
+    {
+      "no": 1997,
+      "word": "divine",
+      "meaning_ja": "神聖なる"
+    },
+    {
+      "no": 1998,
+      "word": "tender",
+      "meaning_ja": "やさしい"
+    },
+    {
+      "no": 1999,
+      "word": "outraged",
+      "meaning_ja": "憤慨している"
+    },
+    {
+      "no": 2000,
+      "word": "intrinsic",
+      "meaning_ja": "本来の"
+    },
+    {
+      "no": 2001,
+      "word": "paralyzed",
+      "meaning_ja": "麻痺している"
+    },
+    {
+      "no": 2002,
+      "word": "compatible",
+      "meaning_ja": "適合する"
+    },
+    {
+      "no": 2003,
+      "word": "patriotic",
+      "meaning_ja": "愛国的な"
+    },
+    {
+      "no": 2004,
+      "word": "eminent",
+      "meaning_ja": "名高い"
+    },
+    {
+      "no": 2005,
+      "word": "potent",
+      "meaning_ja": "強力な"
+    },
+    {
+      "no": 2006,
+      "word": "insane",
+      "meaning_ja": "正気を失っている"
+    },
+    {
+      "no": 2007,
+      "word": "staple",
+      "meaning_ja": "主要な"
+    },
+    {
+      "no": 2008,
+      "word": "secondhand",
+      "meaning_ja": "間接"
+    },
+    {
+      "no": 2009,
+      "word": "indigenous",
+      "meaning_ja": "先住"
+    },
+    {
+      "no": 2010,
+      "word": "utmost",
+      "meaning_ja": "最も"
+    },
+    {
+      "no": 2011,
+      "word": "integral",
+      "meaning_ja": "不可欠な"
+    },
+    {
+      "no": 2012,
+      "word": "intricate",
+      "meaning_ja": "複雑な"
+    },
+    {
+      "no": 2013,
+      "word": "demographic",
+      "meaning_ja": "人口統計の"
+    },
+    {
+      "no": 2014,
+      "word": "mighty",
+      "meaning_ja": "強力な"
+    },
+    {
+      "no": 2015,
+      "word": "intact",
+      "meaning_ja": "無傷の"
+    },
+    {
+      "no": 2016,
+      "word": "intent",
+      "meaning_ja": "決意をしている"
+    },
+    {
+      "no": 2017,
+      "word": "intriguing",
+      "meaning_ja": "興味深い"
+    },
+    {
+      "no": 2018,
+      "word": "merry",
+      "meaning_ja": "陽気な"
+    },
+    {
+      "no": 2019,
+      "word": "perpetual",
+      "meaning_ja": "永続する"
+    },
+    {
+      "no": 2020,
+      "word": "spinal",
+      "meaning_ja": "脊椎の"
+    },
+    {
+      "no": 2021,
+      "word": "susceptible",
+      "meaning_ja": "かかりやすい"
+    },
+    {
+      "no": 2022,
+      "word": "mandatory",
+      "meaning_ja": "義務的な"
+    },
+    {
+      "no": 2023,
+      "word": "upright",
+      "meaning_ja": "まっすぐに"
+    },
+    {
+      "no": 2024,
+      "word": "abruptly",
+      "meaning_ja": "不意に"
+    },
+    {
+      "no": 2025,
+      "word": "conversely",
+      "meaning_ja": "逆に"
+    },
+    {
+      "no": 2026,
+      "word": "predominantly",
+      "meaning_ja": "主に"
+    },
+    {
+      "no": 2027,
+      "word": "lest",
+      "meaning_ja": "～しないように"
+    }
+  ]
+}

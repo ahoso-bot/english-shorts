@@ -1,0 +1,365 @@
+[
+  {
+    "sentence": "No visual image is as vivid as the image created by the mind in response to words.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["No visual image", "yellow"],
+      ["is as vivid as", "yellow"],
+      ["the image created by the mind", "cyan"],
+      ["in response to words.", "white"]
+    ],
+    "natural_translation": "言葉に反応して心が作り出すイメージほど鮮やかな視覚的イメージはない。",
+    "literal_translation": "どんな視覚的イメージも、言葉に反応して心によって作り出されたイメージほど鮮明ではない。",
+    "translation_lines": [
+      ["言葉に反応して", "white"],
+      ["心が生み出すイメージほど", "white"],
+      ["鮮やかな映像はない。", "yellow"]
+    ],
+    "translation_sub_text": "No A is as ~ as B（Bほど〜なAはない）",
+    "answer_narration": "つなげると、言葉に反応して心が生み出すイメージほど、鮮やかな映像はない、となります。",
+    "grammar_summary": "No A is as 原級 as B は『Bほど〜なAはない』で、B が最も〜だという最上級相当の表現。the image を過去分詞句 created by the mind in response to words が後ろから修飾している。",
+    "core_phrase": "No A is as ~ as B",
+    "core_meaning": "Bほど〜なAはない",
+    "key_points": [
+      "No A is as ~ as B：B が最も〜（最上級相当）",
+      "the image created by the mind：心によって作られたイメージ（過去分詞の後置修飾）",
+      "in response to ~：〜に反応して"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / SUPERLATIVE",
+        "stamp": "原級で最上級",
+        "focus_phrase": "No visual image is as vivid as",
+        "main_lines": [
+          ["× 視覚イメージは鮮やかでない", "strike"],
+          ["No A is as ~ as B", "yellow"],
+          ["＝ Bほど〜なAはない", "cyan"]
+        ],
+        "sub_text": "主語の No ＋ as ~ as ＝ 最上級",
+        "narration": "No が主語に付いた as 〜 as は最上級の意味。言葉が生むイメージほど鮮やかな映像はない、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SUPERLATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PARTICIPLE",
+        "stamp": "過去分詞の後置修飾",
+        "focus_phrase": "the image created by the mind",
+        "main_lines": [
+          ["the image ← created by the mind", "white"],
+          ["in response to words", "yellow"],
+          ["＝ 言葉に応じ心が作るイメージ", "cyan"]
+        ],
+        "sub_text": "in response to ~ ＝ 〜に反応して",
+        "narration": "created 以下が image を後ろから修飾。言葉に反応して心が作り出すイメージ、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "MODIFIER",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["No A is as ~ as B", "yellow"],
+      ["＝ Bほど〜なAはない", "cyan"]
+    ],
+    "cta_narration": "No と as 〜 as で最上級、created は後ろから修飾。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "For thousands of years we have known that of all the creatures that live in the sea, the air-breathing mammals called cetaceans—whales, porpoises, and dolphins—are the most unusual.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["For thousands of years we have known that", "white"],
+      ["of all the creatures that live in the sea,", "cyan"],
+      ["the air-breathing mammals called cetaceans", "yellow"],
+      ["—whales, porpoises, and dolphins—", "white"],
+      ["are the most unusual.", "yellow"]
+    ],
+    "natural_translation": "海に住むあらゆる生き物の中で、鯨類と呼ばれる空気呼吸をする哺乳類、すなわちクジラ、ネズミイルカ、イルカが最も変わっていることを、私たちは何千年も前から知っている。",
+    "literal_translation": "何千年もの間、私たちは、海に住むすべての生き物の中で、鯨類と呼ばれる空気を呼吸する哺乳類――クジラ、ネズミイルカ、イルカ――が最も珍しいということを知ってきた。",
+    "translation_lines": [
+      ["海の生き物の中で、", "white"],
+      ["空気呼吸する鯨類が最も特異だと", "white"],
+      ["私たちは何千年も前から知っている。", "yellow"]
+    ],
+    "translation_sub_text": "of all ~, S is the most ...（すべての〜の中でSが最も…）",
+    "answer_narration": "つなげると、海の生き物の中で、空気呼吸をする鯨類が最も特異だと、私たちは何千年も前から知っている、となります。",
+    "grammar_summary": "that 節の中で of all the creatures ~（〜すべての中で）が文頭に出た最上級の範囲。that 節の主語は the air-breathing mammals called cetaceans で、ダッシュ間はその具体例の挿入、動詞は are。",
+    "core_phrase": "of all ~, S is the most ...",
+    "core_meaning": "すべての〜の中でSが最も…",
+    "key_points": [
+      "of all the creatures ...：最上級の範囲（〜の中で）が前置",
+      "that 節の主語 ＝ the air-breathing mammals called cetaceans",
+      "ダッシュ内は具体例の挿入 → 外すと S are the most unusual"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / OF ALL",
+        "stamp": "of all は範囲",
+        "focus_phrase": "of all the creatures that live in the sea",
+        "main_lines": [
+          ["× すべての生き物のうちの", "strike"],
+          ["of all ~ ＝ 〜の中で（最上級の範囲）", "yellow"],
+          ["＝ 海の生き物の中で最も特異", "cyan"]
+        ],
+        "sub_text": "the most unusual と呼応",
+        "narration": "文頭の of all は最上級の範囲。海に住む生き物の中で、最も特異だ、と後ろの the most と呼応します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SUPERLATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / INSERTION",
+        "stamp": "ダッシュを外す",
+        "focus_phrase": "mammals called cetaceans — ... — are",
+        "main_lines": [
+          ["S ＝ mammals called cetaceans", "white"],
+          ["— whales, porpoises, dolphins —", "yellow"],
+          ["V ＝ are the most unusual", "cyan"]
+        ],
+        "sub_text": "called ~ ＝ 〜と呼ばれる",
+        "narration": "ダッシュの間は具体例の挿入。外すと、鯨類と呼ばれる哺乳類が最も特異だ、という骨格です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["of all ~, S is the most ...", "yellow"],
+      ["＝ 〜の中でSが最も…", "cyan"]
+    ],
+    "cta_narration": "of all は最上級の範囲、ダッシュは外して骨格を見る。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "It was our urge to communicate with each other and growing ability to do so that was probably the chief factor in the development that made us different from all other animals.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["It was", "yellow"],
+      ["our urge to communicate with each other", "cyan"],
+      ["and growing ability to do so", "cyan"],
+      ["that was probably the chief factor", "yellow"],
+      ["in the development", "white"],
+      ["that made us different from all other animals.", "white"]
+    ],
+    "natural_translation": "私たちを他のすべての動物と異なる存在にした発達の主な要因は、おそらく、互いに意思を伝え合いたいという衝動と、そうする能力の高まりだった。",
+    "literal_translation": "私たちを他のすべての動物と異なったものにした発達における主要な要因であったのは、おそらく、お互いに意思疎通したいという私たちの衝動と、そうする高まりつつある能力であった。",
+    "translation_lines": [
+      ["人間を他の動物と分けた主因は、", "white"],
+      ["伝え合いたいという衝動と", "white"],
+      ["その能力の高まりだった。", "yellow"]
+    ],
+    "translation_sub_text": "It was A that ~（〜したのは A だった）強調構文",
+    "answer_narration": "つなげると、人間を他の動物と異なる存在にした発達の主因は、おそらく、伝え合いたい衝動とその能力の高まりだった、となります。",
+    "grammar_summary": "It was A that V ~ の強調構文で、A ＝ our urge to communicate ... and growing ability to do so。that の後ろに動詞 was が続く主語強調型。最後の that made us different ~ は the development を修飾する関係代名詞（make O C）。",
+    "core_phrase": "It was A that ~",
+    "core_meaning": "〜したのはAだった",
+    "key_points": [
+      "It was A that was ~：主語 A を強調する強調構文",
+      "A ＝ our urge to communicate ... and growing ability to do so",
+      "do so ＝ communicate with each other",
+      "the development that made us different：make O C（Oを C にする）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / CLEFT",
+        "stamp": "強調構文を見抜く",
+        "focus_phrase": "It was ... that was probably",
+        "main_lines": [
+          ["It was [A] that was the chief factor", "white"],
+          ["It と that を外しても文が成立", "yellow"],
+          ["＝ 主因だったのは A だ", "cyan"]
+        ],
+        "sub_text": "A ＝ 伝え合う衝動と能力",
+        "narration": "It was と that を外しても文が成り立つので強調構文。主因だったのは、伝え合う衝動と能力だ、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CLEFT",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / MAKE O C",
+        "stamp": "2つ目の that",
+        "focus_phrase": "the development that made us different",
+        "main_lines": [
+          ["the development ← that made us different", "white"],
+          ["make O C ＝ OをCにする", "yellow"],
+          ["＝ 人間を他の動物と分けた発達", "cyan"]
+        ],
+        "sub_text": "do so ＝ communicate with each other",
+        "narration": "最後の that は関係代名詞。make O C で、人間を他の動物と異なる存在にした発達、という意味です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR FOCUS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["It was A that ~", "yellow"],
+      ["＝ 〜したのはAだった", "cyan"]
+    ],
+    "cta_narration": "It was と that を外せたら強調構文、make O C で〜にする。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Many kinds of animal behavior are the result of habit rather than of instinct and animal habits, like human customs, can be changed quite rapidly.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["Many kinds of animal behavior", "white"],
+      ["are the result of habit", "yellow"],
+      ["rather than of instinct", "yellow"],
+      ["and animal habits,", "cyan"],
+      ["like human customs,", "white"],
+      ["can be changed quite rapidly.", "cyan"]
+    ],
+    "natural_translation": "動物の行動の多くは本能というより習慣の結果であり、動物の習慣は人間の慣習と同じように、かなり急速に変わりうる。",
+    "literal_translation": "多くの種類の動物の行動は本能の結果というよりはむしろ習慣の結果であり、そして動物の習慣は、人間の慣習のように、非常に急速に変えられうる。",
+    "translation_lines": [
+      ["動物の行動の多くは本能より", "white"],
+      ["習慣の結果で、人間の慣習と同様に", "white"],
+      ["かなり速く変わりうる。", "yellow"]
+    ],
+    "translation_sub_text": "A rather than B（BというよりむしろA）",
+    "answer_narration": "つなげると、動物の行動の多くは本能より習慣の結果で、人間の慣習と同様に、かなり速く変わりうる、となります。",
+    "grammar_summary": "the result of habit rather than of instinct は A rather than B で、of habit と of instinct が対比されている。and の後ろは新しい節で、主語 animal habits と動詞 can be changed の間に like human customs が挿入されている。",
+    "core_phrase": "A rather than B",
+    "core_meaning": "BというよりむしろA",
+    "key_points": [
+      "of habit rather than of instinct：本能よりむしろ習慣の結果",
+      "and は instinct と animal habits ではなく、2つの節を結ぶ",
+      "like human customs：挿入（人間の慣習と同様に）"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / RATHER THAN",
+        "stamp": "rather than の対比",
+        "focus_phrase": "of habit rather than of instinct",
+        "main_lines": [
+          ["the result [of habit]", "white"],
+          ["rather than [of instinct]", "yellow"],
+          ["＝ 本能より、むしろ習慣の結果", "cyan"]
+        ],
+        "sub_text": "A rather than B ＝ BというよりA",
+        "narration": "rather than は of habit と of instinct の対比。本能というより、むしろ習慣の結果だ、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CONTRAST",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 02 / AND",
+        "stamp": "and の結ぶもの",
+        "focus_phrase": "and animal habits ... can be changed",
+        "main_lines": [
+          ["× 本能と動物の習慣の結果", "strike"],
+          ["and [S] (like ~) [can be changed]", "yellow"],
+          ["＝ 習慣は人間同様に速く変わる", "cyan"]
+        ],
+        "sub_text": "like human customs は挿入",
+        "narration": "and の後は新しい文。挿入の like を外すと、動物の習慣はかなり速く変わりうる、となります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      ["A rather than B", "yellow"],
+      ["＝ BというよりむしろA", "cyan"]
+    ],
+    "cta_narration": "rather than は対比、and の後ろは新しい文。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Without such thought experiments it seems unlikely he could have achieved the insights which produced such marvelous progress in man's understanding of the physical world.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["Without such thought experiments", "yellow"],
+      ["it seems unlikely", "white"],
+      ["he could have achieved the insights", "yellow"],
+      ["which produced such marvelous progress", "cyan"],
+      ["in man's understanding", "white"],
+      ["of the physical world.", "white"]
+    ],
+    "natural_translation": "そうした思考実験がなかったら、物質世界に対する人間の理解にあれほど驚くべき進歩をもたらした洞察に、彼が到達できたとは思えない。",
+    "literal_translation": "そのような思考実験がなければ、物質世界についての人間の理解においてそれほどすばらしい進歩を生んだ洞察を、彼が達成できたということはありそうにないように思われる。",
+    "translation_lines": [
+      ["思考実験がなかったら、", "white"],
+      ["理解を大きく進めたあの洞察に", "white"],
+      ["彼が到達できたとは思えない。", "yellow"]
+    ],
+    "translation_sub_text": "Without ~, S could have p.p.（〜がなかったら…できただろう）",
+    "answer_narration": "つなげると、思考実験がなかったら、理解を大きく進めたあの洞察に、彼が到達できたとは思えない、となります。",
+    "grammar_summary": "Without ~ が if 節の代わりをする仮定法過去完了で、帰結は could have achieved。it seems unlikely (that) S V は『SがVするとは思えない』で that が省略されている。which 以下は the insights を修飾。",
+    "core_phrase": "Without ~, S could have p.p.",
+    "core_meaning": "〜がなかったら…できただろう",
+    "key_points": [
+      "Without ~ ＝ If it had not been for ~（仮定法過去完了）",
+      "it seems unlikely (that) ~：〜とは思えない（that 省略）",
+      "the insights which produced ~：〜を生んだ洞察"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / WITHOUT",
+        "stamp": "Without は if 節",
+        "focus_phrase": "Without ... he could have achieved",
+        "main_lines": [
+          ["× 思考実験なしで達成できた", "strike"],
+          ["Without ~ ＝ If it had not been for ~", "yellow"],
+          ["＝ 〜がなかったら…できただろう", "cyan"]
+        ],
+        "sub_text": "could have p.p. が仮定法の目印",
+        "narration": "could have が仮定法の目印。Without は、もし〜がなかったら、という if 節の代わりです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SUBJUNCTIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / UNLIKELY",
+        "stamp": "that の省略",
+        "focus_phrase": "it seems unlikely (that) he could",
+        "main_lines": [
+          ["it seems unlikely (that) S V", "white"],
+          ["＝ SがVするとは思えない", "yellow"],
+          ["＝ 彼が洞察に至れたとは思えない", "cyan"]
+        ],
+        "sub_text": "which 以下は insights を修飾",
+        "narration": "unlikely の後に that が省略。彼が、理解を大きく進めた洞察に到達できたとは思えない、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR FOCUS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["Without ~, S could have p.p.", "yellow"],
+      ["＝ 〜がなかったら…できた", "cyan"]
+    ],
+    "cta_narration": "Without は if 節の代わり、unlikely の後は that 省略。復習用に、いいねと保存をして覚えてね。"
+  }
+]

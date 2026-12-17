@@ -1,0 +1,591 @@
+[
+  {
+    "sentence": "The customs of Japanese people are in some respects very similar to those of the natives of Polynesian islands who believe that man's life is governed by seasons.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "hook_variant": 0,
+    "display_chunks": [
+      [
+        "The customs of Japanese people",
+        "yellow"
+      ],
+      [
+        "are in some respects very similar",
+        "white"
+      ],
+      [
+        "to those of the natives of Polynesian islands",
+        "cyan"
+      ],
+      [
+        "who believe that man's life is governed by seasons.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "日本人の習慣は、ある点で、人の一生は季節に支配されると信じるポリネシア諸島の原住民の習慣とよく似ている。",
+    "literal_translation": "日本人の習慣はいくつかの点で、人の生活は季節によって支配されていると信じているポリネシアの島々の原住民のそれらと非常に似ている。",
+    "translation_lines": [
+      [
+        "日本人の習慣は、ある点で",
+        "white"
+      ],
+      [
+        "人生は季節に支配されると信じる",
+        "white"
+      ],
+      [
+        "ポリネシア原住民の習慣と似ている。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "those = the customs / who の先行詞は the natives",
+    "answer_narration": "つなげると、日本人の習慣は、ある点で、人生は季節に支配されると信じるポリネシア諸島の原住民の習慣とよく似ている、となります。",
+    "grammar_summary": "those は the customs の代用で、比較対象を揃えている。who 以下は直前の the natives of Polynesian islands を先行詞とする関係詞節。",
+    "core_phrase": "those of ...",
+    "core_meaning": "the customs of ... の代用",
+    "key_points": [
+      "those ＝ the customs（複数名詞の繰り返し回避）",
+      "in some respects：ある点で",
+      "who の先行詞は the natives（Polynesian islands ではない）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / THOSE",
+        "stamp": "those の正体",
+        "focus_phrase": "those of the natives",
+        "main_lines": [
+          [
+            "similar to those of the natives",
+            "white"
+          ],
+          [
+            "those ＝ the customs",
+            "yellow"
+          ],
+          [
+            "習慣と習慣を比べている",
+            "cyan"
+          ]
+        ],
+        "sub_text": "those = the customs",
+        "narration": "those は the customs の代用。日本人の習慣と原住民の習慣を比べています。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CORE SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / WHO",
+        "stamp": "関係詞の先行詞",
+        "focus_phrase": "the natives ... who believe",
+        "main_lines": [
+          [
+            "the natives of Polynesian islands",
+            "white"
+          ],
+          [
+            "who believe that ...",
+            "yellow"
+          ],
+          [
+            "先行詞は the natives",
+            "cyan"
+          ]
+        ],
+        "sub_text": "who は the natives を修飾",
+        "narration": "who の先行詞は直前の islands ではなく the natives。信じているのは原住民です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR FOCUS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "those of ... ＝ the customs of ...",
+        "yellow"
+      ],
+      [
+        "＝ 習慣どうしを比べる",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "those は the customs の代用、who の先行詞は the natives。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "It is not always helpful to have everything that is said and done in the government printed in newspapers.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 0,
+    "display_chunks": [
+      [
+        "It is not always helpful",
+        "yellow"
+      ],
+      [
+        "to have everything",
+        "white"
+      ],
+      [
+        "that is said and done in the government",
+        "cyan"
+      ],
+      [
+        "printed in newspapers.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "政府内で言われたり行われたりすることをすべて新聞に印刷されるのは、必ずしも有益ではない。",
+    "literal_translation": "政府で言われ行われるすべてのことを新聞に印刷してもらうことは、常に役に立つとは限らない。",
+    "translation_lines": [
+      [
+        "政府内で言われ行われることを",
+        "white"
+      ],
+      [
+        "すべて新聞に載せるのは",
+        "white"
+      ],
+      [
+        "必ずしも有益ではない。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "形式主語 it / have O p.p. / not always（部分否定）",
+    "answer_narration": "つなげると、政府内で言われ行われることをすべて新聞に載せるのは、必ずしも有益ではない、となります。",
+    "grammar_summary": "It is ... to do の形式主語構文で、to have O p.p. は O を〜される状態にする。not always は部分否定で、いつも〜とは限らない。",
+    "core_phrase": "have O p.p.",
+    "core_meaning": "Oが〜される（状態にする）",
+    "key_points": [
+      "It is not always helpful to ...：形式主語構文",
+      "not always：部分否定（いつも〜とは限らない）",
+      "have everything printed：Oが印刷される"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / SKELETON",
+        "stamp": "骨格を見抜く",
+        "focus_phrase": "It is not always helpful",
+        "main_lines": [
+          [
+            "It is not always helpful",
+            "white"
+          ],
+          [
+            "to have everything printed",
+            "yellow"
+          ],
+          [
+            "＝ すべて載せるのは有益とは限らない",
+            "cyan"
+          ]
+        ],
+        "sub_text": "形式主語 it ＝ to have ...",
+        "narration": "it は後ろの to have 以下を指す形式主語。骨格は、すべてを印刷されるのは有益とは限らない、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CORE SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / HAVE O p.p.",
+        "stamp": "have O p.p.",
+        "focus_phrase": "have everything ... printed",
+        "main_lines": [
+          [
+            "have everything printed",
+            "white"
+          ],
+          [
+            "＝ すべてが印刷される",
+            "yellow"
+          ],
+          [
+            "not always ＝ 部分否定",
+            "cyan"
+          ]
+        ],
+        "sub_text": "that is said and done は everything を修飾",
+        "narration": "everything の後ろの that 節は修飾。have O p.p. で、Oが印刷される、と読みます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR FOCUS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "have O p.p. ＝ Oが〜される",
+        "yellow"
+      ],
+      [
+        "not always ＝ 〜とは限らない",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "形式主語 it、have O p.p.、not always の部分否定。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "One ant can always tell, by some means which we do not yet quite understand, whether another one belongs to its own nest or not.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "hook_variant": 0,
+    "display_chunks": [
+      [
+        "One ant can always tell,",
+        "yellow"
+      ],
+      [
+        "by some means which we do not yet quite understand,",
+        "white"
+      ],
+      [
+        "whether another one belongs",
+        "cyan"
+      ],
+      [
+        "to its own nest or not.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "アリは、私たちがまだ完全には理解していない方法で、別のアリが自分の巣の仲間かどうかを常に見分けられる。",
+    "literal_translation": "一匹のアリは、私たちがまだ十分には理解していない何らかの手段によって、別の一匹が自分の巣に属しているかどうかをいつも見分けることができる。",
+    "translation_lines": [
+      [
+        "アリは、人間がまだ完全には",
+        "white"
+      ],
+      [
+        "理解していない方法で、",
+        "white"
+      ],
+      [
+        "相手が巣の仲間かを常に見分ける。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "tell whether ~ or not / 挿入句 by some means ...",
+    "answer_narration": "つなげると、アリは、人間がまだ完全には理解していない方法で、相手が自分の巣の仲間かどうかを常に見分ける、となります。",
+    "grammar_summary": "can tell whether ~ or not の間に、by some means which ... が挿入されている。whether 節は tell の目的語になる名詞節。",
+    "core_phrase": "tell whether ~ or not",
+    "core_meaning": "〜かどうか見分ける",
+    "key_points": [
+      "骨格：One ant can always tell whether ... or not",
+      "挿入：, by some means which we do not yet quite understand,",
+      "whether節：tell の目的語（〜かどうか）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / INSERTION",
+        "stamp": "挿入を外す",
+        "focus_phrase": "by some means which",
+        "main_lines": [
+          [
+            "One ant can always tell",
+            "white"
+          ],
+          [
+            "whether another one belongs ... or not",
+            "yellow"
+          ],
+          [
+            "＝ 仲間かどうか見分ける",
+            "cyan"
+          ]
+        ],
+        "sub_text": "挿入を外すと tell whether ~ or not",
+        "narration": "カンマ間の挿入を外すと、アリは仲間かどうかを常に見分けられる、が骨格です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CORE SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / MEANS",
+        "stamp": "挿入句の中身",
+        "focus_phrase": "by some means which",
+        "main_lines": [
+          [
+            "by some means",
+            "white"
+          ],
+          [
+            "which we do not yet quite understand",
+            "yellow"
+          ],
+          [
+            "まだ完全には理解できない方法",
+            "cyan"
+          ]
+        ],
+        "sub_text": "which は means を先行詞とする関係詞",
+        "narration": "which の先行詞は means。人間がまだ完全に理解していない方法で、と修飾します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR FOCUS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "tell whether ~ or not",
+        "yellow"
+      ],
+      [
+        "＝ 〜かどうか見分ける",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "tell whether or not と、カンマ間の挿入句。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "There is more leisure time available today than most people know how to use; devoting some fraction of this leisure time to continuing education could do much to raise the level of civilization.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 0,
+    "display_chunks": [
+      [
+        "There is more leisure time available today",
+        "yellow"
+      ],
+      [
+        "than most people know how to use;",
+        "cyan"
+      ],
+      [
+        "devoting some fraction of this leisure time to continuing education",
+        "yellow"
+      ],
+      [
+        "could do much to raise the level of civilization.",
+        "white"
+      ]
+    ],
+    "natural_translation": "今日では、たいていの人には使い切れないほどの余暇がある。その一部を生涯教育に充てれば、文明の水準を高めるのに大いに役立つだろう。",
+    "literal_translation": "今日、たいていの人々が使い方を知っているよりも多くの利用できる余暇がある。この余暇のいくらかを継続教育に捧げることは、文明の水準を上げるのに多くをなしうるだろう。",
+    "translation_lines": [
+      [
+        "今日、余暇は使い切れないほどある。",
+        "white"
+      ],
+      [
+        "その一部を生涯教育に充てれば",
+        "white"
+      ],
+      [
+        "文明の水準は大いに高まるだろう。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "more A than S know how to use / devoting ~ が主語",
+    "answer_narration": "つなげると、今日、たいていの人には使い切れないほどの余暇がある。その一部を生涯教育に充てれば、文明の水準を大いに高められるだろう、となります。",
+    "grammar_summary": "more leisure time than most people know how to use は「使い方を知っている以上の余暇」＝使い切れないほどの余暇。セミコロン以降は devoting ... education までが動名詞句の主語で、could do much to raise が述語。",
+    "core_phrase": "more A than S know how to use",
+    "core_meaning": "使い切れないほどのA",
+    "key_points": [
+      "more A than S know how to use ＝ 使い切れないほどのA",
+      "主語：devoting ... to continuing education（動名詞句）",
+      "do much to do：〜するのに大いに役立つ"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / MORE THAN",
+        "stamp": "比較の正体",
+        "focus_phrase": "than most people know how to use",
+        "main_lines": [
+          [
+            "more leisure time",
+            "white"
+          ],
+          [
+            "than most people know how to use",
+            "yellow"
+          ],
+          [
+            "＝ 使い切れないほどの余暇",
+            "cyan"
+          ]
+        ],
+        "sub_text": "知っている以上の余暇 → 使い切れない",
+        "narration": "使い方を知っている以上の余暇、つまり使い切れないほどの余暇がある、という意味です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CORE SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / GERUND SUBJECT",
+        "stamp": "長い主語を見抜く",
+        "focus_phrase": "devoting some fraction",
+        "main_lines": [
+          [
+            "devoting ... to continuing education",
+            "yellow"
+          ],
+          [
+            "could do much to raise ...",
+            "white"
+          ],
+          [
+            "主語は動名詞句、述語は could do",
+            "cyan"
+          ]
+        ],
+        "sub_text": "devote A to B / do much to do",
+        "narration": "devoting から education までが主語。余暇を教育に充てることが大いに役立つ、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR FOCUS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "more A than S know how to use",
+        "yellow"
+      ],
+      [
+        "＝ 使い切れないほどのA",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "使い切れないほど、と訳す比較と、動名詞の長い主語。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "After the turbulence caused by Charles Darwin and Alfred Wallace had subsided and the central idea of natural selection had been grasped and accepted, we thought we knew everything essential about evolution.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "hook_variant": 0,
+    "display_chunks": [
+      [
+        "After the turbulence",
+        "yellow"
+      ],
+      [
+        "caused by Charles Darwin and Alfred Wallace had subsided",
+        "white"
+      ],
+      [
+        "and the central idea of natural selection",
+        "yellow"
+      ],
+      [
+        "had been grasped and accepted,",
+        "white"
+      ],
+      [
+        "we thought we knew everything essential about evolution.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "ダーウィンとウォレスが巻き起こした騒動が収まり、自然選択という中心的な考えが理解され受け入れられた後、私たちは進化について本質的なことはすべて分かったと思っていた。",
+    "literal_translation": "チャールズ・ダーウィンとアルフレッド・ウォレスによって引き起こされた混乱が静まり、自然選択という中心的な考えが把握され受け入れられた後、私たちは進化について本質的なことはすべて知っていると思った。",
+    "translation_lines": [
+      [
+        "ダーウィンらが起こした騒動が収まり",
+        "white"
+      ],
+      [
+        "自然選択の考えが受け入れられた後",
+        "white"
+      ],
+      [
+        "進化の本質はすべて分かったと思った。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "caused by ~ が turbulence を修飾 / After 節は過去完了",
+    "answer_narration": "つなげると、ダーウィンとウォレスが起こした騒動が収まり、自然選択の考えが理解され受け入れられた後、私たちは進化について本質的なことはすべて分かったと思っていた、となります。",
+    "grammar_summary": "After 節の中で had subsided と had been grasped and accepted の2つの過去完了が and で並列。caused by ... は turbulence を後ろから修飾する過去分詞。主節 we thought に合わせた時制の一致で、we knew は「知っている」と訳す。",
+    "core_phrase": "After S had p.p., S V（過去）",
+    "core_meaning": "〜し終えた後で…した",
+    "key_points": [
+      "caused by ~：turbulence を修飾する過去分詞（述語ではない）",
+      "After節：had subsided と had been grasped and accepted が並列",
+      "we thought we knew：時制の一致で『知っていると思った』"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / PARTICIPLE",
+        "stamp": "主語の範囲",
+        "focus_phrase": "the turbulence caused by",
+        "main_lines": [
+          [
+            "the turbulence",
+            "white"
+          ],
+          [
+            "caused by Darwin and Wallace",
+            "yellow"
+          ],
+          [
+            "＝ ダーウィンらが起こした騒動",
+            "cyan"
+          ]
+        ],
+        "sub_text": "caused は過去分詞で turbulence を修飾",
+        "narration": "caused は述語ではなく過去分詞。ダーウィンらが起こした騒動、までが主語です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CORE SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TENSE",
+        "stamp": "過去完了と時制の一致",
+        "focus_phrase": "had subsided",
+        "main_lines": [
+          [
+            "had subsided / had been grasped",
+            "white"
+          ],
+          [
+            "→ we thought we knew",
+            "yellow"
+          ],
+          [
+            "＝ 分かったと思っていた",
+            "cyan"
+          ]
+        ],
+        "sub_text": "過去完了2つが and で並列 / 時制の一致",
+        "narration": "収まり、受け入れられたのが先。knew は時制の一致で、知っていると訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR FOCUS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "After S had p.p., S V（過去）",
+        "yellow"
+      ],
+      [
+        "＝ 〜し終えた後で…した",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "過去分詞の後置修飾と、過去完了・時制の一致。復習用に、いいねと保存をして覚えてね。"
+  }
+]

@@ -1,0 +1,182 @@
+{
+  "mode": "lecture",
+  "title": "「widely read」を「広く読まれた」と訳すな！受験生の8割が誤訳するガンジーの英文",
+  "subtitle": "5秒チャレンジ付き｜刑務所＝大学の比喩と和訳の急所を完全攻略",
+  "level": "high",
+  "thumbnail_headline": "「widely read」を誤訳するな！",
+  "thumbnail_sub": "受験生の8割がハマる「刑務所＝大学」の和訳の罠",
+  "thumbnail_sample_en": "prison was the nearest they came to going to a university.",
+  "intro_narration": "今回は、早慶・旧帝大レベルの和訳問題に挑戦します。受験生の8割がハマる2つの誤訳の罠を見抜けるか、まずは制限時間5秒で試してみてください。",
+  "sections": [
+    {
+      "chapter_title": "まずは5秒チャレンジ！この下線部を和訳せよ",
+      "chapter_subtitle": "受験生の8割が引っかかる2つの罠",
+      "chapter_narration": "第1章、まずは問題に挑戦しましょう。音声を聴きながら、下線部をどう日本語にするか考えてみてください。",
+      "slides": [
+        {
+          "layout": "question",
+          "badge": "QUESTION / 下線部和訳",
+          "sentence": "Indeed, for those entering the nationalist movement in the 1920s, prison was in a sense the nearest they came to going to a university. Gandhi was clearly widely read.",
+          "english_audio": "Indeed, for those entering the nationalist movement in the 1920s, prison was in a sense the nearest they came to going to a university. Gandhi was clearly widely read.",
+          "sub_text": "音声を聴きながら、2つの重要表現の意味を考えよう",
+          "skip_shorts": true
+        },
+        {
+          "layout": "countdown",
+          "badge": "THINK TIME (5s)",
+          "fixed_duration": 5.0,
+          "sfx": "timer_5s",
+          "sentence": "Indeed, for those entering the nationalist movement in the 1920s, prison was in a sense the nearest they came to going to a university. Gandhi was clearly widely read.",
+          "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+          "skip_shorts": true
+        },
+        {
+          "layout": "comparison",
+          "badge": "TRAP CHECK",
+          "title": "こう訳したら即減点！よくある誤訳の罠",
+          "left_title": "NG 減点される誤訳",
+          "left_lines": [
+            "① 大学へ行くために彼らが来た最も近い場所",
+            "（to going の動名詞を見落とし）",
+            "② ガンジーは明らかに広く読まれていた",
+            "（widely read を受動態と誤認）"
+          ],
+          "right_title": "CHECK 見るべき2つの急所",
+          "right_lines": [
+            "① the nearest S came to ~ing",
+            "→ 「Sにとって〜に最も近い体験」",
+            "② be widely read（形容詞句）",
+            "→ 「多読家である・博学である」"
+          ],
+          "narration": "いかがでしたか？左のように「大学へ行くために来た場所」や「広く読まれていた」と訳してしまったら要注意です。ここから2つの急所と前後の文脈を、スッキリ解剖していきましょう。"
+        }
+      ]
+    },
+    {
+      "chapter_title": "文脈のヒント：なぜ「刑務所」が大学なのか？",
+      "chapter_subtitle": "It was imprisonment that ... 強調構文の逆説",
+      "chapter_narration": "第2章、下線部の直前にある文脈を確認します。ここが読めると比喩の意図が一気に見えてきます。",
+      "slides": [
+        {
+          "layout": "concept",
+          "badge": "CONTEXT",
+          "title": "「正規の学校」ではなく「投獄」が学びの場",
+          "bullets": [
+            "ガンジーは弁護士資格を得るまで長い正規教育を受けた",
+            "しかし道徳・政治哲学・宗教の正規の指導はほとんど受けなかった",
+            "強調構文で「さらなる読書の最良の機会＝投獄」と逆説を提示"
+          ],
+          "callout": "学校では学べなかった思想を、刑務所での読書で深めた",
+          "narration": "前半では、ガンジーが弁護士になるまで長い正規教育を受けながらも、道徳や政治哲学、宗教は学校でほとんど学べなかったと述べられます。その直後に、投獄こそが読書の最良の機会だったという強調構文が続きます。"
+        },
+        {
+          "layout": "example",
+          "badge": "CONTEXT SENTENCE",
+          "title": "強調構文で「投獄」を焦点化",
+          "sentence": "It was imprisonment that provided Gandhi with one of the best opportunities for further reading.",
+          "english_audio": "It was imprisonment that provided Gandhi with one of the best opportunities for further reading.",
+          "translation": "ガンジーにさらなる読書の最良の機会のひとつを与えたのは、投獄であった。",
+          "focus_phrase": "It was imprisonment that",
+          "core_phrase": "provide A with B",
+          "core_meaning": "AにBを与える（It is ~ that の強調）",
+          "note": "「投獄＝読書の最良の機会」という逆説が、下線部(1)の伏線になる。",
+          "narration": "It was imprisonment that の強調構文と provide A with B です。投獄が読書の機会を与えたという流れがあるからこそ、次の「刑務所＝大学」という比喩が自然につながります。"
+        }
+      ]
+    },
+    {
+      "chapter_title": "下線部(1)を完全解剖：2つの急所",
+      "chapter_subtitle": "the nearest S came to ~ing と widely read",
+      "chapter_narration": "第3章、下線部1の2つの急所を正確に押さえましょう。",
+      "slides": [
+        {
+          "layout": "concept",
+          "badge": "CORE GRAMMAR",
+          "title": "come near (to) ~ing の最上級パターン",
+          "bullets": [
+            "those entering ... ＝ 1920年代に民族主義運動に加わった人々",
+            "in a sense ＝ ある意味では（比喩をやわらげる挿入）",
+            "come near to ~ing ＝ 〜に近い状態になる（to は前置詞＋動名詞）"
+          ],
+          "callout": "the nearest (that) S came to ~ing ＝ Sにとって「〜に最も近い体験」",
+          "narration": "核心は the nearest they came to going です。come near to doing で「〜に近づく」という意味で、前置詞 to の後ろなので動名詞 going になります。最上級になることで「〜することに最も近い体験」、つまり実質的に大学のような場だったと表しています。"
+        },
+        {
+          "layout": "example",
+          "badge": "KEY PHRASE 01",
+          "title": "下線部(1) 前半：刑務所＝実質的な大学",
+          "sentence": "Indeed, for those entering the nationalist movement in the 1920s, prison was in a sense the nearest they came to going to a university.",
+          "english_audio": "Indeed, for those entering the nationalist movement in the 1920s, prison was in a sense the nearest they came to going to a university.",
+          "translation": "実際、1920年代に民族主義運動に加わった人々にとって、刑務所はある意味で、大学に通うのに最も近い体験だった。",
+          "focus_phrase": "the nearest they came to going",
+          "core_phrase": "the nearest S came to ~ing",
+          "core_meaning": "Sにとって〜に最も近い体験（実質〜同然）",
+          "note": "直訳を避け、「大学に通うのに最も近い体験（いわば大学のような場）」と整える。",
+          "narration": "1920年代の民族主義運動に加わった人々にとって、刑務所は読書と思索を深める場であり、ある意味で「大学に通うのに最も近い体験」だった、と訳せば文脈にピタリとはまります。"
+        },
+        {
+          "layout": "example",
+          "badge": "KEY PHRASE 02",
+          "title": "下線部(1) 後半：widely read の落とし穴",
+          "sentence": "Gandhi was clearly widely read.",
+          "english_audio": "Gandhi was clearly widely read.",
+          "translation": "ガンジーは明らかに多読家（博学）であった。",
+          "focus_phrase": "widely read",
+          "core_phrase": "be widely read",
+          "core_meaning": "多読家である、博学である（read=/red/）",
+          "note": "受動態「広く読まれた」は誤訳！widely read は「よく本を読んでいる」形容詞句。",
+          "narration": "2文目の widely read は受動態ではありません。過去分詞のレッドと発音し、全体で「多読の・博学な」という形容詞句になります。「広く読まれた」と訳す誤答が非常に多いので必ず押さえましょう。"
+        }
+      ]
+    },
+    {
+      "chapter_title": "最終文の裏付けと満点レベルの模範和訳",
+      "chapter_subtitle": "否定＋原級比較と最終仕上げ",
+      "chapter_narration": "第4章、最終文でガンジーの博学さの裏付けを確認し、模範和訳を仕上げます。",
+      "slides": [
+        {
+          "layout": "example",
+          "badge": "FINAL SENTENCE",
+          "title": "no other ~ as ... as（最上級相当）",
+          "sentence": "Certainly no other influential Indian intellectual was as familiar as Gandhi was with the religious and philosophical texts of the classical Indian tradition as well as the writings of daring Western moralists of the nineteenth century.",
+          "english_audio": "Certainly no other influential Indian intellectual was as familiar as Gandhi was with the religious and philosophical texts of the classical Indian tradition as well as the writings of daring Western moralists of the nineteenth century.",
+          "translation": "19世紀の大胆な西洋の道徳家の著作だけでなく、古典インドの宗教・哲学文献にも、ガンジーほど精通していたインド人知識人はほかにいなかった。",
+          "focus_phrase": "no other ... was as familiar as Gandhi was with",
+          "core_phrase": "no other A ... as ~ as B",
+          "core_meaning": "Bほど〜なAはほかにない（最上級相当）",
+          "note": "familiar with の目的語が「古典インドの文献 as well as 西洋道徳家の著作」の2つ。",
+          "narration": "最終文では no other と原級比較で最上級を表し、インドの古典だけでなく19世紀西洋の大胆な道徳家の著作にもガンジーほど精通した知識人はいなかったと具体化されています。"
+        },
+        {
+          "layout": "answer",
+          "badge": "MODEL ANSWER",
+          "stamp": "満点レベルの模範和訳",
+          "sentence": "Indeed, for those entering the nationalist movement in the 1920s, prison was in a sense the nearest they came to going to a university. Gandhi was clearly widely read.",
+          "translation": "実際、1920年代に民族主義運動に加わった人々にとって、刑務所はある意味で、大学に通うのに最も近い体験だった。ガンジーは明らかに多読家（博学）であった。",
+          "core_phrase": "the nearest S came to ~ing ／ be widely read",
+          "core_meaning": "〜に最も近い体験 ／ 多読家・博学である",
+          "sub_text": "2つの急所を押さえれば記述答案でも確実に満点",
+          "narration": "以上を踏まえた模範和訳です。実際、1920年代に民族主義運動に加わった人々にとって、刑務所はある意味で、大学に通うのに最も近い体験だった。ガンジーは明らかに多読家であった。この2点を外さなければ確実に高得点が狙えます。"
+        }
+      ]
+    }
+  ],
+  "summary_items": [
+    {
+      "label": "01",
+      "phrase": "the nearest S came to ~ing",
+      "meaning": "Sにとって〜に最も近い体験（実質〜同然）"
+    },
+    {
+      "label": "02",
+      "phrase": "be widely read",
+      "meaning": "多読家である、博学である（read=/red/）"
+    },
+    {
+      "label": "03",
+      "phrase": "It was ~ that ... / no other as ~ as",
+      "meaning": "強調構文と最上級相当で筆者の主張を掴む"
+    }
+  ],
+  "outro_narration": "お疲れさまでした。2つの急所は見抜けましたか？次に解説してほしい英文や過去問、苦手な文法テーマがあれば、ぜひコメント欄で教えてください。高評価とチャンネル登録もよろしくお願いします。"
+}

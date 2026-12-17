@@ -1,0 +1,957 @@
+[
+  {
+    "mode": "lecture",
+    "title": "「The more ~, the clearer it becomes that」比例構文×形式主語の難関和訳を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜than for anybody else の前置詞対比まで一気に見抜く英文解釈",
+    "level": "expert",
+    "thumbnail_headline": "「the clearer it becomes」の罠！",
+    "thumbnail_sub": "比例構文 × 形式主語 it × 前置詞句の対比を完全攻略",
+    "thumbnail_sample_en": "the clearer it becomes that the family is more vital for them than for anybody else",
+    "intro_narration": "今回は、比例構文と形式主語が組み合わさった難関和訳に挑戦します。the clearer it becomes that の語順と、文末の than for anybody else の対比を見抜けるか、まずは5秒で挑戦してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "比例構文と形式主語 it の組み合わせを見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の構文と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 英文和訳",
+            "sentence": "The more that is learnt about what the poor really need and want, the clearer it becomes that the family is more vital for them than for anybody else.",
+            "english_audio": "The more that is learnt about what the poor really need and want, the clearer it becomes that the family is more vital for them than for anybody else.",
+            "sub_text": "（注）the poor：貧しい人々 ／ vital：極めて重要な、不可欠な",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "The more that is learnt about what the poor really need and want, the clearer it becomes that the family is more vital for them than for anybody else.",
+            "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら即減点！よくある誤訳の罠",
+            "left_title": "NG 減点される誤訳",
+            "left_lines": [
+              "① それがより明確になり、家族が大切だ",
+              "（it を漠然と「それ」と訳し、真主語 that 節を見落とし）",
+              "② 他の誰かよりも彼らにとって家族が大切だ",
+              "（than for anybody else の前置詞 for の対応が曖昧）"
+            ],
+            "right_title": "CHECK 見るべき3つの急所",
+            "right_lines": [
+              "① The more ..., the clearer ...",
+              "→ 「〜すればするほど、ますます…」の比例構文",
+              "② the clearer it becomes that ~",
+              "→ it becomes clearer that ~ の clearer が前置された形式主語",
+              "③ more vital for them than for anybody else",
+              "→ for them と for anybody else の前置詞句どうしの対比"
+            ],
+            "narration": "いかがでしたか？後半の it を「それ」と訳したり、than の後ろの for を見落としたりした方は要注意です。ここから前半・後半の構造をスッキリ分解していきましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "前半と骨格を解剖：比例構文 × 形式主語 it",
+        "chapter_subtitle": "the clearer it becomes that ~ の元の語順を復元する",
+        "chapter_narration": "第2章、文全体の骨格である比例構文と形式主語 it のつながりを解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "補語 clearer が文頭に出た形式主語構文",
+            "bullets": [
+              "元の語順は it becomes clearer that ~（〜であることがより明確になる）",
+              "the 比較級のルールで、補語の clearer だけが the と一緒に前へ移動",
+              "that is learnt は関係代名詞節で more を修飾（学ばれることが多ければ多いほど）"
+            ],
+            "callout": "The more ~, the clearer [it] becomes [that ...] ＝ 〜するほど、…であることがより明確になる",
+            "narration": "後半の the clearer it becomes that は、元々 it becomes clearer that という形式主語構文です。the 比較級の形にするために clearer が前に出ただけなので、that 以下が真の主語だと見抜きましょう。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "前半の自然な和訳：what the poor really need and want",
+            "sentence": "The more that is learnt about what the poor really need and want,",
+            "english_audio": "The more that is learnt about what the poor really need and want.",
+            "translation": "貧しい人々が真に必要とし求めているものについて学べば学ぶほど、",
+            "focus_phrase": "The more that is learnt about what the poor really need and want",
+            "core_phrase": "the + 形容詞（the poor）",
+            "core_meaning": "貧しい人々（〜な人々）",
+            "note": "what は先行詞を含む関係代名詞「〜するもの」。need と want の共通の目的語。",
+            "narration": "前半は、the poor で「貧しい人々」、what で「〜するもの」。直訳の受動態を自然な日本語に整えると、「貧しい人々が真に必要とし求めているものについて学べば学ぶほど」となります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "後半を解剖：than for anybody else の正確な対比",
+        "chapter_subtitle": "比較対象を前置詞の一致で見抜くコツ",
+        "chapter_narration": "第3章、後半の that 節の中にある比較表現を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "than の直後の前置詞が「何と何を比べているか」を教える",
+            "bullets": [
+              "more vital [for them] than [for anybody else]",
+              "than の後に for があることで、直前の for them と対比していると確定",
+              "vital ＝「生命に関わるほど不可欠な・極めて重要な」"
+            ],
+            "callout": "for them than for anybody else ＝ 他の誰にとってよりも彼らにとって",
+            "narration": "比較構文で迷ったら、than の直後の品詞に注目しましょう。ここでは for anybody else と前置詞 for が繰り返されているため、for them と正確に並列対比されていることが一目で分かります。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：家族の不可欠さ",
+            "sentence": "the clearer it becomes that the family is more vital for them than for anybody else.",
+            "english_audio": "the clearer it becomes that the family is more vital for them than for anybody else.",
+            "translation": "家族が他の誰にとってよりも彼らにとって極めて重要であることが、ますます明らかになる。",
+            "focus_phrase": "more vital for them than for anybody else",
+            "core_phrase": "more A for X than for Y",
+            "core_meaning": "YにとってよりもXにとってよりAだ",
+            "note": "that 節全体を「〜であることが」とまとめて、the clearer it becomes に繋げる。",
+            "narration": "that 節を真主語として訳し上げると、「家族が他の誰にとってよりも彼らにとって極めて重要であることが、ますます明らかになる」と、スッキリ筋の通った日本語になります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "満点レベルの模範和訳",
+        "chapter_subtitle": "比例構文・形式主語・対比を一文にまとめる",
+        "chapter_narration": "第4章、ここまでのポイントを統合して満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "The more that is learnt about what the poor really need and want, the clearer it becomes that the family is more vital for them than for anybody else.",
+            "translation": "貧しい人々が真に必要とし求めているものについて学べば学ぶほど、家族が他の誰にとってよりも彼らにとって極めて重要であることが、ますます明らかになる。",
+            "core_phrase": "The more ~, the clearer it becomes that ...",
+            "core_meaning": "比例構文 ＋ 形式主語 it ＋ for の対比",
+            "sub_text": "補語が前置された形式主語と前置詞の並列を見抜けば満点",
+            "narration": "以上を踏まえた模範和訳です。貧しい人々が真に必要とし求めているものについて学べば学ぶほど、家族が他の誰にとってよりも彼らにとって極めて重要であることが、ますます明らかになる。3つの急所を押さえれば満点レベルです。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "The more ..., the clearer ...",
+        "meaning": "比例構文「〜すればするほど、ますます…」"
+      },
+      {
+        "label": "02",
+        "phrase": "the clearer it becomes that ~",
+        "meaning": "形式主語 it（補語 clearer が文頭に移動した形）"
+      },
+      {
+        "label": "03",
+        "phrase": "for them than for anybody else",
+        "meaning": "前置詞 for の繰り返しで比較対象を正確に特定"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。形式主語 it と比例構文の組み合わせは見抜けましたか？復習用に高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「picture＝絵」と訳すな！関係代名詞を挟むSVC骨格と抽象名詞の訳し方を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜短く見えて差がつく抽象文の英文解釈",
+    "level": "high",
+    "thumbnail_headline": "「picture＝絵」は即アウト！",
+    "thumbnail_sub": "関係代名詞 that 節を外して SVC 骨格と抽象語義を掴む",
+    "thumbnail_sample_en": "The picture that emerges from the process is a structure of space.",
+    "intro_narration": "今回は、一見シンプルに見えて実は訳語で大きく差がつく英文に挑戦します。picture の文脈上の意味と、文の SVC 骨格を一瞬で掴めるか、まずは5秒で考えてみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "短い一文に潜む抽象語義の罠を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、自然な日本語訳を組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 英文和訳",
+            "sentence": "The picture that emerges from the process is a structure of space.",
+            "english_audio": "The picture that emerges from the process is a structure of space.",
+            "sub_text": "（注）emerge from ~：〜から現れる、浮かび上がる",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "The picture that emerges from the process is a structure of space.",
+            "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら不自然！よくある直訳の罠",
+            "left_title": "NG 直訳すぎる訳",
+            "left_lines": [
+              "① その過程から出てくる「絵画・写真」は空間の構造だ",
+              "（picture を具体的な「絵」としか訳せていない）",
+              "② 過程が現れる絵は空間の構造だ",
+              "（that emerges from the process の修飾関係が曖昧）"
+            ],
+            "right_title": "CHECK 見るべき2つの急所",
+            "right_lines": [
+              "① S ＝ The picture [that emerges from the process]",
+              "→ that 節を外せば The picture is a structure of space のSVC",
+              "② picture ＝「全体像・状況・見取り図」",
+              "→ 理論や思考の文脈では抽象的な「全体像」と訳す"
+            ],
+            "narration": "いかがでしたか？picture をそのまま「絵」や「写真」と訳してしまうと、後ろの「空間の構造」と意味が噛み合いません。構文の骨格と単語の抽象的な意味を整理しましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "骨格を解剖：that 節をカッコで括るSVC構造",
+        "chapter_subtitle": "主語と本動詞 is を一瞬で見抜く",
+        "chapter_narration": "第2章、まずは文の骨格である SVC 構造を確認します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "関係代名詞節をカッコに入れると骨格が見える",
+            "bullets": [
+              "The picture (that emerges from the process) is a structure of space.",
+              "that は主格の関係代名詞で、直前の The picture を説明",
+              "本動詞は2つ目の動詞 is（emerge は that 節の中の動詞）"
+            ],
+            "callout": "S（The picture）＝ C（a structure of space）というシンプルな第2文型",
+            "narration": "動詞が emerges と is の2つ出てきますが、emerge は関係代名詞 that の中。カッコで括って外すと、The picture is a structure of space という極めてシンプルな SVC 骨格が見えてきます。"
+          },
+          {
+            "layout": "example",
+            "badge": "CLAUSE FOCUS",
+            "title": "修飾部分の自然な訳：emerge from the process",
+            "sentence": "The picture that emerges from the process",
+            "english_audio": "The picture that emerges from the process.",
+            "translation": "その過程から浮かび上がってくる全体像",
+            "focus_phrase": "that emerges from the process",
+            "core_phrase": "emerge from ~",
+            "core_meaning": "〜から現れる・浮かび上がる",
+            "note": "emerge は「水面下や霧の中からくっきり姿を現す」イメージ。",
+            "narration": "emerge は単なる「出る」ではなく、霧や水面下からくっきり姿を現すイメージです。「その過程から浮かび上がってくる」と訳すと、知的な英文のニュアンスが綺麗に伝わります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "語彙を解剖：評論文で頻出の picture の訳し方",
+        "chapter_subtitle": "「絵」から「全体像・情勢」へ意味を広げる",
+        "chapter_narration": "第3章、入試の評論文で頻出する picture の抽象的な意味を攻略します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "VOCABULARY 02",
+            "title": "picture は「頭に描かれる全体像・状況」",
+            "bullets": [
+              "具体義：絵・写真・映像（中学校レベル）",
+              "抽象義：全体像・状況・情勢・見取り図（入試評論文で頻出）",
+              "big picture（全体像）、get the picture（状況を飲み込む）などと同根"
+            ],
+            "callout": "後ろに structure（構造）や theory（理論）があれば「全体像・像」と訳す",
+            "narration": "評論文に出てくる picture は、絵筆で描いた絵ではなく「頭の中に浮かぶ全体像や状況」を指します。後ろに structure of space とあることからも、「全体像」と訳すのがベストです。"
+          },
+          {
+            "layout": "example",
+            "badge": "FULL CONTEXT",
+            "title": "文全体の自然な和訳の組み立て",
+            "sentence": "The picture that emerges from the process is a structure of space.",
+            "english_audio": "The picture that emerges from the process is a structure of space.",
+            "translation": "その過程から浮かび上がってくる全体像は、空間の構造である。",
+            "focus_phrase": "The picture ... is a structure of space",
+            "core_phrase": "picture ＝ 全体像",
+            "core_meaning": "文脈に応じた抽象語の訳し分け",
+            "note": "process＝過程、structure of space＝空間の構造。",
+            "narration": "主語と補語を綺麗につなぐと、「その過程から浮かび上がってくる全体像は、空間の構造である」となります。短い文ほど、こうした単語の的確な訳し分けが採点官に高く評価されます。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "満点レベルの模範和訳",
+        "chapter_subtitle": "SVC骨格と抽象名詞の訳し分けを確認",
+        "chapter_narration": "第4章、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "The picture that emerges from the process is a structure of space.",
+            "translation": "その過程から浮かび上がってくる全体像は、空間の構造である。",
+            "core_phrase": "The picture (that emerges ~) is ...",
+            "core_meaning": "that節を外して SVC を掴み、picture を「全体像」と訳す",
+            "sub_text": "基本単語の抽象義を押さえるのが評論文読解の王道",
+            "narration": "以上を踏まえた模範和訳です。その過程から浮かび上がってくる全体像は、空間の構造である。基本単語ほど文脈に合わせて訳し分ける癖をつけましょう。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "The picture (that emerges ~) is ...",
+        "meaning": "that節をカッコで括るとシンプルな SVC 構造"
+      },
+      {
+        "label": "02",
+        "phrase": "picture ＝ 全体像・状況・情勢",
+        "meaning": "評論文では「絵」ではなく抽象的な「全体像」と訳す"
+      },
+      {
+        "label": "03",
+        "phrase": "emerge from ~",
+        "meaning": "〜から浮かび上がる・姿を現す"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。picture を「全体像」と自然に訳せましたか？高評価とチャンネル登録で、また次の英文解釈でお会いしましょう。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「are produced and available」省略された並列と to make sure that を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜形式主語・目的の不定詞・述語の並列を一気に整理",
+    "level": "high",
+    "thumbnail_headline": "「and available」は何と並列？",
+    "thumbnail_sub": "形式主語 it × to make sure that × 述語の並列を完全攻略",
+    "thumbnail_sample_en": "the \"right\" products are produced in the \"right\" amounts and available at the \"right\" places",
+    "intro_narration": "今回は、経済・社会の評論文で頻出の長い一文に挑戦します。to make sure that の役割と、文末の and available が何と並列しているかを見抜けるか、まずは5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "長い that 節の入れ子構造と and の並列を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の構文と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 英文和訳",
+            "sentence": "It is natural to assume that someone must give orders to make sure that the \"right\" products are produced in the \"right\" amounts and available at the \"right\" places.",
+            "english_audio": "It is natural to assume that someone must give orders to make sure that the right products are produced in the right amounts and available at the right places.",
+            "sub_text": "（注）assume：思い込む、仮定する ／ available：入手可能な、手に入る",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "It is natural to assume that someone must give orders to make sure that the \"right\" products are produced in the \"right\" amounts and available at the \"right\" places.",
+            "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら迷子になる！よくある読み間違い",
+            "left_title": "NG 構造を見失う訳",
+            "left_lines": [
+              "① それを仮定するのは自然だ、誰かが命令を出して確かめる",
+              "（It ~ to の形式主語と、to make sure の目的がバラバラ）",
+              "② 適切な量と利用可能な適切な場所で作られる",
+              "（and available が amounts と並列だと勘違い）"
+            ],
+            "right_title": "CHECK 見るべき3つの急所",
+            "right_lines": [
+              "① It is natural to assume that ~",
+              "→ 「〜と思い込むのも無理はない・当然だ」",
+              "② give orders [to make sure that ~]",
+              "→ 「〜であることを確実にするために」指示を出す",
+              "③ are [produced in ~] and [(are) available at ~]",
+              "→ be動詞 are の後ろに過去分詞と形容詞が並列"
+            ],
+            "narration": "いかがでしたか？that 節が2重に重なって長く見えますが、1つずつ分解すれば驚くほど整然とした文です。前半の形式主語と目的、後半の並列を順に解剖しましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "前半を解剖：It is natural to assume と to make sure that",
+        "chapter_subtitle": "形式主語構文と目的を表す不定詞のつながり",
+        "chapter_narration": "第2章、前半の It is natural to assume that から to make sure that までを解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "2つの不定詞 to の役割を区別する",
+            "bullets": [
+              "It is natural [to assume that ~] ＝ 形式主語 it の真主語「〜と思い込むのは自然だ（無理はない）」",
+              "give orders [to make sure that ~] ＝ 目的を表す副詞的用法「〜を確実にするために指示を出す」",
+              "assume は「根拠なく当然だと思い込む」というニュアンスで評論文に頻出"
+            ],
+            "callout": "make sure that S V ＝ SがVすることを確実にする・保証する",
+            "narration": "この文には to 不定詞が2回出てきます。最初の to assume は形式主語 it の中身で「思い込むのも無理はない」。2つ目の to make sure は目的を表し「〜であることを確実にするために指示を出す」とつながります。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "前半の自然な和訳：指示を出す人がいるはずだという思い込み",
+            "sentence": "It is natural to assume that someone must give orders to make sure that",
+            "english_audio": "It is natural to assume that someone must give orders to make sure that.",
+            "translation": "〜であることを確実にするために、誰かが指示を出さねばならないと思い込むのも無理はない。",
+            "focus_phrase": "give orders to make sure that",
+            "core_phrase": "It is natural to assume that ~",
+            "core_meaning": "〜と思い込むのも無理はない・当然だ",
+            "note": "give orders ＝ 指示・命令を出す。",
+            "narration": "日本語では「〜であるように、誰かが指示を出さねばならないと思い込むのも無理はない」と、目的の塊を先に訳し上げると非常に自然な日本語になります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "後半を解剖：are produced and available の述語並列",
+        "chapter_subtitle": "省略された are を補って対称構造を見抜く",
+        "chapter_narration": "第3章、後半の that 節の中にある並列構造を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "be動詞の後ろの「過去分詞 and 形容詞」",
+            "bullets": [
+              "the \"right\" products are [produced in the \"right\" amounts]",
+              "and [(are) available at the \"right\" places]",
+              "in the \"right\" amounts（適切な量で）と at the \"right\" places（適切な場所で）が綺麗な対称"
+            ],
+            "callout": "and の直後が形容詞 available なので、同じく補語になる過去分詞 produced と並列！",
+            "narration": "and の直後に形容詞 available が来ています。名詞ではないので amounts とは並列になれず、be動詞 are の後ろの produced と並列。つまり「適切な量で生産され、適切な場所で手に入る」という意味になります。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：3つの \"right\" のリズムを活かす",
+            "sentence": "the \"right\" products are produced in the \"right\" amounts and available at the \"right\" places.",
+            "english_audio": "the right products are produced in the right amounts and available at the right places.",
+            "translation": "「適切な」製品が「適切な」量だけ生産され、「適切な」場所で手に入る",
+            "focus_phrase": "produced in the \"right\" amounts and available at the \"right\" places",
+            "core_phrase": "are produced and (are) available",
+            "core_meaning": "生産され、かつ入手可能である",
+            "note": "引用符付きの \"right\" は「いわゆる適切な」という含みがあるため、カギ括弧を活かすと丁寧。",
+            "narration": "引用符のついた right が3回繰り返されています。「『適切な』製品が『適切な』量だけ生産され、『適切な』場所で手に入る」と訳せば、原文のリズムとニュアンスを完璧に再現できます。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "満点レベルの模範和訳",
+        "chapter_subtitle": "入れ子構造と並列を一気にまとめる",
+        "chapter_narration": "第4章、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "It is natural to assume that someone must give orders to make sure that the \"right\" products are produced in the \"right\" amounts and available at the \"right\" places.",
+            "translation": "「適切な」製品が「適切な」量だけ生産され、「適切な」場所で手に入るように、誰かが指示を出さねばならないと思い込むのも無理はない。",
+            "core_phrase": "to make sure that ~ ＋ are produced and available",
+            "core_meaning": "目的の不定詞と be動詞の後ろの述語並列を見抜く",
+            "sub_text": "and の直後の品詞から並列ペアを特定する王道テクニック",
+            "narration": "以上を踏まえた模範和訳です。「適切な」製品が「適切な」量だけ生産され、「適切な」場所で手に入るように、誰かが指示を出さねばならないと思い込むのも無理はない。並列のペアが見抜ければ長文も怖くありません。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "It is natural to assume that ~",
+        "meaning": "〜と思い込むのも無理はない・当然だ"
+      },
+      {
+        "label": "02",
+        "phrase": "to make sure that ~",
+        "meaning": "〜であることを確実にするために（目的）"
+      },
+      {
+        "label": "03",
+        "phrase": "are produced ... and (are) available ...",
+        "meaning": "過去分詞と形容詞の述語並列（are の省略）"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。and available の並列先は一瞬で見抜けましたか？高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「have more in common with A than B」長い比較対象を一瞬で整理する英文解釈",
+    "subtitle": "5秒チャレンジ付き｜each other と either one の対比を完全解剖",
+    "level": "high",
+    "thumbnail_headline": "「either one」は何を指す？",
+    "thumbnail_sub": "have more in common with A than B の比較構造を完全攻略",
+    "thumbnail_sample_en": "have more in common with each other than either one has with most of the rest of the world",
+    "intro_narration": "今回は、比較級と代名詞が絡み合った頻出構文に挑戦します。have more in common with の形と、後半の either one has with が何を比べているかを見抜けるか、まずは5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "in common の熟語と比較の対比構造を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の構文と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 英文和訳",
+            "sentence": "Yet, in spite of these and other major differences, Australia and the United States have more in common with each other than either one has with most of the rest of the world.",
+            "english_audio": "Yet, in spite of these and other major differences, Australia and the United States have more in common with each other than either one has with most of the rest of the world.",
+            "sub_text": "（注）in spite of ~：〜にもかかわらず ／ the rest of ~：〜の残り",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "Yet, in spite of these and other major differences, Australia and the United States have more in common with each other than either one has with most of the rest of the world.",
+            "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら意味が通らない！よくある誤訳の罠",
+            "left_title": "NG 比較対象が崩れる訳",
+            "left_lines": [
+              "① どちらか1つが世界の残りと持つよりも多い",
+              "（either one や has の省略内容が日本語で不明瞭）",
+              "② 豪と米は世界の他の国々よりも共通点が多い",
+              "（「豪米どうし」vs「それぞれが他国と」の軸がズレている）"
+            ],
+            "right_title": "CHECK 見るべき3つの急所",
+            "right_lines": [
+              "① have A in common with B",
+              "→ 「Bと共通してAを持つ」（A＝more）",
+              "② either one ＝ 豪と米のどちらか一方",
+              "→ has (in common) with ~ の省略を補う",
+              "③ 対比の軸：豪と米が互いに持つ共通点 ＞ 一方が他国と持つ共通点"
+            ],
+            "narration": "いかがでしたか？than の後ろの either one has with が直訳しづらく、比較の軸がぼやけやすい一文です。熟語の形と省略された語を補って、スッキリ整理しましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "前半を解剖：in spite of ~ と have more in common with",
+        "chapter_subtitle": "熟語 have A in common with B に比較級が入った形",
+        "chapter_narration": "第2章、前半の譲歩句と中心熟語 have more in common with を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "have A in common with B の A が more に変化",
+            "bullets": [
+              "基本形：have much / a lot in common with B（Bと多くの共通点を持つ）",
+              "比較級：have more in common with B（Bとより多くの共通点を持つ）",
+              "in spite of these and other major differences ＝「こうした相違や他の大きな違いにもかかわらず」"
+            ],
+            "callout": "have more in common with each other ＝ お互いにより多くの共通点を持っている",
+            "narration": "基本熟語は have A in common with B で「Bと共通してAを持つ」。ここでは A の位置に比較級 more が入り、Australia と the United States が「互いに、より多くの共通点を持っている」と述べています。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "前半の自然な和訳：違いはあるが共通点が多い",
+            "sentence": "Yet, in spite of these and other major differences, Australia and the United States have more in common with each other",
+            "english_audio": "Yet, in spite of these and other major differences, Australia and the United States have more in common with each other.",
+            "translation": "しかし、こうした相違や他の大きな違いにもかかわらず、オーストラリアとアメリカは互いに多くの共通点を持っており、",
+            "focus_phrase": "have more in common with each other",
+            "core_phrase": "have ~ in common with ...",
+            "core_meaning": "…と共通して〜を持つ",
+            "note": "these (differences) and other major differences の省略にも注意。",
+            "narration": "文頭の these は後ろの differences にかかり、「こうした相違や他の大きな違いにもかかわらず」となります。そこから主節「オーストラリアとアメリカは互いに多くの共通点を持つ」へと続きます。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "後半を解剖：than either one has with ~ の省略を補う",
+        "chapter_subtitle": "比較節の省略を復元して正確な対比を掴む",
+        "chapter_narration": "第3章、最大のポイントである後半の than 節を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "has の後ろに (in common) が省略されている",
+            "bullets": [
+              "either one ＝ オーストラリアとアメリカの「どちらか一方」",
+              "either one has (in common) with most of the rest of the world",
+              "most of the rest of the world ＝ 世界の他の大部分の国々"
+            ],
+            "callout": "「豪米どうしの共通点」＞「豪または米が、世界の他の大半の国と持つ共通点」",
+            "narration": "than の後ろの has の後には in common が省略されています。つまり「豪米のどちらか一方が世界の他の大部分の国々と共有している共通点」よりも、「豪米の二国間で共有している共通点」の方が多い、という比較です。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：他国との共通点との対比",
+            "sentence": "than either one has with most of the rest of the world.",
+            "english_audio": "than either one has with most of the rest of the world.",
+            "translation": "（それは）世界の他の大部分の国々と共有する共通点よりも多い。",
+            "focus_phrase": "than either one has with most of the rest of the world",
+            "core_phrase": "either one has (in common) with ~",
+            "core_meaning": "どちらか一方が〜と共有している（共通点）",
+            "note": "with each other と with most of the rest of the world の with 同士が対応。",
+            "narration": "ここでも前置詞 with の繰り返しに注目すると、with each other と with most of the rest of the world の対比が一目瞭然になります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "満点レベルの模範和訳",
+        "chapter_subtitle": "省略を補って自然な日本語に仕上げる",
+        "chapter_narration": "第4章、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "Yet, in spite of these and other major differences, Australia and the United States have more in common with each other than either one has with most of the rest of the world.",
+            "translation": "しかし、こうした相違や他の大きな違いにもかかわらず、オーストラリアとアメリカは、世界の他の大部分の国々と共有する共通点よりも、互いに共有する共通点の方が多い。",
+            "core_phrase": "have more in common with A than B has with C",
+            "core_meaning": "with の対比と has (in common) の省略を復元",
+            "sub_text": "比較節の省略を補うと、長い比較文も一発で訳せる",
+            "narration": "以上を踏まえた模範和訳です。しかし、こうした相違や他の大きな違いにもかかわらず、オーストラリアとアメリカは、世界の他の大部分の国々と共有する共通点よりも、互いに共有する共通点の方が多い。省略を補う癖をつけましょう。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "have more in common with A",
+        "meaning": "Aとより多くの共通点を持つ"
+      },
+      {
+        "label": "02",
+        "phrase": "than either one has (in common) with ~",
+        "meaning": "has の後ろの in common の省略を補って読む"
+      },
+      {
+        "label": "03",
+        "phrase": "with each other vs with the rest of the world",
+        "meaning": "前置詞 with の繰り返しで比較対象を特定"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。either one has with の省略構造は見抜けましたか？高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「what are to us empty spaces」挿入句を見抜く難関和訳を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜長い主語と本動詞 appears を繋ぐ英文解釈",
+    "level": "expert",
+    "thumbnail_headline": "「what are to us」が読めない人へ",
+    "thumbnail_sub": "関係代名詞 what 節の挿入句 × 長い主語の骨格を完全攻略",
+    "thumbnail_sample_en": "The Japanese perception of shape and arrangement of what are to us empty spaces, appears",
+    "intro_narration": "今回は、関係代名詞 what 節の中に挿入句が紛れ込んだ難関和訳に挑戦します。what are to us empty spaces の構造と、本動詞 appears の主語を見抜けるか、まずは5秒で挑戦してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "what 節の中の挿入と長い主語の骨格を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の構文と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 英文和訳",
+            "sentence": "The Japanese perception of shape and arrangement of what are to us empty spaces, appears in many aspects of their life.",
+            "english_audio": "The Japanese perception of shape and arrangement of what are to us empty spaces, appears in many aspects of their life.",
+            "sub_text": "（注）perception：認識、知覚 ／ arrangement：配置 ／ aspect：側面",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "The Japanese perception of shape and arrangement of what are to us empty spaces, appears in many aspects of their life.",
+            "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら即減点！よくある誤訳の罠",
+            "left_title": "NG 構造が崩れる誤訳",
+            "left_lines": [
+              "① 私たちにとって何が空の空間であるかの配置",
+              "（what を疑問詞「何」と訳してしまい不自然）",
+              "② 空白の空間が彼らの生活に現れる",
+              "（カンマ直後の appears の主語を empty spaces と誤認）"
+            ],
+            "right_title": "CHECK 見るべき2つの急所",
+            "right_lines": [
+              "① what are (to us) empty spaces",
+              "→ to us（私たちにとっては）の挿入を外すと what are empty spaces",
+              "② S ＝ The Japanese perception ... ／ V ＝ appears",
+              "→ 単数主語 perception を受けて動詞は三単現 appears"
+            ],
+            "narration": "いかがでしたか？are と empty spaces の間に to us が割り込んでいるため、一瞬つながりを見失いやすい文です。挿入を外すテクニックと主語・動詞の特定を順に見ていきましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "急所1を解剖：what are (to us) empty spaces の挿入",
+        "chapter_subtitle": "前置詞句の割り込みをカッコで外す",
+        "chapter_narration": "第2章、最大の難所である what are to us empty spaces を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "be動詞と補語の間に挟まった挿入句 to us",
+            "bullets": [
+              "元の形：what are empty spaces to us（私たちにとって空白空間であるもの）",
+              "副詞句 to us が be動詞 are の直後に割り込み → what are (to us) empty spaces",
+              "what は先行詞を含む関係代名詞「〜なもの（複数扱いなので are）」"
+            ],
+            "callout": "to us をカッコで外せば、what are empty spaces という超シンプルな SVC が見える！",
+            "narration": "be動詞の後ろに前置詞句がいきなり来たら、挿入を疑うのが英文解釈の鉄則です。to us をカッコで外せば、what are empty spaces、つまり「私たちにとっては空白の空間（余白）であるもの」と一発で見抜けます。"
+          },
+          {
+            "layout": "example",
+            "badge": "PHRASE FOCUS",
+            "title": "of の連鎖を後ろから綺麗に訳し上げる",
+            "sentence": "shape and arrangement of what are to us empty spaces",
+            "english_audio": "shape and arrangement of what are to us empty spaces.",
+            "translation": "私たちにとっては空白の空間であるものの形や配置",
+            "focus_phrase": "what are to us empty spaces",
+            "core_phrase": "what are (to us) ~",
+            "core_meaning": "私たちにとっては〜であるもの",
+            "note": "西洋人（us）には「ただの余白」に見える空間にも、日本人は形や配置（間）を見出すという文化論。",
+            "narration": "西洋人である私たち（us）にとっては単なる何もない余白に見える空間でも、日本人はそこに形や配置、いわゆる「間」を感じ取る、という日本文化論の名文です。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "急所2を解剖：長い主語と本動詞 appears の一致",
+        "chapter_subtitle": "カンマの後ろの appears に三単現の s がある理由",
+        "chapter_narration": "第3章、文全体の主語と動詞の骨格を確認します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "主語が長いときに置かれる「息継ぎのカンマ」",
+            "bullets": [
+              "S ＝ The Japanese perception [of shape and arrangement [of what are to us empty spaces]]",
+              "主語の核は単数名詞 perception なので、動詞は単数形の appears",
+              "empty spaces は複数なので、appears の主語にはなれない！"
+            ],
+            "callout": "S（The Japanese perception）＋ V（appears in many aspects of their life）",
+            "narration": "spaces の後ろにカンマがあって appears が続きますが、主語が長いと英語では区切りのカンマを打つことがあります。appears に三単現の s がついていることからも、主語は先頭の The Japanese perception だと確定できます。"
+          },
+          {
+            "layout": "example",
+            "badge": "SKELETON",
+            "title": "文全体の骨格：日本人の認識は生活の多くの側面に現れる",
+            "sentence": "The Japanese perception ... appears in many aspects of their life.",
+            "english_audio": "The Japanese perception appears in many aspects of their life.",
+            "translation": "日本人の認識は、彼らの生活の多くの側面に現れている。",
+            "focus_phrase": "The Japanese perception ... appears",
+            "core_phrase": "appear in many aspects of life",
+            "core_meaning": "生活の多くの側面に現れる",
+            "note": "in many aspects of their life ＝ 彼らの生活の多くの側面に。",
+            "narration": "骨格だけ抜き出すと「日本人の認識は、生活の多くの側面に現れている」という極めて明快な文になります。そこに先ほどの of 句を戻せば完成です。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "満点レベルの模範和訳",
+        "chapter_subtitle": "挿入句と長い主語を綺麗に整える",
+        "chapter_narration": "第4章、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "The Japanese perception of shape and arrangement of what are to us empty spaces, appears in many aspects of their life.",
+            "translation": "私たちにとっては空白の空間であるものの形や配置に対する日本人の認識は、彼らの生活の多くの側面に現れている。",
+            "core_phrase": "what are (to us) empty spaces ＋ S(perception) V(appears)",
+            "core_meaning": "挿入句を外して what 節を掴み、単数主語と appears を結ぶ",
+            "sub_text": "be動詞の後ろの前置詞句は挿入を疑うのが鉄則",
+            "narration": "以上を踏まえた模範和訳です。私たちにとっては空白の空間であるものの形や配置に対する日本人の認識は、彼らの生活の多くの側面に現れている。挿入を外すだけで難文が一気に読みやすくなります。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "what are (to us) empty spaces",
+        "meaning": "to us の挿入を外すと「私たちにとって空白の空間であるもの」"
+      },
+      {
+        "label": "02",
+        "phrase": "The Japanese perception ... appears",
+        "meaning": "単数主語 perception と三単現動詞 appears の一致"
+      },
+      {
+        "label": "03",
+        "phrase": "in many aspects of their life",
+        "meaning": "彼らの生活の多くの側面に"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。to us の挿入と appears の主語は見抜けましたか？高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「It is language, more obviously than ~, that」挿入付き強調構文を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜強調構文の見分け方と distinguish A from B",
+    "level": "high",
+    "thumbnail_headline": "「It is ~ that」に割り込む罠！",
+    "thumbnail_sub": "挿入句付きの強調構文 × distinguish A from B を完全攻略",
+    "thumbnail_sample_en": "It is language, more obviously than anything else, that distinguishes man from the rest",
+    "intro_narration": "今回は、強調構文の間に比較表現が挿入された定番の入試英文に挑戦します。It is と that の結びつきと、distinguish A from B の訳し方を見抜けるか、まずは5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "カンマで挟まれた挿入を飛び越えて強調構文を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の構文と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 英文和訳",
+            "sentence": "It is language, more obviously than anything else, that distinguishes man from the rest of the animal world.",
+            "english_audio": "It is language, more obviously than anything else, that distinguishes man from the rest of the animal world.",
+            "sub_text": "（注）obviously：明らかに ／ distinguish A from B：AをBから区別する",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "It is language, more obviously than anything else, that distinguishes man from the rest of the animal world.",
+            "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら減点！よくある読み間違い",
+            "left_title": "NG 強調を見落とす訳",
+            "left_lines": [
+              "① それは言語であり、他の何よりも明らかだ",
+              "（It is を単なる「それは〜だ」と訳し、後ろの that を見落とし）",
+              "② 動物界の残りから男を区別する",
+              "（無冠詞の man を「男」と誤訳。ここは「人間・人類」）"
+            ],
+            "right_title": "CHECK 見るべき3つの急所",
+            "right_lines": [
+              "① It is [language] (挿入) that distinguishes ...",
+              "→ It is と that を外すと文が成立する「強調構文」",
+              "② , more obviously than anything else,",
+              "→ 「他の何よりも明らかに」（カンマで挟まれた挿入句）",
+              "③ distinguish man from the rest of the animal world",
+              "→ 無冠詞の man＝人間・人類／distinguish A from B＝AをBと区別する"
+            ],
+            "narration": "いかがでしたか？カンマで挟まれた挿入のせいで It is と that が離れているため、強調構文に気づきにくくなっています。さらに無冠詞の man の訳し方にも注目しましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "急所1を解剖：挿入句を飛び越える強調構文",
+        "chapter_subtitle": "It is と that を消して元の文を復元するテスト",
+        "chapter_narration": "第2章、挿入を挟んだ強調構文の見抜き方を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "It is と that を消して文が成立すれば強調構文",
+            "bullets": [
+              "挿入句 , more obviously than anything else, をいったん外す",
+              "It is language that distinguishes man ... から It is と that を消去",
+              "→ Language distinguishes man ...（完全な文が成立＝強調構文！）"
+            ],
+            "callout": "「人間を他の動物界から区別しているのは、他の何よりも明らかに言語である」",
+            "narration": "強調構文か形式主語かで迷ったら、It is と that を消してみるテストが最強です。カンマで挟まれた挿入を外して消すと、Language distinguishes man という完全な文になるため、language を強調した構文だと確定します。"
+          },
+          {
+            "layout": "example",
+            "badge": "INSERTION",
+            "title": "挿入句 more obviously than anything else の訳し方",
+            "sentence": "It is language, more obviously than anything else, that",
+            "english_audio": "It is language, more obviously than anything else, that.",
+            "translation": "他の何よりも明らかに、〜なのは言語である",
+            "focus_phrase": "more obviously than anything else",
+            "core_phrase": "比較級 + than anything else",
+            "core_meaning": "他の何よりも〜（最上級相当）",
+            "note": "anything else ＝ 他の何もの（言語以外のあらゆる要素）。",
+            "narration": "比較級と than anything else の組み合わせは「他の何よりも〜」という最上級相当の強調表現です。言語こそが最も明白な決め手だ、という筆者の強い主張が込められています。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "急所2を解剖：distinguish A from B と無冠詞の man",
+        "chapter_subtitle": "前置詞 from の「分離」イメージと man の総称用法",
+        "chapter_narration": "第3章、後半の distinguish man from the rest of the animal world を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "distinguish A from B と無冠詞 man のルール",
+            "bullets": [
+              "distinguish A from B ＝ AをBから区別する（from は分離・区別の前置詞）",
+              "無冠詞の単数 man ＝「人間・人類」（a man＝一人の男性とは区別）",
+              "the rest of the animal world ＝ 他の動物界（人間以外の動物界）"
+            ],
+            "callout": "distinguish man from the rest of the animal world ＝ 人間を他の動物界から区別する",
+            "narration": "distinguish A from B の from は「切り離す・区別する」イメージ。また、冠詞のつかない単数の man は「男性」ではなく「人間・人類」を意味します。the rest は「残りの＝他の」と自然に訳しましょう。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：人間と他の動物界を分けるもの",
+            "sentence": "that distinguishes man from the rest of the animal world.",
+            "english_audio": "that distinguishes man from the rest of the animal world.",
+            "translation": "人間を他の動物界から区別しているのは",
+            "focus_phrase": "distinguishes man from the rest of the animal world",
+            "core_phrase": "distinguish A from B",
+            "core_meaning": "AをBから区別する",
+            "note": "distinguishes に三単現の s があるのは、強調された主語 language（単数）を受けているため。",
+            "narration": "強調構文を訳すときは、that 以下を先に「人間を他の動物界から区別しているのは、」と訳し、最後に強調語「言語である」で締めると、強調のニュアンスがビシッと決まります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "満点レベルの模範和訳",
+        "chapter_subtitle": "強調のフォーカスを文末に置いて綺麗に締める",
+        "chapter_narration": "第4章、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "It is language, more obviously than anything else, that distinguishes man from the rest of the animal world.",
+            "translation": "人間を他の動物界から明確に区別しているのは、他の何よりも明らかに言語である。",
+            "core_phrase": "It is A (挿入) that ~ ＋ distinguish A from B",
+            "core_meaning": "挿入句を飛び越えて強調構文を見抜き、man を「人間」と訳す",
+            "sub_text": "It is と that を消して成立するか確認するのが最強の判別法",
+            "narration": "以上を踏まえた模範和訳です。人間を他の動物界から明確に区別しているのは、他の何よりも明らかに言語である。強調構文の判別テストをぜひ使いこなしてください。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "It is A (挿入) that ~",
+        "meaning": "It is と that を消して文が成立すれば強調構文"
+      },
+      {
+        "label": "02",
+        "phrase": "more obviously than anything else",
+        "meaning": "他の何よりも明らかに（カンマで挟まれた挿入）"
+      },
+      {
+        "label": "03",
+        "phrase": "distinguish man from ~",
+        "meaning": "人間を〜から区別する（無冠詞の man＝人間）"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。挿入を挟んだ強調構文は見抜けましたか？高評価とチャンネル登録もよろしくお願いします。"
+  }
+]

@@ -1,0 +1,957 @@
+[
+  {
+    "mode": "lecture",
+    "title": "「Nothing makes them happier than to say」否定主語×比較級＝最上級を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜第5文型 make O C と不定詞の対比を攻略",
+    "level": "high",
+    "thumbnail_headline": "「Nothing ＋ 比較級」の最強訳！",
+    "thumbnail_sub": "否定主語 × 比較級（最上級）× make O C を完全攻略",
+    "thumbnail_sample_en": "Nothing makes them happier than to say that Japanese is untranslatable.",
+    "intro_narration": "今回は、入試で超頻出の「否定主語＋比較級」の構文に挑戦します。Nothing makes them happier than to say を自然な日本語に訳せるか、まずは5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "否定主語＋比較級の最上級表現と make O C を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の構文と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 英文和訳",
+            "sentence": "Nothing makes them happier than to say that Japanese is untranslatable.",
+            "english_audio": "Nothing makes them happier than to say that Japanese is untranslatable.",
+            "sub_text": "（注）untranslatable：翻訳不可能な、訳せない",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "Nothing makes them happier than to say that Japanese is untranslatable.",
+            "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら惜しい！よくある直訳の罠",
+            "left_title": "NG ぎこちない直訳",
+            "left_lines": [
+              "① 何も彼らをより幸せにしない、言うことよりも",
+              "（Nothing を「何も〜ない」と前から直訳して日本語が不自然）",
+              "② 彼らは日本語が翻訳できないと言うために幸せになる",
+              "（than to say の比較対象を見誤っている）"
+            ],
+            "right_title": "CHECK 見るべき2つの急所",
+            "right_lines": [
+              "① Nothing ＋ 比較級 ＋ than A",
+              "→ 「Aほど…なものはない」（＝Aが最も…だ）",
+              "② make ＋ O(them) ＋ C(happier)",
+              "→ 「彼らをより幸せにする・喜ばせる」（第5文型）"
+            ],
+            "narration": "いかがでしたか？Nothing と比較級の組み合わせは英語では最上級を表す定番パターンです。日本語に綺麗に落とし込む型を2ステップで押さえましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "急所1を解剖：Nothing ＋ 比較級 ＋ than の訳し方",
+        "chapter_subtitle": "「〜ほど…なものはない」という最上級の定型パターン",
+        "chapter_narration": "第2章、否定主語と比較級が作る最上級表現を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "否定主語 ＋ 比較級 ＋ than A ＝「Aほど…なものはない」",
+            "bullets": [
+              "直訳「Aよりも…なものは何もない」→ 実質的に「Aが最も…だ」という最上級",
+              "日本語では than の後ろ（A）を先に訳して「Aほど〜なものはない」とするのが王道",
+              "ここでは A ＝ to say that Japanese is untranslatable（不定詞の名詞的用法）"
+            ],
+            "callout": "Nothing ... happier than [A] ＝ [A] ほど彼らを喜ばせるものはない",
+            "narration": "Nothing と happier than が見えたら、反射的に「〜ほど彼らを喜ばせるものはない」という日本語の型を思い浮かべましょう。than の後ろの to say が、文頭の Nothing と対比される名詞の塊になっています。"
+          },
+          {
+            "layout": "example",
+            "badge": "THAN CLAUSE",
+            "title": "than 以下の自然な訳：untranslatable の語構成",
+            "sentence": "than to say that Japanese is untranslatable.",
+            "english_audio": "than to say that Japanese is untranslatable.",
+            "translation": "日本語は翻訳不可能だと言うことほど、",
+            "focus_phrase": "to say that Japanese is untranslatable",
+            "core_phrase": "un- + translate + -able",
+            "core_meaning": "翻訳できない・翻訳不可能な",
+            "note": "接頭辞 un-（否定）＋動詞 translate（翻訳する）＋接尾辞 -able（〜できる）。",
+            "narration": "untranslatable は「否定の un」＋「翻訳する translate」＋「できる able」で「翻訳不可能な」。つまり「日本語は翻訳不可能だと言うことほど」と訳し上げます。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "急所2を解剖：第5文型 make O C の自然な日本語化",
+        "chapter_subtitle": "「より幸せにする」から「喜ばせる」へ",
+        "chapter_narration": "第3章、前半の makes them happier の構造と自然な訳語を確認します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "無生物主語 ＋ make O happier ＝「Oを喜ばせる」",
+            "bullets": [
+              "make ＋ O(them) ＋ C(happier) ＝ 第5文型（OをCの状態にする）",
+              "無生物主語 Nothing なので「彼らを幸せにする」→「彼らを喜ばせる」と訳すと自然",
+              "つまり「日本語は翻訳できないと言うのが、彼らにとって何より嬉しいのだ」という皮肉"
+            ],
+            "callout": "Nothing makes them happier than A ＝ Aほど彼らを喜ばせるものはない",
+            "narration": "make them happier は第5文型で「彼らをより幸せにする」、日本語らしく整えると「彼らを喜ばせる」。日本語の特殊性を語って悦に入る様子を皮肉っぽく描いた一文です。"
+          },
+          {
+            "layout": "example",
+            "badge": "FULL SENTENCE",
+            "title": "文全体の自然な和訳の組み立て",
+            "sentence": "Nothing makes them happier than to say that Japanese is untranslatable.",
+            "english_audio": "Nothing makes them happier than to say that Japanese is untranslatable.",
+            "translation": "日本語は翻訳不可能だと言うことほど、彼らを喜ばせるものはない。",
+            "focus_phrase": "Nothing makes them happier than",
+            "core_phrase": "Nothing + 比較級 + than",
+            "core_meaning": "〜ほど…なものはない（最上級）",
+            "note": "「彼らにとって何より嬉しいのは、日本語は翻訳不可能だと言うことである」と意訳しても満点。",
+            "narration": "前後をつなげると、「日本語は翻訳不可能だと言うことほど、彼らを喜ばせるものはない」となります。短くキレのある名訳ですね。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "満点レベルの模範和訳",
+        "chapter_subtitle": "否定主語＋比較級と make O C の完成形",
+        "chapter_narration": "第4章、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "Nothing makes them happier than to say that Japanese is untranslatable.",
+            "translation": "日本語は翻訳不可能だと言うことほど、彼らを喜ばせるものはない。",
+            "core_phrase": "Nothing makes O happier than ~",
+            "core_meaning": "否定主語＋比較級＝最上級 ＋ 第5文型 make O C",
+            "sub_text": "than の後ろから「〜ほど…なものはない」と訳し上げるのが鉄則",
+            "narration": "以上を踏まえた模範和訳です。日本語は翻訳不可能だと言うことほど、彼らを喜ばせるものはない。この型は英作文でもそのまま使えるのでぜひ覚えてください。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "Nothing ＋ 比較級 ＋ than A",
+        "meaning": "Aほど…なものはない（最上級相当）"
+      },
+      {
+        "label": "02",
+        "phrase": "make O happier",
+        "meaning": "Oを喜ばせる・幸せにする（第5文型）"
+      },
+      {
+        "label": "03",
+        "phrase": "untranslatable",
+        "meaning": "翻訳不可能な（un + translate + able）"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。Nothing ＋ 比較級の最上級表現は綺麗に訳せましたか？高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「feared if they did theirs, too, would run dry」挿入if節×代動詞×拒絶would notを完全解剖",
+    "subtitle": "5秒チャレンジ付き｜that省略の中に if 節が潜む難関和訳",
+    "level": "expert",
+    "thumbnail_headline": "「if they did theirs」が読める？",
+    "thumbnail_sub": "拒絶の would not × 挿入 if 節 × 代動詞 did を完全攻略",
+    "thumbnail_sample_en": "would not give away a drop, as they feared if they did theirs, too, would run dry",
+    "intro_narration": "今回は、文法の急所が3つも詰まった難関和訳に挑戦します。would not の意味、feared の後ろの if they did の構造、そして代名詞 theirs が指すものを見抜けるか、まずは5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "that 省略の後ろに割り込んだ if 節を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の構文と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 英文和訳",
+            "sentence": "Those who had wells in their gardens would not give away a drop, as they feared if they did theirs, too, would run dry.",
+            "english_audio": "Those who had wells in their gardens would not give away a drop, as they feared if they did theirs, too, would run dry.",
+            "sub_text": "（注）well：井戸 ／ give away：分け与える ／ run dry：干上がる",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "Those who had wells in their gardens would not give away a drop, as they feared if they did theirs, too, would run dry.",
+            "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら大混乱！よくある誤訳の罠",
+            "left_title": "NG 構文が崩壊する誤訳",
+            "left_lines": [
+              "① もし彼らが彼らのものを作ったら干上がると恐れた",
+              "（did theirs を他動詞＋目的語と誤認してしまう）",
+              "② 庭に井戸を持つ人々は一滴も与えなかっただろう",
+              "（would not を推量と誤訳。ここは「拒絶」）"
+            ],
+            "right_title": "CHECK 見るべき3つの急所",
+            "right_lines": [
+              "① would not give away a drop",
+              "→ 過去の強い拒絶「どうしても一滴も分け与えようとしなかった」",
+              "② feared (that) [if they did] theirs, too, would run dry",
+              "→ did で切れ目！if they did が挿入、theirs が主語",
+              "③ did ＝ gave away a drop ／ theirs ＝ their wells"
+            ],
+            "narration": "いかがでしたか？特に if they did theirs の箇所は、カンマがないため一瞬 did の目的語が theirs に見えてしまう超危険なトラップです。前半と後半に分けて確実に攻略しましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "前半を解剖：Those who ~ と拒絶の would not",
+        "chapter_subtitle": "過去の強い意志・拒絶を表す would not",
+        "chapter_narration": "第2章、前半の主節 Those who had wells ... would not give away a drop を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "Those who ~ と「拒絶の would not」",
+            "bullets": [
+              "Those who ~ ＝「〜する人々」（定型表現）",
+              "would not ＋ 原形 ＝「どうしても〜しようとしなかった」（過去の強い拒絶）",
+              "give away a drop ＝「一滴でも分け与える」（not ~ a drop で一滴も〜ない）"
+            ],
+            "callout": "would not ＝ 単なる過去や推量ではなく「頑として〜しようとしなかった」という強い拒絶！",
+            "narration": "過去の文脈で人が主語の would not は「どうしても〜しようとしなかった」という強い拒絶を表します。ここでは「庭に井戸を持つ人々は、一滴たりとも分け与えようとしなかった」となります。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "前半の自然な和訳：一滴も譲ろうとしない人々",
+            "sentence": "Those who had wells in their gardens would not give away a drop,",
+            "english_audio": "Those who had wells in their gardens would not give away a drop.",
+            "translation": "庭に井戸を持っている人々は一滴も分け与えようとしなかった。",
+            "focus_phrase": "would not give away a drop",
+            "core_phrase": "would not ~（拒絶）",
+            "core_meaning": "どうしても〜しようとしなかった",
+            "note": "give away ＝ 無料で気前よく譲る・分け与える。",
+            "narration": "well は副詞ではなく名詞で「井戸」。「庭に井戸を持っている人々は一滴も分け与えようとしなかった」と、強い拒絶のニュアンスを込めて訳しましょう。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "後半を解剖：feared (that) 内の挿入 if 節と代動詞 did",
+        "chapter_subtitle": "did と theirs の間に切れ目を見抜く",
+        "chapter_narration": "第3章、最大の難所である as they feared 以降を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "did は代動詞、theirs は後ろの主語！",
+            "bullets": [
+              "as ＝ 理由を表す接続詞「〜なので」",
+              "feared (that) [if they did,] theirs, too, would run dry",
+              "did ＝ gave away a drop の繰り返しを避ける代動詞（もしそうすれば）",
+              "theirs ＝ their wells（自分たちの井戸もまた干上がってしまうだろう）"
+            ],
+            "callout": "would run dry の主語を探せば、theirs が主語であり、if they did が挿入だと確定する！",
+            "narration": "後ろに would run dry という動詞があるのに注目してください。その主語になるのは theirs しかありません。つまり did の後ろでスパッと切れており、if they did は「もしそうすれば（分け与えれば）」という挿入節なのです。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：自分の井戸も干上がる恐れ",
+            "sentence": "as they feared if they did theirs, too, would run dry.",
+            "english_audio": "as they feared if they did theirs, too, would run dry.",
+            "translation": "もしそうすれば自分たちの井戸も干上がってしまうのではないかと恐れたからである。",
+            "focus_phrase": "feared if they did theirs, too, would run dry",
+            "core_phrase": "did（代動詞）／ theirs（所有代名詞）",
+            "core_meaning": "分け与えたら ／ 自分たちの井戸",
+            "note": "run ＋ 形容詞 ＝「〜な状態になる」（run dry＝干上がる）。",
+            "narration": "代名詞 theirs をそのまま「彼らのもの」とせず「自分たちの井戸」と具体化して訳すと、採点官に構造の完全な理解が伝わる満点答案になります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "満点レベルの模範和訳",
+        "chapter_subtitle": "拒絶・挿入・代動詞・所有代名詞をすべて反映",
+        "chapter_narration": "第4章、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "Those who had wells in their gardens would not give away a drop, as they feared if they did theirs, too, would run dry.",
+            "translation": "庭に井戸を持っている人々は一滴も分け与えようとしなかった。もしそうすれば自分たちの井戸も干上がってしまうのではないかと恐れたからである。",
+            "core_phrase": "would not（拒絶）＋ feared (that) [if they did] theirs would ...",
+            "core_meaning": "カンマなしの挿入 if 節と代動詞 did・所有代名詞 theirs を見抜く",
+            "sub_text": "動詞 would run dry の主語から逆算すれば切れ目が必ず見える",
+            "narration": "以上を踏まえた模範和訳です。庭に井戸を持っている人々は一滴も分け与えようとしなかった。もしそうすれば自分たちの井戸も干上がってしまうのではないかと恐れたからである。素晴らしい難問でしたね。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "would not give away a drop",
+        "meaning": "拒絶の would not「どうしても一滴も分け与えようとしなかった」"
+      },
+      {
+        "label": "02",
+        "phrase": "feared (that) [if they did] theirs would ...",
+        "meaning": "that 節内の挿入 if 節（did＝gave away a drop）"
+      },
+      {
+        "label": "03",
+        "phrase": "theirs, too, would run dry",
+        "meaning": "theirs＝自分たちの井戸、run dry＝干上がる"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。did と theirs の切れ目は見抜けましたか？高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「No one can ... any more than」クジラ構文×使役haveの東大・京大レベル和訳を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜否定主語と any more than の呼応を一瞬で見抜く",
+    "level": "expert",
+    "thumbnail_headline": "クジラ構文の応用形を見抜け！",
+    "thumbnail_sub": "No one ~ any more than × 使役 have O 原形を完全攻略",
+    "thumbnail_sample_en": "No one can tell another person ... how he should think, any more than how he ought to breathe",
+    "intro_narration": "今回は、難関大で頻出のクジラ構文の発展形に挑戦します。No one と any more than の呼応、そして文末の have his blood circulate の使役構造を見抜けるか、まずは5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "否定主語から始まるクジラ構文を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の構文と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 英文和訳",
+            "sentence": "No one can tell another person in any definite way how he should think, any more than how he ought to breathe or to have his blood circulate.",
+            "english_audio": "No one can tell another person in any definite way how he should think, any more than how he ought to breathe or to have his blood circulate.",
+            "sub_text": "（注）definite：明確な ／ ought to：〜すべきである ／ circulate：循環する",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "No one can tell another person in any definite way how he should think, any more than how he ought to breathe or to have his blood circulate.",
+            "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら即減点！よくある誤訳の罠",
+            "left_title": "NG 構文を見落とす誤訳",
+            "left_lines": [
+              "① 呼吸の仕方以上に、考え方を教えることはできない",
+              "（any more than を普通の比較「〜以上に」と誤訳）",
+              "② 自分の血が循環するのを持つべきだ",
+              "（have his blood circulate の使役用法を見落とし）"
+            ],
+            "right_title": "CHECK 見るべき2つの急所",
+            "right_lines": [
+              "① No one can A any more than B",
+              "→ not ... any more than ~（クジラ構文）の否定主語版",
+              "→ 「Bできないのと同様に、Aもできない」",
+              "② have ＋ O(his blood) ＋ 原形(circulate)",
+              "→ 使役動詞 have「血液を循環させる」"
+            ],
+            "narration": "いかがでしたか？not が見えていなくても、文頭の No one と後ろの any more than がセットでクジラ構文を作ります。2つの急所をしっかり分解しましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "急所1を解剖：No one ... any more than のクジラ構文",
+        "chapter_subtitle": "「Bでないのと同様に、Aでない」という両否定の論理",
+        "chapter_narration": "第2章、文全体の論理を決めるクジラ構文を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "not の代わりに No one が入ったクジラ構文",
+            "bullets": [
+              "基本形：A is not ~ any more than B is ...（Bが…でないのと同様にAも〜でない）",
+              "この文：No one can tell ... [how he should think], any more than [how he ought to breathe ...]",
+              "「呼吸の仕方を指図できない」という当たり前の事実を使って「思考の指図も不可能」と強調"
+            ],
+            "callout": "any more than の後ろから「〜できないのと同様に、…できる人など誰もいない」と訳す！",
+            "narration": "クジラ構文は「後ろの当たり前の否定」を根拠にして「前の否定」を強調する表現です。呼吸や血液循環のやり方を他人が指図できないのと同じように、考え方も指図できない、という明快な論理です。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "前半の骨格：tell 人 how ~ の第4文型",
+            "sentence": "No one can tell another person in any definite way how he should think,",
+            "english_audio": "No one can tell another person in any definite way how he should think.",
+            "translation": "人がどう考えるべきかを明確に指図できる人など誰もいない。",
+            "focus_phrase": "tell another person ... how he should think",
+            "core_phrase": "tell 人 how S should V",
+            "core_meaning": "人にどうVすべきかを教える・指図する",
+            "note": "in any definite way（いかなる明確な方法でも）が目的語と目的語の間に挟まっている。",
+            "narration": "tell another person と how he should think の間に in any definite way が割り込んでいます。「他人にどう考えるべきかを明確に指図する」という第4文型の骨格を押さえましょう。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "急所2を解剖：使役動詞 have ＋ O ＋ 原形不定詞",
+        "chapter_subtitle": "to breathe と to have his blood circulate の並列",
+        "chapter_narration": "第3章、文末の使役構文と並列関係を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "ought to [breathe] or [to have his blood circulate]",
+            "bullets": [
+              "or で並列されているのは to breathe と to have his blood circulate",
+              "have ＋ O(his blood) ＋ 原形(circulate) ＝「血液を循環させる」（使役）",
+              "「どう息を吸うべきか、あるいは血液をどう循環させるべきか」"
+            ],
+            "callout": "have ＋ 名詞 ＋ 動詞の原形 を見たら、即座に使役「〜に…させる」と判断！",
+            "narration": "文末の have his blood circulate は、have の後ろに目的語 his blood と動詞の原形 circulate が続く使役構文です。「自分の血液を循環させる」とスッキリ訳しましょう。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：生理現象との対比",
+            "sentence": "any more than how he ought to breathe or to have his blood circulate.",
+            "english_audio": "any more than how he ought to breathe or to have his blood circulate.",
+            "translation": "人がどう息を吸うべきか、あるいは血液をどう循環させるべきかを指示できないのと同様に、",
+            "focus_phrase": "how he ought to breathe or to have his blood circulate",
+            "core_phrase": "have + O + 原形",
+            "core_meaning": "Oに〜させる（使役）",
+            "note": "any more than の後ろに (anyone can tell another person) が省略されている。",
+            "narration": "any more than の後ろには前半の can tell another person が省略されています。そのため「指示できないのと同様に」と補って訳すと完璧な日本語になります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "満点レベルの模範和訳",
+        "chapter_subtitle": "クジラ構文と使役 have を一文に統合",
+        "chapter_narration": "第4章、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "No one can tell another person in any definite way how he should think, any more than how he ought to breathe or to have his blood circulate.",
+            "translation": "人がどう息を吸うべきか、あるいは血液をどう循環させるべきかを指示できないのと同様に、人がどう考えるべきかを明確に指図できる人など誰もいない。",
+            "core_phrase": "No one can ... any more than ~ ＋ have O 原形",
+            "core_meaning": "否定主語版のクジラ構文と使役 have を見抜く",
+            "sub_text": "No one / Never ＋ any more than もクジラ構文と即判断",
+            "narration": "以上を踏まえた模範和訳です。人がどう息を吸うべきか、あるいは血液をどう循環させるべきかを指示できないのと同様に、人がどう考えるべきかを明確に指図できる人など誰もいない。東大・京大レベルの重要構文を完全攻略しました。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "No one can ... any more than ~",
+        "meaning": "クジラ構文の発展形「〜でないのと同様に…でない」"
+      },
+      {
+        "label": "02",
+        "phrase": "tell 人 ... how he should think",
+        "meaning": "人にどう考えるべきかを指図する（第4文型）"
+      },
+      {
+        "label": "03",
+        "phrase": "have his blood circulate",
+        "meaning": "使役 have＋O＋原形「血液を循環させる」"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。No one から始まるクジラ構文は見抜けましたか？高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「S has taken men thousands of years to build」無生物主語 take の構文を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜何千年の文明と数時間の戦争の対比を読み解く",
+    "level": "high",
+    "thumbnail_headline": "「has taken men」の主語に注意！",
+    "thumbnail_sub": "S take 人 時間 to do × 何千年と数時間の対比を完全攻略",
+    "thumbnail_sample_en": "The present stage of human civilization has taken men thousands of years to build",
+    "intro_narration": "今回は、It takes 人 時間 to do の応用形である無生物主語構文に挑戦します。文頭の長い主語と文末の to build の関係を見抜けるか、まずは5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "S take 人 時間 to build のタフ構文的移動を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の構文と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 英文和訳",
+            "sentence": "The present stage of human civilization has taken men thousands of years to build, but the entire world can be destroyed in a push-button war of a few hours.",
+            "english_audio": "The present stage of human civilization has taken men thousands of years to build, but the entire world can be destroyed in a push-button war of a few hours.",
+            "sub_text": "（注）civilization：文明 ／ entire：全体の ／ push-button war：ボタン押し戦争",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "The present stage of human civilization has taken men thousands of years to build, but the entire world can be destroyed in a push-button war of a few hours.",
+            "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら意味が通らない！よくある誤訳の罠",
+            "left_title": "NG 主語と目的語の誤認",
+            "left_lines": [
+              "① 現在の文明が人間を建設するために数千年を奪った",
+              "（build の目的語が空いていることに気づかず直訳）",
+              "② ボタンを押す戦争の中で壊されることができる",
+              "（can be destroyed の「〜されうる」という可能性の訳が硬い）"
+            ],
+            "right_title": "CHECK 見るべき2つの急所",
+            "right_lines": [
+              "① S has taken men thousands of years to build [ ]",
+              "→ build の目的語 S が主語に移動した形",
+              "→ 「人間がSを築き上げるのに何千年もの歳月を要した」",
+              "② thousands of years（建設） vs a few hours（破壊）",
+              "→ but を挟んだ強烈な時間対比"
+            ],
+            "narration": "いかがでしたか？to build の後ろに目的語がないことに気づけば、文頭の The present stage of human civilization が build の目的語だと一発で見抜けます。構造と対比を整理しましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "前半を解剖：S take 人 時間 to do の変形ルール",
+        "chapter_subtitle": "It takes 人 時間 to build S からの書き換え",
+        "chapter_narration": "第2章、前半の S has taken men thousands of years to build を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "不定詞の目的語 S が主語の位置に飛び出した形",
+            "bullets": [
+              "元の形：It has taken men thousands of years to build [the present stage of human civilization].",
+              "目的語を強調して文頭へ → [The present stage ...] has taken men thousands of years to build.",
+              "日本語では「[主語]を築き上げるのに、人間は何千年もかかった」と目的語に戻して訳す"
+            ],
+            "callout": "S take 人 時間 to V ＝ 人間が「SをVするのに」〜の時間がかかる",
+            "narration": "元の文は It has taken men thousands of years to build S です。S を主語に据えることで、後半の the entire world と主語を揃え、文明の建設と破壊を際立たせています。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "前半の自然な和訳：何千年もかけて築いた人類文明",
+            "sentence": "The present stage of human civilization has taken men thousands of years to build,",
+            "english_audio": "The present stage of human civilization has taken men thousands of years to build.",
+            "translation": "現在の人類文明の段階を築き上げるのに人間は何千年もの歳月を要したが、",
+            "focus_phrase": "has taken men thousands of years to build",
+            "core_phrase": "S take 人 時間 to build",
+            "core_meaning": "Sを築くのに人間は〜の時間を要する",
+            "note": "has taken（現在完了）は「過去から現在に至るまで何千年もかかってきた」という重み。",
+            "narration": "men はここでも「人類・人間」。現在完了の has taken で、悠久の時間をかけて今の段階まで築き上げてきた重みが表現されています。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "後半を解剖：can be destroyed と対比のインパクト",
+        "chapter_subtitle": "「何千年の建設」と「数時間の破壊」のコントラスト",
+        "chapter_narration": "第3章、but 以降の後半部分を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "可能性の can と push-button war の意味",
+            "bullets": [
+              "can be destroyed ＝「破壊されうる・破壊されてしまう可能性がある」",
+              "push-button war ＝「ボタン押し戦争（ボタン一つで核兵器が発射される近代戦）」",
+              "of a few hours ＝「わずか数時間の」（thousands of years との強烈な対比）"
+            ],
+            "callout": "thousands of years to build（何千年の建設）↔ destroyed in a few hours（数時間の破壊）",
+            "narration": "後半の can は能力ではなく「〜しうる」という可能性。何千年もの建設と、わずか数時間のボタン押し戦争による破壊を、but 一語で鮮烈に対比させています。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：一瞬で崩れ去る危険",
+            "sentence": "but the entire world can be destroyed in a push-button war of a few hours.",
+            "english_audio": "but the entire world can be destroyed in a push-button war of a few hours.",
+            "translation": "全世界はわずか数時間のボタン押し戦争で破壊されうるのだ。",
+            "focus_phrase": "can be destroyed in a push-button war of a few hours",
+            "core_phrase": "can be + 過去分詞",
+            "core_meaning": "〜されうる（可能性）",
+            "note": "a few hours は文脈上「わずか数時間」と「わずか」を補うと対比が際立つ。",
+            "narration": "a few hours に「わずか」を補って「わずか数時間のボタン押し戦争で破壊されうるのだ」と訳すと、筆者の危機感がくっきり伝わります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "満点レベルの模範和訳",
+        "chapter_subtitle": "無生物主語 take と時間対比を美しく訳す",
+        "chapter_narration": "第4章、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "The present stage of human civilization has taken men thousands of years to build, but the entire world can be destroyed in a push-button war of a few hours.",
+            "translation": "現在の人類文明の段階を築き上げるのに人間は何千年もの歳月を要したが、全世界はわずか数時間のボタン押し戦争で破壊されうるのだ。",
+            "core_phrase": "S has taken men 時間 to build",
+            "core_meaning": "主語 S が build の目的語であることを即座に見抜く",
+            "sub_text": "to 不定詞の後ろに目的語が空いていれば、文頭の主語を戻して訳す",
+            "narration": "以上を踏まえた模範和訳です。現在の人類文明の段階を築き上げるのに人間は何千年もの歳月を要したが、全世界はわずか数時間のボタン押し戦争で破壊されうるのだ。この構文は長文読解でも頻出なので確実にモノにしましょう。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "S take 人 時間 to build",
+        "meaning": "人間がSを築き上げるのに〜の時間を要する"
+      },
+      {
+        "label": "02",
+        "phrase": "can be destroyed",
+        "meaning": "破壊されうる（可能性の can）"
+      },
+      {
+        "label": "03",
+        "phrase": "thousands of years vs a few hours",
+        "meaning": "何千年の建設とわずか数時間の破壊の対比"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。S take 人 時間 to build の構造は見抜けましたか？高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「allow either party to depart」無生物主語 allow と会話作法の英文解釈を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜opening remarks・self-restraint・either party を攻略",
+    "level": "high",
+    "thumbnail_headline": "「either party」を誤訳するな！",
+    "thumbnail_sub": "無生物主語 allow O to do × 評論文の重要語彙を完全攻略",
+    "thumbnail_sample_en": "since they allow either party to depart after a sentence or two if they are in a hurry",
+    "intro_narration": "今回は、無生物主語の allow O to do と多義語 party が登場する評論文の和訳に挑戦します。they が何を指し、either party をどう訳すべきか、まずは5秒で考えてみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "無生物主語 allow と多義語 party の意味を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の構文と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 英文和訳",
+            "sentence": "Such opening remarks may also reflect a certain self-restraint or even politeness since they allow either party to depart after a sentence or two if they are in a hurry.",
+            "english_audio": "Such opening remarks may also reflect a certain self-restraint or even politeness since they allow either party to depart after a sentence or two if they are in a hurry.",
+            "sub_text": "（注）opening remarks：冒頭の言葉 ／ self-restraint：自制心 ／ depart：立ち去る",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "Such opening remarks may also reflect a certain self-restraint or even politeness since they allow either party to depart after a sentence or two if they are in a hurry.",
+            "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら減点！よくある誤訳の罠",
+            "left_title": "NG 意味がズレる誤訳",
+            "left_lines": [
+              "① どちらのパーティーも出発することを許す",
+              "（party を「宴会」と誤訳。ここは会話の「当事者・側」）",
+              "② それらは1つか2つの文章の後で出発するのを許す",
+              "（they の指示内容と、a sentence or two の自然な訳が曖昧）"
+            ],
+            "right_title": "CHECK 見るべき3つの急所",
+            "right_lines": [
+              "① since they allow either party to depart",
+              "→ they＝opening remarks（無生物主語）「〜を可能にする」",
+              "② either party ＝ 双方のどちらの当事者（側）も",
+              "→ 2者間の会話における「どちらの側も」",
+              "③ after a sentence or two ＝ 一言二言話した後に"
+            ],
+            "narration": "いかがでしたか？party を「パーティー」と訳してしまうと全く意味が通りません。無生物主語 allow の訳し方と、会話の文脈に合う語彙の選び方を整理しましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "前半を解剖：opening remarks と a certain ~",
+        "chapter_subtitle": "評論文の抽象語彙を的確に日本語化する",
+        "chapter_narration": "第2章、前半の主節 Such opening remarks may also reflect ... を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "VOCABULARY 01",
+            "title": "会話作法を語る重要語彙と a certain のニュアンス",
+            "bullets": [
+              "opening remarks ＝「冒頭の言葉・切り出しの挨拶」（例：天気の話題など）",
+              "reflect ＝「反映している・表している」",
+              "a certain self-restraint ＝「ある種の自制心」（a certain＋抽象名詞＝ある種の〜）",
+              "or even politeness ＝「あるいは礼儀正しささえも」"
+            ],
+            "callout": "a certain ＋ 抽象名詞 ＝「ある種の〜」（控えめで知的な表現）",
+            "narration": "opening remarks は会話の切り出しの言葉。a certain は抽象名詞につくと「ある種の」と訳します。つまり、冒頭の挨拶はある種の自制心や礼儀正しささえも反映しているかもしれない、という主張です。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "前半の自然な和訳：冒頭の言葉が反映するもの",
+            "sentence": "Such opening remarks may also reflect a certain self-restraint or even politeness",
+            "english_audio": "Such opening remarks may also reflect a certain self-restraint or even politeness.",
+            "translation": "そうした冒頭の言葉は、ある種の自制心や、さらには礼儀正しささえも反映しているかもしれない。",
+            "focus_phrase": "reflect a certain self-restraint or even politeness",
+            "core_phrase": "a certain + 抽象名詞",
+            "core_meaning": "ある種の〜",
+            "note": "may also reflect の also（〜もまた）も落とさず拾うと丁寧。",
+            "narration": "or even を「さらには〜さえも」と訳すと、自制心から一歩踏み込んだ「礼儀正しさ」への広がりが綺麗に表現できます。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "後半を解剖：無生物主語 allow O to do と either party",
+        "chapter_subtitle": "理由の since 節と2つの they の指示対象",
+        "chapter_narration": "第3章、後半の since 節を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "allow O to do と 2つの they の見分け方",
+            "bullets": [
+              "1つ目の they ＝ Such opening remarks（無生物主語）",
+              "allow O to do ＝「Oが〜することを可能にする・〜する余地を与える」",
+              "either party ＝「どちらの当事者（側）も」（party＝当事者・一方の側）",
+              "2つ目の they ＝ either party を受けた単数代用（急いでいる場合には）"
+            ],
+            "callout": "無生物主語 ＋ allow O to do ＝「（それによって）Oが〜できるようになる」",
+            "narration": "注目は2つの they です。1つ目の they は冒頭の言葉（opening remarks）で、allow O to do により「どちらの当事者も立ち去ることを可能にする」。2つ目の they は either party を受け「急いでいる場合には」となります。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：一言二言で切り上げられる配慮",
+            "sentence": "since they allow either party to depart after a sentence or two if they are in a hurry.",
+            "english_audio": "since they allow either party to depart after a sentence or two if they are in a hurry.",
+            "translation": "急いでいる場合には、どちらの当事者も一言二言話した後に立ち去ることを可能にするため、",
+            "focus_phrase": "allow either party to depart after a sentence or two",
+            "core_phrase": "allow O to do",
+            "core_meaning": "Oが〜することを可能にする",
+            "note": "after a sentence or two ＝ 一言二言話した後に。",
+            "narration": "天気の話のような軽い挨拶なら、相手が急いでいれば一言二言交わしただけでサッと立ち去れる。だからこそ礼儀正しいのだ、という納得のロジックですね。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "満点レベルの模範和訳",
+        "chapter_subtitle": "理由の since 節を前に置いて自然な日本語に",
+        "chapter_narration": "第4章、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "Such opening remarks may also reflect a certain self-restraint or even politeness since they allow either party to depart after a sentence or two if they are in a hurry.",
+            "translation": "そうした冒頭の言葉は、急いでいる場合にはどちらの当事者も一言二言話した後に立ち去ることを可能にするため、ある種の自制心や、さらには礼儀正しささえも反映しているかもしれない。",
+            "core_phrase": "allow either party to depart",
+            "core_meaning": "無生物主語 allow O to do と party＝当事者を見抜く",
+            "sub_text": "2つの they の指示対象を正確に区別できれば完璧",
+            "narration": "以上を踏まえた模範和訳です。そうした冒頭の言葉は、急いでいる場合にはどちらの当事者も一言二言話した後に立ち去ることを可能にするため、ある種の自制心や、さらには礼儀正しささえも反映しているかもしれない。多義語 party の「当事者」は超頻出なので覚えておきましょう。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "allow O to do（無生物主語）",
+        "meaning": "Oが〜することを可能にする"
+      },
+      {
+        "label": "02",
+        "phrase": "either party",
+        "meaning": "どちらの当事者も（party＝当事者・側）"
+      },
+      {
+        "label": "03",
+        "phrase": "after a sentence or two",
+        "meaning": "一言二言話した後に"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。either party と2つの they は正確に見分けられましたか？高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「It was held that ... , which was thought to」受動形式主語×非制限用法の難関和訳を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜hold that と which was thought magically to repeat を攻略",
+    "level": "expert",
+    "thumbnail_headline": "「It was held that」の意味は？",
+    "thumbnail_sub": "hold that の受動態 × 連鎖関係詞 which を完全攻略",
+    "thumbnail_sample_en": "It was held that life was renewed on that day, which was thought magically to repeat",
+    "intro_narration": "今回は、知的な評論文や文化史の英文で頻出する2つの重要構文に挑戦します。It was held that の意味と、後半の which was thought magically to repeat の構造を見抜けるか、まずは5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "hold の重要義とコンマ付き which の構造を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の構文と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 英文和訳",
+            "sentence": "It was held that life was renewed on that day, which was thought magically to repeat one's actual birth.",
+            "english_audio": "It was held that life was renewed on that day, which was thought magically to repeat one's actual birth.",
+            "sub_text": "（注）renew：刷新する、新たにする ／ magically：呪術的に、魔法のように",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "It was held that life was renewed on that day, which was thought magically to repeat one's actual birth.",
+            "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら即減点！よくある誤訳の罠",
+            "left_title": "NG 単語・構文の誤訳",
+            "left_lines": [
+              "① その日に命が新しくされたことが「開催された」",
+              "（hold を「開催する・持つ」と訳してしまう致命的ミス）",
+              "② 魔法のように考えられた、実際の誕生を繰り返すために",
+              "（was thought to repeat のつながりを見失っている）"
+            ],
+            "right_title": "CHECK 見るべき2つの急所",
+            "right_lines": [
+              "① It was held that ~",
+              "→ hold that ~「〜と考える・信じる」の受動態＝「〜と考えられていた」",
+              "② that day, which was thought (magically) to repeat ...",
+              "→ 非制限用法 which（先行詞＝that day）＋ O was thought to do"
+            ],
+            "narration": "いかがでしたか？hold を「開催する」と訳してしまうと文が崩壊します。さらに副詞 magically が割り込んだ was thought to repeat の構造もスッキリ解剖しましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "前半を解剖：It was held that ~ の意味と構造",
+        "chapter_subtitle": "「意見を抱く・考える」という hold の重要義",
+        "chapter_narration": "第2章、前半の It was held that life was renewed on that day を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "hold that ~ ＝「〜と考える・信じる・主張する」",
+            "bullets": [
+              "hold は「手に持つ」だけでなく「意見や信念を心に抱く」という意味が超頻出",
+              "People held that ~ → 受動態＋形式主語で It was held that ~",
+              "It was believed / thought that ~ と同じ「〜と考えられていた」"
+            ],
+            "callout": "It is / was held that ~ を見たら即座に「〜と考えられている／いた」と訳す！",
+            "narration": "It is said that や It is believed that とまったく同じ仲間で、少し硬い文章では It is held that がよく使われます。ここでは「その日に生命が刷新されると考えられていた」となります。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "前半の自然な和訳：生命が刷新される特別な日",
+            "sentence": "It was held that life was renewed on that day,",
+            "english_audio": "It was held that life was renewed on that day.",
+            "translation": "その日に生命が刷新されると考えられていたが、",
+            "focus_phrase": "It was held that life was renewed",
+            "core_phrase": "It was held that ~",
+            "core_meaning": "〜と考えられていた・信じられていた",
+            "note": "renew ＝ 新たにする・刷新する（誕生日や新年などの儀礼の文脈）。",
+            "narration": "life was renewed で「生命が刷新される・新しくなる」。古代の誕生日や儀礼に関する文化人類学的な一文ですね。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "後半を解剖：, which was thought magically to repeat ~",
+        "chapter_subtitle": "非制限用法の which と was thought to do の受動構造",
+        "chapter_narration": "第3章、後半のコンマ付き which 節を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "magically を外せば was thought to repeat が見える",
+            "bullets": [
+              "コンマ付き which の先行詞は直前の that day（そしてその日は）",
+              "基本形：think O to do（Oが〜するとみなす）→ 受動態：O was thought to do",
+              "was thought と to repeat の間に副詞 magically（呪術的に）が割り込んでいる"
+            ],
+            "callout": "which was thought (magically) to repeat ~ ＝ そしてその日は〜を呪術的に再現するとみなされていた",
+            "narration": "コンマ付きの which は前から「そしてその日は」と訳し下ろすのが鉄則です。was thought と to repeat の間に副詞 magically が挟まっていますが、繋げれば「実際の誕生を呪術的に再現するとみなされていた」と綺麗に読めます。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：実際の誕生の呪術的な再現",
+            "sentence": "which was thought magically to repeat one's actual birth.",
+            "english_audio": "which was thought magically to repeat one's actual birth.",
+            "translation": "その日は実際の誕生を呪術的に再現するものとみなされていた。",
+            "focus_phrase": "which was thought magically to repeat",
+            "core_phrase": "be thought to do",
+            "core_meaning": "〜すると考えられている・みなされている",
+            "note": "magically は文化人類学の文脈では「魔法のように」より「呪術的に」と訳すと格段にこなれる。",
+            "narration": "magically を「呪術的に」、repeat を「再現する」と訳すことで、文化史の評論文にふさわしい格調高い日本語に仕上がります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "満点レベルの模範和訳",
+        "chapter_subtitle": "hold that と非制限用法 which を滑らかに繋ぐ",
+        "chapter_narration": "第4章、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "It was held that life was renewed on that day, which was thought magically to repeat one's actual birth.",
+            "translation": "その日に生命が刷新されると考えられていたが、その日は実際の誕生を呪術的に再現するものとみなされていた。",
+            "core_phrase": "It was held that ~ ＋ , which was thought to do",
+            "core_meaning": "hold＝考える の受動態と、非制限用法 which の訳し下ろし",
+            "sub_text": "副詞 magically の割り込みを飛び越えて was thought to do を繋ぐ",
+            "narration": "以上を踏まえた模範和訳です。その日に生命が刷新されると考えられていたが、その日は実際の誕生を呪術的に再現するものとみなされていた。It was held that はぜひ今日から即答できるようにしてください。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "It was held that ~",
+        "meaning": "〜と考えられていた（hold that＝〜と考える）"
+      },
+      {
+        "label": "02",
+        "phrase": ", which was thought to do",
+        "meaning": "非制限用法の訳し下ろし「そしてその日は〜するとみなされていた」"
+      },
+      {
+        "label": "03",
+        "phrase": "magically to repeat",
+        "meaning": "呪術的に再現する（副詞の割り込みに注意）"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。It was held that の意味と was thought to repeat のつながりは見抜けましたか？高評価とチャンネル登録もよろしくお願いします。"
+  }
+]

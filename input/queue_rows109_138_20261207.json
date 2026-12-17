@@ -1,0 +1,3680 @@
+[
+  {
+    "sentence": "For in proportion to a person's lack of faith in his own independent reasoning, does he commonly rely, with unquestioning trust, on the wisdom of 'the crowd' in general.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 0,
+    "display_chunks": [
+      [
+        "For in proportion to a person's",
+        "yellow"
+      ],
+      [
+        "lack of faith in his own independent reasoning,",
+        "white"
+      ],
+      [
+        "does he commonly rely,",
+        "yellow"
+      ],
+      [
+        "with unquestioning trust,",
+        "cyan"
+      ],
+      [
+        "on the wisdom of 'the crowd' in general.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "というのも、人は自らの独立した推論への信頼を欠くほど、無条件の信頼をもって『大衆』一般の知恵に頼りがちだからである。",
+    "literal_translation": "というのも、自身の独立した推論への信頼の欠如に比例して、彼は一般に疑うことのない信頼をもって『大衆』一般の知恵に頼るからである。",
+    "translation_lines": [
+      [
+        "自分の推論への信頼が欠けるほど、",
+        "white"
+      ],
+      [
+        "人は無条件に『大衆』の知恵に",
+        "white"
+      ],
+      [
+        "頼りがちになるからだ。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "in proportion to ~, does S V（〜に比例してSはVする）",
+    "answer_narration": "つなげると、自分の推論への信頼を欠くほど、人は無条件に大衆の知恵に頼りがちだからだ、となります。",
+    "grammar_summary": "文頭のForは理由を表す等位接続詞。前置詞句 in proportion to ~（〜に比例して）が文頭に出たことで、主節が does he commonly rely と倒置している。rely と on の間に with unquestioning trust が挿入されている点にも注意。",
+    "core_phrase": "in proportion to ~, does he rely on ...",
+    "core_meaning": "〜に比例して…に頼る（文頭前置による倒置）",
+    "key_points": [
+      "in proportion to ~ が文頭に出て does he rely と倒置",
+      "rely, with unquestioning trust, on ~：前置詞句の割り込み",
+      "文頭の For は『というのも〜だからだ』の理由を表す"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / INVERSION",
+        "stamp": "前置詞句の倒置",
+        "focus_phrase": "in proportion to ..., does he commonly rely",
+        "main_lines": [
+          [
+            "In proportion to [欠如],",
+            "yellow"
+          ],
+          [
+            "does he commonly rely",
+            "yellow"
+          ],
+          [
+            "＝ 〜に比例して頼る（疑問文ではない）",
+            "cyan"
+          ]
+        ],
+        "sub_text": "副詞句の文頭強調 → 助動詞＋S＋V の倒置",
+        "narration": "in proportion to が文頭に出て does he rely と倒置。疑問文ではなく強調です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "INVERSION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / INSERTION",
+        "stamp": "rely ... on の分離",
+        "focus_phrase": "rely, with unquestioning trust, on",
+        "main_lines": [
+          [
+            "rely (, with unquestioning trust,) on",
+            "white"
+          ],
+          [
+            "rely on ~ ＝ 〜に頼る",
+            "yellow"
+          ],
+          [
+            "＝ 無条件の信頼で大衆に頼る",
+            "cyan"
+          ]
+        ],
+        "sub_text": "カンマで挟まれた挿入句を飛ばして rely on をつなぐ",
+        "narration": "rely と on の間に挿入句が入っています。飛ばして『大衆の知恵に頼る』と結びます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "in proportion to ~, does S V",
+        "yellow"
+      ],
+      [
+        "＝ 〜に比例してSはVする",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "前置詞句の文頭倒置と rely on の分離を見抜こう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "It is not too much to demand that what the ablest scholars, those who are best qualified to trust their own reasoning, find essential to justify their acting on it, should be adhered to by that mixed gathering of thoughtful and careless citizens, called the electorate.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 1,
+    "display_chunks": [
+      [
+        "It is not too much to demand that",
+        "white"
+      ],
+      [
+        "what the ablest scholars, those who are best qualified...",
+        "yellow"
+      ],
+      [
+        "find essential to justify their acting on it,",
+        "yellow"
+      ],
+      [
+        "should be adhered to by",
+        "cyan"
+      ],
+      [
+        "that mixed gathering of thoughtful and careless citizens,",
+        "white"
+      ],
+      [
+        "called the electorate.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "最も有能な学者たち、すなわち自らの推論を信頼する資格を最も備えた人々が、それに基づいて行動するのを正当化するために不可欠だと見なす条件を、思慮深い市民と軽率な市民が混在する『有権者』という集団も守るよう求めるのは、決して過大な要求ではない。",
+    "literal_translation": "最も有能な学者たち（自身の推論を信頼する資格が最も高い人々）がそれに基づいて行動することを正当化するのに不可欠だと見いだすものが、有権者と呼ばれる思慮深くかつ不注意な市民の混合集団によって遵守されるべきだと要求することは、過度ではない。",
+    "translation_lines": [
+      [
+        "最も有能な学者が行動の正当化に",
+        "white"
+      ],
+      [
+        "不可欠とする条件を、有権者集団も",
+        "white"
+      ],
+      [
+        "守れと求めるのは過大ではない。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "what S find essential / should be adhered to by ~",
+    "answer_narration": "つなげると、最も有能な学者が行動の正当化に不可欠とする条件を、有権者も守れと求めるのは過大ではない、となります。",
+    "grammar_summary": "demand that S should V の主語 S が長い what 節。what 節内は find O(what) essential(C) の第5文型で、同格 those who ... が挿入されている。動詞は群動詞 adhere to（〜を遵守する）の受動態 be adhered to by ~。",
+    "core_phrase": "what S find essential ... should be adhered to by",
+    "core_meaning": "Sが不可欠とするものが〜に遵守されるべき",
+    "key_points": [
+      "what S find essential：what が find の目的語、essential が補語",
+      "be adhered to by ~：群動詞 adhere to（〜を遵守する）の受動態",
+      "not too much to demand that ~：〜を求めるのは過大ではない"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / WHAT + SVOC",
+        "stamp": "what節内の第5文型",
+        "focus_phrase": "what the ablest scholars ... find essential",
+        "main_lines": [
+          [
+            "find [what] essential",
+            "yellow"
+          ],
+          [
+            "Oが前に出て what S find C",
+            "white"
+          ],
+          [
+            "＝ 学者が不可欠と考えるもの",
+            "cyan"
+          ]
+        ],
+        "sub_text": "同格 those who ... を飛ばして scholars と find を結ぶ",
+        "narration": "同格の挿入を飛ばすと what scholars find essential。学者が不可欠とするもの、が主語です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PASSIVE PHRASAL",
+        "stamp": "群動詞の受動態",
+        "focus_phrase": "should be adhered to by",
+        "main_lines": [
+          [
+            "adhere to ~ ＝ 〜を遵守する",
+            "white"
+          ],
+          [
+            "be adhered to by ~",
+            "yellow"
+          ],
+          [
+            "＝ 〜によって遵守される",
+            "cyan"
+          ]
+        ],
+        "sub_text": "to と by が並んでも切らずに1塊の受動態で見る",
+        "narration": "adhere to の受動態なので to と by が連続します。有権者に遵守されるべき、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PASSIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "be adhered to by ~",
+        "yellow"
+      ],
+      [
+        "＝ 〜によって遵守される",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "what節の第5文型と群動詞の受動態を見抜こう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Strange it is, that people should accept the soundness of the principles for open debate, but object to their being 'carried to an extreme;' not realizing that unless the principles are valid for an extreme case, they are not valid for any case.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 2,
+    "display_chunks": [
+      [
+        "Strange it is, that people should accept",
+        "yellow"
+      ],
+      [
+        "the soundness of the principles for open debate,",
+        "white"
+      ],
+      [
+        "but object to their being 'carried to an extreme;'",
+        "yellow"
+      ],
+      [
+        "not realizing that",
+        "cyan"
+      ],
+      [
+        "unless the principles are valid for an extreme case,",
+        "white"
+      ],
+      [
+        "they are not valid for any case.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "人々が自由な議論の原則の妥当性は認めながら、それが『極端に押し進められる』ことには反対するとは奇妙なことだ。極端な場合に成り立たない原則は、どんな場合にも成り立たないと気づいていないのである。",
+    "literal_translation": "人々が開かれた議論の原則の健全さを受け入れる一方で、それらが『極端へ運ばれる』ことに反対するとは奇妙だ。原則が極端な事例に有効でない限り、いかなる事例にも有効でないことに気づかずに。",
+    "translation_lines": [
+      [
+        "自由な議論の原則は認めつつ、",
+        "white"
+      ],
+      [
+        "極端に適用されるのに反対とは奇妙だ。",
+        "yellow"
+      ],
+      [
+        "極端な例で無効なら全てで無効なのに。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "Strange it is that ~ / object to their being p.p.",
+    "answer_narration": "つなげると、自由な議論の原則は認めつつ、極端に適用されるのに反対するとは奇妙だ。極端な例で成り立たない原則はどんな例でも無効だと気づいていない、となります。",
+    "grammar_summary": "補語 Strange が文頭に出た倒置（It is strange that ...）に感情判断の should。object to の後ろは意味上の主語 their ＋受動動名詞 being carried。さらに not realizing ~ が付帯状況の分詞構文。",
+    "core_phrase": "Strange it is / object to their being p.p.",
+    "core_meaning": "〜とは奇妙だ / 〜されることに反対する",
+    "key_points": [
+      "Strange it is, that ~：補語倒置＋形式主語 it（〜とは奇妙だ）",
+      "object to their being carried：前置詞 to＋意味上の主語＋受動動名詞",
+      "not realizing that ~：〜に気づかずに（否定の分詞構文）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / COMPLEMENT FRONTING",
+        "stamp": "補語倒置 Strange it is",
+        "focus_phrase": "Strange it is, that people should accept",
+        "main_lines": [
+          [
+            "It is strange that ~",
+            "white"
+          ],
+          [
+            "→ Strange it is, that ~",
+            "yellow"
+          ],
+          [
+            "＝ 〜するとは奇妙なことだ",
+            "cyan"
+          ]
+        ],
+        "sub_text": "補語の強調倒置＋驚きの should",
+        "narration": "It is strange that の補語が文頭に倒置。should は驚きを表し、〜とは奇妙だ、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "INVERSION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PASSIVE GERUND",
+        "stamp": "object to＋受動動名詞",
+        "focus_phrase": "object to their being 'carried to an extreme;'",
+        "main_lines": [
+          [
+            "object to [their] [being carried]",
+            "yellow"
+          ],
+          [
+            "their ＝ the principles",
+            "white"
+          ],
+          [
+            "＝ 原則が極端に推し進められるのに反対",
+            "cyan"
+          ]
+        ],
+        "sub_text": "to は前置詞＋意味上の主語 their＋受動動名詞",
+        "narration": "object to の後ろに意味上の主語 their と受動動名詞。原則が極端に適用されるのに反対、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GERUND",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "object to + 所有格 + being p.p.",
+        "yellow"
+      ],
+      [
+        "＝ 〜が…されることに反対する",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "Strange it is の補語倒置と受動動名詞がカギ。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Never when debate ignored the questions which are broad and vital enough to inspire passion, was the spirit of a nation awakened from its depths, and the energy released which lifted even citizens of the most modest talent to something of the stature of reasoning beings.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 0,
+    "display_chunks": [
+      [
+        "Never when debate ignored the questions",
+        "yellow"
+      ],
+      [
+        "which are broad and vital enough to inspire passion,",
+        "white"
+      ],
+      [
+        "was the spirit of a nation awakened from its depths,",
+        "yellow"
+      ],
+      [
+        "and the energy (was) released",
+        "cyan"
+      ],
+      [
+        "which lifted even citizens of the most modest talent",
+        "cyan"
+      ],
+      [
+        "to something of the stature of reasoning beings.",
+        "white"
+      ]
+    ],
+    "natural_translation": "議論が情熱をかき立てるほど広大で重大な問題を無視したときには、国民の精神が奥底から呼び覚まされたことも、最も平凡な才能の市民でさえ理性ある存在の境地へと引き上げる活力が解き放たれたことも、一度としてなかった。",
+    "literal_translation": "情熱を鼓舞するほど広く不可欠な問題を議論が無視したとき、国民の精神がその深みから目覚めさせられ、最も控えめな才能の市民さえ理性ある存在の水準のようなものへ引き上げたエネルギーが解放されたことは決してなかった。",
+    "translation_lines": [
+      [
+        "情熱を生む重大問題を議論が無視した時、",
+        "white"
+      ],
+      [
+        "国民の精神が奥底から目覚めたことも、",
+        "yellow"
+      ],
+      [
+        "市民を引き上げる活力が放たれたこともない。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "Never ..., was S p.p., and S2 (was) p.p. which ...",
+    "answer_narration": "つなげると、情熱を生む重大問題を議論が無視したとき、国民の精神が目覚め、平凡な市民をも理性の高みへ引き上げる活力が解き放たれたことは一度もない、となります。",
+    "grammar_summary": "否定語 Never の文頭配置により、主節が was the spirit ... awakened と倒置。and 以降の the energy released は共通の was が省略されている。さらに which の先行詞は離れた the energy。",
+    "core_phrase": "Never ..., was S p.p., and S2 released which",
+    "core_meaning": "〜した時、Sが…され、また〜するS2が放たれたことは決してない",
+    "key_points": [
+      "Never ... was the spirit awakened：否定語文頭の倒置",
+      "and the energy (was) released：共通の be 動詞 was の省略",
+      "released which lifted ~：which の先行詞は直前ではなく the energy"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / NEGATIVE INVERSION",
+        "stamp": "Never倒置＋共通動詞省略",
+        "focus_phrase": "Never ..., was the spirit ... awakened, and the energy released",
+        "main_lines": [
+          [
+            "Never ... was S1 awakened,",
+            "yellow"
+          ],
+          [
+            "and S2 (was) released",
+            "yellow"
+          ],
+          [
+            "＝ 目覚めたことも解放されたこともない",
+            "cyan"
+          ]
+        ],
+        "sub_text": "when 節を挟んで遠くの主節が倒置している",
+        "narration": "Never が文頭にあり遠くの was S awakened が倒置。and 後の energy には was が省略です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "INVERSION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / DISTANT RELATIVE",
+        "stamp": "遠距離の先行詞 which",
+        "focus_phrase": "the energy released which lifted",
+        "main_lines": [
+          [
+            "the energy [released] ← which lifted ~",
+            "yellow"
+          ],
+          [
+            "先行詞は released ではなく the energy",
+            "white"
+          ],
+          [
+            "＝ 市民を引き上げる活力が放たれた",
+            "cyan"
+          ]
+        ],
+        "sub_text": "頭でっかちを避けて関係詞節が後ろに回った形",
+        "narration": "which の先行詞は少し前の the energy。平凡な市民をも引き上げる活力、と修飾します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "RELATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "Never ..., was S1 p.p., and S2 (was) p.p.",
+        "yellow"
+      ],
+      [
+        "＝ 倒置＋was省略＋遠距離which",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "Never の遠距離倒置と was の省略を見抜こう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "That, therefore, which when lacking, it is so vital, yet so hard, to build, how worse than foolish it is to reject, when naturally presenting itself!",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 1,
+    "display_chunks": [
+      [
+        "That, therefore, which",
+        "yellow"
+      ],
+      [
+        "when lacking, it is so vital, yet so hard, to build,",
+        "white"
+      ],
+      [
+        "how worse than foolish it is",
+        "yellow"
+      ],
+      [
+        "to reject (that),",
+        "cyan"
+      ],
+      [
+        "when naturally presenting itself!",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "したがって、欠けているときには築き上げることがそれほど不可欠でありながら困難なものを、それが自然に目の前に現れたときに拒絶するとは、愚かという以上にどれほど愚かしいことか！",
+    "literal_translation": "それゆえ、欠けているときに築くことがそれほど重要だがそれほど困難であるそれを、自然に自らを差し出しているときに拒絶することは、愚かよりどれほど悪いことか！",
+    "translation_lines": [
+      [
+        "欠けている時に築くのは不可欠だが困難なもの、",
+        "white"
+      ],
+      [
+        "それが自然に現れたのに拒絶するとは、",
+        "yellow"
+      ],
+      [
+        "愚かという以上にどれほど愚かしいか！",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "That which ... [目的語前置] + how ... it is to reject!",
+    "answer_narration": "つなげると、欠けているときに築くのは不可欠かつ困難なものを、自然に現れたのに拒絶するとは、愚かという以上にどれほど愚かしいことか、となります。",
+    "grammar_summary": "感嘆文 how worse than foolish it is to reject [That ...] の目的語 That（＋関係詞節 which ...）が文頭に前置された超難関倒置。which 節内には when lacking と yet so hard が連鎖挿入されている。",
+    "core_phrase": "That which ... to build, how ... it is to reject!",
+    "core_meaning": "築くのが〜なものを、拒絶するとはどれほど…か！",
+    "key_points": [
+      "文頭の That は後ろの to reject の目的語が前に出た形",
+      "which ... it is so vital to build：which は to build の目的語",
+      "how worse than foolish it is to ~：愚かどころかどれほど愚かしいか"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / OBJECT FRONTING",
+        "stamp": "目的語 That の文頭前置",
+        "focus_phrase": "That ... how worse than foolish it is to reject",
+        "main_lines": [
+          [
+            "to reject [That which ...]",
+            "white"
+          ],
+          [
+            "→ [That which ...] how ... to reject!",
+            "yellow"
+          ],
+          [
+            "＝ そのようなものを拒絶するとは！",
+            "cyan"
+          ]
+        ],
+        "sub_text": "reject の後ろに目的語が欠けているのが合図",
+        "narration": "文頭の That は後ろの reject の目的語。目的語が文頭に飛び出した強調の感嘆文です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "FRONTING",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / NESTED INSERTION",
+        "stamp": "連鎖挿入のほどき方",
+        "focus_phrase": "which when lacking, it is so vital, yet so hard, to build",
+        "main_lines": [
+          [
+            "which (when lacking) it is vital to build",
+            "yellow"
+          ],
+          [
+            "which ＝ to build の目的語",
+            "white"
+          ],
+          [
+            "＝ 欠けている時、築くのが不可欠だが困難",
+            "cyan"
+          ]
+        ],
+        "sub_text": "when lacking / yet so hard をカッコでくくると骨格が見える",
+        "narration": "when lacking と yet so hard をカッコでくくると、築くのが不可欠だが困難なもの、と見えます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "That which ..., how ... it is to reject!",
+        "yellow"
+      ],
+      [
+        "＝ 目的語前置＋連鎖挿入の感嘆文",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "欠けた目的語 reject の先を文頭 That に戻そう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "A company which postpones its employees' intellectual growth to bureaucratic efficiency, or that appearance of it which routine produces; a company which shrinks its people so that they become obedient tools — will find that systems will profit it nothing, for lack of the creative energy it has eliminated.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 2,
+    "display_chunks": [
+      [
+        "A company which postpones its employees' intellectual growth",
+        "yellow"
+      ],
+      [
+        "to bureaucratic efficiency, or that appearance of it...",
+        "white"
+      ],
+      [
+        "a company which shrinks its people so that they become obedient tools —",
+        "yellow"
+      ],
+      [
+        "will find that systems will profit it nothing,",
+        "cyan"
+      ],
+      [
+        "for lack of the creative energy it has eliminated.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "社員の知的成長を官僚的な効率――あるいは日常業務が生み出すその見せかけ――より後回しにする企業、社員を萎縮させて従順な道具にしてしまう企業は、自ら排除した創造的エネルギーが欠けているため、制度が何の利益ももたらさないことに気づくだろう。",
+    "literal_translation": "社員の知的成長を官僚的効率、あるいはルーチンが生み出すその外観の後に回す会社、社員を従順な道具になるよう縮める会社は、排除した創造的エネルギーの欠如ゆえに、システムが自社に何の益ももたらさないと知るだろう。",
+    "translation_lines": [
+      [
+        "社員の成長を効率より後回しにし、",
+        "white"
+      ],
+      [
+        "従順な道具に萎縮させる企業は、",
+        "white"
+      ],
+      [
+        "制度が何の益ももたらさないと知るだろう。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "postpone A to B（AをBより後回しにする）/ profit O nothing",
+    "answer_narration": "つなげると、社員の知的成長を効率より後回しにし従順な道具にしてしまう企業は、創造的エネルギーを欠くため制度が何の利益ももたらさないと知るだろう、となります。",
+    "grammar_summary": "A company which ...; a company which ... — と同格反復で膨れ上がった長大主語が、ダッシュ後の will find に直結。postpone A to B は『AをBより軽んじる・後回しにする』、profit O nothing は『Oに何の利益ももたらさない』のSVOO。",
+    "core_phrase": "postpone A to B / profit O nothing",
+    "core_meaning": "AをBより後回しにする / Oに何の益ももたらさない",
+    "key_points": [
+      "A company ...; a company ... — will find：同格反復の長大主語",
+      "postpone A to B：AをBより後回しにする（Bを優先する）",
+      "profit it nothing：SVOOで『それに何の利益ももたらさない』"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / LONG SUBJECT",
+        "stamp": "同格反復の長大主語",
+        "focus_phrase": "A company which ...; a company which ... — will find",
+        "main_lines": [
+          [
+            "A company which ... ;",
+            "white"
+          ],
+          [
+            "a company which ... — will find",
+            "yellow"
+          ],
+          [
+            "＝ 〜する企業は、…と気づく",
+            "cyan"
+          ]
+        ],
+        "sub_text": "postpone A to B ＝ AをBより後回しにする",
+        "narration": "A company を2回繰り返す長大主語がダッシュ後の will find に直結。postpone A to B は後回しです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PROFIT O NOTHING",
+        "stamp": "動詞 profit の第4文型",
+        "focus_phrase": "systems will profit it nothing",
+        "main_lines": [
+          [
+            "profit [it] [nothing]",
+            "yellow"
+          ],
+          [
+            "S が O1(企業) に O2(無) の益を与える",
+            "white"
+          ],
+          [
+            "＝ 制度は何の利益ももたらさない",
+            "cyan"
+          ]
+        ],
+        "sub_text": "for lack of ~ ＝ 〜の欠如のために",
+        "narration": "profit は動詞で『Oに〜の利益をもたらす』。it は企業で、制度は何の益も与えない、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SVOO",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "postpone A to B / profit O nothing",
+        "yellow"
+      ],
+      [
+        "＝ AをBより後回し / Oに益をもたらさない",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "長大主語と動詞 profit の第4文型を整理しよう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Often I have pretended fatigue or a cold indifference when I sensed by some clue that a secret was trembling on the verge; for the personal secrets of young people, or at least the words in which they frame them, are commonly derivative and spoiled by blatant omissions.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 0,
+    "display_chunks": [
+      [
+        "Often I have pretended fatigue or a cold indifference",
+        "white"
+      ],
+      [
+        "when I sensed by some clue that a secret was trembling on the verge;",
+        "white"
+      ],
+      [
+        "for the personal secrets of young people,",
+        "yellow"
+      ],
+      [
+        "or at least the words in which they frame them,",
+        "cyan"
+      ],
+      [
+        "are commonly derivative and spoiled by blatant omissions.",
+        "yellow"
+      ]
+    ],
+    "natural_translation": "何かの手がかりで秘密が今にも打ち明けられそうだと察したとき、私はしばしば疲労や冷淡な無関心を装ったものだ。というのも、若者の個人的な秘密――少なくともそれを語る言葉――はたいてい二番煎じで、露骨な省略によって台無しになっているからだ。",
+    "literal_translation": "何かの手がかりで秘密が瀬戸際で震えていると察したとき、私はしばしば疲労や冷たい無関心を装ってきた。というのも、若者の個人的な秘密、あるいは少なくとも彼らがそれを組み立てる言葉は、一般に派生的で露骨な省略で損なわれているからである。",
+    "translation_lines": [
+      [
+        "秘密を打ち明けられそうだと察すると、",
+        "white"
+      ],
+      [
+        "私はよく疲労や無関心を装った。",
+        "white"
+      ],
+      [
+        "若者の秘密や言葉は二番煎じで不完全だからだ。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "for S, or at least S2 in which ~, are ...",
+    "answer_narration": "つなげると、秘密が打ち明けられそうだと察すると私はよく無関心を装った。若者の個人的な秘密、少なくともそれを語る言葉は二番煎じで露骨な省略だらけだからだ、となります。",
+    "grammar_summary": "セミコロン後の for は理由を表す等位接続詞（というのも〜だからだ）。主語 the personal secrets の後ろに、言い換えの挿入 or at least the words in which they frame them が入り、遠くの動詞 are に続く。",
+    "core_phrase": "for S, or at least S2 in which ~, are",
+    "core_meaning": "というのもS、少なくとも〜するS2は、…だからだ",
+    "key_points": [
+      "セミコロン＋for：理由を表す等位接続詞『というのも〜だからだ』",
+      "or at least the words ...：主語を限定し直す言い換えの挿入",
+      "in which they frame them：them は secrets（秘密を言葉に表す）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / FOR + REPHRASE",
+        "stamp": "等位接続詞 for と主語挿入",
+        "focus_phrase": "for the personal secrets ..., or at least the words ..., are",
+        "main_lines": [
+          [
+            "for [secrets], (or at least [words]), are",
+            "yellow"
+          ],
+          [
+            "for ＝ というのも〜だからだ",
+            "white"
+          ],
+          [
+            "＝ 若者の秘密、少なくともその言葉は…",
+            "cyan"
+          ]
+        ],
+        "sub_text": "カンマで挟まれた言い換えを処理して S と are を結ぶ",
+        "narration": "セミコロン後の for は理由。主語 secrets に言い換えが挿入され、動詞 are につながります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / IN WHICH",
+        "stamp": "前置詞＋関係代名詞 in which",
+        "focus_phrase": "the words in which they frame them",
+        "main_lines": [
+          [
+            "frame secrets in words",
+            "white"
+          ],
+          [
+            "→ the words in which they frame them",
+            "yellow"
+          ],
+          [
+            "＝ 秘密を言い表す言葉",
+            "cyan"
+          ]
+        ],
+        "sub_text": "frame A in words ＝ Aを言葉に組み立てる・表現する",
+        "narration": "frame secrets in words が元。in が前に出て、若者が秘密を語る言葉、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "RELATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "for S, or at least S2 in which ~, V",
+        "yellow"
+      ],
+      [
+        "＝ というのもS、少なくとも〜するS2は…",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "理由の for と言い換え挿入を見抜いて骨格をつかもう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "This sensitivity had nothing to do with that weak sentimentality glorified under the name of the “artistic sensibility”—it was a talent for optimism, an idealistic openness such as I have never observed in any other individual and which it is not likely I shall ever observe again.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 1,
+    "display_chunks": [
+      [
+        "This sensitivity had nothing to do with",
+        "white"
+      ],
+      [
+        "that weak sentimentality glorified under the name of the “artistic sensibility”—",
+        "white"
+      ],
+      [
+        "it was a talent for optimism, an idealistic openness",
+        "yellow"
+      ],
+      [
+        "such as I have never observed in any other individual",
+        "yellow"
+      ],
+      [
+        "and which it is not likely I shall ever observe again.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "この感受性は『芸術的感性』の名のもとに美化される弱々しい感傷とは無縁だった。それは楽観主義の才能であり、他の誰にも見たことがなく、今後も二度と見ることはないであろう理想主義的な心の広さだった。",
+    "literal_translation": "この感受性は『芸術的感性』の名の下に美化されるあの弱い感傷とは何の関係もなかった――それは楽観主義の才能であり、他のいかなる個人にも私が決して観察したことがなく、また再び観察する見込みもないような理想主義的な開放性だった。",
+    "translation_lines": [
+      [
+        "この感受性は弱々しい感傷とは無縁で、",
+        "white"
+      ],
+      [
+        "他の誰にも見たことがなく今後も見ないであろう",
+        "yellow"
+      ],
+      [
+        "理想主義的な心の広さだった。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "such as ~ and which it is not likely S V",
+    "answer_narration": "つなげると、この感受性は弱々しい感傷とは無縁で、他の誰にも見たことがなく今後も二度と見ないであろう理想主義的な心の広さだった、となります。",
+    "grammar_summary": "an idealistic openness を先行詞に、疑似関係代名詞 such as 節と関係代名詞 which 節が and で並列。which の後ろは it is not likely (that) I shall ever observe [which] again という連鎖関係代名詞構造。",
+    "core_phrase": "such as ... and which it is not likely S V",
+    "core_meaning": "…したことがなく、今後も〜しそうにないような（先行詞）",
+    "key_points": [
+      "such as ... and which ...：疑似関係代名詞 as と which が並列",
+      "which it is not likely (that) I shall observe：連鎖関係代名詞",
+      "have nothing to do with ~：〜とは全く関係がない"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / PARALLEL RELATIVES",
+        "stamp": "such as と which の並列",
+        "focus_phrase": "an idealistic openness such as ... and which ...",
+        "main_lines": [
+          [
+            "openness ① such as I have never observed",
+            "yellow"
+          ],
+          [
+            "and ② which it is not likely ...",
+            "yellow"
+          ],
+          [
+            "＝ ①見たことがなく②今後も見ないであろう",
+            "cyan"
+          ]
+        ],
+        "sub_text": "2つの関係詞節がどちらも openness を修飾",
+        "narration": "疑似関係代名詞 such as と普通の which が並列し、どちらも理想主義的な開放性を修飾します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PARALLEL",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / CHAIN RELATIVE",
+        "stamp": "連鎖関係代名詞の仕組み",
+        "focus_phrase": "which it is not likely I shall ever observe again",
+        "main_lines": [
+          [
+            "which (it is not likely) I shall observe",
+            "yellow"
+          ],
+          [
+            "it is not likely ＝ 挿入的な主節",
+            "white"
+          ],
+          [
+            "＝ 今後も二度と見ることはなさそうな",
+            "cyan"
+          ]
+        ],
+        "sub_text": "observe の目的語が which として前に出ている",
+        "narration": "it is not likely を挟んで observe の目的語が which。今後も見そうにない、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CHAIN RELATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "such as ... and which it is not likely S V",
+        "yellow"
+      ],
+      [
+        "＝ 疑似関係詞と連鎖関係詞の並列",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "such as と連鎖関係代名詞 which の並列を見抜こう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "No—Carter turned out all right at the end; it is what fed on Carter, what toxic residue lingered in the wake of his ambitions that temporarily shut down my interest in the fruitless griefs and brief triumphs of people.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 2,
+    "display_chunks": [
+      [
+        "No—Carter turned out all right at the end;",
+        "white"
+      ],
+      [
+        "it is what fed on Carter,",
+        "yellow"
+      ],
+      [
+        "what toxic residue lingered in the wake of his ambitions",
+        "yellow"
+      ],
+      [
+        "that temporarily shut down my interest",
+        "cyan"
+      ],
+      [
+        "in the fruitless griefs and brief triumphs of people.",
+        "white"
+      ]
+    ],
+    "natural_translation": "いや、カーターは最後には問題なかった。人々の実りのない悲しみやつかの間の勝利に対する私の関心を、一時的に閉ざしてしまったのは、カーターをむしばんだもの、彼の野心の後に残った有毒な澱（おり）だったのだ。",
+    "literal_translation": "いや、カーターは最後には大丈夫だった。人々の不毛な悲しみと短い勝利への私の関心を一時的に閉ざしたのは、カーターを食い物にしたもの、彼の野心の余波に居座った有毒な残留物なのである。",
+    "translation_lines": [
+      [
+        "カーター自身は最後には大丈夫だった。",
+        "white"
+      ],
+      [
+        "私の人々への関心を一時閉ざしたのは、",
+        "cyan"
+      ],
+      [
+        "彼をむしばんだもの、野心の後の有毒な澱だ。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "it is [what ..., what ~] that ...（強調構文）",
+    "answer_narration": "つなげると、カーター自身は問題なかった。人々への私の関心を一時閉ざしたのは、カーターをむしばんだもの、彼の野心の後に残った有毒な澱だったのだ、となります。",
+    "grammar_summary": "it is ... that ... の強調構文で、焦点の位置に2つの what 節（what fed on Carter と同格言い換えの what toxic residue lingered ...）が並置されている。in the wake of ~ は『〜の後に続いて・余波で』。",
+    "core_phrase": "it is what ..., what ~ that ...",
+    "core_meaning": "…したのは、〜したもの、〜という…なのだ（強調構文）",
+    "key_points": [
+      "it is [A, B] that shut down ...：強調構文の焦点が2つ並置",
+      "what fed on Carter：カーターを食い物にした（むしばんだ）もの",
+      "in the wake of ~：〜の後に続いて・余波として"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / CLEFT SENTENCE",
+        "stamp": "強調構文の二重焦点",
+        "focus_phrase": "it is what fed on Carter, what toxic residue lingered ... that",
+        "main_lines": [
+          [
+            "it is [what fed on Carter,",
+            "yellow"
+          ],
+          [
+            "what toxic residue lingered ...]",
+            "yellow"
+          ],
+          [
+            "that shut down my interest ＝ 〜したのは…だ",
+            "cyan"
+          ]
+        ],
+        "sub_text": "2つの what 節が同格で並び、どちらも強調の焦点",
+        "narration": "it is と that の間に what 節が2つ同格で並んでいます。私の関心を閉ざしたのは〜だ、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CLEFT",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / WHAT + NOUN",
+        "stamp": "関係形容詞 what のニュアンス",
+        "focus_phrase": "what toxic residue lingered in the wake of his ambitions",
+        "main_lines": [
+          [
+            "what toxic residue lingered",
+            "yellow"
+          ],
+          [
+            "in the wake of ~ ＝ 〜の余波に",
+            "white"
+          ],
+          [
+            "＝ 野心の後に残った有毒な澱",
+            "cyan"
+          ]
+        ],
+        "sub_text": "1つ目の what fed on Carter を具体的に言い換えている",
+        "narration": "2つ目の what は後ろの名詞にかかり、野心の後に残った有毒な澱、と1つ目を言い換えます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "APPO",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "it is [what ..., what ~] that ...",
+        "yellow"
+      ],
+      [
+        "＝ 焦点に2つのwhat節を置く強調構文",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "強調構文の枠 it is ... that を見抜けば迷わない。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "She smiled again, as if she remarked something very clever, and gripped my arm for a moment, gazing up into my eyes, implying that there was no one in the city she so much wished to meet.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 0,
+    "display_chunks": [
+      [
+        "She smiled again,",
+        "white"
+      ],
+      [
+        "as if she remarked something very clever,",
+        "yellow"
+      ],
+      [
+        "and gripped my arm for a moment,",
+        "white"
+      ],
+      [
+        "gazing up into my eyes, implying that",
+        "cyan"
+      ],
+      [
+        "there was no one in the city",
+        "white"
+      ],
+      [
+        "(whom) she so much wished to meet.",
+        "yellow"
+      ]
+    ],
+    "natural_translation": "彼女はまるでとても気の利いたことを言ったかのように再び微笑み、一瞬私の腕をつかむと、私の目を見上げながら、この街で私ほど会いたかった人はいないとほのめかした。",
+    "literal_translation": "彼女はまるで非常に利口な何かを述べたかのように再び微笑み、一瞬私の腕をつかみ、私の目を見上げ、この街に彼女がそれほど会いたいと願った人は誰もいないと暗示していた。",
+    "translation_lines": [
+      [
+        "気の利いたことを言ったかのように微笑み、",
+        "white"
+      ],
+      [
+        "私の腕をつかんで目を見上げながら、",
+        "cyan"
+      ],
+      [
+        "街で誰よりも会いたかったとほのめかした。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "as if 仮定法 / 分詞構文連続 / 目的格関係詞省略",
+    "answer_narration": "つなげると、彼女は気の利いたことを言ったかのように微笑み、腕をつかんで目を見上げながら、この街で私ほど会いたかった人はいないとほのめかした、となります。",
+    "grammar_summary": "as if she remarked ~ は仮定法過去（まるで〜かのように）。gazing up ... と implying that ... は付帯状況の分詞構文の連続。no one in the city (whom) she so much wished to meet は目的格関係代名詞の省略。",
+    "core_phrase": "no one in the city (whom) she ... wished to meet",
+    "core_meaning": "この街で彼女がそれほど会いたかった人は（他に）いない",
+    "key_points": [
+      "as if she remarked ~：まるで〜したかのように（仮定法過去）",
+      "gazing up ..., implying that ~：付帯状況の分詞構文が2連続",
+      "no one in the city [she wished to meet]：目的格関係詞の省略"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / OMITTED RELATIVE",
+        "stamp": "目的格関係詞の省略",
+        "focus_phrase": "no one in the city she so much wished to meet",
+        "main_lines": [
+          [
+            "no one (in the city) [whom]",
+            "yellow"
+          ],
+          [
+            "she so much wished to meet",
+            "white"
+          ],
+          [
+            "＝ それほど会いたかった人はいない",
+            "cyan"
+          ]
+        ],
+        "sub_text": "in the city が挟まっていても先行詞は no one",
+        "narration": "city と she の間に目的格関係詞が省略。街でこれほど会いたかった人は他にいない、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "OMISSION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PARTICIPLES",
+        "stamp": "as if と分詞構文の連続",
+        "focus_phrase": "as if she remarked ... gazing up ..., implying that",
+        "main_lines": [
+          [
+            "as if she remarked ＝ まるで言ったかのように",
+            "white"
+          ],
+          [
+            "gazing up ..., implying that ...",
+            "yellow"
+          ],
+          [
+            "＝ 見上げながら、〜とほのめかして",
+            "cyan"
+          ]
+        ],
+        "sub_text": "動作を同時進行で重ねる分詞構文の連続",
+        "narration": "as if の仮定法に続き、gazing と implying の分詞構文が連続。見上げつつほのめかす描写です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PARTICIPLE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "no one in the city (whom) S V",
+        "yellow"
+      ],
+      [
+        "＝ 前置詞句を挟む目的格関係詞省略",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "in the city を挟む関係詞省略と連続分詞構文に注意。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "As for Mark, the fact that he “kept a secret apartment in London” was really less astonishing than that he had been troubled by a poem.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 1,
+    "display_chunks": [
+      [
+        "As for Mark,",
+        "white"
+      ],
+      [
+        "the fact that he “kept a secret apartment in London”",
+        "yellow"
+      ],
+      [
+        "was really less astonishing",
+        "white"
+      ],
+      [
+        "than (the fact) that",
+        "yellow"
+      ],
+      [
+        "he had been troubled by a poem.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "マークについて言えば、彼が『ロンドンに秘密のアパートを持っていた』という事実は、実のところ、彼が一編の詩に心を悩ませていたという事実ほど驚くべきものではなかった。",
+    "literal_translation": "マークに関しては、彼が『ロンドンに秘密のアパートを持っていた』という事実は、彼が詩に悩まされていたということよりも本当に驚きが少なかった。",
+    "translation_lines": [
+      [
+        "マークがロンドンに秘密の部屋を持っていた事実は、",
+        "white"
+      ],
+      [
+        "実のところ、一編の詩に悩まされていた",
+        "yellow"
+      ],
+      [
+        "という事実ほど驚くべきことではなかった。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "the fact that A was less ... than (the fact) that B",
+    "answer_narration": "つなげると、マークがロンドンに秘密のアパートを持っていた事実は、実は彼が一編の詩に悩まされていたという事実ほど驚くべきことではなかった、となります。",
+    "grammar_summary": "less astonishing than の後ろの that は接続詞で、直前に主語の the fact が省略されている（than the fact that ...）。同格の that 節同士を比較している構造。",
+    "core_phrase": "less astonishing than (the fact) that ...",
+    "core_meaning": "…という事実ほど驚くべきではない",
+    "key_points": [
+      "than that ...：前に the fact が省略（同格の that 節の比較）",
+      "less A than B：BほどAではない（Bの方がより驚くべき）",
+      "As for ~：〜について言えば（話題の提示）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / ELLIPSIS",
+        "stamp": "than の後の the fact 省略",
+        "focus_phrase": "less astonishing than that he had been troubled",
+        "main_lines": [
+          [
+            "the fact that [アパート]",
+            "white"
+          ],
+          [
+            "than (the fact) that [詩に悩んだ]",
+            "yellow"
+          ],
+          [
+            "＝ 詩に悩んでいたという事実ほどではない",
+            "cyan"
+          ]
+        ],
+        "sub_text": "比較対象を揃えると the fact の省略が見える",
+        "narration": "than の直後に that が続くのは the fact の省略。2つの『〜という事実』を比べています。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "ELLIPSIS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / LESS ... THAN",
+        "stamp": "less ... than の意味の重心",
+        "focus_phrase": "really less astonishing than",
+        "main_lines": [
+          [
+            "A is less astonishing than B",
+            "yellow"
+          ],
+          [
+            "＝ B のほうがずっと驚きだ",
+            "cyan"
+          ],
+          [
+            "＝ 秘密の部屋より詩に悩んだ方が意外",
+            "white"
+          ]
+        ],
+        "sub_text": "less A than B は『BほどAではない』と訳すと自然",
+        "narration": "less ... than は後ろに重心。秘密の部屋より、詩に悩んだ事実の方がよほど意外だという意味です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "COMPARISON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "the fact that A ... than (the fact) that B",
+        "yellow"
+      ],
+      [
+        "＝ 比較対象の名詞 the fact の省略",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "than that の間に the fact を補って読もう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "I wanted to slip out and stroll northward toward the river through the cool dusk, but each time I tried to leave I became trapped in some fierce, noisy debate which dragged me back, as if with chains, into my seat.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 2,
+    "display_chunks": [
+      [
+        "I wanted to slip out and stroll northward",
+        "white"
+      ],
+      [
+        "toward the river through the cool dusk,",
+        "white"
+      ],
+      [
+        "but each time I tried to leave",
+        "yellow"
+      ],
+      [
+        "I became trapped in some fierce, noisy debate",
+        "white"
+      ],
+      [
+        "which dragged me back,",
+        "yellow"
+      ],
+      [
+        "as if with chains, into my seat.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "私はそっと抜け出して涼しい夕闇の中を北の川の方へ散歩したかったのだが、立ち去ろうとするたびに激しく騒がしい議論に巻き込まれ、まるで鎖でつながれたかのように席へと引き戻された。",
+    "literal_translation": "私は涼しい夕暮れの中を川に向かって北へ抜け出して散歩したかったが、去ろうとするたびに私は激しい騒がしい議論に捕らわれ、それはまるで鎖でかのように私を席へ引き戻した。",
+    "translation_lines": [
+      [
+        "涼しい夕闇の中を川へ散歩したかったが、",
+        "white"
+      ],
+      [
+        "席を立とうとするたび激しい議論に捕まり、",
+        "yellow"
+      ],
+      [
+        "まるで鎖で引かれるように席へ戻された。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "each time S V / dragged me back, as if with chains, into ~",
+    "answer_narration": "つなげると、涼しい夕闇の中を川へ散歩したかったが、立ち去ろうとするたびに激しい議論に巻き込まれ、まるで鎖で引かれるように席へ引き戻された、となります。",
+    "grammar_summary": "each time S V は『〜するたびに』の接続詞的用法。関係代名詞節内で dragged me back と into my seat の間に前置詞句 as if with chains（まるで鎖で〜するかのように）が挿入されている。",
+    "core_phrase": "dragged me back, as if with chains, into ~",
+    "core_meaning": "まるで鎖で引かれるように〜へ引き戻した",
+    "key_points": [
+      "each time S V：〜するたびに（every time と同じ接続詞働き）",
+      "drag O back into ~：Oを〜へ引き戻す",
+      "as if with chains：まるで鎖で（引く）かのように（S+V省略の挿入）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / INSERTION",
+        "stamp": "関係詞節内の as if 挿入",
+        "focus_phrase": "dragged me back, as if with chains, into my seat",
+        "main_lines": [
+          [
+            "dragged me back ... into my seat",
+            "yellow"
+          ],
+          [
+            "(as if with chains ＝ まるで鎖で)",
+            "cyan"
+          ],
+          [
+            "＝ まるで鎖で引かれるように席へ戻された",
+            "white"
+          ]
+        ],
+        "sub_text": "カンマの挿入を飛ばすと drag O back into ~ がつながる",
+        "narration": "as if with chains が割り込んでいます。飛ばすと『席へ引き戻した』の骨格が見えます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "INSERTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / EACH TIME",
+        "stamp": "接続詞の each time",
+        "focus_phrase": "each time I tried to leave I became trapped",
+        "main_lines": [
+          [
+            "each time [I tried to leave]",
+            "yellow"
+          ],
+          [
+            "I became trapped in ~",
+            "white"
+          ],
+          [
+            "＝ 去ろうとするたびに議論に捕まった",
+            "cyan"
+          ]
+        ],
+        "sub_text": "each time S V ＝ 〜するたびに（when 節のように働く）",
+        "narration": "each time は接続詞として『〜するたびに』。立ち去ろうとするたび議論に巻き込まれた、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CONJUNCTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "drag O back, as if with ~, into ...",
+        "yellow"
+      ],
+      [
+        "＝ 挿入を飛ばして動詞と前置詞を結ぶ",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "カンマの as if 挿入をカッコでくくって骨格を見抜こう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "It was proof of the mysterious fascination he aroused that there were rumors about him from those who had discovered little that it was worthwhile to gossip about in this town.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 0,
+    "display_chunks": [
+      [
+        "It was proof of the mysterious fascination he aroused",
+        "yellow"
+      ],
+      [
+        "that there were rumors about him",
+        "yellow"
+      ],
+      [
+        "from those who had discovered little",
+        "cyan"
+      ],
+      [
+        "that it was worthwhile to gossip about",
+        "cyan"
+      ],
+      [
+        "in this town.",
+        "white"
+      ]
+    ],
+    "natural_translation": "この町で噂話にする価値のあることなどほとんど見つけていなかった人々からさえ彼に関する噂が出ていたことは、彼が呼び起こした不思議な魅力の証だった。",
+    "literal_translation": "この町で噂話をする価値があるものをほとんど発見していなかった人々から彼についての噂があったことは、彼が引き起こした不思議な魅力の証拠であった。",
+    "translation_lines": [
+      [
+        "噂にする価値あることなどほとんど見つけない",
+        "cyan"
+      ],
+      [
+        "人々からも彼の噂が出ていたことは、",
+        "white"
+      ],
+      [
+        "彼が放つ不思議な魅力の証だった。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "It was proof ... that ~ / little that it was worthwhile to ...",
+    "answer_narration": "つなげると、この町で噂にする価値のあることなどほとんど見つけていなかった人々からさえ彼の噂が出ていたことは、彼が呼び起こした不思議な魅力の証だった、となります。",
+    "grammar_summary": "It ... that ... の形式主語構文（that以下は〜の証だった）。後半は those → who had discovered little → that it was worthwhile to gossip about [that] という多重入れ子の関係代名詞節。little は準否定『ほとんど〜ない』。",
+    "core_phrase": "little that it was worthwhile to gossip about",
+    "core_meaning": "噂話にする価値のあることをほとんど（見つけていない）",
+    "key_points": [
+      "It was proof of ... that ~：It は形式主語、真主語は that 節",
+      "those who had discovered little：ほとんど見つけていなかった人々",
+      "little that it was worthwhile to gossip about：about の目的語が that"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / FORMAL IT",
+        "stamp": "形式主語 It ... that の枠",
+        "focus_phrase": "It was proof of ... that there were rumors",
+        "main_lines": [
+          [
+            "It was proof of [不思議な魅力]",
+            "yellow"
+          ],
+          [
+            "that [彼に関する噂があったこと]",
+            "yellow"
+          ],
+          [
+            "＝ 噂があったのは魅力の証だった",
+            "cyan"
+          ]
+        ],
+        "sub_text": "fascination (that) he aroused にも関係詞省略あり",
+        "narration": "It は形式主語で真主語は that 節。噂が出ていたことは彼が放つ魅力の証だった、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "FORMAL IT",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / NESTED RELATIVES",
+        "stamp": "多重入れ子の関係詞節",
+        "focus_phrase": "little that it was worthwhile to gossip about",
+        "main_lines": [
+          [
+            "little ← that it was worthwhile to gossip about",
+            "yellow"
+          ],
+          [
+            "little ＝ ほとんど〜ない（否定）",
+            "white"
+          ],
+          [
+            "＝ 噂する価値あることをほとんど見つけない",
+            "cyan"
+          ]
+        ],
+        "sub_text": "gossip about の目的語が little を指す関係代名詞 that",
+        "narration": "little を先行詞に that 節が入れ子。噂する価値あることなどほとんど見つけていない人々、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "NESTED",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "little that it was worthwhile to gossip about",
+        "yellow"
+      ],
+      [
+        "＝ 準否定 little を修飾する入れ子関係詞",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "形式主語 It と little にかかる入れ子関係詞を見抜こう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "It accepted you just so far as you wished to be accepted, trusted in you as you would like to trust in yourself, and convinced you that it held precisely the image of you that, at your finest, you longed to project.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 1,
+    "display_chunks": [
+      [
+        "It accepted you just so far as you wished to be accepted,",
+        "yellow"
+      ],
+      [
+        "trusted in you as you would like to trust in yourself,",
+        "white"
+      ],
+      [
+        "and convinced you that it held",
+        "white"
+      ],
+      [
+        "precisely the image of you that,",
+        "yellow"
+      ],
+      [
+        "at your finest,",
+        "cyan"
+      ],
+      [
+        "you longed to project.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "それはあなたが受け入れてほしいと願うちょうどその度合いだけあなたを受け入れ、あなたが自分自身を信じたいと思うようにあなたを信じ、そしてあなたが最高の状態のときに映し出したいと切望するまさにその自己像を自分が抱いていると確信させた。",
+    "literal_translation": "それはあなたが受け入れられたいと望むまさにその程度まであなたを受け入れ、あなたが自分自身を信頼したいようにあなたを信頼し、最も素晴らしいときのあなたが投影したいと切望したまさにあなたのイメージをそれが持っていることをあなたに確信させた。",
+    "translation_lines": [
+      [
+        "望むちょうどその度合いだけ受け入れ、",
+        "white"
+      ],
+      [
+        "自分を信じたいようにあなたを信じ、",
+        "white"
+      ],
+      [
+        "最高の自分で映したい像を抱くと確信させた。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "just so far as ~ / that, at your finest, you longed to project",
+    "answer_narration": "つなげると、それは望む度合いだけあなたを受け入れ、自分を信じたいようにあなたを信じ、最高の状態のあなたが映し出したいと願うまさにその像を自分が抱いていると確信させた、となります。",
+    "grammar_summary": "It を主語に accepted, trusted, convinced の3動詞が並列。just so far as ~ は『まさに〜する程度まで』。後半は関係代名詞 that の直後に前置詞句 at your finest（最高の状態のとき）が挿入されている。",
+    "core_phrase": "the image of you that, at your finest, you longed to project",
+    "core_meaning": "最高の状態のあなたが映し出したいと願ったまさにその像",
+    "key_points": [
+      "just so far as ~：まさに〜する範囲・程度まで",
+      "accepted ..., trusted ..., and convinced ...：3つの動詞の並列",
+      "that, at your finest, you longed to project：関係詞直後の挿入"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / JUST SO FAR AS",
+        "stamp": "程度を表す just so far as",
+        "focus_phrase": "just so far as you wished to be accepted",
+        "main_lines": [
+          [
+            "just so far as ~",
+            "yellow"
+          ],
+          [
+            "＝ まさに〜する程度まで",
+            "cyan"
+          ],
+          [
+            "＝ 受け入れてほしい度合いだけ受け入れた",
+            "white"
+          ]
+        ],
+        "sub_text": "so far as は『〜する限り・〜する程度まで』",
+        "narration": "just so far as は『まさに〜する程度まで』。受け入れてほしい分だけ受け入れた、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DEGREE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / POST-THAT INSERTION",
+        "stamp": "関係代名詞直後の挿入",
+        "focus_phrase": "the image of you that, at your finest, you longed to project",
+        "main_lines": [
+          [
+            "the image of you that ... you longed to project",
+            "yellow"
+          ],
+          [
+            "(at your finest ＝ 最高の状態のとき)",
+            "cyan"
+          ],
+          [
+            "＝ 最高の自分が映し出したいと願う像",
+            "white"
+          ]
+        ],
+        "sub_text": "at your finest を飛ばせば that you longed to project が見える",
+        "narration": "that の直後に at your finest が挿入。最高の自分が映し出したいと願う像、とつながります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "INSERTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "that, at your finest, you longed to project",
+        "yellow"
+      ],
+      [
+        "＝ 関係代名詞直後の前置詞句挿入",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "just so far as と関係詞直後の挿入を見抜こう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "There must have been instants even that evening when Clara fell short of his expectations—not through her own flaw, but because of the immense power of his fantasy.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 2,
+    "display_chunks": [
+      [
+        "There must have been instants",
+        "yellow"
+      ],
+      [
+        "even that evening",
+        "white"
+      ],
+      [
+        "when Clara fell short of his expectations—",
+        "yellow"
+      ],
+      [
+        "not through her own flaw,",
+        "cyan"
+      ],
+      [
+        "but because of the immense power of his fantasy.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "あの夜でさえ、クララが彼の期待に及ばない瞬間がきっとあったに違いない――彼女自身の欠点のせいではなく、彼の幻想の途方もない力のせいで。",
+    "literal_translation": "あの夜でさえ、クララが彼の期待に達しない瞬間があったに違いない――彼女自身の欠点を通してではなく、彼の幻想の巨大な力のために。",
+    "translation_lines": [
+      [
+        "あの夜でさえ、クララが彼の期待に",
+        "white"
+      ],
+      [
+        "及ばない瞬間がきっとあったはずだ。",
+        "yellow"
+      ],
+      [
+        "彼女の欠点ではなく彼の幻想の力のせいで。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "must have been / not through A, but because of B",
+    "answer_narration": "つなげると、あの夜でさえクララが彼の期待に及ばない瞬間がきっとあったに違いない、彼女自身の欠点のせいではなく、彼の幻想の途方もない力のせいで、となります。",
+    "grammar_summary": "must have been は過去の強い推量（〜だったに違いない）。関係副詞 when の先行詞は離れた instants。後半は not through A, but because of B で原因を対比（fall short of ~ は『〜に達しない』）。",
+    "core_phrase": "not through A, but because of B",
+    "core_meaning": "Aのせいではなく、Bのために（原因の対比）",
+    "key_points": [
+      "There must have been instants：〜な瞬間があったに違いない",
+      "instants (even that evening) when ~：先行詞と関係副詞の分離",
+      "not through A, but because of B：AではなくBのせいで"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / DISTANT WHEN",
+        "stamp": "完了推量と when の分離",
+        "focus_phrase": "There must have been instants even that evening when",
+        "main_lines": [
+          [
+            "must have been ＝ あったに違いない",
+            "white"
+          ],
+          [
+            "instants (even that evening) ← when ~",
+            "yellow"
+          ],
+          [
+            "＝ 期待に及ばない瞬間があったはずだ",
+            "cyan"
+          ]
+        ],
+        "sub_text": "when の先行詞は evening ではなく instants",
+        "narration": "must have been は過去の推量。when は離れた instants にかかり、期待に及ばない瞬間、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "RELATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / NOT A BUT B",
+        "stamp": "原因の対比 not through A, but because of B",
+        "focus_phrase": "not through her own flaw, but because of the immense power",
+        "main_lines": [
+          [
+            "× 欠点を通らずに",
+            "strike"
+          ],
+          [
+            "not through [欠点], but because of [幻想の力]",
+            "yellow"
+          ],
+          [
+            "＝ 彼女の欠点ではなく、幻想の力のせいで",
+            "cyan"
+          ]
+        ],
+        "sub_text": "through も『〜のせいで・原因で』を表す前置詞",
+        "narration": "ここでの through は原因。彼女の欠点のせいではなく、彼の幻想の力のせいで、と対比します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CONTRAST",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "not through A, but because of B",
+        "yellow"
+      ],
+      [
+        "＝ Aのせいではなく、Bのために",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "原因の through と not A but B の対比を押さえよう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Perhaps I had grown accustomed to it, grown to regard Harbor Town as a realm complete in itself, with its own rules and prominent figures, second to nothing because it had no awareness of being so, and now I was viewing it anew, through Helen’s eyes.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 0,
+    "display_chunks": [
+      [
+        "Perhaps I had grown accustomed to it,",
+        "white"
+      ],
+      [
+        "grown to regard Harbor Town as a realm complete in itself,",
+        "yellow"
+      ],
+      [
+        "with its own rules and prominent figures,",
+        "white"
+      ],
+      [
+        "second to nothing because it had no awareness of being so,",
+        "yellow"
+      ],
+      [
+        "and now I was viewing it anew, through Helen’s eyes.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "おそらく私はそこに慣れてしまい、ハーバー・タウンを独自の規則と名士たちを備えた自己完結した王国と見なすようになっていたのだろう――他に劣るという意識すらないがゆえに何ものにも引けを取らない王国として。そして今、ヘレンの目を通してそれを新たに見直していた。",
+    "literal_translation": "おそらく私はそれに慣れ、独自の規則と著名な人物を持ち、そうであるという意識がないために何ものにも劣らない、それ自体で完結した領域としてハーバー・タウンを見なすようになっていた。そして今ヘレンの目を通してそれを新しく見ていた。",
+    "translation_lines": [
+      [
+        "私はハーバー・タウンを自己完結した王国、",
+        "white"
+      ],
+      [
+        "劣る自覚がないゆえ何にも引けを取らない場所と",
+        "yellow"
+      ],
+      [
+        "見なしていたが、今ヘレンの目で新たに見直した。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "complete in itself / second to nothing / being so",
+    "answer_narration": "つなげると、私はハーバー・タウンを、劣るという自覚すらないゆえ何ものにも引けを取らない自己完結した王国と見なしていたが、今ヘレンの目を通して新たに見直していた、となります。",
+    "grammar_summary": "a realm を後置修飾する形容詞句 complete in itself（それ自体で完結した）と、同格的に続く形容詞句 second to nothing（何ものにも劣らない）。末尾の being so の so は直前の形容詞 second (to something) を受ける代名詞的用法。",
+    "core_phrase": "second to nothing because ... being so",
+    "core_meaning": "劣るという自覚がないゆえに何ものにも引けを取らない",
+    "key_points": [
+      "a realm complete in itself：形容詞句の後置修飾（自己完結した領域）",
+      "second to nothing：何ものにも劣らない（a realm の同格形容詞句）",
+      "no awareness of being so：so ＝ second（他に劣っていること）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / POST-MODIFIER",
+        "stamp": "後置修飾と同格形容詞句",
+        "focus_phrase": "a realm complete in itself ... second to nothing",
+        "main_lines": [
+          [
+            "a realm [complete in itself]",
+            "white"
+          ],
+          [
+            "[second to nothing] ＝ 何にも劣らない",
+            "yellow"
+          ],
+          [
+            "＝ 自己完結し何にも引けを取らない王国",
+            "cyan"
+          ]
+        ],
+        "sub_text": "2つの形容詞句がどちらも後ろから a realm を説明",
+        "narration": "complete in itself と second to nothing がどちらも a realm を修飾。自己完結し何にも劣らない王国です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "MODIFIER",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PRO-FORM SO",
+        "stamp": "代名詞 so の指す中身",
+        "focus_phrase": "because it had no awareness of being so",
+        "main_lines": [
+          [
+            "second to nothing",
+            "white"
+          ],
+          [
+            "no awareness of being so (＝ second)",
+            "yellow"
+          ],
+          [
+            "＝ 劣っているという自覚がないから",
+            "cyan"
+          ]
+        ],
+        "sub_text": "so は直前の形容詞・補語 second を受けている",
+        "narration": "being so の so は直前の second。他に劣るという自覚がないから何にも引けを取らない、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PRO-FORM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "second to nothing ... being so",
+        "yellow"
+      ],
+      [
+        "＝ 劣る自覚がないゆえ何にも引けを取らない",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "後置修飾と being so の指す中身を見抜こう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Helen looked at Paul frowning, and an indescribable expression, at once wholly unfamiliar and faintly recognizable, as if I had only heard it depicted in stories, crossed over Arthur’s face.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 1,
+    "display_chunks": [
+      [
+        "Helen looked at Paul frowning,",
+        "white"
+      ],
+      [
+        "and an indescribable expression,",
+        "yellow"
+      ],
+      [
+        "at once wholly unfamiliar and faintly recognizable,",
+        "cyan"
+      ],
+      [
+        "as if I had only heard it depicted in stories,",
+        "cyan"
+      ],
+      [
+        "crossed over Arthur’s face.",
+        "yellow"
+      ]
+    ],
+    "natural_translation": "ヘレンは眉をひそめてポールを見つめ、全く見知らぬと同時にかすかに見覚えもある――まるで物語の中で語られるのを聞いただけのような――言葉では言い表せない表情が、アーサーの顔をよぎった。",
+    "literal_translation": "ヘレンは眉をひそめながらポールを見つめ、全く見慣れないと同時にかすかに見覚えがある、まるで物語で描かれるのを私が聞いたことがあるだけかのような、言い表せない表情がアーサーの顔を横切った。",
+    "translation_lines": [
+      [
+        "ヘレンが眉をひそめてポールを見ると、",
+        "white"
+      ],
+      [
+        "全く見知らぬのにかすかに見覚えのある",
+        "cyan"
+      ],
+      [
+        "言い表せない表情がアーサーの顔をよぎった。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "an expression, [at once A and B, as if ~], crossed",
+    "answer_narration": "つなげると、ヘレンが眉をひそめてポールを見つめると、全く見知らぬと同時にかすかに見覚えもある、まるで物語で聞いただけのような言い表せない表情が、アーサーの顔をよぎった、となります。",
+    "grammar_summary": "主語 an indescribable expression と動詞 crossed の間に、at once A and B（Aであると同時にB）と仮定法過去完了 as if I had only heard it depicted（まるで物語で描かれるのを聞いただけかのように）が長く挿入されている。",
+    "core_phrase": "an expression, at once A and B, as if ..., crossed",
+    "core_meaning": "Aであると同時にBな、まるで〜のような表情がよぎった",
+    "key_points": [
+      "an indescribable expression ... crossed：主語と動詞の長大分離",
+      "at once A and B：Aであると同時にB（全く見知らぬのにかすかに見覚えある）",
+      "as if I had only heard it depicted：仮定法過去完了＋知覚動詞の過去分詞"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / LONG INSERTION",
+        "stamp": "主語と動詞の長大挿入",
+        "focus_phrase": "an indescribable expression, ..., crossed over Arthur’s face",
+        "main_lines": [
+          [
+            "an indescribable expression (挿入)",
+            "yellow"
+          ],
+          [
+            "crossed over Arthur’s face",
+            "yellow"
+          ],
+          [
+            "＝ 言い表せない表情が顔をよぎった",
+            "cyan"
+          ]
+        ],
+        "sub_text": "カンマ2つを飛ばすと S＋V の骨格がすぐ見える",
+        "narration": "主語と動詞 crossed の間に長い挿入があります。まずは『表情が顔をよぎった』をつかみます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / AT ONCE & AS IF",
+        "stamp": "at once A and B と仮定法過去完了",
+        "focus_phrase": "at once wholly unfamiliar and faintly recognizable, as if I had only heard",
+        "main_lines": [
+          [
+            "at once A and B ＝ Aと同時にB",
+            "yellow"
+          ],
+          [
+            "as if I had only heard it depicted",
+            "white"
+          ],
+          [
+            "＝ まるで物語で聞いただけかのような",
+            "cyan"
+          ]
+        ],
+        "sub_text": "hear O p.p. ＝ Oが〜されるのを聞く",
+        "narration": "at once A and B は『同時に』。as if 過去完了は『まるで物語で聞いただけかのような』です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "NUANCE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "at once A and B / as if S had p.p.",
+        "yellow"
+      ],
+      [
+        "＝ Aであると同時にB / まるで〜したかのように",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "長い挿入を飛ばして S と crossed を結ぼう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Its vanished forests, those that gave way to Sterling’s estate, had once yielded to the grandest of visions; for a fleeting instant humanity must have caught its breath before this landscape, drawn into a reflection it neither comprehended nor sought, face to face with something equal to its awe.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 2,
+    "display_chunks": [
+      [
+        "Its vanished forests, those that gave way to Sterling’s estate,",
+        "white"
+      ],
+      [
+        "had once yielded to the grandest of visions;",
+        "white"
+      ],
+      [
+        "for a fleeting instant humanity must have caught its breath",
+        "yellow"
+      ],
+      [
+        "before this landscape,",
+        "white"
+      ],
+      [
+        "drawn into a reflection it neither comprehended nor sought,",
+        "cyan"
+      ],
+      [
+        "face to face with something equal to its awe.",
+        "yellow"
+      ]
+    ],
+    "natural_translation": "スターリングの邸宅に場所を譲ったその消えた森は、かつて最も壮大な幻想に身を委ねていた。つかの間、人類はこの風景を前に息をのんだに違いない――理解もせず求めもしない瞑想へと引き込まれ、自らの畏敬の念に釣り合う何かと向かい合いながら。",
+    "literal_translation": "スターリングの邸宅に道を譲った消えた森は、かつて最も壮大な幻想に屈していた。つかの間、人類はこの風景の前で息をのんだに違いない。理解もせず求めもしなかった瞑想に引き込まれ、その畏敬に等しい何かと顔を突き合わせて。",
+    "translation_lines": [
+      [
+        "つかの間、人類はこの風景を前に息をのんだはずだ。",
+        "yellow"
+      ],
+      [
+        "理解も望みもしない瞑想へと引き込まれ、",
+        "cyan"
+      ],
+      [
+        "自らの畏敬に釣り合う何かと向かい合いながら。",
+        "white"
+      ]
+    ],
+    "translation_sub_text": "must have p.p. / drawn into ~ / something equal to its awe",
+    "answer_narration": "つなげると、かつての森を前に人類はつかの間息をのんだに違いない、理解も望みもしない瞑想に引き込まれ、自らの畏敬に釣り合う何かと向かい合いながら、となります。",
+    "grammar_summary": "must have caught its breath は過去の強い推量（息をのんだに違いない）。drawn into a reflection (that) it neither comprehended nor sought は受動の分詞構文。face to face with something equal to its awe は形容詞句の後置修飾。",
+    "core_phrase": "drawn into a reflection ... something equal to its awe",
+    "core_meaning": "瞑想に引き込まれ、畏敬の念に釣り合う何かと向き合って",
+    "key_points": [
+      "must have caught its breath：息をのんだに違いない（完了推量）",
+      "drawn into a reflection ...：引き込まれて（過去分詞の分詞構文）",
+      "something equal to its awe：畏敬の念に釣り合う何か（後置修飾）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / PARTICIPLES",
+        "stamp": "完了推量と分詞構文の連続",
+        "focus_phrase": "must have caught its breath ..., drawn into a reflection",
+        "main_lines": [
+          [
+            "must have caught its breath ＝ 息をのんだはず",
+            "yellow"
+          ],
+          [
+            "drawn into [a reflection (that) it ...]",
+            "cyan"
+          ],
+          [
+            "＝ 理解も求めもしない瞑想に引き込まれ",
+            "white"
+          ]
+        ],
+        "sub_text": "reflection と it の間に目的格関係詞が省略",
+        "narration": "must have caught は過去の推量。drawn into は分詞構文で『瞑想に引き込まれて』と続きます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PARTICIPLE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / EQUAL TO",
+        "stamp": "後置修飾 equal to ~ の訳し方",
+        "focus_phrase": "face to face with something equal to its awe",
+        "main_lines": [
+          [
+            "something [equal to its awe]",
+            "yellow"
+          ],
+          [
+            "equal to ~ ＝ 〜に釣り合う・匹敵する",
+            "white"
+          ],
+          [
+            "＝ 自らの畏敬に釣り合う何かと向き合い",
+            "cyan"
+          ]
+        ],
+        "sub_text": "something の後ろに形容詞句 equal to ~ が後置修飾",
+        "narration": "equal to は『〜に釣り合う』。自らの畏敬の念に見合う壮大な何かと向かい合う描写です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "POST-MODIFIER",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "drawn into ~ / something equal to its awe",
+        "yellow"
+      ],
+      [
+        "＝ 分詞構文＋『〜に釣り合う』の後置修飾",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "分詞構文の連なりと equal to の後置修飾を整理しよう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "For ambition that knows no bounds and restraint brings with it arrogance, its close-allied, and as people call it, shadowing companion; and while power unlocks the gates of cities and opens the doors of palaces, arrogance slips in at the same time and takes up a joint residence.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 0,
+    "display_chunks": [
+      [
+        "For ambition that knows no bounds and restraint",
+        "white"
+      ],
+      [
+        "brings with it arrogance,",
+        "yellow"
+      ],
+      [
+        "its close-allied, and as people call it, shadowing companion;",
+        "cyan"
+      ],
+      [
+        "and while power unlocks the gates of cities and opens the doors of palaces,",
+        "white"
+      ],
+      [
+        "arrogance slips in at the same time and takes up a joint residence.",
+        "yellow"
+      ]
+    ],
+    "natural_translation": "というのも、際限も節度も知らぬ野心は、傲慢という、密接に結びついた――世に言うところの――影のような道連れを伴ってくるからである。そして権力が都市の門を開き宮殿の扉を押し開く間に、傲慢も同時に滑り込み、そこに居を共にするのだ。",
+    "literal_translation": "というのも、境界も抑制も知らない野心は、傲慢――その密接に結びつき、人々がそう呼ぶように、影のように付きまとう仲間――を伴ってくるからである。そして権力が都市の門を解き宮殿の扉を開く間に、傲慢は同時に滑り込んで共同の住まいを占める。",
+    "translation_lines": [
+      [
+        "際限なき野心は、密接に付きまとう影の道連れ",
+        "cyan"
+      ],
+      [
+        "『傲慢』を伴ってくるからだ。権力が門を開くや、",
+        "yellow"
+      ],
+      [
+        "傲慢も同時に滑り込み、そこに同居する。",
+        "white"
+      ]
+    ],
+    "translation_sub_text": "For ... brings with it O, [its ..., as people call it, companion]",
+    "answer_narration": "つなげると、際限も節度も知らぬ野心は、傲慢という影のような道連れを伴ってくるからだ。権力が都市や宮殿の扉を開く間に、傲慢も同時に滑り込んで居を共にする、となります。",
+    "grammar_summary": "文頭 For は理由の等位接続詞。bring with it O は『Oを伴う』（前置詞句 with it が目的語の前に割り込んだ語順）。arrogance の同格名詞句 its ... companion の内部に挿入節 as people call it が入り込んでいる。",
+    "core_phrase": "brings with it O, its ..., as people call it, companion",
+    "core_meaning": "〜を伴ってくる、世に言うところの…な道連れであるOを",
+    "key_points": [
+      "文頭の For：理由を表す等位接続詞『というのも〜だからだ』",
+      "brings with it arrogance：with it が割り込んだ bring O with it",
+      "its close-allied, (and as people call it,) shadowing companion：同格内の挿入節"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / BRING WITH IT O",
+        "stamp": "目的語が後ろに回る語順",
+        "focus_phrase": "brings with it arrogance",
+        "main_lines": [
+          [
+            "bring [with it] [arrogance]",
+            "yellow"
+          ],
+          [
+            "＝ bring arrogance with it",
+            "white"
+          ],
+          [
+            "＝ 野心は傲慢を伴ってくる",
+            "cyan"
+          ]
+        ],
+        "sub_text": "arrogance に長い同格が続くため後ろへ回った形",
+        "narration": "with it が割り込んだ bring O with it の形。後ろに長い同格が続くので arrogance が後ろです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "WORD ORDER",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / APPOSITIVE INSERT",
+        "stamp": "同格名詞句の中の挿入節",
+        "focus_phrase": "its close-allied, and as people call it, shadowing companion",
+        "main_lines": [
+          [
+            "its close-allied and shadowing companion",
+            "yellow"
+          ],
+          [
+            "(as people call it ＝ 世に言うところの)",
+            "cyan"
+          ],
+          [
+            "＝ 密接に結びついた影のような道連れ",
+            "white"
+          ]
+        ],
+        "sub_text": "as people call it を飛ばすと2つの形容詞が companion にかかる",
+        "narration": "arrogance の同格の中に as people call it が挿入。密接な影のような道連れ、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "INSERTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "bring with it O, [同格＋挿入節]",
+        "yellow"
+      ],
+      [
+        "＝ Oを伴う（長いOが後ろに回る語順）",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "bring with it O の語順と同格内の挿入節を見抜こう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Does anyone doubt that, if there were stripped from human minds empty illusions, flattering dreams, false judgments, wishes as one pleases, and the like, but it would leave the minds of many people poor shrunken things, full of gloom and discontent, and displeasing to themselves?",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 1,
+    "display_chunks": [
+      [
+        "Does anyone doubt that,",
+        "yellow"
+      ],
+      [
+        "if there were stripped from human minds",
+        "cyan"
+      ],
+      [
+        "empty illusions, flattering dreams, false judgments, ...",
+        "white"
+      ],
+      [
+        "but it would leave the minds of many people",
+        "yellow"
+      ],
+      [
+        "poor shrunken things, full of gloom and discontent,",
+        "white"
+      ],
+      [
+        "and displeasing to themselves?",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "人間の心から空虚な幻想や心地よい夢、誤った判断、気ままな願望などを剥ぎ取ってしまったなら、多くの人々の心は陰鬱と不満に満ち、自分自身にとっても不快な、みすぼらしく萎縮したものになってしまうことを、誰が疑うだろうか。",
+    "literal_translation": "もし人間の心から空虚な幻想、お世辞の夢、誤った判断、思い通りの願望などが剥ぎ取られたなら、それが多くの人々の心を陰鬱と不満に満ち自らに不快な哀れな縮んだものにしてしまうことを、誰か疑うだろうか。",
+    "translation_lines": [
+      [
+        "心から空虚な幻想や甘い夢を剥ぎ取ったら、",
+        "cyan"
+      ],
+      [
+        "多くの人の心は陰鬱でみすぼらしいものに",
+        "white"
+      ],
+      [
+        "なってしまうことを、誰が疑うだろうか。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "if there were stripped [S] / doubt that ..., but it would ~",
+    "answer_narration": "つなげると、人の心から空虚な幻想や甘い夢を剥ぎ取ったら、多くの人の心は陰鬱と不満に満ちたみすぼらしいものになってしまうことを、誰が疑うだろうか、となります。",
+    "grammar_summary": "if 節内は there were stripped [主語群] の仮定法過去・受動倒置（長い主語が後ろに回っている）。さらに疑問文 Does anyone doubt that ... に呼応する文語の but（＝〜ないとは疑わない→確かに〜である）が使われている。",
+    "core_phrase": "doubt that ..., but it would leave O C",
+    "core_meaning": "…ならOがCになることを誰が疑おうか（いや疑わない）",
+    "key_points": [
+      "if there were stripped from ... [主語群]：仮定法過去の受動倒置",
+      "Does anyone doubt that ..., but ...：疑問＋doubt に呼応する文語の but",
+      "leave O C：OをC（みすぼらしく萎縮したもの）の状態にする"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / PASSIVE INVERSION",
+        "stamp": "仮定法過去の受動倒置",
+        "focus_phrase": "if there were stripped from human minds empty illusions...",
+        "main_lines": [
+          [
+            "if there were stripped [幻想・夢など]",
+            "yellow"
+          ],
+          [
+            "from human minds",
+            "white"
+          ],
+          [
+            "＝ もし心から幻想や夢が剥ぎ取られたら",
+            "cyan"
+          ]
+        ],
+        "sub_text": "主語が長い列挙のため stripped の後ろに回った倒置",
+        "narration": "if 節内で主語の列挙が後ろに回った受動倒置。もし心から幻想や夢が剥ぎ取られたら、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "INVERSION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / DOUBT ... BUT",
+        "stamp": "doubt that ... but の呼応",
+        "focus_phrase": "Does anyone doubt that, ..., but it would leave",
+        "main_lines": [
+          [
+            "× しかし〜を残すだろう",
+            "strike"
+          ],
+          [
+            "Does anyone doubt that ..., but ~",
+            "yellow"
+          ],
+          [
+            "＝ 〜になることを誰が疑おうか（当然そうなる）",
+            "cyan"
+          ]
+        ],
+        "sub_text": "doubt の疑問・否定に呼応する文語の but（逆接ではない）",
+        "narration": "ここでの but は逆接ではなく doubt に呼応する文語。心がみすぼらしくなるのを誰が疑おうか、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "ARCHAIC BUT",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "Does anyone doubt that ..., but ...",
+        "yellow"
+      ],
+      [
+        "＝ 〜であることを誰が疑おうか（文語の呼応）",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "仮定法の受動倒置と doubt ... but の呼応を見抜こう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "I maintain, moreover, and I rely upon observation, that passions contain within themselves their own remedy, and that which protects them from the poison of themselves, without which they were not destructive to others only, but to themselves also.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 2,
+    "display_chunks": [
+      [
+        "I maintain, moreover, and I rely upon observation,",
+        "white"
+      ],
+      [
+        "that passions contain within themselves their own remedy,",
+        "white"
+      ],
+      [
+        "and that which protects them from the poison of themselves,",
+        "yellow"
+      ],
+      [
+        "without which they were",
+        "yellow"
+      ],
+      [
+        "not destructive to others only, but to themselves also.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "さらに私は観察に基づいて主張するのだが、情念はその内部に自らの治療薬、すなわち自らが生み出す毒から情念を守るものを宿しており、それがなければ情念は他者に対してだけでなく自らに対しても破壊的になってしまうだろう。",
+    "literal_translation": "さらに私は主張し観察に依拠するのだが、情念は自身の内に自身の治療薬、および自身の毒からそれらを守るものを内包しており、それがなければそれらは他者のみならず自身に対しても破壊的であろう。",
+    "translation_lines": [
+      [
+        "情念は自らの中に治療薬、すなわち",
+        "white"
+      ],
+      [
+        "自らの毒から守るものを宿しており、",
+        "yellow"
+      ],
+      [
+        "それがなければ他者だけでなく自らも滅ぼすだろう。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "that which ~（〜するもの）/ without which they were（仮定法）",
+    "answer_narration": "つなげると、私は観察に基づき主張するが、情念は自らの毒から身を守る治療薬を内に宿しており、それがなければ他者だけでなく自らに対しても破壊的になってしまうだろう、となります。",
+    "grammar_summary": "that which protects ~ の that は『〜するもの』の指示代名詞（＝what）。without which they were ~ は『それがなければ〜であろう』という仮定法過去で、文語では would be の代わりに were が直接使われる。",
+    "core_phrase": "that which ... / without which they were",
+    "core_meaning": "〜するもの / それがなければ…であろう（仮定法過去）",
+    "key_points": [
+      "that which protects ~：〜を守るもの（that ＝指示代名詞、what と同義）",
+      "without which they were ~：それがなければ〜であろう（文語仮定法過去）",
+      "not ... to others only, but to themselves also：他者だけでなく自らにも"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / THAT WHICH",
+        "stamp": "指示代名詞 that which",
+        "focus_phrase": "and that which protects them from the poison of themselves",
+        "main_lines": [
+          [
+            "that [which protects them]",
+            "yellow"
+          ],
+          [
+            "that which ＝ what（〜するもの）",
+            "white"
+          ],
+          [
+            "＝ 自らの毒から情念を守るもの",
+            "cyan"
+          ]
+        ],
+        "sub_text": "their own remedy と並列で contain の目的語",
+        "narration": "that which は what と同じ『〜するもの』。自らの毒から身を守るものを内に含む、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PRONOUN",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / WITHOUT WHICH WERE",
+        "stamp": "without which＋仮定法過去 were",
+        "focus_phrase": "without which they were not destructive to others only",
+        "main_lines": [
+          [
+            "without which ＝ それがなければ",
+            "yellow"
+          ],
+          [
+            "they were ＝ they would be（文語仮定法）",
+            "yellow"
+          ],
+          [
+            "＝ 他者だけでなく自らにも破壊的だろう",
+            "cyan"
+          ]
+        ],
+        "sub_text": "過去の事実ではなく『なければ〜だろう』の仮定法",
+        "narration": "without which に続く were は would be にあたる文語仮定法。それがなければ破壊的だろう、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SUBJUNCTIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "that which ~ / without which S were ...",
+        "yellow"
+      ],
+      [
+        "＝ 〜するもの / それがなければ…だろう",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "that which の言い換えと文語仮定法 were を押さえよう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "He who brings into a noisy crowd the shyness of solitary study, and has never hardened his face in public life, or accustomed his feelings to the chances of mixed debate, will blush at the stare of rude disbelief, and suffer himself to be driven from the strongholds of proof.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 0,
+    "display_chunks": [
+      [
+        "He who brings into a noisy crowd",
+        "yellow"
+      ],
+      [
+        "the shyness of solitary study,",
+        "white"
+      ],
+      [
+        "and has never hardened his face in public life,",
+        "cyan"
+      ],
+      [
+        "or accustomed his feelings to the chances of mixed debate,",
+        "cyan"
+      ],
+      [
+        "will blush at the stare of rude disbelief,",
+        "white"
+      ],
+      [
+        "and suffer himself to be driven from the strongholds of proof.",
+        "yellow"
+      ]
+    ],
+    "natural_translation": "孤独な書斎の気恥ずかしさを騒がしい群衆の中に持ち込み、公の場で面皮を厚くしたことも、玉石混交の議論の成り行きに感情を慣らしたこともない者は、無礼な不信のまなざしに顔を赤らめ、論証の砦から追い立てられるがままになってしまうだろう。",
+    "literal_translation": "孤独な研究の臆病さを騒がしい群衆へ持ち込み、公的生活で顔を鍛えたこともなく、雑多な議論の偶然に感情を慣らしたこともない彼は、無礼な不信の凝視に赤面し、自分が証拠の砦から追い出されるのを許すだろう。",
+    "translation_lines": [
+      [
+        "孤独な書斎の臆病さを群衆へ持ち込み、",
+        "white"
+      ],
+      [
+        "公の場や議論に慣れたこともない者は、",
+        "cyan"
+      ],
+      [
+        "不信の目に赤面し論証の砦から追い立てられる。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "never hardened ..., or accustomed ... / suffer O to be p.p.",
+    "answer_narration": "つなげると、孤独な書斎の臆病さを群衆に持ち込み、公の場や雑多な議論に慣れたこともない者は、無礼な不信のまなざしに赤面し、論証の砦から追い立てられるがままになるだろう、となります。",
+    "grammar_summary": "brings と目的語 the shyness ... の間に前置詞句 into a noisy crowd が割り込み。has never の否定スコープは hardened ... or accustomed ... の両方に及ぶ。suffer O to be p.p. は『Oが〜されるのを許す・甘んじる』。",
+    "core_phrase": "suffer himself to be driven from ~",
+    "core_meaning": "自分が〜から追い立てられるがままになる",
+    "key_points": [
+      "brings [into a noisy crowd] [the shyness ...]：前置詞句の割り込み",
+      "has never hardened ..., or accustomed ...：never の否定が両方にかかる",
+      "suffer O to be p.p.：Oが〜されるのを許す・〜されるがままになる"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / NEGATION SCOPE",
+        "stamp": "前置詞句割り込みと never の範囲",
+        "focus_phrase": "has never hardened ..., or accustomed his feelings",
+        "main_lines": [
+          [
+            "brings (into a crowd) [the shyness]",
+            "white"
+          ],
+          [
+            "never [hardened ... or accustomed ...]",
+            "yellow"
+          ],
+          [
+            "＝ 鍛えたことも慣らしたこともない",
+            "cyan"
+          ]
+        ],
+        "sub_text": "or の後ろの accustomed にも has never がかかっている",
+        "narration": "into a crowd が目的語の前に割り込み。never は hardened と accustomed の両方を否定します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SCOPE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / SUFFER O TO BE P.P.",
+        "stamp": "罠の動詞 suffer O to do",
+        "focus_phrase": "suffer himself to be driven from the strongholds of proof",
+        "main_lines": [
+          [
+            "× 苦しむ（ではない！）",
+            "strike"
+          ],
+          [
+            "suffer [himself] [to be driven]",
+            "yellow"
+          ],
+          [
+            "＝ 追い立てられるがままになる（＝allow）",
+            "cyan"
+          ]
+        ],
+        "sub_text": "suffer O to do ＝ Oが〜するのを許す・甘んじる",
+        "narration": "suffer O to do は『苦しむ』ではなく『許す』。論証の砦から追い立てられるがままになる、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "TRAP VERB",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "suffer O to be p.p.",
+        "yellow"
+      ],
+      [
+        "＝ Oが〜されるのを許す・〜されるがままになる",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "suffer O to do は allow の意味！復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "She admits it indeed, and, if need were, she could deliver a lecture on the brevity of youth; but she brings it not home to herself, any more than in a warm April we can picture to our minds the bitter frosts of January.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 1,
+    "display_chunks": [
+      [
+        "She admits it indeed, and, if need were,",
+        "yellow"
+      ],
+      [
+        "she could deliver a lecture on the brevity of youth;",
+        "white"
+      ],
+      [
+        "but she brings it not home to herself,",
+        "yellow"
+      ],
+      [
+        "any more than in a warm April",
+        "cyan"
+      ],
+      [
+        "we can picture to our minds the bitter frosts of January.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "彼女はたしかにそれを認めており、必要とあらば青春のはかなさについて一席ぶつことさえできるだろう。しかし、暖かい4月に1月の厳しい霜を心に思い描けないのと同様に、それを自分のこととして実感してはいないのだ。",
+    "literal_translation": "彼女は確かにそれを認め、必要があれば青春の短さについて講義することもできるだろう。しかし暖かい4月に1月の厳しい霜を心に描けないのと同様に、彼女はそれを自分自身に痛感させていない。",
+    "translation_lines": [
+      [
+        "必要なら青春のはかなさを講義できるほどだが、",
+        "white"
+      ],
+      [
+        "暖かい4月に1月の厳しい霜を描けないように、",
+        "cyan"
+      ],
+      [
+        "それを自分のこととして実感してはいない。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "if need were（必要なら）/ not ... any more than ~（クジラ構文）",
+    "answer_narration": "つなげると、彼女は必要とあらば青春のはかなさを講義できるほどだが、暖かい4月に1月の厳しい霜を思い描けないのと同様に、それを自分のこととして実感してはいない、となります。",
+    "grammar_summary": "if need were は文語の仮定法過去（もし必要なら）。bring A home to B は『AをBに痛感させる』。not ... any more than ~ は『〜でないのと同様に…ない』というクジラ構文（no more ... than の書き換え）。",
+    "core_phrase": "not ... any more than ~",
+    "core_meaning": "〜でないのと同様に…ない（クジラ構文）",
+    "key_points": [
+      "if need were：もし必要があれば（文語の仮定法過去）",
+      "bring it home to herself：それを自分のこととして痛感する",
+      "not ... any more than ~：〜でないのと同様に…ない"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / IF NEED WERE",
+        "stamp": "文語仮定法 if need were",
+        "focus_phrase": "if need were, she could deliver a lecture",
+        "main_lines": [
+          [
+            "if need were ＝ if it were necessary",
+            "yellow"
+          ],
+          [
+            "＝ もし必要とあらば（仮定法過去）",
+            "cyan"
+          ],
+          [
+            "bring it not home ＝ 痛感していない",
+            "white"
+          ]
+        ],
+        "sub_text": "brings it not は古風な否定語順（＝does not bring it）",
+        "narration": "if need were は『必要とあらば』の仮定法。brings it not home は『自分のことと実感しない』です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SUBJUNCTIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / NOT ANY MORE THAN",
+        "stamp": "クジラ構文 not ... any more than",
+        "focus_phrase": "brings it not home to herself, any more than ... we can picture",
+        "main_lines": [
+          [
+            "not A, any more than B",
+            "yellow"
+          ],
+          [
+            "＝ Bでないのと同様にAでない",
+            "cyan"
+          ],
+          [
+            "＝ 4月に1月の霜を描けないのと同様に実感しない",
+            "white"
+          ]
+        ],
+        "sub_text": "no more ... than ~ と同じ『どちらも否定』の比喩",
+        "narration": "not ... any more than はクジラ構文。4月に1月の霜を描けないのと同様に実感しない、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "COMPARISON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "if need were / not A, any more than B",
+        "yellow"
+      ],
+      [
+        "＝ 必要なら / Bでないのと同様にAでない",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "if need were とクジラ構文 not ... any more than を押さえよう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "It is not simply that you may not be of agreement on the scenes and events that present themselves before you—these may evoke a variety of memories and lead to feelings too subtle and complex to be easily conveyed to others.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 2,
+    "display_chunks": [
+      [
+        "It is not simply that",
+        "white"
+      ],
+      [
+        "you may not be of agreement on",
+        "yellow"
+      ],
+      [
+        "the scenes and events that present themselves before you—",
+        "white"
+      ],
+      [
+        "these may evoke a variety of memories",
+        "white"
+      ],
+      [
+        "and lead to feelings too subtle and complex",
+        "cyan"
+      ],
+      [
+        "to be easily conveyed to others.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "目の前に現れる光景や出来事について意見が一致しないかもしれないというだけではない。それらはさまざまな記憶を呼び起こし、他人に容易には伝えられないほど繊細で複雑な感情をもたらすこともあるのだ。",
+    "literal_translation": "あなたの前に自らを現す光景や出来事についてあなたが同意の状態でないかもしれないというだけではない――これらは多様な記憶を呼び起こし、他者に容易に伝えられるには繊細かつ複雑すぎる感情へ導くかもしれない。",
+    "translation_lines": [
+      [
+        "目の前の光景や出来事で意見が合わない",
+        "yellow"
+      ],
+      [
+        "というだけではない。多様な記憶を呼び起こし、",
+        "white"
+      ],
+      [
+        "容易に伝えられない繊細で複雑な感情を生むのだ。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "be of + 抽象名詞 / too ... to be p.p.",
+    "answer_narration": "つなげると、目の前の光景や出来事について意見が一致しないというだけではない。それらは多様な記憶を呼び起こし、他人に容易には伝えられないほど繊細で複雑な感情をもたらすこともあるのだ、となります。",
+    "grammar_summary": "be of agreement on ~ は『be of + 抽象名詞 ＝ 形容詞』（agreeable / in agreement：〜について意見が一致している）。後半は too subtle and complex to be easily conveyed の too ... to 構文＋受動不定詞。",
+    "core_phrase": "be of agreement on ~ / too ... to be p.p.",
+    "core_meaning": "〜について意見が一致している / …すぎて〜されない",
+    "key_points": [
+      "be of agreement on ~：of＋抽象名詞で『〜について意見が一致する』",
+      "It is not simply that ~：単に〜というだけではない",
+      "too subtle and complex to be conveyed：容易に伝えられないほど繊細で複雑"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / OF + ABSTRACT NOUN",
+        "stamp": "be of＋抽象名詞の正体",
+        "focus_phrase": "you may not be of agreement on the scenes",
+        "main_lines": [
+          [
+            "be of + 抽象名詞 ＝ 形容詞",
+            "yellow"
+          ],
+          [
+            "be of agreement on ~ ＝ 〜に同意する",
+            "white"
+          ],
+          [
+            "＝ 光景や出来事で意見が合わないかも",
+            "cyan"
+          ]
+        ],
+        "sub_text": "of importance＝important と同じ仕組み",
+        "narration": "be of＋抽象名詞は形容詞の働き。not be of agreement で『意見が一致しない』と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TOO ... TO BE P.P.",
+        "stamp": "too ... to＋受動不定詞",
+        "focus_phrase": "feelings too subtle and complex to be easily conveyed",
+        "main_lines": [
+          [
+            "feelings [too subtle and complex",
+            "yellow"
+          ],
+          [
+            "to be easily conveyed to others]",
+            "cyan"
+          ],
+          [
+            "＝ 他人に容易には伝えられないほど繊細・複雑",
+            "white"
+          ]
+        ],
+        "sub_text": "感情は『伝えられる』側なので受動不定詞 to be conveyed",
+        "narration": "too ... to に受動不定詞がつながります。他人に容易には伝えられないほど繊細で複雑な感情、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "INFINITIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "be of agreement / too ... to be p.p.",
+        "yellow"
+      ],
+      [
+        "＝ 意見が一致する / 〜されないほど…",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "of＋抽象名詞と too ... to の受動不定詞を押さえよう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "For not only does the observer trust the verdict of his reason in opposition to that of his senses, but (what is absurd!) the fool is not aware that his senses ever gave such testimony.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 0,
+    "display_chunks": [
+      [
+        "For not only does the observer trust",
+        "yellow"
+      ],
+      [
+        "the verdict of his reason",
+        "white"
+      ],
+      [
+        "in opposition to that of his senses,",
+        "cyan"
+      ],
+      [
+        "but (what is absurd!)",
+        "yellow"
+      ],
+      [
+        "the fool is not aware that",
+        "white"
+      ],
+      [
+        "his senses ever gave such testimony.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "というのも、その観察者は感覚の判断に反して理性の判断を信頼するだけでなく、（なんとばかげたことに！）その愚か者は自分の感覚がそのような証言をしたことさえ気づいていないからだ。",
+    "literal_translation": "というのも、観察者は感覚の評決に反して理性の評決を信頼するだけでなく、（ばかげたことだが！）その愚か者は自分の感覚がかつてそのような証言を与えたことに気づいていないからである。",
+    "translation_lines": [
+      [
+        "感覚の判断に反して理性の判断を信じるだけでなく、",
+        "white"
+      ],
+      [
+        "（ばかげたことに！）その愚か者は自分の感覚が",
+        "yellow"
+      ],
+      [
+        "そんな証言をしたことすら気づいていないのだ。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "not only does S V ..., but (what is absurd!) ...",
+    "answer_narration": "つなげると、その観察者は感覚の判断に反して理性の判断を信じるだけでなく、ばかげたことに、自分の感覚がそんな証言をしたことさえ気づいていないからだ、となります。",
+    "grammar_summary": "not only の文頭配置により does the observer trust と倒置。that of his senses の that は直前の the verdict（判断・評決）を受ける代名詞。(what is absurd!) は『ばかげたことに』の挿入節。",
+    "core_phrase": "not only does S V ..., but (what is absurd!)",
+    "core_meaning": "SはVするだけでなく、（ばかげたことに！）…だ",
+    "key_points": [
+      "not only does the observer trust：否定語句文頭による倒置",
+      "that of his senses：that ＝ the verdict（単数名詞の反復回避）",
+      "(what is absurd!)：ばかげたことに！（関係代名詞 what の挿入節）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / NOT ONLY INVERSION",
+        "stamp": "not only 文頭倒置と代名詞 that",
+        "focus_phrase": "not only does the observer trust the verdict ... in opposition to that",
+        "main_lines": [
+          [
+            "not only does S trust [the verdict]",
+            "yellow"
+          ],
+          [
+            "in opposition to that (＝ the verdict)",
+            "cyan"
+          ],
+          [
+            "＝ 感覚の判断に反して理性を信じるだけでなく",
+            "white"
+          ]
+        ],
+        "sub_text": "that は単数名詞 the verdict の繰り返しを避ける代名詞",
+        "narration": "not only 文頭で does S trust と倒置。後ろの that は verdict を指し、感覚の判断に反して、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "INVERSION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / WHAT IS ABSURD",
+        "stamp": "挿入節 what is absurd!",
+        "focus_phrase": "but (what is absurd!) the fool is not aware",
+        "main_lines": [
+          [
+            "(what is absurd!) ＝ ばかげたことに！",
+            "yellow"
+          ],
+          [
+            "not aware that ... ever gave ~",
+            "white"
+          ],
+          [
+            "＝ そんな証言をしたことすら気づいていない",
+            "cyan"
+          ]
+        ],
+        "sub_text": "what is + 形容詞 は後ろの文全体を受ける挿入表現",
+        "narration": "what is absurd は『ばかげたことに』という挿入。感覚が証言したことすら知らない愚かさを皮肉ります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "INSERTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "not only does S V ..., but (what is ~!)",
+        "yellow"
+      ],
+      [
+        "＝ 倒置＋代名詞that＋評価の挿入節",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "not only 倒置と代名詞 that、what is absurd を押さえよう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "To keep the same beliefs at fifty as we held at twenty is to have been frozen for three decades, and rank, not as a sage, but as a stubborn child, soundly scolded and none the wiser.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 1,
+    "display_chunks": [
+      [
+        "To keep the same beliefs at fifty as we held at twenty",
+        "white"
+      ],
+      [
+        "is to have been frozen for three decades,",
+        "yellow"
+      ],
+      [
+        "and (to) rank, not as a sage, but as a stubborn child,",
+        "yellow"
+      ],
+      [
+        "soundly scolded",
+        "cyan"
+      ],
+      [
+        "and none the wiser.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "20歳のときに抱いていたのと同じ信念を50歳になっても持ち続けることは、30年間凍りついたままであり、賢者としてではなく、散々叱られてもちっとも賢くならない頑固な子どもとして格付けされることと同じである。",
+    "literal_translation": "20歳で抱いたのと同じ信念を50歳で保ち続けることは、30年間凍りついていたことであり、賢者としてではなく、ひどく叱られても少しも賢くならない頑固な子どもとして位置づけられることである。",
+    "translation_lines": [
+      [
+        "20歳と同じ信念を50歳まで持ち続けるのは、",
+        "white"
+      ],
+      [
+        "30年間凍りついたまま、賢者ではなく",
+        "yellow"
+      ],
+      [
+        "叱られても少しも賢くならぬ頑固な子と同じだ。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "to have been frozen / not as A, but as B / none the wiser",
+    "answer_narration": "つなげると、20歳と同じ信念を50歳まで持ち続けるのは、30年間凍りついていたのと同じであり、賢者としてではなく、散々叱られてもちっとも賢くならない頑固な子ども扱いされることだ、となります。",
+    "grammar_summary": "主語 To keep the same beliefs ... as ~ に対し、補語は完了不定詞 to have been frozen（30年間ずっと凍っていたこと）と (to) rank の並列。not as A, but as B で対比し、末尾の none the wiser は『少しも賢くならない』の慣用表現。",
+    "core_phrase": "soundly scolded and none the wiser",
+    "core_meaning": "散々叱られてもちっとも賢くならない",
+    "key_points": [
+      "to have been frozen for three decades：継続を表す完了受動不定詞",
+      "rank, not as a sage, but as a stubborn child：賢者ではなく頑固な子として位置づけられる",
+      "none the wiser：少しも賢くならない（none the + 比較級）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / PERFECT INFINITIVE",
+        "stamp": "完了不定詞と not as A, but as B",
+        "focus_phrase": "is to have been frozen ..., and rank, not as a sage, but as a stubborn child",
+        "main_lines": [
+          [
+            "to have been frozen ＝ ずっと凍っていたこと",
+            "yellow"
+          ],
+          [
+            "(to) rank, not as [賢者], but as [頑固な子]",
+            "white"
+          ],
+          [
+            "＝ 賢者ではなく頑固な子と格付けされること",
+            "cyan"
+          ]
+        ],
+        "sub_text": "rank の前に to が省略され、完了不定詞と並列",
+        "narration": "to have been frozen は30年間の継続。さらに rank が並列し、賢者ではなく頑固な子扱いだ、となります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PARALLEL",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / NONE THE WISER",
+        "stamp": "慣用表現 none the wiser",
+        "focus_phrase": "soundly scolded and none the wiser",
+        "main_lines": [
+          [
+            "soundly scolded ＝ 徹底的に叱られても",
+            "white"
+          ],
+          [
+            "none the wiser ＝ ちっとも賢くならない",
+            "yellow"
+          ],
+          [
+            "＝ 散々叱られても少しも学ばない子",
+            "cyan"
+          ]
+        ],
+        "sub_text": "none the + 比較級 ＝ （それにもかかわらず）少しも〜でない",
+        "narration": "none the wiser は『ちっとも賢くならない』の決まり文句。散々叱られても学ばない頑固な子の比喩です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "soundly scolded and none the wiser",
+        "yellow"
+      ],
+      [
+        "＝ 散々叱られてもちっとも賢くならない",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "完了不定詞と none the wiser の熟語を覚えよう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "So highly does she value the opinion of peers that, whatever social rank be hers, she considers herself miserable unless in that circle she stand equally well.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 2,
+    "display_chunks": [
+      [
+        "So highly does she value the opinion of peers",
+        "yellow"
+      ],
+      [
+        "that, whatever social rank be hers,",
+        "cyan"
+      ],
+      [
+        "she considers herself miserable",
+        "white"
+      ],
+      [
+        "unless in that circle",
+        "white"
+      ],
+      [
+        "she stand equally well.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "彼女は同輩の評価を非常に重んじているため、自らの社会的地位がいかなるものであろうとも、その仲間内で同じく高く評価されていなければ、自分を惨めだと感じてしまう。",
+    "literal_translation": "彼女は仲間の意見をそれほど高く評価するので、いかなる社会的地位が彼女のものであろうとも、その輪の中で彼女が同等に良く立っているのでない限り、彼女は自分を惨めだと見なす。",
+    "translation_lines": [
+      [
+        "彼女は同輩の評価を非常に重んじるので、",
+        "yellow"
+      ],
+      [
+        "自分の社会的地位がいかなるものであろうと、",
+        "cyan"
+      ],
+      [
+        "その輪で同じく高く評価されねば惨めと感じる。",
+        "white"
+      ]
+    ],
+    "translation_sub_text": "So highly does S V that ~ / whatever ... be / unless ... stand",
+    "answer_narration": "つなげると、彼女は同輩の評価を非常に重んじるので、どんな社会的地位にあろうとも、その仲間内で同じく高く評価されていなければ自分を惨めだと感じてしまう、となります。",
+    "grammar_summary": "So + 副詞（So highly）の文頭強調により does she value と倒置した so ... that 構文。さらに譲歩節 whatever social rank be hers と条件節 unless ... she stand の両方に動詞原形の仮定法現在（文語）が使われている。",
+    "core_phrase": "whatever ... be hers / unless ... she stand",
+    "core_meaning": "どんな地位にあろうとも / 〜でない限り（文語の仮定法現在）",
+    "key_points": [
+      "So highly does she value ... that ~：So+副詞の文頭倒置",
+      "whatever social rank be hers：譲歩節の仮定法現在（be＝may be）",
+      "unless in that circle she stand equally well：条件節の仮定法現在（stand）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / SO-INVERSION",
+        "stamp": "So＋副詞の文頭倒置",
+        "focus_phrase": "So highly does she value the opinion of peers that",
+        "main_lines": [
+          [
+            "She values ... so highly that ~",
+            "white"
+          ],
+          [
+            "→ So highly does she value ... that ~",
+            "yellow"
+          ],
+          [
+            "＝ 非常に高く評価するので〜だ",
+            "cyan"
+          ]
+        ],
+        "sub_text": "So + 形容詞/副詞 が文頭に出ると助動詞＋S＋V の倒置",
+        "narration": "So highly が文頭に出て does she value と倒置。同輩の評価を非常に重んじるので〜、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "INVERSION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PRESENT SUBJUNCTIVE",
+        "stamp": "文語の仮定法現在（be / stand）",
+        "focus_phrase": "whatever social rank be hers ... unless ... she stand",
+        "main_lines": [
+          [
+            "whatever social rank be hers (原形be)",
+            "yellow"
+          ],
+          [
+            "unless ... she stand equally well (原形stand)",
+            "yellow"
+          ],
+          [
+            "＝ どんな地位であれ／同様に評価されねば",
+            "cyan"
+          ]
+        ],
+        "sub_text": "三人称単数なのに原形になるのは譲歩・条件の仮定法現在",
+        "narration": "be と stand が原形なのは文語の仮定法現在。どんな地位であれ、同等に評価されねば惨めだ、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SUBJUNCTIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "whatever ... be / unless S + 原形",
+        "yellow"
+      ],
+      [
+        "＝ 譲歩・条件節に現れる文語の仮定法現在",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "So 倒置と原形の仮定法現在 be / stand を見抜こう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Where the force of science and calculation ends, there begins the force of poetry. Where analysis falters, and intellect even retreats, there does it enter and establish its kingdom.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 0,
+    "display_chunks": [
+      [
+        "Where the force of science and calculation ends,",
+        "white"
+      ],
+      [
+        "there begins the force of poetry.",
+        "yellow"
+      ],
+      [
+        "Where analysis falters, and intellect even retreats,",
+        "white"
+      ],
+      [
+        "there does it enter",
+        "yellow"
+      ],
+      [
+        "and establish its kingdom.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "科学と計算の力が終わるところ、そこに詩の力が始まる。分析が揺らぎ、知性さえ退くところ、そこにこそ詩は踏み入り、自らの王国を築くのである。",
+    "literal_translation": "科学と計算の力が終わるところ、そこに詩の力が始まる。分析がためらい知性さえ退くところ、そこにそれ（詩）は入り込みその王国を確立する。",
+    "translation_lines": [
+      [
+        "科学と計算の力が終わるところに詩の力が始まる。",
+        "yellow"
+      ],
+      [
+        "分析が揺らぎ知性さえ退くところにこそ、",
+        "white"
+      ],
+      [
+        "詩は踏み入り、自らの王国を築くのだ。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "Where ..., there begins S / there does it V",
+    "answer_narration": "つなげると、科学と計算の力が終わるところに詩の力が始まる。分析が揺らぎ知性さえ退くところにこそ、詩は踏み入り自らの王国を築くのだ、となります。",
+    "grammar_summary": "場所の Where ..., there ... の呼応構文が2文連続。1文目は場所副詞 there 文頭による完全倒置（there V S：there begins the force）。2文目は主語が代名詞 it のため、助動詞倒置（there does it enter）になっている。",
+    "core_phrase": "Where ..., there begins S / there does it V",
+    "core_meaning": "〜するところにこそ、Sは始まる／それはVする",
+    "key_points": [
+      "Where ..., there ...：〜するところに、そこに（場所の呼応）",
+      "there begins the force of poetry：名詞主語の完全倒置（V＋S）",
+      "there does it enter：代名詞主語（it＝詩の力）の助動詞倒置"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / FULL INVERSION",
+        "stamp": "Where ..., there V S の完全倒置",
+        "focus_phrase": "Where the force ... ends, there begins the force of poetry",
+        "main_lines": [
+          [
+            "Where [科学の力が終わる],",
+            "white"
+          ],
+          [
+            "there begins [the force of poetry]",
+            "yellow"
+          ],
+          [
+            "＝ そこに詩の力が始まる（V＋S完全倒置）",
+            "cyan"
+          ]
+        ],
+        "sub_text": "Where ..., there ... で『〜するところに、そこに』",
+        "narration": "Where ..., there ... の呼応。主語が名詞なので there begins S と完全倒置しています。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "INVERSION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / AUX INVERSION",
+        "stamp": "強調の助動詞倒置 there does it V",
+        "focus_phrase": "there does it enter and establish its kingdom",
+        "main_lines": [
+          [
+            "there does it enter and establish",
+            "yellow"
+          ],
+          [
+            "it ＝ the force of poetry（詩の力）",
+            "white"
+          ],
+          [
+            "＝ そこにこそ詩は踏み入り王国を築く",
+            "cyan"
+          ]
+        ],
+        "sub_text": "there の強調で助動詞 does が主語 it の前に出た文語倒置",
+        "narration": "2文目は there の強調で does it enter と助動詞倒置。it は詩の力で、そこにこそ踏み入る、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "EMPHASIS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "Where ..., there begins S / there does it V",
+        "yellow"
+      ],
+      [
+        "＝ 完全倒置と助動詞倒置の対句表現",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "there V S と there does it V の2種類の倒置を押さえよう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "As no scholar truly grasps a principle until first he has struggled against it, so no leader has a deep understanding of the flaws or virtues of people until he has suffered from the one and seen the victory of the other over his own lack of the same.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 1,
+    "display_chunks": [
+      [
+        "As no scholar truly grasps a principle",
+        "yellow"
+      ],
+      [
+        "until first he has struggled against it,",
+        "white"
+      ],
+      [
+        "so no leader has a deep understanding",
+        "yellow"
+      ],
+      [
+        "of the flaws or virtues of people",
+        "white"
+      ],
+      [
+        "until he has suffered from the one",
+        "cyan"
+      ],
+      [
+        "and seen the victory of the other over his own lack of the same.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "まず原理と格闘するまで真に原理を把握する学者がいないのと同様に、人々の欠点に苦しみ、さらに自らの美徳の欠如に打ち勝つ人々の美徳の勝利を目の当たりにするまでは、人々の欠点や美徳を深く理解する指導者はいない。",
+    "literal_translation": "最初にそれと闘うまでいかなる学者も原理を真に理解しないのと同様に、前者（欠点）に苦しみ、同じもの（美徳）の自身の欠如に対する後者（美徳）の勝利を見るまで、いかなる指導者も人々の欠点や美徳を深く理解しない。",
+    "translation_lines": [
+      [
+        "まず原理と格闘せずして理解する学者がいないように、",
+        "white"
+      ],
+      [
+        "人々の欠点に苦しみ、自らに欠けた美徳の勝利を",
+        "cyan"
+      ],
+      [
+        "見るまでは、人の長短を深く知る指導者はいない。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "As ..., so ... / the one（欠点）... the other（美徳）... the same",
+    "answer_narration": "つなげると、まず格闘せずして原理を真に把握する学者がいないのと同様に、人々の欠点に苦しみ、自らの美徳の欠如に打ち勝つ他者の美徳の勝利を見るまで、人々の長短を深く理解する指導者はいない、となります。",
+    "grammar_summary": "As A, so B（Aであるのと同様にBである）の比喩構文。後半の代名詞は the one ＝ the flaws（前者：欠点）、the other ＝ the virtues（後者：美徳）、そして the same も直前の the other（美徳）を指す。",
+    "core_phrase": "the one ... the other ... lack of the same",
+    "core_meaning": "前者（欠点）に苦しみ、後者（美徳）が自らの美徳の欠如に勝つ",
+    "key_points": [
+      "As ..., so ...：〜であるのと同様に…である",
+      "the one ＝ flaws（前者：欠点）、the other ＝ virtues（後者：美徳）",
+      "his own lack of the same：the same ＝ virtues（自らの美徳の欠如）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / AS ..., SO ...",
+        "stamp": "比喩の As ..., so ...",
+        "focus_phrase": "As no scholar truly grasps ..., so no leader has",
+        "main_lines": [
+          [
+            "As [格闘せず理解する学者はいない],",
+            "yellow"
+          ],
+          [
+            "so [経験せず深く知る指導者はいない]",
+            "yellow"
+          ],
+          [
+            "＝ 〜でないのと同様に、…でもない",
+            "cyan"
+          ]
+        ],
+        "sub_text": "As ..., so ... で学者と指導者を対比して類推",
+        "narration": "As ..., so ... は『〜と同様に』。格闘せず理解する学者がいないのと同様、指導者も同じだ、と結びます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "ANALOGY",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PRONOUN CHAIN",
+        "stamp": "3つの代名詞の指す内容",
+        "focus_phrase": "suffered from the one and seen the victory of the other over his own lack of the same",
+        "main_lines": [
+          [
+            "the one ＝ flaws（欠点）",
+            "white"
+          ],
+          [
+            "the other ＝ virtues（美徳）",
+            "yellow"
+          ],
+          [
+            "the same ＝ virtues（自らの美徳の欠如）",
+            "cyan"
+          ]
+        ],
+        "sub_text": "『欠点に苦しみ、自らの美徳の欠如に対する他者の美徳の勝利を見る』",
+        "narration": "the one が欠点、the other と the same が美徳。自らの美徳の欠如に打ち勝つ美徳の勝利、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "REFERENCE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "the one ... the other ... the same",
+        "yellow"
+      ],
+      [
+        "＝ 前者(欠点)・後者(美徳)・同じもの(美徳)",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "As ..., so ... と3つの代名詞の対応を整理しよう。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "The judges who have not made themselves reformers have acted no more faithfully on that account in the spirit of the law than those whose courage has told in the shaping of justice and liberty.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "hook_variant": 2,
+    "display_chunks": [
+      [
+        "The judges who have not made themselves reformers",
+        "white"
+      ],
+      [
+        "have acted no more faithfully on that account",
+        "yellow"
+      ],
+      [
+        "in the spirit of the law",
+        "white"
+      ],
+      [
+        "than those whose courage has told",
+        "yellow"
+      ],
+      [
+        "in the shaping of justice and liberty.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "自らを改革者としなかった裁判官たちは、そのことゆえに、正義と自由の形成においてその勇気が大きな力を発揮した人々よりも法の精神に忠実に行動したわけでは決してない。",
+    "literal_translation": "自らを改革者にしなかった裁判官たちは、その理由で、正義と自由の形成においてその勇気が効力を発揮した人々以上に法の精神に忠実に行動したわけではない。",
+    "translation_lines": [
+      [
+        "改革者にならなかった裁判官が、そのせいで",
+        "white"
+      ],
+      [
+        "正義と自由の形成に勇気を発揮した人々以上に",
+        "cyan"
+      ],
+      [
+        "法の精神に忠実だったわけでは決してない。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "no more ... than ~ / those whose / 自動詞 tell（効く・力を発揮する）",
+    "answer_narration": "つなげると、自らを改革者としなかった裁判官たちは、そのことゆえに、正義と自由の形成で勇気が大きな力を発揮した人々以上に法の精神に忠実だったわけでは決してない、となります。",
+    "grammar_summary": "no more faithfully ... than ~ は『〜以上に忠実なわけではない』（差の完全否定）。on that account は『その理由で』。自動詞 tell は『（効果・影響が）現れる、力を発揮する』という意味の重要語法。",
+    "core_phrase": "whose courage has told in ~",
+    "core_meaning": "その勇気が〜において大きな力を発揮した（自動詞 tell）",
+    "key_points": [
+      "no more faithfully ... than ~：〜以上に忠実なわけではない",
+      "on that account：その理由で・そのことゆえに",
+      "自動詞 tell：効果を発揮する・大きな影響を与える（『話す』ではない）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / NO MORE ... THAN",
+        "stamp": "no more ... than と on that account",
+        "focus_phrase": "have acted no more faithfully on that account ... than those",
+        "main_lines": [
+          [
+            "no more faithfully ... than [those]",
+            "yellow"
+          ],
+          [
+            "on that account ＝ そのことゆえに",
+            "white"
+          ],
+          [
+            "＝ 〜な人々以上に忠実なわけではない",
+            "cyan"
+          ]
+        ],
+        "sub_text": "those ＝ the judges（関係代名詞 whose で修飾）",
+        "narration": "no more ... than は差の否定。改革者でないからといって、それ以上に法に忠実なわけではない、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "COMPARISON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / INTRANSITIVE TELL",
+        "stamp": "罠の自動詞 tell の意味",
+        "focus_phrase": "whose courage has told in the shaping of justice and liberty",
+        "main_lines": [
+          [
+            "× 勇気が語った（ではない！）",
+            "strike"
+          ],
+          [
+            "自動詞 tell ＝ 効く・大きな力を発揮する",
+            "yellow"
+          ],
+          [
+            "＝ 正義と自由の形成に勇気が力を発揮した",
+            "cyan"
+          ]
+        ],
+        "sub_text": "Every vote tells.（1票が効く）と同じ重要用法",
+        "narration": "ここでの tell は自動詞で『力を発揮する・効く』。正義と自由の形成に勇気が活きた人々、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "TRAP VERB",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "自動詞 tell ＝ 力を発揮する・効く",
+        "yellow"
+      ],
+      [
+        "whose courage has told ＝ 勇気が力を発揮した",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "自動詞 tell『力を発揮する』と no more ... than を覚えよう。復習用に、いいねと保存をして覚えてね。"
+  }
+]

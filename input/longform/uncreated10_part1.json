@@ -1,0 +1,795 @@
+[
+  {
+    "mode": "lecture",
+    "title": "「never ... so clearly as when ... others'」否定×原級比較の最上級と省略を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜文末の所有格 others' が省く語を見抜く東大・京大レベル和訳",
+    "level": "expert",
+    "thumbnail_headline": "文末「others'」の省略を見抜け！",
+    "thumbnail_sub": "never ... so ~ as when（最上級）× 所有格の省略を完全攻略",
+    "thumbnail_sample_en": "People never reveal their true nature so clearly as when they criticize others'.",
+    "intro_narration": "今回は、短く見えて落とし穴が2つ潜む東大・京大レベルの英文和訳に挑戦します。never ... so ~ as when の訳し方と、文末の others' に省略された語を見抜けるか、まずは5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "否定＋原級比較と所有格の省略を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の構文と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 英文和訳",
+            "sentence": "People never reveal their true nature so clearly as when they criticize others'.",
+            "english_audio": "People never reveal their true nature so clearly as when they criticize others'.",
+            "sub_text": "（注）reveal：さらけ出す、明らかにする ／ true nature：本性 ／ criticize：批判する",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "People never reveal their true nature so clearly as when they criticize others'.",
+            "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら即減点！よくある誤訳の罠",
+            "left_title": "NG 減点される誤訳",
+            "left_lines": [
+              "① 他人を批判するときほど、自分の本性をはっきり出さない",
+              "（never ... so ~ as の最上級表現を逆の意味に誤訳）",
+              "② 他人を批判するときに最も本性を現す",
+              "（others ではなく others' ＝「他人の本性」のアポストロフィを見落とし）"
+            ],
+            "right_title": "CHECK 見るべき2つの急所",
+            "right_lines": [
+              "① never ... so clearly as when ~",
+              "→ 否定＋原級比較＝最上級「〜するときほどはっきり…することはない」",
+              "② others' ＝ others' (true nature)",
+              "→ 直前の true nature の繰り返しを避けた所有格の省略"
+            ],
+            "narration": "いかがでしたか？never ... so ~ as の最上級表現を逆に訳してしまったり、文末のアポストロフィを見落として「他人を批判するとき」と訳してしまったりする受験生が続出する名問です。2つの急所を解剖しましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "急所1を解剖：never ... so ~ as when（最上級相当）",
+        "chapter_subtitle": "「〜するときほどはっきりと…することはない」の型",
+        "chapter_narration": "第2章、否定語と原級比較が作る最上級表現を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "否定語 ＋ so [as] 原級 as ~ ＝「〜ほど…なもの（こと）はない」",
+            "bullets": [
+              "直訳「〜するときと同じくらいはっきりさらけ出すことは決してない」",
+              "＝「〜するときほどはっきりとさらけ出すことはない（＝〜するときが一番はっきり出る）」",
+              "as の後ろには副詞節 when ... が直接つながる形も頻出"
+            ],
+            "callout": "never ... so clearly as when S V ＝ SがVするときほどはっきりと…することはない",
+            "narration": "never と so clearly as が呼応すると、「〜するときほどはっきりと…することはない」、つまり「そのときが一番はっきりと表れる」という最上級の意味になります。肯定的な意味にひっくり返る点に要注意です。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "前半の骨格：reveal their true nature",
+            "sentence": "People never reveal their true nature so clearly as",
+            "english_audio": "People never reveal their true nature so clearly as.",
+            "translation": "人々が自らの本性をこれほどはっきりとさらけ出すことはない",
+            "focus_phrase": "never reveal their true nature so clearly as",
+            "core_phrase": "never ... so ~ as ...",
+            "core_meaning": "…ほど〜することはない（最上級）",
+            "note": "reveal ＝（隠れていたものを）さらけ出す・露呈する。",
+            "narration": "reveal their true nature で「自らの本性をさらけ出す」。as 以下の条件を先に訳し上げると、自然な日本語の語順に収まります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "急所2を解剖：文末の所有格 others' の省略を復元",
+        "chapter_subtitle": "アポストロフィ1つが表す「他人の本性」",
+        "chapter_narration": "第3章、文末の others' に隠された省略を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "others（他人）ではなく others'（他人の〜）！",
+            "bullets": [
+              "others の後ろにアポストロフィがついている＝所有格",
+              "前に出た名詞句 true nature の繰り返しを避けて省略：others' (true nature)",
+              "「他人の本性を批判するとき」と補って訳すことで減点を防ぐ"
+            ],
+            "callout": "their true nature ↔ others' (true nature) の鮮やかな対比！",
+            "narration": "文末の others' は複数名詞の所有格です。直前の their true nature と対応しており、「他人の本性」の省略。アポストロフィ1文字を見落とさない観察力が東大・京大では合否を分けます。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：他人の本性を批判するとき",
+            "sentence": "when they criticize others'.",
+            "english_audio": "when they criticize others'.",
+            "translation": "他人の本性を批判するとき（ほど）",
+            "focus_phrase": "criticize others'",
+            "core_phrase": "others' (true nature)",
+            "core_meaning": "他人の本性（名詞の省略）",
+            "note": "「他人の性格・人柄を批判するとき」と言い換えても自然。",
+            "narration": "他人の本性を批判しているときこそ、実は自分自身の本性が一番はっきり出てしまう、という鋭い人間観察の格言です。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "満点レベルの模範和訳",
+        "chapter_subtitle": "最上級表現と所有格の省略を正確に反映",
+        "chapter_narration": "第4章、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "People never reveal their true nature so clearly as when they criticize others'.",
+            "translation": "人々が自らの本性を最もはっきりとさらけ出すのは、他人の本性を批判するときである。",
+            "core_phrase": "never ... so ~ as when ＋ others' (true nature)",
+            "core_meaning": "否定＋原級比較＝最上級と、所有格の後ろの名詞省略を復元",
+            "sub_text": "「他人の本性を批判するときほど、人々が自らの本性をはっきりとさらけ出すことはない」でも満点",
+            "narration": "以上を踏まえた模範和訳です。人々が自らの本性を最もはっきりとさらけ出すのは、他人の本性を批判するときである。短い文ほどアポストロフィ1つの見落としに気をつけましょう。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "never ... so ~ as when ...",
+        "meaning": "〜するときほど…することはない（＝〜するときが一番…だ）"
+      },
+      {
+        "label": "02",
+        "phrase": "others' ＝ others' (true nature)",
+        "meaning": "直前の名詞の繰り返しを避けた所有格の省略"
+      },
+      {
+        "label": "03",
+        "phrase": "reveal one's true nature",
+        "meaning": "自らの本性をさらけ出す"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。文末の others' の省略には気づけましたか？高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「effect on B of having participants practice ~ing」後置修飾×使役haveの難関和訳を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜長大な名詞句の階層を一瞬で解きほぐす英文解釈",
+    "level": "expert",
+    "thumbnail_headline": "「effect on B of A」の罠！",
+    "thumbnail_sub": "後置された of 句 × 使役 have O 原形 × practice -ing を攻略",
+    "thumbnail_sample_en": "the positive effect on long-term recall of having participants practice summarizing",
+    "intro_narration": "今回は、認知心理学の論文そのままの重厚な名詞句が登場する難関和訳に挑戦します。effect on B of A の語順と、having participants practice summarizing の入れ子構造を見抜けるか、まずは5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "後置された of 句と使役 have の連鎖を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の構文と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 英文和訳",
+            "sentence": "Studies in cognitive psychology have shown the positive effect on long-term recall of having participants practice summarizing the text to be remembered.",
+            "english_audio": "Studies in cognitive psychology have shown the positive effect on long-term recall of having participants practice summarizing the text to be remembered.",
+            "sub_text": "（注）cognitive psychology：認知心理学 ／ recall：記憶の想起 ／ participant：実験参加者",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "Studies in cognitive psychology have shown the positive effect on long-term recall of having participants practice summarizing the text to be remembered.",
+            "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら迷子になる！よくある読み間違い",
+            "left_title": "NG 修飾関係が崩壊する誤訳",
+            "left_lines": [
+              "① 参加者に練習させることの長期記憶への良い影響",
+              "（on long-term recall と of having ~ のつながりが曖昧）",
+              "② 記憶すべき文章の要約練習を持っている参加者の長期想起",
+              "（of 以下を recall にかけてしまい、使役 have も見落とし）"
+            ],
+            "right_title": "CHECK 見るべき3つの急所",
+            "right_lines": [
+              "① the positive effect [on B] [of A]",
+              "→ 本来は effect of A on B。Aが長いため後ろに回された語順",
+              "② having [participants] [practice summarizing ~]",
+              "→ 使役 have ＋ O ＋ 原形「参加者に〜を練習させること」",
+              "③ the text [to be remembered] ＝ 記憶すべき文章"
+            ],
+            "narration": "いかがでしたか？of 以下が直前の recall ではなく、前の effect にかかることを見抜けるかが最大の分岐点です。語順のルールと使役の入れ子を整理しましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "急所1を解剖：the positive effect [on B] [of A] の後置",
+        "chapter_subtitle": "重い要素を後ろに回す「エンド・ウェイトの原則」",
+        "chapter_narration": "第2章、なぜ of 句が後ろに離れているのか、英語の語順ルールを解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "effect of A on B ＝「AがBに与える影響」の語順入れ替え",
+            "bullets": [
+              "基本語順：the effect [of A] [on B]（AがBに及ぼす影響）",
+              "of A が長大な場合、短い on B を先に置いて effect [on B] [of A] にする",
+              "ここでは A＝having participants ... ／ B＝long-term recall"
+            ],
+            "callout": "「A（参加者に要約練習させること）が B（長期的な記憶想起）に及ぼす良い影響」",
+            "narration": "英語は長い塊を文末に回す「エンド・ウェイトの原則」を好みます。effect の直後に短い on long-term recall を置き、長い of having 以下を後ろに回しただけなので、effect of A on B に戻して訳しましょう。"
+          },
+          {
+            "layout": "example",
+            "badge": "SKELETON",
+            "title": "文の骨格：認知心理学の研究が示したこと",
+            "sentence": "Studies in cognitive psychology have shown the positive effect on long-term recall of",
+            "english_audio": "Studies in cognitive psychology have shown the positive effect on long-term recall of.",
+            "translation": "認知心理学の研究は、〜が長期的な記憶の想起に及ぼす良い影響を示してきた。",
+            "focus_phrase": "the positive effect on long-term recall of",
+            "core_phrase": "effect on B of A",
+            "core_meaning": "AがBに与える影響（of A の後置）",
+            "note": "recall ＝（記憶を）思い出すこと・想起。",
+            "narration": "骨格さえ掴めば、「認知心理学の研究は、〜が長期的な記憶の想起に及ぼす良い影響を示してきた」と一気に全体の見通しが立ちます。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "急所2を解剖：having participants practice summarizing ~",
+        "chapter_subtitle": "動名詞＋使役動詞＋practice -ing＋受動不定詞の4連コンボ",
+        "chapter_narration": "第3章、of の後ろに連なる動詞の連鎖を1つずつ分解します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "4つの文法要素が1列に並んだ構造を分解",
+            "bullets": [
+              "① having（前置詞 of の目的語になる動名詞＋使役動詞 have）",
+              "② have ＋ [participants] ＋ [practice]（参加者に練習させる：使役）",
+              "③ practice ＋ [summarizing]（要約することを練習する：practice -ing）",
+              "④ the text [to be remembered]（記憶すべき文章：受動の不定詞）"
+            ],
+            "callout": "「記憶すべき文章を要約する練習を参加者にさせること」",
+            "narration": "4つの要素が綺麗に入れ子になっています。have participants practice で「参加者に練習させる」、practice summarizing で「要約する練習」、the text to be remembered で「記憶すべき文章」です。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：要約練習という学習法",
+            "sentence": "of having participants practice summarizing the text to be remembered.",
+            "english_audio": "of having participants practice summarizing the text to be remembered.",
+            "translation": "記憶すべき文章を要約する練習を参加者にさせることが（及ぼす良い影響）",
+            "focus_phrase": "having participants practice summarizing the text to be remembered",
+            "core_phrase": "have O 原形 ＋ practice -ing",
+            "core_meaning": "Oに〜する練習をさせる",
+            "note": "to be remembered は「覚えられるべき＝記憶すべき」。",
+            "narration": "後ろから丁寧に組み立てると、「記憶すべき文章を要約する練習を参加者にさせること」という、まさに記憶学習の王道メソッドを述べた内容が見えてきます。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "満点レベルの模範和訳",
+        "chapter_subtitle": "後置された of 句を前に戻して滑らかに訳す",
+        "chapter_narration": "第4章、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "Studies in cognitive psychology have shown the positive effect on long-term recall of having participants practice summarizing the text to be remembered.",
+            "translation": "認知心理学の研究は、記憶すべき文章を要約する練習を参加者にさせることが、長期的な記憶の想起に良い影響を及ぼすことを示してきた。",
+            "core_phrase": "effect on B of A ＋ have O practice -ing",
+            "core_meaning": "後置された of 句を effect に結び、使役の連鎖を分解",
+            "sub_text": "effect on B of A は評論文・学術英文の定番語順",
+            "narration": "以上を踏まえた模範和訳です。認知心理学の研究は、記憶すべき文章を要約する練習を参加者にさせることが、長期的な記憶の想起に良い影響を及ぼすことを示してきた。学術英文の語順に慣れると長文が一気に速く読めます。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "effect on B of A",
+        "meaning": "AがBに及ぼす影響（長い of A を後ろに回した語順）"
+      },
+      {
+        "label": "02",
+        "phrase": "have participants practice -ing",
+        "meaning": "参加者に〜する練習をさせる（使役 have＋原形）"
+      },
+      {
+        "label": "03",
+        "phrase": "the text to be remembered",
+        "meaning": "記憶すべき文章（受動不定詞の形容詞的用法）"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。effect on B of A の後置構造は見抜けましたか？高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「an extra helping of wisdom ... never sufficiently thankful」多義語helpingとcannot...too変形を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜前置詞＋関係代名詞と挿入句を乗り越える難関和訳",
+    "level": "expert",
+    "thumbnail_headline": "「helping」を「助け」と訳すな！",
+    "thumbnail_sub": "an extra helping（おかわり）× never sufficiently を完全攻略",
+    "thumbnail_sample_en": "an extra helping of wisdom for which, in my view, we are never sufficiently thankful",
+    "intro_narration": "今回は、単語は簡単なのに知らなければ絶対に訳せない東大・京大レベルの難関和訳に挑戦します。an extra helping の意外な意味と、never sufficiently thankful の構文を見抜けるか、まずは5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "多義語 helping と cannot ... too の変形を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の構文と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 英文和訳",
+            "sentence": "Travel is, so to speak, an extra helping of wisdom for which, in my view, we are never sufficiently thankful.",
+            "english_audio": "Travel is, so to speak, an extra helping of wisdom for which, in my view, we are never sufficiently thankful.",
+            "sub_text": "（注）so to speak：いわば ／ sufficiently：十分に ／ thankful for ~：〜に感謝して",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "Travel is, so to speak, an extra helping of wisdom for which, in my view, we are never sufficiently thankful.",
+            "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら即減点！よくある誤訳の罠",
+            "left_title": "NG 単語・構文の誤訳",
+            "left_lines": [
+              "① 旅は知恵の余分な「助け」である",
+              "（可算名詞 helping＝「食事の一盛り・おかわり」を見落とし）",
+              "② 私たちは決して十分に感謝していない",
+              "（never sufficiently＝「いくら〜してもしすぎることはない」のニュアンス不足）"
+            ],
+            "right_title": "CHECK 見るべき3つの急所",
+            "right_lines": [
+              "① an extra helping of wisdom",
+              "→ helping＝「（料理の）一盛り・おかわり」→「知恵のおかわり・もう一皿」",
+              "② for which ＝ be thankful for ~ の for が前置",
+              "→ 先行詞 an extra helping of wisdom を修飾",
+              "③ never sufficiently thankful ＝ どんなに感謝しても感謝しきれない"
+            ],
+            "narration": "いかがでしたか？直前に so to speak（いわば）があるのが最大のヒントで、an extra helping は食事の比喩「おかわり」です。さらに後半の never sufficiently も詳しく解剖しましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "急所1を解剖：so to speak と an extra helping of wisdom",
+        "chapter_subtitle": "比喩のサイン so to speak から helping の意味を導く",
+        "chapter_narration": "第2章、前半の比喩表現 an extra helping of wisdom を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "VOCABULARY 01",
+            "title": "名詞 helping ＝「（食事の）一盛り・一人前・おかわり」",
+            "bullets": [
+              "help oneself to ~（料理を自分で取る）から派生した可算名詞 helping",
+              "an extra helping ＝「余分なもう一盛り＝おかわり」",
+              "so to speak（いわば）が付いているのは「旅＝知恵のおかわり」という比喩だから！"
+            ],
+            "callout": "Travel is, so to speak, an extra helping of wisdom ＝ 旅はいわば知恵のおかわりである",
+            "narration": "名詞の helping に冠詞 an と extra がつくと、料理の「おかわり・もう一盛り」という意味になります。だからこそ直前に so to speak（いわば）という比喩のクッションが置かれているのです。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "前半の自然な和訳：旅は「知恵のおかわり」",
+            "sentence": "Travel is, so to speak, an extra helping of wisdom",
+            "english_audio": "Travel is, so to speak, an extra helping of wisdom.",
+            "translation": "旅はいわば、知恵のおかわり（もう一皿の知恵）であり、",
+            "focus_phrase": "so to speak, an extra helping of wisdom",
+            "core_phrase": "an extra helping of ~",
+            "core_meaning": "〜のおかわり・追加の一盛り",
+            "note": "second helping（おかわり）も入試頻出表現。",
+            "narration": "日常生活で得る知恵に加えて、旅がさらに「もう一皿分の知恵」をくれる、という洒落たエッセイの表現ですね。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "急所2を解剖：for which ... we are never sufficiently thankful",
+        "chapter_subtitle": "前置詞＋関係代名詞と cannot ... too の変形パターン",
+        "chapter_narration": "第3章、後半の関係詞節と never sufficiently の訳し方を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "be thankful for ~ と never sufficiently（cannot ... too の親戚）",
+            "bullets": [
+              "元の形：we are never sufficiently thankful for [the extra helping of wisdom]",
+              "for が関係代名詞 which の前に出て for which、さらに挿入句 in my view が割り込み",
+              "never sufficiently thankful ＝「いくら感謝しても十分ということはない（感謝しきれない）」"
+            ],
+            "callout": "never sufficiently ~ ＝「どんなに〜しても十分すぎることはない」（cannot ... too の変形）",
+            "narration": "cannot be too thankful（いくら感謝しても感謝しきれない）のバリエーションとして、never sufficiently thankful が使われています。「私の考えでは、どれほど感謝しても感謝しきれないものなのだ」と訳せば完璧です。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：いくら感謝しても感謝しきれない",
+            "sentence": "for which, in my view, we are never sufficiently thankful.",
+            "english_audio": "for which, in my view, we are never sufficiently thankful.",
+            "translation": "私の考えでは、それに対してどれほど感謝しても感謝しきれないものなのである。",
+            "focus_phrase": "for which, in my view, we are never sufficiently thankful",
+            "core_phrase": "never sufficiently + 形容詞",
+            "core_meaning": "いくら〜しても十分すぎることはない",
+            "note": "「私たちは決して十分に感謝しきれていない」という現状批判の含みも両立する表現。",
+            "narration": "挿入句 in my view（私の考えでは）をカッコで処理して関係詞節を繋ぐと、非常に格調高い日本語訳になります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "満点レベルの模範和訳",
+        "chapter_subtitle": "比喩の helping と never sufficiently を美しくまとめる",
+        "chapter_narration": "第4章、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "Travel is, so to speak, an extra helping of wisdom for which, in my view, we are never sufficiently thankful.",
+            "translation": "旅はいわば知恵のおかわりであり、私の考えでは、それに対して私たちはどれほど感謝しても感謝しきれないのである。",
+            "core_phrase": "an extra helping（おかわり）＋ never sufficiently（感謝しきれない）",
+            "core_meaning": "so to speak の比喩と cannot...too の変形表現を見抜く",
+            "sub_text": "helping＝「おかわり」を知っているだけで一気に差がつく1問",
+            "narration": "以上を踏まえた模範和訳です。旅はいわば知恵のおかわりであり、私の考えでは、それに対して私たちはどれほど感謝しても感謝しきれないのである。helping の「おかわり」はぜひ今日覚えて帰ってください。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "an extra helping of ~",
+        "meaning": "〜のおかわり・もう一盛り（食事の比喩）"
+      },
+      {
+        "label": "02",
+        "phrase": "for which ... thankful",
+        "meaning": "be thankful for ~ の for が関係代名詞の前に出た形"
+      },
+      {
+        "label": "03",
+        "phrase": "never sufficiently thankful",
+        "meaning": "どれほど感謝しても感謝しきれない（cannot...too の変形）"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。an extra helping の「おかわり」は見抜けましたか？高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「Seldom have S p.p. ... in the most unremarkable of」否定倒置×譲歩の最上級を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜2文セットで学ぶ難関大頻出の強調表現",
+    "level": "expert",
+    "thumbnail_headline": "「Seldom have」＋「the most ~ of」",
+    "thumbnail_sub": "否定語文頭倒置 × 譲歩の最上級（どんなに〜でも）を完全攻略",
+    "thumbnail_sample_en": "Seldom have simplicity and durability been so strongly in public demand.",
+    "intro_narration": "今回は、難関大で頻出の2大構文が立て続けに登場する2文セットに挑戦します。1文目の Seldom の否定倒置と、2文目の the most unremarkable of の譲歩の最上級を見抜けるか、まずは5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "否定語倒置と譲歩の最上級を一気に見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、2文のつながりと日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 英文和訳",
+            "sentence": "Seldom have simplicity and durability been so strongly in public demand. Cafés that serve specialty coffee are appearing in the most unremarkable of local towns.",
+            "english_audio": "Seldom have simplicity and durability been so strongly in public demand. Cafes that serve specialty coffee are appearing in the most unremarkable of local towns.",
+            "sub_text": "（注）durability：耐久性 ／ in demand：需要がある ／ unremarkable：ありふれた、目立たない",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "Seldom have simplicity and durability been so strongly in public demand. Cafés that serve specialty coffee are appearing in the most unremarkable of local towns.",
+            "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら惜しい！よくある読み間違い",
+            "left_title": "NG ニュアンスを取りこぼす訳",
+            "left_lines": [
+              "① 単純さと耐久性はめったに強く求められていない",
+              "（so strongly の「これほど強く〜されたことはめったにない」が抜ける）",
+              "② 地方の町の中で最も目立たない町に現れている",
+              "（1つの最下位の町ではなく「どんなにありふれた地方の町にも」の譲歩）"
+            ],
+            "right_title": "CHECK 見るべき2つの急所",
+            "right_lines": [
+              "① Seldom have [S] been so strongly in public demand.",
+              "→ 否定語倒置＋現在完了「これほど強く世間で求められたことはめったにない」",
+              "② in the most unremarkable of local towns",
+              "→ 譲歩の最上級「どんなにありふれた地方の町にさえも」"
+            ],
+            "narration": "いかがでしたか？1文目は「めったにない」ではなく「これまでこれほど強く求められたことはめったにない（＝今が一番求められている）」という強調。2文目も「最も目立たない1つの町」ではなく譲歩の最上級です。順に解剖しましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "急所1を解剖：Seldom have S been so strongly in demand",
+        "chapter_subtitle": "否定語文頭倒置＋現在完了が表す「史上空前の高まり」",
+        "chapter_narration": "第2章、1文目の否定語倒置を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "Seldom ＋ 助動詞 have ＋ S ＋ 過去分詞 been",
+            "bullets": [
+              "元の語順：Simplicity and durability have seldom been so strongly in public demand.",
+              "準否定語 Seldom が文頭に出たため、疑問文と同じ have ＋ S ＋ been の倒置が発生",
+              "現在完了＋so strongly で「（これまで）これほど強く求められたことはめったにない」"
+            ],
+            "callout": "つまり「今ほどシンプルさと耐久性が世間で強く求められている時代はない」という強調！",
+            "narration": "Seldom が文頭に出て have S been と倒置しています。しかも現在完了と so strongly の組み合わせなので、「これほど強く世間に求められたことはかつてめったにない」という強い強調になります。"
+          },
+          {
+            "layout": "example",
+            "badge": "SENTENCE 01",
+            "title": "1文目の自然な和訳：シンプルさと耐久性への空前の需要",
+            "sentence": "Seldom have simplicity and durability been so strongly in public demand.",
+            "english_audio": "Seldom have simplicity and durability been so strongly in public demand.",
+            "translation": "シンプルさと耐久性がこれほど強く世間で求められたことは、かつてめったにない。",
+            "focus_phrase": "Seldom have simplicity and durability been",
+            "core_phrase": "Seldom + 助動詞 + S + V",
+            "core_meaning": "めったに〜ない（否定語文頭倒置）",
+            "note": "be in public demand ＝ 世間で需要がある・一般に求められている。",
+            "narration": "be in demand は「需要がある」。public がついて「世間で広く求められている」となります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "急所2を解剖：in the most unremarkable of local towns",
+        "chapter_subtitle": "極端な例を挙げる「譲歩の最上級」",
+        "chapter_narration": "第3章、2文目の the most unremarkable of local towns を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "the 最上級 of 複数名詞 ＝「どんなに〜な…にさえ」",
+            "bullets": [
+              "文字通り1つの町を指すのではなく「極端な例でも当てはまる」という譲歩のニュアンス",
+              "even を補って「どんなにありふれた地方の町にさえも」と訳すと自然",
+              "specialty coffee ＝ スペシャルティコーヒー（こだわりの高品質コーヒー）"
+            ],
+            "callout": "in the most unremarkable of local towns ＝ どんなにありふれた地方の町にさえも",
+            "narration": "the 最上級 of 複数名詞は、入試和訳で「どんなに〜な…でさえ」と譲歩を補うのが定石です。都会だけでなく、どんなにありふれた地方の町にさえもこだわりのカフェが現れている、という具体例になっています。"
+          },
+          {
+            "layout": "example",
+            "badge": "SENTENCE 02",
+            "title": "2文目の自然な和訳：地方の町にも広がるこだわりカフェ",
+            "sentence": "Cafés that serve specialty coffee are appearing in the most unremarkable of local towns.",
+            "english_audio": "Cafes that serve specialty coffee are appearing in the most unremarkable of local towns.",
+            "translation": "スペシャルティコーヒーを出すカフェが、どんなにありふれた地方の町にさえ現れつつある。",
+            "focus_phrase": "in the most unremarkable of local towns",
+            "core_phrase": "the 最上級 of 複数名詞",
+            "core_meaning": "どんなに〜な…でさえ（譲歩の最上級）",
+            "note": "unremarkable ＝ 取り立てて特徴のない・ありふれた。",
+            "narration": "are appearing は現在進行形で「次々と現れつつある」。1文目のトレンドを裏付ける見事な具体例ですね。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "満点レベルの模範和訳",
+        "chapter_subtitle": "否定倒置と譲歩の最上級を完璧に訳し切る",
+        "chapter_narration": "第4章、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "Seldom have simplicity and durability been so strongly in public demand. Cafés that serve specialty coffee are appearing in the most unremarkable of local towns.",
+            "translation": "シンプルさと耐久性がこれほど強く世間で求められたことは、かつてめったにない。スペシャルティコーヒーを出すカフェが、どんなにありふれた地方の町にさえ現れつつある。",
+            "core_phrase": "Seldom have S p.p. ＋ in the most ~ of ...",
+            "core_meaning": "否定語倒置の強調と、譲歩の最上級「どんなに〜な…にさえ」",
+            "sub_text": "2つの強調構文のニュアンスを日本語に落とし込めば満点",
+            "narration": "以上を踏まえた模範和訳です。シンプルさと耐久性がこれほど強く世間で求められたことは、かつてめったにない。スペシャルティコーヒーを出すカフェが、どんなにありふれた地方の町にさえ現れつつある。この2つの構文は超頻出なので確実に押さえましょう。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "Seldom have S been so ~",
+        "meaning": "これまでこれほど〜だったことはめったにない（否定倒置）"
+      },
+      {
+        "label": "02",
+        "phrase": "in the most unremarkable of ~",
+        "meaning": "どんなにありふれた〜にさえ（譲歩の最上級）"
+      },
+      {
+        "label": "03",
+        "phrase": "be in public demand",
+        "meaning": "世間で求められている・需要がある"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。Seldom の倒置と譲歩の最上級は綺麗に訳せましたか？高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「— not science that is rigorous, anyway.」ダッシュ後の否定省略文を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜scarcely と否定の言い換え（not A, anyway）の英文解釈",
+    "level": "expert",
+    "thumbnail_headline": "「— not science」の省略を復元！",
+    "thumbnail_sub": "scarcely（ほとんど〜ない）× 否定省略文の語感を完全攻略",
+    "thumbnail_sample_en": "We can scarcely imagine science without mathematics — not science that is rigorous, anyway.",
+    "intro_narration": "今回は、ダッシュの後ろに否定省略文が続く知的な英文に挑戦します。scarcely の意味と、後半の not science that is rigorous, anyway の省略を正確に補えるか、まずは5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "準否定語 scarcely とダッシュ以下の否定省略文を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の構文と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 英文和訳",
+            "sentence": "We can scarcely imagine science without mathematics — not science that is rigorous, anyway.",
+            "english_audio": "We can scarcely imagine science without mathematics — not science that is rigorous, anyway.",
+            "sub_text": "（注）scarcely：ほとんど〜ない ／ rigorous：厳密な、厳格な ／ anyway：少なくとも、いずれにせよ",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "We can scarcely imagine science without mathematics — not science that is rigorous, anyway.",
+            "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら意味が通らない！よくある誤訳の罠",
+            "left_title": "NG 省略を見落とす誤訳",
+            "left_lines": [
+              "① 厳密な科学ではない、とにかく",
+              "（not science だけを単独で訳してしまい、前の文と繋がらない）",
+              "② 数学なしで科学をほとんど想像できない、厳密ではない科学を",
+              "（not の否定のスコープを rigorous に掛けて意味が真逆に！）"
+            ],
+            "right_title": "CHECK 見るべき2つの急所",
+            "right_lines": [
+              "① We can scarcely imagine A without B",
+              "→ 「数学抜きの科学などほとんど想像できない」",
+              "② — not science that is rigorous, anyway.",
+              "→ — (we can)not (imagine) science that is rigorous (without mathematics), anyway."
+            ],
+            "narration": "いかがでしたか？後半の not は rigorous を否定しているのではありません。前の文の否定を引き継いだ「否定省略文」で、「少なくとも厳密な科学（を数学抜きで想像すること）はできない」という言い換えなのです。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "前半を解剖：We can scarcely imagine science without mathematics",
+        "chapter_subtitle": "準否定語 scarcely と without の簡潔な処理",
+        "chapter_narration": "第2章、前半の主節を確認します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "can scarcely imagine A without B",
+            "bullets": [
+              "scarcely ＝ hardly ＝「ほとんど〜ない」（準否定語）",
+              "science without mathematics ＝「数学のない科学・数学抜きの科学」",
+              "「数学のない科学など、ほとんど想像することができない」"
+            ],
+            "callout": "scarcely 自体が否定の意味を持つため、後半が not で受けられる！",
+            "narration": "scarcely は hardly と同じ準否定語です。前半が否定的な内容だからこそ、ダッシュの後ろに not で始まる否定省略文が自然につながるのです。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "前半の自然な和訳：数学抜きの科学は想像しがたい",
+            "sentence": "We can scarcely imagine science without mathematics",
+            "english_audio": "We can scarcely imagine science without mathematics.",
+            "translation": "私たちは数学抜きの科学などほとんど想像できない",
+            "focus_phrase": "can scarcely imagine science without mathematics",
+            "core_phrase": "can scarcely imagine ~",
+            "core_meaning": "〜などほとんど想像できない",
+            "note": "without mathematics は science を後ろから修飾する前置詞句。",
+            "narration": "「私たちは数学抜きの科学などほとんど想像できない」と、まずはスパッと言い切ります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "後半を解剖：— not science that is rigorous, anyway.",
+        "chapter_subtitle": "否定文のあとに「条件を絞って念押しする」否定省略文",
+        "chapter_narration": "第3章、最大の急所であるダッシュ以下の否定省略文を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "否定文 — not X, anyway ＝「少なくともXは（〜できない）」",
+            "bullets": [
+              "省略を補うと：(we can) not (imagine) science that is rigorous (without mathematics), anyway.",
+              "「科学一般ならともかく、少なくとも厳密な科学は（数学抜きでは想像できない）」",
+              "文末の anyway ＝「いずれにせよ・少なくとも」（範囲を絞って主張を確定させる）"
+            ],
+            "callout": "ダッシュ＋not X, anyway を見たら「少なくともX（について）は〜ない」と補って訳す！",
+            "narration": "否定文のあとにダッシュを置いて not X, anyway と続けるのは、英語の評論文で超頻出の「限定的な念押し」です。前の動詞 can ... imagine を補って、「少なくとも厳密な科学は想像できない」と訳しましょう。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：少なくとも厳密な科学は無理",
+            "sentence": "— not science that is rigorous, anyway.",
+            "english_audio": "not science that is rigorous, anyway.",
+            "translation": "――少なくとも、厳密な科学については（想像できない）のだ。",
+            "focus_phrase": "not science that is rigorous, anyway",
+            "core_phrase": "— not X, anyway",
+            "core_meaning": "少なくともXは（〜できない）",
+            "note": "rigorous ＝ 厳密な・緻密な（自然科学の文脈で頻出）。",
+            "narration": "science that is rigorous は「厳密な科学」。少なくとも厳密な科学については数学抜きでは考えられない、と主張を引き締めています。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "満点レベルの模範和訳",
+        "chapter_subtitle": "省略された動詞を自然に補って仕上げる",
+        "chapter_narration": "第4章、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "We can scarcely imagine science without mathematics — not science that is rigorous, anyway.",
+            "translation": "私たちは数学抜きの科学などほとんど想像できない――少なくとも、厳密な科学についてはなおさら想像できないのだ。",
+            "core_phrase": "scarcely ~ — not X, anyway",
+            "core_meaning": "前の否定動詞を補って読む「否定省略文」",
+            "sub_text": "「少なくとも厳密な科学は（数学抜きでは）想像できない」と動詞を補えば満点",
+            "narration": "以上を踏まえた模範和訳です。私たちは数学抜きの科学などほとんど想像できない――少なくとも、厳密な科学についてはなおさら想像できないのだ。否定省略文は一度型を知れば確実に得点源になります。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "can scarcely imagine ~",
+        "meaning": "〜などほとんど想像できない（準否定語）"
+      },
+      {
+        "label": "02",
+        "phrase": "— not X, anyway",
+        "meaning": "前の否定動詞を補う否定省略文「少なくともXは〜ない」"
+      },
+      {
+        "label": "03",
+        "phrase": "science that is rigorous",
+        "meaning": "厳密な科学（rigorous＝厳密な）"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。ダッシュの後ろの否定省略文は見抜けましたか？高評価とチャンネル登録もよろしくお願いします。"
+  }
+]

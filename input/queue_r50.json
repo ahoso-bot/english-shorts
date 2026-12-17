@@ -1,0 +1,362 @@
+[
+  {
+    "sentence": "It is worth while to emphasize that this voyage was one undertaken by young men ready to experience all that the world could offer.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["It is worth while to emphasize that", "white"],
+      ["this voyage was one", "yellow"],
+      ["undertaken by young men", "yellow"],
+      ["ready to experience", "cyan"],
+      ["all that the world could offer.", "cyan"]
+    ],
+    "natural_translation": "この航海は、世界が提供しうるすべてを経験しようとする若者たちによって企てられたものだった、と強調する価値がある。",
+    "literal_translation": "この航海は、世界が提供できるすべてを経験する準備ができている若い男性たちによって引き受けられたものであったと強調することは価値がある。",
+    "translation_lines": [
+      ["この航海は、世界が与える全てを", "white"],
+      ["体験しようとする若者たちが企てた", "white"],
+      ["ものだったと強調する価値がある。", "yellow"]
+    ],
+    "translation_sub_text": "It is worth while to do（〜する価値がある）",
+    "answer_narration": "つなげると、この航海は、世界が提供するすべてを体験しようとする若者たちが企てたものだった、と強調する価値がある、となります。",
+    "grammar_summary": "It is worth while to do は形式主語構文で『〜する価値がある』。代名詞 one（＝voyage）を過去分詞句 undertaken by ~ が後置修飾し、さらに young men を形容詞句 ready to experience ~ が後置修飾する二重修飾構造。",
+    "core_phrase": "It is worth while to do",
+    "core_meaning": "〜する価値がある",
+    "key_points": [
+      "It is worth while to do：〜する価値がある（Itは形式主語）",
+      "one undertaken by ~：企てられた航海（one＝voyage / 過去分詞修飾）",
+      "young men ready to ~：〜しようとする若者（形容詞の後置修飾）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / WORTH WHILE",
+        "stamp": "worth while の構文",
+        "focus_phrase": "It is worth while to emphasize that",
+        "main_lines": [
+          ["It is worth while to do", "white"],
+          ["It ＝ to emphasize that ~", "yellow"],
+          ["＝ 〜と強調する価値がある", "cyan"]
+        ],
+        "sub_text": "形式主語 It と真主語 to do",
+        "narration": "It is worth while to は、〜する価値がある。強調する価値がある、と文を始めます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / MODIFIERS",
+        "stamp": "2つの後置修飾",
+        "focus_phrase": "one undertaken by young men ready to",
+        "main_lines": [
+          ["one (＝voyage) ← undertaken by ~", "white"],
+          ["young men ← ready to experience", "yellow"],
+          ["＝ 全てを体験しようとする若者たち", "cyan"]
+        ],
+        "sub_text": "過去分詞と形容詞句の後置修飾",
+        "narration": "one を過去分詞が、young men を形容詞 ready が後ろから修飾。体験しようとする若者たちが企てた航海です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "MODIFIER",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["It is worth while to do", "yellow"],
+      ["＝ 〜する価値がある", "cyan"]
+    ],
+    "cta_narration": "worth while は価値がある、名詞の後置修飾を見抜く。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "It happens that computer programming is a relatively easy craft to learn.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["It happens that", "yellow"],
+      ["computer programming", "cyan"],
+      ["is a relatively easy craft", "cyan"],
+      ["to learn.", "yellow"]
+    ],
+    "natural_translation": "偶然にも、コンピュータプログラミングは習得するのが比較的容易な技能である。",
+    "literal_translation": "コンピュータプログラミングが習得するのに比較的に容易な技術であるということが起こる。",
+    "translation_lines": [
+      ["偶然にも、プログラミングは", "white"],
+      ["習得するのが比較的やさしい", "white"],
+      ["技能である。", "yellow"]
+    ],
+    "translation_sub_text": "It happens that ~（たまたま〜である）",
+    "answer_narration": "つなげると、偶然にも、コンピュータプログラミングは習得するのが比較的やさしい技能である、となります。",
+    "grammar_summary": "It happens that ~ は『偶然にも〜である・たまたま〜だ』という構文。easy craft to learn は難易度形容詞 easy に不定詞 to learn が続き、learn の目的語が craft になっている（tough構文的構造）。",
+    "core_phrase": "It happens that ~",
+    "core_meaning": "偶然にも〜である",
+    "key_points": [
+      "It happens that ~：たまたま〜である（＝S happens to be ~）",
+      "easy craft to learn：学ぶのが簡単な技能（learn の目的語が craft）",
+      "relatively：比較的・割合に"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / IT HAPPENS THAT",
+        "stamp": "たまたま〜だ",
+        "focus_phrase": "It happens that S V",
+        "main_lines": [
+          ["× それが起こる", "strike"],
+          ["It happens that S V", "yellow"],
+          ["＝ 偶然にも・たまたま〜だ", "cyan"]
+        ],
+        "sub_text": "S happen to do に書き換え可能",
+        "narration": "It happens that は、偶然にも〜である、という意味。それが起こる、と直訳しないように注意です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / EASY TO LEARN",
+        "stamp": "easy ＋ 不定詞",
+        "focus_phrase": "easy craft to learn",
+        "main_lines": [
+          ["to learn the craft（目的語の関係）", "white"],
+          ["easy craft to learn", "yellow"],
+          ["＝ 習得するのが容易な技能", "cyan"]
+        ],
+        "sub_text": "craft は learn の目的語",
+        "narration": "craft は to learn の意味上の目的語。習得するのが比較的容易な技能、と前から流れるように訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR FOCUS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["It happens that S V", "yellow"],
+      ["＝ たまたま〜である", "cyan"]
+    ],
+    "cta_narration": "It happens that はたまたま〜だ、easy to learn は習得しやすい。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "As I thought about him while I was ironing one evening, it suddenly occurred to me that I, too, would like to have a wife.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["As I thought about him", "white"],
+      ["while I was ironing one evening,", "white"],
+      ["it suddenly occurred to me", "yellow"],
+      ["that I, too,", "cyan"],
+      ["would like to have a wife.", "cyan"]
+    ],
+    "natural_translation": "ある晩アイロンをかけながら彼のことを考えていたとき、ふと、私にも妻がいたらいいのに、という思いが心に浮かんだ。",
+    "literal_translation": "ある晩私がアイロンをかけている間に私が彼について考えたとき、私にも妻が欲しいと私が思うだろうということが突然私の心に浮かんだ。",
+    "translation_lines": [
+      ["ある晩アイロンをかけつつ彼を想うと、", "white"],
+      ["ふと、私にも妻がいたらいいのに、", "white"],
+      ["という思いが心に浮かんだ。", "yellow"]
+    ],
+    "translation_sub_text": "it occurs to me that ~（ふと〜という思いが浮かぶ）",
+    "answer_narration": "つなげると、ある晩アイロンをかけながら彼のことを考えていたとき、ふと、私にも妻がいたらいいのに、という思いが心に浮かんだ、となります。",
+    "grammar_summary": "it occurred to me that ~ は『私にふと〜という考えが浮かんだ』という形式主語構文。that節の中に I, too,（私もまた）が挿入されている。would like to have は丁寧な願望『〜を持ちたいものだ』。",
+    "core_phrase": "it occurs to me that ~",
+    "core_meaning": "ふと心に〜が浮かぶ",
+    "key_points": [
+      "it suddenly occurred to me that ~：ふと心に〜という思いが浮かんだ",
+      "As ... while ...：2つの時を表す接続詞節",
+      "I, too, would like to ~：tooの挿入と控えめな願望 would like to"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / OCCURRED TO ME",
+        "stamp": "心に浮かぶ",
+        "focus_phrase": "it suddenly occurred to me that",
+        "main_lines": [
+          ["× それが突然私に起こった", "strike"],
+          ["it occurs to 人 that ~", "yellow"],
+          ["＝ 人の心に〜がふと浮かぶ", "cyan"]
+        ],
+        "sub_text": "occur to ＝ 心に浮かぶ",
+        "narration": "occurred to me は私に起こったではなく、心に浮かんだ。私にも妻がいたら、という思いが浮かんだのです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / INSERTION",
+        "stamp": "挿入を見抜く",
+        "focus_phrase": "that I, too, would like to",
+        "main_lines": [
+          ["that [I] (too) [would like to]", "white"],
+          ["too ＝ 私もまた", "yellow"],
+          ["＝ 私にも妻がいたらいいのに", "cyan"]
+        ],
+        "sub_text": "カンマで挟まれた too の挿入",
+        "narration": "that節の中の too は挿入。主語 I と動詞 would like to のつながりをスムーズに捉えましょう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["it occurs to 人 that ~", "yellow"],
+      ["＝ 人の心に〜がふと浮かぶ", "cyan"]
+    ],
+    "cta_narration": "it occurred to me は心に浮かんだ、that節の骨格を掴む。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "It is easy to think of language as being the same as communication, forgetting that it does other things, and that we are able to communicate without using it.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["It is easy to think of language", "yellow"],
+      ["as being the same as communication,", "yellow"],
+      ["forgetting that it does other things,", "cyan"],
+      ["and that we are able to communicate", "cyan"],
+      ["without using it.", "white"]
+    ],
+    "natural_translation": "言語が他の役割も果たすことや、言語を使わずに意思疎通できることを忘れて、言語をコミュニケーションと同じものと考えがちである。",
+    "literal_translation": "言語が他のことをすること、そして私たちがそれを使わずに意思疎通できることを忘れて、言語をコミュニケーションと同じものであると考えることは容易である。",
+    "translation_lines": [
+      ["言語の他の役割や、使わずとも", "white"],
+      ["意思疎通できることを忘れて、", "white"],
+      ["言語と伝達を同一視しがちだ。", "yellow"]
+    ],
+    "translation_sub_text": "think of A as B（AをBとみなす）＋ 分詞構文",
+    "answer_narration": "つなげると、言語の他の役割や、使わずとも意思疎通できることを忘れて、言語と伝達を同一視しがちだ、となります。",
+    "grammar_summary": "It is easy to do は『〜しがちである・容易である』。think of A as B は『AをBと見なす』。コンマ以下の forgetting ~ は付帯状況の分詞構文で、forgetting の目的語として that 節が and で2つ並列している。",
+    "core_phrase": "think of A as B",
+    "core_meaning": "AをBと見なす・同一視する",
+    "key_points": [
+      "think of A as B：AをBと見なす",
+      "It is easy to do：〜しがちである",
+      ", forgetting that ~ and that ...：that節の並列を伴う分詞構文"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / THINK OF AS",
+        "stamp": "think of A as B",
+        "focus_phrase": "think of language as being the same",
+        "main_lines": [
+          ["think of [language] as [the same]", "white"],
+          ["A ＝ language ／ B ＝ the same", "yellow"],
+          ["＝ 言語と伝達を同一視する", "cyan"]
+        ],
+        "sub_text": "the same as ~ ＝ 〜と同じ",
+        "narration": "think of A as B で A を B と見なす。言語をコミュニケーションと同一視しがちだ、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PARALLEL THAT",
+        "stamp": "that節の並列",
+        "focus_phrase": "forgetting that ... and that ...",
+        "main_lines": [
+          ["forgetting [that it does other things]", "white"],
+          ["and [that we are able to ...]", "yellow"],
+          ["＝ 2つの事実を忘れて", "cyan"]
+        ],
+        "sub_text": "分詞構文 forgetting の目的語が2つ",
+        "narration": "forgetting の後ろに that 節が2つ並列。他の働きをすることと、使わなくても伝わることを忘れて、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PARALLEL",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["think of A as B", "yellow"],
+      ["＝ AをBと見なす", "cyan"]
+    ],
+    "cta_narration": "think of A as B は同一視、forgetting that が2つ並列。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "In the final resort, to reach a rounded judgment of somebody else, we take account both of his words and of his deeds and of the fit between the two.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["In the final resort,", "white"],
+      ["to reach a rounded judgment", "cyan"],
+      ["of somebody else,", "cyan"],
+      ["we take account", "yellow"],
+      ["both of his words and of his deeds", "yellow"],
+      ["and of the fit between the two.", "white"]
+    ],
+    "natural_translation": "結局のところ、他者についてバランスのとれた判断を下すには、その人の言葉と行動、そしてその両者の一致度を考慮に入れるのである。",
+    "literal_translation": "最後の手段として、他の誰かの円満な判断に達するために、私たちは彼の言葉と彼の行動の両方、そしてその2つの間の一致を考慮に入れる。",
+    "translation_lines": [
+      ["結局のところ、他者をバランスよく", "white"],
+      ["判断するには、言葉と行動、そして", "white"],
+      ["両者の一致度を考慮に入れる。", "yellow"]
+    ],
+    "translation_sub_text": "take account of ~（〜を考慮に入れる）",
+    "answer_narration": "つなげると、結局のところ、他者をバランスよく判断するには、言葉と行動、そして両者の一致度を考慮に入れる、となります。",
+    "grammar_summary": "In the final resort は『結局のところ』。to reach a rounded judgment は目的を表す不定詞副詞的用法。take account of ~（〜を考慮に入れる）の目的語として of his words, of his deeds, of the fit between the two の3つが both A and B and C の形で並んでいる。",
+    "core_phrase": "take account of ~",
+    "core_meaning": "〜を考慮に入れる",
+    "key_points": [
+      "take account of ~：〜を考慮に入れる（＝take ~ into account）",
+      "both A and B and C：AとBとCのすべて（of句が3つ並列）",
+      "rounded judgment：多角的な・偏りのない判断"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / TAKE ACCOUNT OF",
+        "stamp": "熟語の意味",
+        "focus_phrase": "we take account of",
+        "main_lines": [
+          ["× 口座を取る", "strike"],
+          ["take account of ~", "yellow"],
+          ["＝ 〜を考慮に入れる", "cyan"]
+        ],
+        "sub_text": "take into account と同義",
+        "narration": "take account of は、〜を考慮に入れる。偏りのない判断を下すために考慮に入れるのです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 02 / THREE OFS",
+        "stamp": "3つの of が並列",
+        "focus_phrase": "both of his words and of his deeds and of the fit",
+        "main_lines": [
+          ["take account [of his words]", "white"],
+          ["and [of his deeds]", "yellow"],
+          ["and [of the fit between the two]", "cyan"]
+        ],
+        "sub_text": "fit between the two ＝ 両者の一致",
+        "narration": "of が3つ並んでいます。言葉、行動、そしてその2つの一致度、という3つの要素を考慮に入れます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PARALLEL",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["take account of ~", "yellow"],
+      ["＝ 〜を考慮に入れる", "cyan"]
+    ],
+    "cta_narration": "take account of は考慮に入れる、3つの of の並列を見る。復習用に、いいねと保存をして覚えてね。"
+  }
+]

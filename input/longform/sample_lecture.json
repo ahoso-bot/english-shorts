@@ -1,0 +1,76 @@
+{
+  "mode": "lecture",
+  "title": "否定語倒置を3分で完全攻略",
+  "subtitle": "なぜ英語は語順をひっくり返すのか？",
+  "level": "high",
+  "intro_narration": "今回は、難関大で頻出の「否定語倒置」を、3つのステップで本質から分かりやすく解説します。",
+  "sections": [
+    {
+      "chapter_title": "倒置が起こる本当の理由",
+      "chapter_subtitle": "語順の変化は「強調」のサイン",
+      "chapter_narration": "第1章、倒置が起こる本当の理由を見ていきましょう。",
+      "slides": [
+        {
+          "layout": "concept",
+          "badge": "CORE RULE",
+          "title": "否定語を文頭に出すと「疑問文の語順」になる",
+          "bullets": [
+            "英語は「一番伝えたい言葉」を文頭に置く性質がある",
+            "Never や Seldom などの否定語が文頭に出ると、後ろは V + S の語順に変わる",
+            "疑問文とまったく同じ形になるが、意味は強い強調の平叙文"
+          ],
+          "callout": "否定語（文頭） ＋ 助動詞 V ＋ 主語 S ＋ 動詞の原形",
+          "narration": "英語では、強調したい否定語を文頭に置くと、その直後が疑問文と同じ語順になります。疑問符がなければ、強い強調のサインと見抜きましょう。"
+        },
+        {
+          "layout": "comparison",
+          "badge": "NG vs OK",
+          "title": "通常の語順 vs 否定語倒置",
+          "left_title": "通常の語順",
+          "left_lines": [
+            "I have never seen such a view.",
+            "主語 I ＋ 助動詞 have ＋ never",
+            "フラットで落ち着いた叙述"
+          ],
+          "right_title": "否定語倒置（強調）",
+          "right_lines": [
+            "Never have I seen such a view.",
+            "Never ＋ 助動詞 have ＋ 主語 I",
+            "「決して〜ない！」という強い驚き"
+          ],
+          "narration": "通常の語順と比べると一目瞭然です。Neverを前に出した瞬間、I have が have I に入れ替わります。"
+        }
+      ]
+    },
+    {
+      "chapter_title": "頻出例文で実践チェック",
+      "chapter_subtitle": "Not only と Little の見抜き方",
+      "chapter_narration": "第2章、入試で狙われる代表的な例文を確認しましょう。",
+      "slides": [
+        {
+          "layout": "example",
+          "badge": "EXAMPLE 01",
+          "title": "Little の否定倒置",
+          "sentence": "Little did I dream that we would meet again.",
+          "english_audio": "Little did I dream that we would meet again.",
+          "translation": "私たちが再会するなどとは、夢にも思わなかった。",
+          "note": "Little（ほとんど〜ない）が文頭に出たため、did + I + dream の倒置が発生。",
+          "narration": "文頭の Little は「小さい」ではなく「ほとんど〜ない」という否定語です。did I dream の語順を見て、瞬時に否定倒置だと見抜きましょう。"
+        }
+      ]
+    }
+  ],
+  "summary_items": [
+    {
+      "label": "01",
+      "phrase": "否定語（文頭）＋ V ＋ S",
+      "meaning": "強い強調のサイン（疑問文と同じ語順）"
+    },
+    {
+      "label": "02",
+      "phrase": "Never / Seldom / Little",
+      "meaning": "文頭に来たら直後の倒置を即チェック"
+    }
+  ],
+  "outro_narration": "お疲れさまでした。分かりやすかったら高評価とチャンネル登録をお願いします。"
+}

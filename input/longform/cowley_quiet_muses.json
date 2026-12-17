@@ -1,0 +1,176 @@
+{
+  "mode": "lecture",
+  "title": "「idle enough to feel restless」を直訳するな！無生物主語×対比構造の難関和訳を完全解剖",
+  "subtitle": "5秒チャレンジ付き｜カウリーの「無名の伴侶」とムーサたちの対比を読み解く",
+  "level": "expert",
+  "thumbnail_headline": "この一文、直訳すると減点！",
+  "thumbnail_sub": "無生物主語 × whoever × enough to の難関和訳",
+  "thumbnail_sample_en": "can never be idle enough to feel restless.",
+  "intro_narration": "今回は、東大・京大レベルの難関和訳に挑戦します。無生物主語と後半の否定構文、さらに「伴侶」の対比を自然な日本語にできるか、まずは制限時間5秒で試してみてください。",
+  "sections": [
+    {
+      "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+      "chapter_subtitle": "無生物主語と否定構文の2段構え",
+      "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の骨格と日本語訳を頭の中で組み立ててみてください。",
+      "slides": [
+        {
+          "layout": "question",
+          "badge": "問① / 英文和訳",
+          "sentence": "The consideration of this would make me quite content with only the possession of that quiet which Cowley calls the companion of obscurity; but whoever has the muses too as companions can never be idle enough to feel restless.",
+          "english_audio": "The consideration of this would make me quite content with only the possession of that quiet which Cowley calls the companion of obscurity; but whoever has the muses too as companions can never be idle enough to feel restless.",
+          "sub_text": "音声を聴きながら、セミコロン前後の対比構造を見抜こう",
+          "skip_shorts": true
+        },
+        {
+          "layout": "countdown",
+          "badge": "THINK TIME (5s)",
+          "fixed_duration": 5.0,
+          "sfx": "timer_5s",
+          "sentence": "The consideration of this would make me quite content with only the possession of that quiet which Cowley calls the companion of obscurity; but whoever has the muses too as companions can never be idle enough to feel restless.",
+          "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+          "skip_shorts": true
+        },
+        {
+          "layout": "comparison",
+          "badge": "TRAP CHECK",
+          "title": "こう訳したら即減点！よくある誤訳の罠",
+          "left_title": "NG 減点される誤訳",
+          "left_lines": [
+            "① このことの考察は私を満足させるだろう",
+            "（無生物主語を直訳して不自然な日本語に）",
+            "② 落ち着かないと感じるほど十分に暇になれない",
+            "（enough to の処理不足・伴侶の対比を見落とし）"
+          ],
+          "right_title": "CHECK 見るべき3つの急所",
+          "right_lines": [
+            "① The consideration of this would make me ...",
+            "→ 無生物主語「このことを考えれば、私は〜」",
+            "② that quiet which Cowley calls the companion",
+            "→ 目的格関係代名詞＋SVOC（call O C）",
+            "③ never be idle enough to feel restless",
+            "→ 「退屈してそわそわするほど暇には決してならない」"
+          ],
+          "narration": "いかがでしたか？無生物主語をそのまま「このことの考察は〜」と直訳したり、後半の enough to がぎこちなくなったりした方は要注意です。ここから前半・後半の構文と対比構造をスッキリ解剖していきましょう。"
+        }
+      ]
+    },
+    {
+      "chapter_title": "前半を解剖：無生物主語と「無名の伴侶」",
+      "chapter_subtitle": "make O C と目的格関係代名詞 which",
+      "chapter_narration": "第2章、セミコロンより前の前半部分を解剖します。無生物主語と関係代名詞の2つを押さえましょう。",
+      "slides": [
+        {
+          "layout": "concept",
+          "badge": "GRAMMAR 01",
+          "title": "無生物主語＋make O C は条件・理由で訳す",
+          "bullets": [
+            "The consideration of this ＝ 「このことを考えれば」（主語を副詞節的に処理）",
+            "would make me quite content with ～ ＝ 「私は～に十分に満足するだろう」",
+            "only the possession of that quiet ＝ 「あの静けさを所有していることだけで」"
+          ],
+          "callout": "無生物主語＋make 人＋形容詞 ＝「〜すれば、人は…になる」",
+          "narration": "主語の The consideration of this は無生物主語です。「このことの考察は」と直訳せず、「このことを考えれば」と条件のように訳し、目的語の me を主語にして「私は十分に満足するだろう」とつなげると自然な日本語になります。"
+        },
+        {
+          "layout": "example",
+          "badge": "FIRST HALF",
+          "title": "目的格関係代名詞 which ＋ call O C",
+          "sentence": "The consideration of this would make me quite content with only the possession of that quiet which Cowley calls the companion of obscurity;",
+          "english_audio": "The consideration of this would make me quite content with only the possession of that quiet which Cowley calls the companion of obscurity.",
+          "translation": "このことを考えれば、カウリーが「無名の伴侶」と呼ぶあの静けさを所有していることだけで、私は十分に満足するだろう。",
+          "focus_phrase": "that quiet which Cowley calls the companion of obscurity",
+          "core_phrase": "that quiet which Cowley calls ...",
+          "core_meaning": "カウリーが「無名の伴侶」と呼ぶあの静けさ",
+          "note": "Cowley＝17世紀イギリスの詩人。obscurity＝無名（世間に知られないこと）。",
+          "narration": "後ろの which は目的格の関係代名詞で、calls の目的語が抜けて先行詞の that quiet にかかっています。つまり「カウリーが無名の伴侶と呼ぶあの静けさ」となります。"
+        }
+      ]
+    },
+    {
+      "chapter_title": "後半を解剖：whoever と enough to の否定",
+      "chapter_subtitle": "複合関係代名詞と「〜するほど暇ではない」",
+      "chapter_narration": "第3章、セミコロン以降の後半部分を解剖します。whoever と enough to の否定がカギです。",
+      "slides": [
+        {
+          "layout": "concept",
+          "badge": "GRAMMAR 02",
+          "title": "複合関係代名詞 whoever と「伴侶」の呼応",
+          "bullets": [
+            "whoever has ... ＝「〜を持つ者は誰でも」（＝ anyone who has ...）",
+            "the muses too as companions ＝「ムーサたちをも伴侶（友）として」",
+            "前半の the companion と「伴侶」で訳語を揃えると原文の対比が活きる"
+          ],
+          "callout": "the muses ＝ 文芸・学問の女神たち（転じて「詩作・創作のインスピレーション」）",
+          "narration": "後半の主語は複合関係代名詞の whoever で「〜を持つ者は誰でも」という意味です。前半の companion と呼応しているので、こちらも「ムーサたちをも伴侶として持つ者」と訳語を揃えるのがポイントです。"
+        },
+        {
+          "layout": "example",
+          "badge": "SECOND HALF",
+          "title": "never be 形容詞 enough to V の訳し方",
+          "sentence": "but whoever has the muses too as companions can never be idle enough to feel restless.",
+          "english_audio": "but whoever has the muses too as companions can never be idle enough to feel restless.",
+          "translation": "しかし、ムーサたちをも伴侶として持つ者であれば誰でも、退屈してそわそわするほど暇になることは決してあり得ない。",
+          "focus_phrase": "can never be idle enough to feel restless",
+          "core_phrase": "never be 形容詞 enough to V",
+          "core_meaning": "Vするほど十分に〜になることは決してない",
+          "note": "idle＝暇な・何もしていない。restless＝落ち着かない・退屈してそわそわする。",
+          "narration": "述部の can never be idle enough to feel restless は、形容詞＋enough to V の否定形です。「退屈してそわそわするほど暇になることは決してあり得ない」と、後ろの不定詞から修飾する語順で整えましょう。"
+        }
+      ]
+    },
+    {
+      "chapter_title": "対比構造の整理と満点レベルの模範和訳",
+      "chapter_subtitle": "「静けさ」と「ムーサたち」2つの伴侶",
+      "chapter_narration": "第4章、文全体の対比構造を整理して、満点レベルの模範和訳を仕上げます。",
+      "slides": [
+        {
+          "layout": "comparison",
+          "badge": "STRUCTURE",
+          "title": "「伴侶（companion）」で結ばれる前後の対比",
+          "left_title": "前半：無名の伴侶＝静けさ",
+          "left_lines": [
+            "quiet ＝ the companion of obscurity",
+            "世間に知られない静かな暮らしだけでも",
+            "十分に満足できる（満ち足りている）"
+          ],
+          "right_title": "後半：もう一つの伴侶＝ムーサたち",
+          "right_lines": [
+            "the muses too as companions",
+            "さらに詩作・創作のインスピレーションがあれば",
+            "退屈してそわそわするほど暇には決してならない"
+          ],
+          "narration": "文全体を俯瞰すると、前半は「無名の伴侶である静けさだけで満足」、後半は「さらにムーサたちをも伴侶としていれば、退屈してそわそわする暇など決してない」という美しい対比になっています。"
+        },
+        {
+          "layout": "answer",
+          "badge": "MODEL ANSWER",
+          "stamp": "満点レベルの模範和訳",
+          "sentence": "The consideration of this would make me quite content with only the possession of that quiet which Cowley calls the companion of obscurity; but whoever has the muses too as companions can never be idle enough to feel restless.",
+          "translation": "このことを考えれば、カウリーが「無名の伴侶」と呼ぶあの静けさを所有していることだけで、私は十分に満足するだろう。しかし、ムーサたちをも伴侶として持つ者であれば誰でも、退屈してそわそわするほど暇になることは決してあり得ない。",
+          "core_phrase": "無生物主語 ＋ whoever ＋ never be 形容詞 enough to V",
+          "core_meaning": "伴侶（companion）の対比を活かして自然な日本語に仕上げる",
+          "sub_text": "3つの構文と対比構造を押さえれば記述答案でも確実に満点",
+          "narration": "以上を踏まえた模範和訳です。このことを考えれば、カウリーが「無名の伴侶」と呼ぶあの静けさを所有していることだけで、私は十分に満足するだろう。しかし、ムーサたちをも伴侶として持つ者であれば誰でも、退屈してそわそわするほど暇になることは決してあり得ない。3つの構文と「伴侶」の対比を押さえれば満点レベルです。"
+        }
+      ]
+    }
+  ],
+  "summary_items": [
+    {
+      "label": "01",
+      "phrase": "無生物主語 ＋ make 人 ＋ 形容詞",
+      "meaning": "「〜すれば（〜を考えると）、人は…になる」と自然に処理する"
+    },
+    {
+      "label": "02",
+      "phrase": "that quiet which Cowley calls the companion",
+      "meaning": "目的格関係代名詞＋SVOC（call O C）を見抜き「伴侶」で呼応させる"
+    },
+    {
+      "label": "03",
+      "phrase": "whoever ... can never be idle enough to feel restless",
+      "meaning": "「〜する者は誰でも、落ち着かなくなるほど暇になることは決してない」"
+    }
+  ],
+  "outro_narration": "お疲れさまでした。無生物主語と enough to の否定、そして伴侶の対比は見抜けましたか？次に解説してほしい長文和訳や過去問があれば、ぜひコメント欄で教えてください。高評価とチャンネル登録もよろしくお願いします。"
+}

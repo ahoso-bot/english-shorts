@@ -1,0 +1,374 @@
+[
+  {
+    "id": "listening_q01",
+    "question_number": 1,
+    "theme": "客室タイプ（和室／洋室）",
+    "format_tag": "対話選択・4択",
+    "image_path": "input/listening/images/q01.jpg",
+    "question_en": "Which room will the woman reserve?",
+    "question_ja": "女性はどの部屋を予約しますか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！音声を聞いて、1番から4番から選んでね。",
+    "dialogue": [
+      {"speaker": "Man", "text": "Good afternoon, Sakura Inn. How may I help you?"},
+      {"speaker": "Woman", "text": "Hi. I'm booking a room for my sister and me for Saturday night. Do you have a Western-style room with two beds?"},
+      {"speaker": "Man", "text": "I'm afraid our Western-style twin rooms are all taken that night. We have a Western-style room with one bed, or a Japanese-style room with tatami mats and two futons."},
+      {"speaker": "Woman", "text": "Hmm, two beds in a Western room would've been convenient, but we really don't want to share a bed. Let's take the Japanese-style room instead."},
+      {"speaker": "Question", "text": "Question. Which room will the woman reserve?"}
+    ],
+    "answer": 2,
+    "answer_label_ja": "布団2組の和室",
+    "reveal_ja": "正解は、2番！布団が2組ある和室です。",
+    "explanation_ja": "洋室ツインは満室で、ベッドを共有したくないため和室を選びました。オール・テイクンで満室、インステッドで代わりに、がカギです。",
+    "explanation_card": {
+      "key_quote": "\"...all taken that night.\" -> \"Let's take the Japanese-style room instead.\"",
+      "basis": "寝る場所を分けられる「布団2組の和室」を最終的に選択",
+      "trap": "冒頭の「洋室ツイン④」は満室、「洋室1ベッド③」は条件外",
+      "vocab": "all taken（満室） / share a bed（ベッドを共有） / instead（代わりに）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q02",
+    "question_number": 2,
+    "theme": "ホテルの眺望とベッド",
+    "format_tag": "発話選択・4択",
+    "image_path": "input/listening/images/q02.jpg",
+    "question_en": "Which picture best matches the talk?",
+    "question_ja": "話の内容と最もよく合っているものはどれですか？",
+    "hook_ja": "共通テスト・リスニング！英語を聞いて、正しいイラストを1つ選んでね。",
+    "dialogue": [
+      {"speaker": "Man", "text": "When I stayed at the resort last weekend, I originally hoped for a room overlooking the ocean. Unfortunately, ocean-view rooms were completely sold out, so I ended up in one facing the mountains. Since I was on a solo trip, a single bed was more than enough for me."}
+    ],
+    "answer": 3,
+    "answer_label_ja": "山側の景色・シングルベッド1つ",
+    "reveal_ja": "正解は、3番！山に面したシングルルームです。",
+    "explanation_ja": "海側は完売で、山に面した部屋に泊まりました。一人旅でシングルベッド1つなので3番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"...ended up in one facing the mountains. ...a single bed was more than enough.\"",
+      "basis": "実際に泊まったのは「山に面した部屋」で「ベッド1つ」",
+      "trap": "冒頭の「海が見える部屋（overlooking the ocean）」は完売",
+      "vocab": "originally（もともとは） / end up（結局〜になる） / solo trip（一人旅）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q03",
+    "question_number": 3,
+    "theme": "Tシャツのサイズと色",
+    "format_tag": "対話選択・4択",
+    "image_path": "input/listening/images/q03.jpg",
+    "question_en": "Which T-shirt will the man buy?",
+    "question_ja": "男性はどのTシャツを買いますか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！音声を聞いて、1番から4番から選んでね。",
+    "dialogue": [
+      {"speaker": "Woman", "text": "So, what did you think of that dark gray T-shirt?"},
+      {"speaker": "Man", "text": "The small one felt a bit snug across the chest, and dark colors can feel heavy in warm weather."},
+      {"speaker": "Woman", "text": "How about trying the lighter gray one in a larger size?"},
+      {"speaker": "Man", "text": "Oh, that sounds much better for everyday wear. I'll go with that one."},
+      {"speaker": "Question", "text": "Question. Which T-shirt will the man buy?"}
+    ],
+    "answer": 2,
+    "answer_label_ja": "明るいグレーの大きいサイズ",
+    "reveal_ja": "正解は、2番！明るいグレーの大きいサイズです。",
+    "explanation_ja": "小さいダークグレーはきつくて重いため却下。女性の提案した明るいグレーの大きいサイズに決めています。",
+    "explanation_card": {
+      "key_quote": "\"How about trying the lighter gray one in a larger size?\" -> \"I'll go with that one.\"",
+      "basis": "提案された「明るいグレーの大きいサイズ」に賛成",
+      "trap": "冒頭の「小さいダークグレー③」はサイズ感と色の両面で見送り",
+      "vocab": "snug（ややきつい） / lighter / larger / go with（〜を選ぶ）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q04",
+    "question_number": 4,
+    "theme": "レストランの席とメニュー",
+    "format_tag": "対話選択・4択",
+    "image_path": "input/listening/images/q04.jpg",
+    "question_en": "Where will the woman sit and what will she order?",
+    "question_ja": "女性の席と注文する料理はどれですか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！音声を聞いて、1番から4番から選んでね。",
+    "dialogue": [
+      {"speaker": "Man", "text": "Good afternoon. Would you prefer to sit inside or out on the terrace?"},
+      {"speaker": "Woman", "text": "It's nice and sunny today, so let's sit outside."},
+      {"speaker": "Man", "text": "Sure thing. Have you picked a dish yet? Our pasta is a customer favorite today."},
+      {"speaker": "Woman", "text": "It looks tempting, though I'm really craving something spicy today. I'll order the curry instead."},
+      {"speaker": "Question", "text": "Question. Where will the woman sit and what will she order?"}
+    ],
+    "answer": 4,
+    "answer_label_ja": "外のテラス席・カレーライス",
+    "reveal_ja": "正解は、4番！外のテラス席でカレーを注文します。",
+    "explanation_ja": "晴れているので外に座り、店員おすすめのパスタは逆接のゾウで断ってカレーを選びました。",
+    "explanation_card": {
+      "key_quote": "\"...let's sit outside.\" / \"...craving something spicy. I'll order the curry instead.\"",
+      "basis": "「外のテラス席」と「カレー」の組み合わせで④が正解",
+      "trap": "店員が勧めた「パスタ」は though 以下でやんわり断っている",
+      "vocab": "tempting（魅力的だ） / crave（無性に欲する） / instead（代わりに）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q05",
+    "question_number": 5,
+    "theme": "リビングの模様替え",
+    "format_tag": "発話選択・4択",
+    "image_path": "input/listening/images/q05.jpg",
+    "question_en": "Which picture best matches the talk?",
+    "question_ja": "話の内容と最もよく合っているものはどれですか？",
+    "hook_ja": "共通テスト・リスニング！英語を聞いて、正しいイラストを1つ選んでね。",
+    "dialogue": [
+      {"speaker": "Woman", "text": "I did some rearranging in my living room this morning. To get a better view from the couch, I shifted the TV from the left wall to the right wall. As for the potted plant, it had gotten too tall for that spot, so I moved it outside onto the balcony."}
+    ],
+    "answer": 4,
+    "answer_label_ja": "観葉植物なし・テレビ右側",
+    "reveal_ja": "正解は、4番！テレビが右、観葉植物なしです。",
+    "explanation_ja": "テレビは左から右の壁へ移し、観葉植物はバルコニーへ出したので部屋から消えています。",
+    "explanation_card": {
+      "key_quote": "\"...shifted the TV from the left wall to the right wall.\" / \"...moved it outside onto the balcony.\"",
+      "basis": "テレビは「右の壁」へ移動、観葉植物は「外へ出した」",
+      "trap": "「左の壁」「観葉植物」は移動前・部屋の外へ出たものを指す",
+      "vocab": "rearranging（模様替え） / shift（移す） / as for（〜に関しては）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q06",
+    "question_number": 6,
+    "theme": "駅での混雑状況",
+    "format_tag": "発話選択・4択",
+    "image_path": "input/listening/images/q06.jpg",
+    "question_en": "Which picture best matches the talk?",
+    "question_ja": "話の内容と最もよく合っているものはどれですか？",
+    "hook_ja": "共通テスト・リスニング！英語を聞いて、正しいイラストを1つ選んでね。",
+    "dialogue": [
+      {"speaker": "Man", "text": "When I passed through the ticket gates this morning, the area was surprisingly quiet with almost nobody around. Once I headed up to the platform, though, I found a huge crowd waiting because of a signal delay."}
+    ],
+    "answer": 3,
+    "answer_label_ja": "混雑している駅のホーム",
+    "reveal_ja": "正解は、3番！混雑している駅のホームです。",
+    "explanation_ja": "改札は空いていましたが、ゾウ以下でホームへ行くと信号遅延で大混雑していたと展開します。",
+    "explanation_card": {
+      "key_quote": "\"Once I headed up to the platform, though, I found a huge crowd waiting...\"",
+      "basis": "最終的に向かった「ホームで大勢が待っている状況」が③",
+      "trap": "「ほとんど人がいなかった」のは改札付近の話（②）",
+      "vocab": "pass through（通り抜ける） / almost nobody / signal delay（信号の遅れ）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q07",
+    "question_number": 7,
+    "theme": "制限時間と机の上",
+    "format_tag": "発話選択・4択",
+    "image_path": "input/listening/images/q07.jpg",
+    "question_en": "Which picture best matches the talk?",
+    "question_ja": "話の内容と最もよく合っているものはどれですか？",
+    "hook_ja": "共通テスト・リスニング！英語を聞いて、正しいイラストを1つ選んでね。",
+    "dialogue": [
+      {"speaker": "Woman", "text": "I sat down with an open notebook and a pen, hoping to finish my draft before the sand ran out. However, I got distracted, and by the time I looked up, all the sand had settled at the bottom while the notebook was still empty."}
+    ],
+    "answer": 1,
+    "answer_label_ja": "砂が落ち切った砂時計・ノートとペン",
+    "reveal_ja": "正解は、1番！砂が下に落ち切り、ノートは白紙です。",
+    "explanation_ja": "机の上は開いたノートとペン。砂が落ち切る前に終わらせるつもりが、気を取られて全部落ち切っています。",
+    "explanation_card": {
+      "key_quote": "\"...all the sand had settled at the bottom while the notebook was still empty.\"",
+      "basis": "「開いたノートとペン」があり、砂時計の砂が底に落ち切っている",
+      "trap": "「落ち切る前に終えようとした」は目標で、実際は時間切れ（③ではない）",
+      "vocab": "distracted（気を取られて） / settle at the bottom（底に溜まる）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q08",
+    "question_number": 8,
+    "theme": "ボクシングのトレーニング",
+    "format_tag": "対話選択・4択",
+    "image_path": "input/listening/images/q08.jpg",
+    "question_en": "Which movie scene are the speakers talking about?",
+    "question_ja": "二人が話題にしている映画のシーンはどれですか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！音声を聞いて、1番から4番から選んでね。",
+    "dialogue": [
+      {"speaker": "Woman", "text": "Have you watched that classic boxing film? My favorite scene is from his training montage."},
+      {"speaker": "Man", "text": "Do you mean when he's hitting a heavy bag in the gym?"},
+      {"speaker": "Woman", "text": "No, not the gym bag—the one in the cold meat locker! He has boxing gloves on and is punching a large piece of hanging meat."},
+      {"speaker": "Man", "text": "Oh, right! That scene really sticks in your mind."},
+      {"speaker": "Question", "text": "Question. Which movie scene are the speakers talking about?"}
+    ],
+    "answer": 3,
+    "answer_label_ja": "グローブを着けて吊るされた肉を打つ",
+    "reveal_ja": "正解は、3番！グローブを着けて肉を打つシーンです。",
+    "explanation_ja": "ジムのサンドバッグは否定され、ボクシンググローブを着けて吊るされた大きな肉を打つ3番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"He has boxing gloves on and is punching a large piece of hanging meat.\"",
+      "basis": "「ボクシンググローブ」＋「吊るされた大きな肉」の③が正解",
+      "trap": "男性が挙げた「ジムのサンドバッグ（①②）」は否定される",
+      "vocab": "montage（一連の場面） / meat locker（食肉保管室） / stick in one's mind"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q09",
+    "question_number": 9,
+    "theme": "朝の階段ランニング",
+    "format_tag": "発話選択・4択",
+    "image_path": "input/listening/images/q09.jpg",
+    "question_en": "Which picture best matches the talk?",
+    "question_ja": "話の内容と最もよく合っているものはどれですか？",
+    "hook_ja": "共通テスト・リスニング！英語を聞いて、正しいイラストを1つ選んでね。",
+    "dialogue": [
+      {"speaker": "Man", "text": "Even though it was chilly this morning, I put on my knit hat and ran straight up the park stairs. I figured I'd be too winded to do anything at the top, yet I felt so energized that I threw both arms up in celebration."}
+    ],
+    "answer": 1,
+    "answer_label_ja": "ニット帽あり・両腕を上げてガッツポーズ",
+    "reveal_ja": "正解は、1番！ニット帽で両腕を上げています。",
+    "explanation_ja": "息切れして動けないと思ったのは事前の予想。イェット以下で、元気が出て両腕を突き上げた1番に反転します。",
+    "explanation_card": {
+      "key_quote": "\"...put on my knit hat...\" / \"...yet I felt so energized that I threw both arms up.\"",
+      "basis": "「ニット帽」をかぶり、頂上で「両腕を上げている」①が正解",
+      "trap": "「息が上がると思った（too winded）」は事前予想で、yet 以下で反転",
+      "vocab": "chilly（肌寒い） / winded（息切れした） / in celebration（祝って）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q10",
+    "question_number": 10,
+    "theme": "フィギュアスケートの衣装とポーズ",
+    "format_tag": "対話選択・4択",
+    "image_path": "input/listening/images/q10.jpg",
+    "question_en": "Which shows the skater's final choice?",
+    "question_ja": "スケーターが最終的に選んだのはどれですか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！音声を聞いて、1番から4番から選んでね。",
+    "dialogue": [
+      {"speaker": "Man", "text": "Are you wearing the plain dark costume for Saturday's competition?"},
+      {"speaker": "Woman", "text": "That was my first plan, but my coach pointed out that the lighter patterned one shows up much more clearly from the stands."},
+      {"speaker": "Man", "text": "True. And are you keeping the final pose with your arms spread wide?"},
+      {"speaker": "Woman", "text": "Actually, I switched to standing tall with my arms folded across my chest."},
+      {"speaker": "Question", "text": "Question. Which picture shows the skater's final choice for the competition?"}
+    ],
+    "answer": 2,
+    "answer_label_ja": "明るい柄入り衣装・胸の前で腕を組む",
+    "reveal_ja": "正解は、2番！明るい柄入り衣装で腕を組むポーズです。",
+    "explanation_ja": "無地の暗い衣装も、腕を広げるポーズも当初案。明るい柄入り衣装と、胸の前で腕を組む2番へ変更しています。",
+    "explanation_card": {
+      "key_quote": "\"...the lighter patterned one...\" / \"...standing tall with my arms folded across my chest.\"",
+      "basis": "「明るい柄入り衣装」＋「胸の前で腕を組んで立つ」②が正解",
+      "trap": "「無地の暗い衣装」「腕を広げるポーズ」はどちらも変更前の案",
+      "vocab": "point out（指摘する） / show up（はっきり見える） / fold one's arms"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q11",
+    "question_number": 11,
+    "theme": "宇宙船VR体験の感想",
+    "format_tag": "対話選択・4択",
+    "image_path": "input/listening/images/q11.jpg",
+    "question_en": "Which matches the woman's favorite VR moment?",
+    "question_ja": "女性が一番気に入ったVRの場面はどれですか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！音声を聞いて、1番から4番から選んでね。",
+    "dialogue": [
+      {"speaker": "Man", "text": "How was the space exhibit's VR experience?"},
+      {"speaker": "Woman", "text": "Really neat! At the start, I was standing on the deck looking at floating rocks, which was fun enough."},
+      {"speaker": "Man", "text": "So that was your favorite part?"},
+      {"speaker": "Woman", "text": "Not quite—my favorite moment happened later when weightlessness kicked in. I floated right up in front of a huge ringed planet!"},
+      {"speaker": "Question", "text": "Question. Which picture matches the woman's favorite moment in the VR exhibit?"}
+    ],
+    "answer": 1,
+    "answer_label_ja": "無重力で浮遊・環のある巨大な惑星",
+    "reveal_ja": "正解は、1番！環のある惑星の前で浮かぶ場面です。",
+    "explanation_ja": "床に立って岩を見るのは最初の体験。一番のお気に入りは無重力になって環のある惑星の前に浮かんだ1番です。",
+    "explanation_card": {
+      "key_quote": "\"...when weightlessness kicked in. I floated right up in front of a huge ringed planet!\"",
+      "basis": "無重力で浮かび「環のある巨大な惑星」の前にいる①が正解",
+      "trap": "「床に立って浮かぶ岩を見る④」は冒頭の体験で一番ではない",
+      "vocab": "weightlessness（無重力） / kick in（効き始める） / ringed planet"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q12",
+    "question_number": 12,
+    "theme": "掃除の手順（次の行動）",
+    "format_tag": "場面選択・4択",
+    "image_path": "input/listening/images/q12.jpg",
+    "question_en": "What will the man do next?",
+    "question_ja": "男性は次に何をしますか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！男性が次にする行動を1つ選んでね。",
+    "dialogue": [
+      {"speaker": "Woman", "text": "Thanks for helping out with the cleaning today. Did you already sweep the floor?"},
+      {"speaker": "Man", "text": "Yeah, I just put the broom away, and I already opened the window earlier to air the room out. Should I carry the trash bag out now?"},
+      {"speaker": "Woman", "text": "Actually, pickup isn't until tomorrow morning. Could you wipe the window first? There's a cloth and bucket right below it."},
+      {"speaker": "Man", "text": "Got it. I'll do that right now."},
+      {"speaker": "Question", "text": "Question. What will the man do next?"}
+    ],
+    "answer": 2,
+    "answer_label_ja": "雑巾とバケツで窓を拭く",
+    "reveal_ja": "正解は、2番！これから窓ガラスを拭きます。",
+    "explanation_ja": "床掃きと窓開けは完了済み、ゴミ出しは明日の朝。先に窓を拭いて、と頼まれてすぐやるので2番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"Could you wipe the window first? There's a cloth and bucket right below it.\"",
+      "basis": "これから「窓を拭く（wipe the window first）」作業に入る②が正解",
+      "trap": "床掃き③と窓開け①は完了済み、ゴミ出し④は明日の朝",
+      "vocab": "air out（換気する） / pickup（回収） / right below（すぐ下に）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q13",
+    "question_number": 13,
+    "theme": "公園の時計台での待ち合わせ",
+    "format_tag": "場面選択・4択",
+    "image_path": "input/listening/images/q13.jpg",
+    "question_en": "Which picture shows what happened at three o'clock?",
+    "question_ja": "3時に起きたことを表しているのはどれですか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！時計の針にも注目して選んでね。",
+    "dialogue": [
+      {"speaker": "Woman", "text": "Did you end up meeting Ken at the park yesterday?"},
+      {"speaker": "Man", "text": "I did, though it took longer than expected. I arrived at two and sat on the bench, nearly leaving my bag behind!"},
+      {"speaker": "Woman", "text": "Oh, really? When did he finally get there?"},
+      {"speaker": "Man", "text": "His bus hit heavy traffic, so we didn't meet up and start walking together until three."},
+      {"speaker": "Question", "text": "Question. Which picture shows what happened at three o'clock?"}
+    ],
+    "answer": 4,
+    "answer_label_ja": "3時に友人と合流して一緒に歩く",
+    "reveal_ja": "正解は、4番！3時に合流して一緒に歩いています。",
+    "explanation_ja": "2時にベンチで待ってバッグを忘れかけたのは1番と3番。3時に合流して一緒に歩き始めた4番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"...so we didn't meet up and start walking together until three.\"",
+      "basis": "時計が3時を指し、二人で歩き始めている④が正解",
+      "trap": "2時の出来事（①③）や4時（②）と混同せず「3時」に絞る",
+      "vocab": "leave behind（置き忘れる） / hit heavy traffic / meet up（合流する）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q14",
+    "question_number": 14,
+    "theme": "ハイキングと紛失の気づき",
+    "format_tag": "場面選択・4択",
+    "image_path": "input/listening/images/q14.jpg",
+    "question_en": "When did the man realize his map was missing?",
+    "question_ja": "男性が地図がないことに気づいたのはどの場面ですか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！気づいた瞬間の場面を選んでね。",
+    "dialogue": [
+      {"speaker": "Woman", "text": "Hey, could I borrow the trail map you took on your hike?"},
+      {"speaker": "Man", "text": "Sorry, I can't find it anywhere. I'm sure I packed it in my backpack before heading out."},
+      {"speaker": "Woman", "text": "Did you leave it behind when you bought drinks at the shop, or at the park?"},
+      {"speaker": "Man", "text": "Maybe on the bench at lunch. Still, I didn't realize it was missing until I got home and started taking things out of my bag."},
+      {"speaker": "Question", "text": "Question. Which picture shows when the man realized his map was missing?"}
+    ],
+    "answer": 4,
+    "answer_label_ja": "帰宅してバッグから荷物を出したとき",
+    "reveal_ja": "正解は、4番！帰宅して荷物を出し始めたときです。",
+    "explanation_ja": "お店やベンチは落としたかもしれない推測。気づいたのは家に帰って荷物を出し始めた4番の場面です。",
+    "explanation_card": {
+      "key_quote": "\"...didn't realize it was missing until I got home and started taking things out...\"",
+      "basis": "「帰宅してバッグから荷物を出し始めるまで気づかなかった」→④",
+      "trap": "お店②やベンチ③は「落としたかもしれない場所」で気づいた時点ではない",
+      "vocab": "trail map / head out（出かける） / not ... until（〜して初めて…）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  }
+]

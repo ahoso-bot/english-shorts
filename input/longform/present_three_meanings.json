@@ -1,0 +1,265 @@
+{
+  "mode": "lecture",
+  "title": "「present＝贈り物」で止まるな！入試で差がつく present の3つの意味",
+  "subtitle": "5秒チャレンジ×3問｜「現在」「存在している」「提示する」を品詞と位置で一発判別",
+  "level": "standard",
+  "thumbnail_headline": "「present＝贈り物」で止まるな！",
+  "thumbnail_sub": "品詞と位置で見抜く「現在・存在している・提示する」の3用法",
+  "thumbnail_sample_en": "the present / is present / presents the results",
+  "intro_narration": "問①。文中の present、贈り物以外の意味がすぐ浮かびますか？",
+  "sections": [
+    {
+      "chapter_title": "問①：名詞の present「現在」",
+      "chapter_subtitle": "「贈り物」ではない！the present と at present の使い分け",
+      "chapter_narration": "問①に挑戦しましょう。",
+      "slides": [
+        {
+          "layout": "question",
+          "badge": "問① / 5秒チャレンジ",
+          "sentence": "Some people drift away from the present by desiring something better than what exists here and now.",
+          "english_audio": "Some people drift away from the present by desiring something better than what exists here and now.",
+          "sub_text": "from the present の present をどう訳す？",
+          "skip_shorts": true
+        },
+        {
+          "layout": "countdown",
+          "badge": "問① / THINK TIME (5s)",
+          "fixed_duration": 5.0,
+          "sfx": "timer_5s",
+          "sentence": "Some people drift away from the present by desiring something better than what exists here and now.",
+          "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+          "skip_shorts": true
+        },
+        {
+          "layout": "answer",
+          "badge": "問① / 解答",
+          "stamp": "present ＝ 現在",
+          "sentence": "Some people drift away from the present by desiring something better than what exists here and now.",
+          "translation": "今ここに存在するものよりもっと良い何かを望むことで、現在から気持ちが離れていく人もいる。",
+          "core_phrase": "the present",
+          "core_meaning": "現在（名詞）",
+          "sub_text": "here and now（今ここに）との対比で「現在」がくっきり見える",
+          "narration": "答えは「現在」です。今ここに存在するものよりもっと良い何かを望むことで、現在から気持ちが離れていく人もいる、となります。"
+        },
+        {
+          "layout": "concept",
+          "badge": "問① / POINT",
+          "title": "名詞の present は「贈り物」だけでなく「現在」",
+          "bullets": [
+            "「現在」の意味では原則 the がつく（例：the present / in the present）",
+            "ただし熟語 at present（現在）では普通 the をつけない",
+            "発音は前にアクセント（プレズント）で「贈り物」と同じ"
+          ],
+          "callout": "基本は the present ／ 熟語は冠詞なしの at present ＝「現在」",
+          "narration": "名詞の present には「贈り物」だけでなく「現在」という意味があります。普通は例文のように the がつきますが、at present で「現在」と言うときは the がつかない点もセットで押さえましょう。"
+        }
+      ]
+    },
+    {
+      "chapter_title": "問②：形容詞の present「存在している」",
+      "chapter_subtitle": "「出席している」が盲点に！置く位置で意味が切り替わる",
+      "chapter_narration": "続いて問②です。今度は be動詞の後ろに置かれた形容詞の present に注目して聴いてみてください。",
+      "slides": [
+        {
+          "layout": "question",
+          "badge": "問② / 5秒チャレンジ",
+          "sentence": "We know that creativity is present in early childhood.",
+          "english_audio": "We know that creativity is present in early childhood.",
+          "sub_text": "creativity is present の present はどう訳す？",
+          "skip_shorts": true
+        },
+        {
+          "layout": "countdown",
+          "badge": "問② / THINK TIME (5s)",
+          "fixed_duration": 5.0,
+          "sfx": "timer_5s",
+          "sentence": "We know that creativity is present in early childhood.",
+          "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+          "skip_shorts": true
+        },
+        {
+          "layout": "answer",
+          "badge": "問② / 解答",
+          "stamp": "present ＝ 存在している",
+          "sentence": "We know that creativity is present in early childhood.",
+          "translation": "私たちは、創造性が幼児期には存在することを知っている。",
+          "core_phrase": "is present",
+          "core_meaning": "存在している（形容詞・叙述用法）",
+          "sub_text": "和訳問題では「出席している」より「存在している」が圧倒的に頻出",
+          "narration": "答えは「存在している」です。私たちは、創造性が幼児期には存在することを知っている、と訳せばバッチリです。"
+        },
+        {
+          "layout": "comparison",
+          "badge": "問② / POINT",
+          "title": "形容詞の present：置く位置で意味がガラッと変わる",
+          "left_title": "限定用法（名詞の前）",
+          "left_lines": [
+            "意味：「現在の」",
+            "例：the present moment",
+            "（今・現在のこの瞬間）",
+            "名詞の直前に置かれる"
+          ],
+          "right_title": "叙述用法（Cの位置・名詞の後）",
+          "right_lines": [
+            "意味：「出席している」「存在している」",
+            "例：creativity is present",
+            "（創造性が存在している）",
+            "和訳入試は「存在している」が超頻出！"
+          ],
+          "narration": "形容詞の present は置く位置で意味が変わります。名詞の前の限定用法なら「現在の」。補語の位置や名詞の後ろの叙述用法なら「出席している」「存在している」です。和訳問題では「存在している」が圧倒的に多く狙われます。"
+        }
+      ]
+    },
+    {
+      "chapter_title": "問③：動詞の present「を提示する・を示す」",
+      "chapter_subtitle": "「与える」だけじゃない！頻出語法と第4文型NGのルール",
+      "chapter_narration": "最後の問③です。今度は動詞の presents に注目して、音声を聴いてみてください。",
+      "slides": [
+        {
+          "layout": "question",
+          "badge": "問③ / 5秒チャレンジ",
+          "sentence": "The report presents the results in visual form so that readers can grasp the issue more readily.",
+          "english_audio": "The report presents the results in visual form so that readers can grasp the issue more readily.",
+          "sub_text": "presents the results の意味は何？",
+          "skip_shorts": true
+        },
+        {
+          "layout": "countdown",
+          "badge": "問③ / THINK TIME (5s)",
+          "fixed_duration": 5.0,
+          "sfx": "timer_5s",
+          "sentence": "The report presents the results in visual form so that readers can grasp the issue more readily.",
+          "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+          "skip_shorts": true
+        },
+        {
+          "layout": "answer",
+          "badge": "問③ / 解答",
+          "stamp": "presents ＝ を提示する",
+          "sentence": "The report presents the results in visual form so that readers can grasp the issue more readily.",
+          "translation": "その報告書は、読者がその問題をより容易に理解できるよう、結果を視覚的な形で提示している。",
+          "core_phrase": "presents the results",
+          "core_meaning": "結果を提示する・示す（動詞）",
+          "sub_text": "動詞の present はアクセントが後ろ（プリゼント）に変わる",
+          "narration": "答えは「を提示する」です。その報告書は、読者がその問題をより容易に理解できるよう、結果を視覚的な形で提示している、となります。"
+        },
+        {
+          "layout": "concept",
+          "badge": "問③ / POINT",
+          "title": "動詞の present：入試で狙われる「提示する」と重要語法",
+          "bullets": [
+            "「与える」だけでなく「を提示する・を示す」が長文・和訳で頻出",
+            "present A as B ＝「AをBとして描く・AをBのように見せる」",
+            "「与える」は第4文型（SVOO）NG！ → present A with B ／ present B to A"
+          ],
+          "callout": "動詞は「提示する・示す」＋ present A as B ／ present A with B",
+          "narration": "動詞の present は「を提示する・を示す」が頻出です。さらに present A as B で「AをBとして描く」。「与える」の意味では第4文型を使わず、present A with B か present B to A の形をとることも必ず押さえましょう。"
+        }
+      ]
+    }
+  ],
+  "summary_items": [
+    {
+      "label": "問①",
+      "phrase": "the present / at present（名詞）",
+      "meaning": "現在（基本は the がつくが、at present は無冠詞）"
+    },
+    {
+      "label": "問②",
+      "phrase": "be present（形容詞・叙述用法）",
+      "meaning": "存在している・出席している（名詞の前なら「現在の」）"
+    },
+    {
+      "label": "問③",
+      "phrase": "present O / present A as B（動詞）",
+      "meaning": "を提示する・示す／AをBとして描く（与えるは A with B）"
+    }
+  ],
+  "outro_narration": "お疲れさまでした。present の3つの重要用法、品詞と位置で見分けられるようになりましたか？3問中何問できたか、ぜひコメント欄で教えてください。高評価とチャンネル登録もよろしくお願いします。",
+  "shorts_clips": [
+    {
+      "sentence": "Some people drift away from the present by desiring something better than what exists here and now.",
+      "level": "standard",
+      "question_format": "idiom_trap",
+      "natural_translation": "今ここに存在するものよりもっと良い何かを望むことで、現在から気持ちが離れていく人もいる。",
+      "grammar_summary": "名詞の present は「贈り物」だけでなく「現在」。基本は the present、熟語は無冠詞で at present。",
+      "core_phrase": "the present",
+      "core_meaning": "現在（名詞）",
+      "key_points": [
+        "名詞の present ＝「現在」（贈り物だけではない）",
+        "通常は the present だが、at present は無冠詞"
+      ],
+      "explanations": [
+        {
+          "badge": "POINT 01",
+          "stamp": "贈り物じゃない！",
+          "focus_phrase": "from the present",
+          "main_lines": [
+            ["the present ＝「現在」", "yellow"],
+            ["熟語 at present は the なし", "white"]
+          ],
+          "sub_text": "here and now との対比で「現在」と見抜く",
+          "narration": "名詞のpresentは「現在」の意味も頻出。基本はtheがつきますが、at presentはtheなしです。",
+          "reveal_effect": "frosted_glass",
+          "camera_motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "sentence": "We know that creativity is present in early childhood.",
+      "level": "standard",
+      "question_format": "grammar_nuance",
+      "natural_translation": "私たちは、創造性が幼児期には存在することを知っている。",
+      "grammar_summary": "形容詞の present は位置で意味が変わる。限定用法は「現在の」、叙述用法は「出席している・存在している」。",
+      "core_phrase": "is present",
+      "core_meaning": "存在している（形容詞・叙述用法）",
+      "key_points": [
+        "名詞の前（限定用法）＝「現在の」",
+        "Cの位置（叙述用法）＝「存在している・出席している」"
+      ],
+      "explanations": [
+        {
+          "badge": "POINT 01",
+          "stamp": "盲点となる意味",
+          "focus_phrase": "is present",
+          "main_lines": [
+            ["名詞の前 →「現在の」", "white"],
+            ["beの後ろ →「存在している」", "yellow"]
+          ],
+          "sub_text": "和訳入試では「出席」より「存在」が圧倒的に頻出",
+          "narration": "beの後ろの叙述用法は「存在している」が和訳の盲点。名詞の前の「現在の」と区別しましょう。",
+          "reveal_effect": "frosted_glass",
+          "camera_motion": "zoom_in"
+        }
+      ]
+    },
+    {
+      "sentence": "The report presents the results in visual form so that readers can grasp the issue more readily.",
+      "level": "standard",
+      "question_format": "grammar_nuance",
+      "natural_translation": "その報告書は、読者がその問題をより容易に理解できるよう、結果を視覚的な形で提示している。",
+      "grammar_summary": "動詞の present は「を提示する・を示す」。present A as B（AをBとして描く）、present A with B（SVOO不可）。",
+      "core_phrase": "presents the results",
+      "core_meaning": "結果を提示する・示す（動詞）",
+      "key_points": [
+        "動詞の present ＝「を提示する・を示す」",
+        "present A as B「AをBとして描く」／SVOOは不可"
+      ],
+      "explanations": [
+        {
+          "badge": "POINT 01",
+          "stamp": "「与える」じゃない",
+          "focus_phrase": "presents the results",
+          "main_lines": [
+            ["動詞 present ＝「提示する・示す」", "yellow"],
+            ["A as B「描く」/ A with B「与える」", "white"]
+          ],
+          "sub_text": "「与える」でも第4文型（SVOO）は原則NG",
+          "narration": "動詞のpresentは「を提示する・示す」が頻出。present A as Bで「描く」も要暗記です。",
+          "reveal_effect": "frosted_glass",
+          "camera_motion": "zoom_in"
+        }
+      ]
+    }
+  ]
+}

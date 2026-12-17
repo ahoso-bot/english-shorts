@@ -1,0 +1,2768 @@
+[
+  {
+    "sentence": "She (s_______) (_______) the diamond ring.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 0,
+    "choices": [
+      "1. showed / up",
+      "2. showed / off",
+      "3. showed / out",
+      "4. showed / around"
+    ],
+    "answer_label": "2. showed / off",
+    "english_audio_override": "She ... the diamond ring.",
+    "display_chunks": [
+      [
+        "She (s_______) (_______)",
+        "yellow"
+      ],
+      [
+        "the diamond ring.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "彼女はダイヤモンドの指輪を見せびらかした。",
+    "literal_translation": "彼女はそのダイヤモンドの指輪を自慢して見せた。",
+    "translation_lines": [
+      [
+        "正解：2. showed / off",
+        "yellow"
+      ],
+      [
+        "彼女はダイヤモンドの指輪を",
+        "white"
+      ],
+      [
+        "見せびらかした。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "show off 〜（〜を見せびらかす）",
+    "answer_focus_phrase": "the diamond ring",
+    "answer_narration": "正解は2番の showed off。彼女はダイヤモンドの指輪を見せびらかした、となります。",
+    "grammar_summary": "show off は「〜を見せびらかす・自慢する」という意味の重要群動詞。show up（現れる）との混同に注意。",
+    "core_phrase": "show off 〜",
+    "core_meaning": "〜を見せびらかす",
+    "key_points": [
+      "show off ＋ 名詞：〜を見せびらかす・自慢する",
+      "show up：姿を見せる・現れる（自動詞）",
+      "show 人 around：〜を案内する"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / IDIOM",
+        "stamp": "自慢して見せる",
+        "focus_phrase": "the diamond ring",
+        "main_lines": [
+          [
+            "指輪を「見せびらかす」",
+            "white"
+          ],
+          [
+            "show off ＋ 名詞",
+            "yellow"
+          ],
+          [
+            "＝ 〜を見せびらかす",
+            "cyan"
+          ]
+        ],
+        "sub_text": "off には「はっきり際立たせる」ニュアンス",
+        "narration": "指輪を見せびらかすには、自慢して見せるという意味の show off を使います。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "show up との違い",
+        "focus_phrase": "She",
+        "main_lines": [
+          [
+            "× show up the ring",
+            "strike"
+          ],
+          [
+            "show up ＝ 現れる",
+            "yellow"
+          ],
+          [
+            "show around ＝ 案内する",
+            "cyan"
+          ]
+        ],
+        "sub_text": "show up は自動詞で「姿を現す」",
+        "narration": "show up は「現れる」の意味なので不可。off と up の違いを整理しましょう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DISTINCTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "show off 〜 ＝ を見せびらかす",
+        "yellow"
+      ],
+      [
+        "show up ＝ 現れる",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "見せびらかすは show off、現れるは show up。保存して復習しよう。"
+  },
+  {
+    "sentence": "I wish he would try and be a little more (   ).",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 1,
+    "choices": [
+      "1. consider",
+      "2. considerable",
+      "3. considerate",
+      "4. considering"
+    ],
+    "answer_label": "3. considerate",
+    "english_audio_override": "I wish he would try and be a little more ... .",
+    "display_chunks": [
+      [
+        "I wish he would try",
+        "white"
+      ],
+      [
+        "and be a little more (   ).",
+        "yellow"
+      ]
+    ],
+    "natural_translation": "彼がもう少し思いやりを持とうとしてくれればいいのに。",
+    "literal_translation": "私は彼がもう少し思いやりのある人になろうとしてくれたらよいのにと願う。",
+    "translation_lines": [
+      [
+        "正解：3. considerate",
+        "yellow"
+      ],
+      [
+        "彼がもう少し思いやりを",
+        "white"
+      ],
+      [
+        "持ってくれればいいのに。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "considerate（思いやりのある）",
+    "answer_focus_phrase": "be a little more",
+    "answer_narration": "正解は3番の considerate。彼がもう少し思いやりを持ってくれればいいのに、となります。",
+    "grammar_summary": "considerate（思いやりのある）と considerable（かなりの）の頻出紛らわしい形容詞の使い分け問題。",
+    "core_phrase": "be considerate",
+    "core_meaning": "思いやりがある",
+    "key_points": [
+      "considerate：思いやりのある（人の性質に使う）",
+      "considerable：かなりの・相当な（量・程度に使う）",
+      "considering 〜：〜を考慮すると（前置詞・接続詞）"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / VOCAB",
+        "stamp": "人の性質を表す",
+        "focus_phrase": "he would try",
+        "main_lines": [
+          [
+            "主語は人（he）の性格",
+            "white"
+          ],
+          [
+            "considerate ＝ 思いやりのある",
+            "yellow"
+          ],
+          [
+            "be considerate of 〜 も頻出",
+            "cyan"
+          ]
+        ],
+        "sub_text": "人に対して使うのは considerate",
+        "narration": "主語が人で、もう少し思いやりを持ってほしい文脈なので considerate を選びます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCAB",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "-able との違い",
+        "focus_phrase": "more",
+        "main_lines": [
+          [
+            "× be more considerable",
+            "strike"
+          ],
+          [
+            "considerable ＝ かなりの",
+            "yellow"
+          ],
+          [
+            "例：a considerable amount",
+            "cyan"
+          ]
+        ],
+        "sub_text": "considerable は量や金額・程度に使う",
+        "narration": "considerable は「かなりの」という意味で量や程度に使います。混同に注意しましょう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DISTINCTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "considerate ＝ 思いやりのある",
+        "yellow"
+      ],
+      [
+        "considerable ＝ かなりの",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "思いやりは considerate、かなりのは considerable。いいねと保存で定着させよう。"
+  },
+  {
+    "sentence": "Our coach is (   ) and often comes up with new plans.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 2,
+    "choices": [
+      "1. imagined",
+      "2. imaginative",
+      "3. imaginary",
+      "4. imaginable"
+    ],
+    "answer_label": "2. imaginative",
+    "english_audio_override": "Our coach is ... and often comes up with new plans.",
+    "display_chunks": [
+      [
+        "Our coach is (   )",
+        "yellow"
+      ],
+      [
+        "and often comes up with",
+        "white"
+      ],
+      [
+        "new plans.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "私たちのコーチは想像力に富んでいて、よく新しい計画を思いつく。",
+    "literal_translation": "私たちのコーチは想像力豊かで、しばしば新しい計画を思いつく。",
+    "translation_lines": [
+      [
+        "正解：2. imaginative",
+        "yellow"
+      ],
+      [
+        "コーチは想像力に富んでいて",
+        "white"
+      ],
+      [
+        "よく新しい計画を思いつく。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "imaginative（想像力に富んだ）",
+    "answer_focus_phrase": "comes up with new plans",
+    "answer_narration": "正解は2番の imaginative。コーチは想像力に富んでいてよく新計画を思いつく、となります。",
+    "grammar_summary": "imagine 派生の形容詞3兄弟（imaginative / imaginary / imaginable）の超定番区別問題。",
+    "core_phrase": "imaginative",
+    "core_meaning": "想像力に富んだ",
+    "key_points": [
+      "imaginative：想像力に富んだ（人・作品に使う）",
+      "imaginary：想像上の・架空の（実在しないもの）",
+      "imaginable：想像できる限りの（最上級と相性◎）"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / VOCAB",
+        "stamp": "-ative は能力",
+        "focus_phrase": "Our coach",
+        "main_lines": [
+          [
+            "新しい計画を思いつく人",
+            "white"
+          ],
+          [
+            "imaginative ＝ 想像力に富んだ",
+            "yellow"
+          ],
+          [
+            "creative に近いプラスの意味",
+            "cyan"
+          ]
+        ],
+        "sub_text": "人の「想像力の豊かさ」には imaginative",
+        "narration": "新しい計画を次々思いつく人の性質を表すので、想像力に富んだ imaginative が正解です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCAB",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "3兄弟を整理",
+        "focus_phrase": "is",
+        "main_lines": [
+          [
+            "× Our coach is imaginary",
+            "strike"
+          ],
+          [
+            "imaginary ＝ 架空の・想像上の",
+            "yellow"
+          ],
+          [
+            "imaginable ＝ 想像し得る",
+            "cyan"
+          ]
+        ],
+        "sub_text": "imaginary coach だと「架空のコーチ」になる",
+        "narration": "imaginary は「架空の」、imaginable は「想像し得る」の意味。3つセットで覚えましょう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DISTINCTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "imaginative ＝ 想像力に富んだ",
+        "yellow"
+      ],
+      [
+        "imaginary ＝ 架空の・想像上の",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "想像力豊かなのは imaginative、架空なのは imaginary。保存して復習してね。"
+  },
+  {
+    "sentence": "Ants are (   ) insects.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 3,
+    "choices": [
+      "1. industrious",
+      "2. industrial",
+      "3. technical",
+      "4. technological"
+    ],
+    "answer_label": "1. industrious",
+    "english_audio_override": "Ants are ... insects.",
+    "display_chunks": [
+      [
+        "Ants are (   )",
+        "yellow"
+      ],
+      [
+        "insects.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "アリは勤勉な昆虫だ。",
+    "literal_translation": "アリは働き者の昆虫である。",
+    "translation_lines": [
+      [
+        "正解：1. industrious",
+        "yellow"
+      ],
+      [
+        "アリは勤勉な昆虫だ。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "industrious（勤勉な＝hard-working）",
+    "answer_focus_phrase": "Ants",
+    "answer_narration": "正解は1番の industrious。アリは勤勉な昆虫だ、となります。",
+    "grammar_summary": "industrious（勤勉な）と industrial（産業の・工業の）の使い分けは大学入試の超頻出ポイント。",
+    "core_phrase": "industrious",
+    "core_meaning": "勤勉な・よく働く",
+    "key_points": [
+      "industrious：勤勉な・働き者の（＝hard-working）",
+      "industrial：産業の・工業の（例：Industrial Revolution）",
+      "industry には「産業」と「勤勉」の2つの意味がある"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / VOCAB",
+        "stamp": "勤勉な＝働き者",
+        "focus_phrase": "Ants",
+        "main_lines": [
+          [
+            "アリ＝よく働く昆虫",
+            "white"
+          ],
+          [
+            "industrious ＝ 勤勉な",
+            "yellow"
+          ],
+          [
+            "＝ hard-working / diligent",
+            "cyan"
+          ]
+        ],
+        "sub_text": "語尾 -ous は性質を表すことが多い",
+        "narration": "アリの性質として「勤勉な・働き者の」を表す industrious がぴったりの正解です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCAB",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "industrial との差",
+        "focus_phrase": "insects",
+        "main_lines": [
+          [
+            "× industrial insects",
+            "strike"
+          ],
+          [
+            "industrial ＝ 産業の・工業の",
+            "yellow"
+          ],
+          [
+            "例：industrial area（工業地帯）",
+            "cyan"
+          ]
+        ],
+        "sub_text": "industrial だと「工業用の昆虫」になってしまう",
+        "narration": "industrial は「産業の・工業の」という意味。industrious との混同に要注意です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DISTINCTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "industrious ＝ 勤勉な",
+        "yellow"
+      ],
+      [
+        "industrial ＝ 産業の・工業の",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "勤勉なのは industrious、工業のは industrial。復習用に保存してね。"
+  },
+  {
+    "sentence": "The company requires employees to wear clean and (   ) clothes at work.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 0,
+    "choices": [
+      "1. respectively",
+      "2. respected",
+      "3. respectable",
+      "4. respective"
+    ],
+    "answer_label": "3. respectable",
+    "english_audio_override": "The company requires employees to wear clean and ... clothes at work.",
+    "display_chunks": [
+      [
+        "The company requires employees",
+        "white"
+      ],
+      [
+        "to wear clean and (   ) clothes",
+        "yellow"
+      ],
+      [
+        "at work.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "その会社は従業員に職場で清潔できちんとした服装をするよう求めている。",
+    "literal_translation": "その会社は従業員が職場で清潔で見苦しくない服を着ることを要求している。",
+    "translation_lines": [
+      [
+        "正解：3. respectable",
+        "yellow"
+      ],
+      [
+        "職場で清潔できちんとした服を",
+        "white"
+      ],
+      [
+        "着るよう求めている。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "respectable（きちんとした・立派な）",
+    "answer_focus_phrase": "clean and",
+    "answer_narration": "正解は3番の respectable。職場で清潔できちんとした服を着るよう求めている、となります。",
+    "grammar_summary": "respect 派生の形容詞（respectable / respected / respectful / respective）の使い分け問題。",
+    "core_phrase": "respectable clothes",
+    "core_meaning": "きちんとした服装",
+    "key_points": [
+      "respectable：きちんとした・立派な・世間体のよい",
+      "respected：尊敬されている（主に人に使う）",
+      "respective：それぞれの（respectively＝それぞれ）"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / VOCAB",
+        "stamp": "服装＝きちんとした",
+        "focus_phrase": "clothes",
+        "main_lines": [
+          [
+            "clean と並べて clothes を修飾",
+            "white"
+          ],
+          [
+            "respectable ＝ きちんとした",
+            "yellow"
+          ],
+          [
+            "人前に出しても恥ずかしくない",
+            "cyan"
+          ]
+        ],
+        "sub_text": "服装や振る舞いには respectable を使う",
+        "narration": "清潔で見苦しくない「きちんとした服」を表すには respectable を使います。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCAB",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "似た語を整理",
+        "focus_phrase": "requires",
+        "main_lines": [
+          [
+            "× respected clothes",
+            "strike"
+          ],
+          [
+            "respected ＝ 尊敬される（人）",
+            "yellow"
+          ],
+          [
+            "respective ＝ それぞれの",
+            "cyan"
+          ]
+        ],
+        "sub_text": "respectful（敬意を表す）も一緒に押さえよう",
+        "narration": "respected は「尊敬される」、respective は「それぞれの」の意味。違いに注意です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DISTINCTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "respectable ＝ きちんとした",
+        "yellow"
+      ],
+      [
+        "respective ＝ それぞれの",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "きちんとしたは respectable、それぞれのは respective。保存して覚えよう。"
+  },
+  {
+    "sentence": "(   ) people make up about 98 percent of the whole population.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 1,
+    "choices": [
+      "1. Literal",
+      "2. Literary",
+      "3. Literature",
+      "4. Literate"
+    ],
+    "answer_label": "4. Literate",
+    "english_audio_override": "... people make up about 98 percent of the whole population.",
+    "display_chunks": [
+      [
+        "(   ) people",
+        "yellow"
+      ],
+      [
+        "make up about 98 percent",
+        "white"
+      ],
+      [
+        "of the whole population.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "読み書きができる人々は全人口の約98パーセントを占めている。",
+    "literal_translation": "識字能力のある人々が全人口の約98パーセントを構成している。",
+    "translation_lines": [
+      [
+        "正解：4. Literate",
+        "yellow"
+      ],
+      [
+        "読み書きができる人々は",
+        "white"
+      ],
+      [
+        "全人口の約98%を占めている。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "literate（読み書きができる）",
+    "answer_focus_phrase": "98 percent of the whole population",
+    "answer_narration": "正解は4番の Literate。読み書きができる人々は全人口の約98%を占めている、となります。",
+    "grammar_summary": "literate（読み書きができる）、literal（文字通りの）、literary（文学の）という語源 liter-（文字）の派生語区別問題。",
+    "core_phrase": "literate people",
+    "core_meaning": "読み書きができる人々",
+    "key_points": [
+      "literate：読み書きができる（対義語は illiterate）",
+      "literal：文字通りの（literally＝文字通り）",
+      "literary：文学の（literature＝文学）"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / VOCAB",
+        "stamp": "識字率の文脈",
+        "focus_phrase": "98 percent",
+        "main_lines": [
+          [
+            "全人口の98%を占める人々",
+            "white"
+          ],
+          [
+            "literate ＝ 読み書きができる",
+            "yellow"
+          ],
+          [
+            "literacy ＝ 読み書きの能力",
+            "cyan"
+          ]
+        ],
+        "sub_text": "対義語 illiterate（読み書きができない）も頻出",
+        "narration": "全人口の98%を占めるという識字率の文脈なので、「読み書きができる」literate が正解です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCAB",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "liter- 3兄弟",
+        "focus_phrase": "people",
+        "main_lines": [
+          [
+            "× Literal / Literary people",
+            "strike"
+          ],
+          [
+            "literal ＝ 文字通りの",
+            "yellow"
+          ],
+          [
+            "literary ＝ 文学の",
+            "cyan"
+          ]
+        ],
+        "sub_text": "literature は名詞「文学」なので形容詞位置に不可",
+        "narration": "literal は「文字通りの」、literary は「文学の」。語尾で見分けられるようにしましょう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DISTINCTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "literate ＝ 読み書きができる",
+        "yellow"
+      ],
+      [
+        "literal ＝ 文字通りの",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "読み書きできるは literate、文字通りは literal。いいねと保存で復習しよう。"
+  },
+  {
+    "sentence": "It would have been more (   ) to save the money than to spend it all on clothes.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 2,
+    "choices": [
+      "1. sensory",
+      "2. sensible",
+      "3. sensitive",
+      "4. sensual"
+    ],
+    "answer_label": "2. sensible",
+    "english_audio_override": "It would have been more ... to save the money than to spend it all on clothes.",
+    "display_chunks": [
+      [
+        "It would have been more (   )",
+        "yellow"
+      ],
+      [
+        "to save the money",
+        "white"
+      ],
+      [
+        "than to spend it all on clothes.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "服に全部使ってしまうより、そのお金を貯金しておいた方がもっと賢明だっただろう。",
+    "literal_translation": "服にそれを全部使うよりお金を貯めることの方がより分別があっただろうに。",
+    "translation_lines": [
+      [
+        "正解：2. sensible",
+        "yellow"
+      ],
+      [
+        "服に全部使うより貯金した方が",
+        "white"
+      ],
+      [
+        "もっと賢明だっただろう。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "sensible（賢明な・分別のある）",
+    "answer_focus_phrase": "to save the money",
+    "answer_narration": "正解は2番の sensible。服に全部使うより貯金した方が賢明だっただろう、となります。",
+    "grammar_summary": "sensible（賢明な・分別のある）と sensitive（敏感な・繊細な）の超頻出語彙区別問題。",
+    "core_phrase": "sensible",
+    "core_meaning": "賢明な・分別のある",
+    "key_points": [
+      "sensible：賢明な・分別のある（判断や行動に使う）",
+      "sensitive：敏感な・傷つきやすい（be sensitive to 〜）",
+      "sensory：感覚の / sensual：官能的な"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / VOCAB",
+        "stamp": "賢明な判断",
+        "focus_phrase": "to save the money",
+        "main_lines": [
+          [
+            "貯金する方が「賢明だ」",
+            "white"
+          ],
+          [
+            "sensible ＝ 賢明な・分別のある",
+            "yellow"
+          ],
+          [
+            "common sense（常識）が語源",
+            "cyan"
+          ]
+        ],
+        "sub_text": "判断や選択が賢いときは sensible",
+        "narration": "お金を全部服に使うより貯金する方が賢明だという文脈なので、sensible を選びます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCAB",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "sensitive との差",
+        "focus_phrase": "more",
+        "main_lines": [
+          [
+            "× more sensitive to save",
+            "strike"
+          ],
+          [
+            "sensitive ＝ 敏感な・繊細な",
+            "yellow"
+          ],
+          [
+            "sensory ＝ 感覚の",
+            "cyan"
+          ]
+        ],
+        "sub_text": "日本語の「センシティブ」は sensitive",
+        "narration": "sensitive は「敏感な・繊細な」の意味。分別のある sensible と混同しないようにしよう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DISTINCTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "sensible ＝ 賢明な・分別のある",
+        "yellow"
+      ],
+      [
+        "sensitive ＝ 敏感な・繊細な",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "賢明なのは sensible、敏感なのは sensitive。保存して見返そう。"
+  },
+  {
+    "sentence": "What is your (   ) Japanese food, Mr. Wilson?",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 3,
+    "choices": [
+      "1. best",
+      "2. favorite",
+      "3. favorable",
+      "4. famous"
+    ],
+    "answer_label": "2. favorite",
+    "english_audio_override": "What is your ... Japanese food, Mr. Wilson?",
+    "display_chunks": [
+      [
+        "What is your (   )",
+        "yellow"
+      ],
+      [
+        "Japanese food,",
+        "white"
+      ],
+      [
+        "Mr. Wilson?",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "ウィルソンさん、一番好きな日本食は何ですか？",
+    "literal_translation": "あなたのお気に入りの日本食は何ですか、ウィルソンさん？",
+    "translation_lines": [
+      [
+        "正解：2. favorite",
+        "yellow"
+      ],
+      [
+        "ウィルソンさん、一番好きな",
+        "white"
+      ],
+      [
+        "日本食は何ですか？",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "favorite（お気に入りの・一番好きな）",
+    "answer_focus_phrase": "your",
+    "answer_narration": "正解は2番の favorite。一番好きな日本食は何ですか、となります。",
+    "grammar_summary": "favorite（お気に入りの）と favorable（好意的な・有利な）の区別に加え、your best food が不自然な理由も押さえる。",
+    "core_phrase": "one's favorite 〜",
+    "core_meaning": "〜のお気に入りの…",
+    "key_points": [
+      "favorite：お気に入りの・一番好きな（所有格と相性◎）",
+      "favorable：好意的な・有利な・順調な",
+      "best は「品質が最高」で、好みの「一番好き」には favorite"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / VOCAB",
+        "stamp": "一番好きな＝favorite",
+        "focus_phrase": "Japanese food",
+        "main_lines": [
+          [
+            "個人的な「一番のお気に入り」",
+            "white"
+          ],
+          [
+            "your favorite 〜",
+            "yellow"
+          ],
+          [
+            "＝ あなたの一番好きな〜",
+            "cyan"
+          ]
+        ],
+        "sub_text": "所有格＋favorite＋名詞 の定番パターン",
+        "narration": "一番好きな食べ物を尋ねる定番表現は your favorite。個人的な好みを表します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCAB",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "favorable との違い",
+        "focus_phrase": "your",
+        "main_lines": [
+          [
+            "× your favorable food",
+            "strike"
+          ],
+          [
+            "favorable ＝ 好意的な・有利な",
+            "yellow"
+          ],
+          [
+            "例：favorable weather（好天）",
+            "cyan"
+          ]
+        ],
+        "sub_text": "best は「最良の」で「好み」には使わない",
+        "narration": "favorable は「好意的な・有利な」の意味。お気に入りには使わないので注意しましょう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DISTINCTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "favorite ＝ お気に入りの",
+        "yellow"
+      ],
+      [
+        "favorable ＝ 好意的な・有利な",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "お気に入りは favorite、好意的なのは favorable。保存して復習しよう。"
+  },
+  {
+    "sentence": "〔共通の1語を入れよ〕(a) The current (   ) on a loan is 3.5 percent. / (b) He showed a strong (   ) in music from an early age.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 0,
+    "choices": [
+      "1. interest",
+      "2. rate",
+      "3. charge",
+      "4. value"
+    ],
+    "answer_label": "1. interest",
+    "english_audio_override": "A: The current ... on a loan is 3.5 percent. B: He showed a strong ... in music from an early age.",
+    "display_chunks": [
+      [
+        "(a) The current (   ) on a loan is 3.5%.",
+        "yellow"
+      ],
+      [
+        "(b) He showed a strong (   ) in music",
+        "cyan"
+      ],
+      [
+        "from an early age.",
+        "white"
+      ]
+    ],
+    "natural_translation": "(a) 現在のローンの金利は3.5％だ。 / (b) 彼は幼い頃から音楽に強い関心を示した。",
+    "literal_translation": "(a) ローンの現在の利子は3.5%である。(b) 彼は早い年齢から音楽に強い興味を示した。",
+    "translation_lines": [
+      [
+        "正解：1. interest",
+        "yellow"
+      ],
+      [
+        "(a) ローンの金利・利子",
+        "white"
+      ],
+      [
+        "(b) 音楽への強い興味・関心",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "interest（利子・金利 / 興味・関心）",
+    "answer_focus_phrase": "a strong",
+    "answer_narration": "正解は1番の interest。ローンの金利と、音楽への強い関心の両方を表します。",
+    "grammar_summary": "多義語 interest の2大重要意味「興味・関心（show an interest in）」と「利子・金利（interest on a loan）」を問う問題。",
+    "core_phrase": "interest（多義語）",
+    "core_meaning": "興味・関心 / 利子・利益",
+    "key_points": [
+      "(a) interest on a loan：ローンの利子・金利",
+      "(b) show an interest in 〜：〜に興味を示す",
+      "interest には「利害・利益（in the interest of）」の意味もある"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / POLYSEMY",
+        "stamp": "金融の interest",
+        "focus_phrase": "on a loan",
+        "main_lines": [
+          [
+            "(a) loan（ローン）と 3.5%",
+            "white"
+          ],
+          [
+            "interest ＝ 利子・金利",
+            "yellow"
+          ],
+          [
+            "interest rate（金利）も定番",
+            "cyan"
+          ]
+        ],
+        "sub_text": "お金に関する文脈では「利子・金利」",
+        "narration": "ローンやパーセントとセットになると、interest は「利子・金利」という意味になります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "MEANING 1",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / IDIOM",
+        "stamp": "定番コロケーション",
+        "focus_phrase": "in music",
+        "main_lines": [
+          [
+            "(b) show a strong (   ) in",
+            "white"
+          ],
+          [
+            "show an interest in 〜",
+            "yellow"
+          ],
+          [
+            "＝ 〜に興味・関心を示す",
+            "cyan"
+          ]
+        ],
+        "sub_text": "さらに「利益・利害」の意味も入試頻出",
+        "narration": "もう一つは show an interest in で「〜に関心を示す」。多義語として押さえましょう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "MEANING 2",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "interest ＝ 興味・関心",
+        "yellow"
+      ],
+      [
+        "interest ＝ 利子・金利・利益",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "interest は「興味」と「利子」の両方が頻出。いいねと保存で覚えよう。"
+  },
+  {
+    "sentence": "I'm tired of talking about money. Let's change the (   ).",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 1,
+    "choices": [
+      "1. subject",
+      "2. economy",
+      "3. suburb",
+      "4. substance"
+    ],
+    "answer_label": "1. subject",
+    "english_audio_override": "I'm tired of talking about money. Let's change the ... .",
+    "display_chunks": [
+      [
+        "I'm tired of talking about money.",
+        "white"
+      ],
+      [
+        "Let's change the (   ).",
+        "yellow"
+      ]
+    ],
+    "natural_translation": "お金の話をするのはもううんざりだ。話題を変えよう。",
+    "literal_translation": "私はお金について話すことに飽きた。その話題を変えましょう。",
+    "translation_lines": [
+      [
+        "正解：1. subject",
+        "yellow"
+      ],
+      [
+        "お金の話はもううんざりだ。",
+        "white"
+      ],
+      [
+        "話題を変えよう。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "change the subject（話題を変える）",
+    "answer_focus_phrase": "change the",
+    "answer_narration": "正解は1番の subject。お金の話はもううんざりだ、話題を変えよう、となります。",
+    "grammar_summary": "change the subject（話題を変える）は会話・入試の定番コロケーション。sub- で始まる類似語に惑わされないこと。",
+    "core_phrase": "change the subject",
+    "core_meaning": "話題を変える",
+    "key_points": [
+      "change the subject：話題を変える（the が付く）",
+      "suburb：郊外（in the suburbs）",
+      "substance：物質・本質"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / IDIOM",
+        "stamp": "定番の会話表現",
+        "focus_phrase": "change the",
+        "main_lines": [
+          [
+            "話の内容を切り替える",
+            "white"
+          ],
+          [
+            "change the subject",
+            "yellow"
+          ],
+          [
+            "＝ 話題を変える",
+            "cyan"
+          ]
+        ],
+        "sub_text": "subject には「教科」のほかに「話題・主題」の意味",
+        "narration": "「話題を変える」は change the subject という定番フレーズ。そのまま覚えましょう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "COLLOCATION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "sub- の紛らわしい語",
+        "focus_phrase": "talking about money",
+        "main_lines": [
+          [
+            "× change the suburb / substance",
+            "strike"
+          ],
+          [
+            "suburb ＝ 郊外",
+            "yellow"
+          ],
+          [
+            "substance ＝ 物質・本質",
+            "cyan"
+          ]
+        ],
+        "sub_text": "見た目が似ている sub- の単語を区別しよう",
+        "narration": "suburb は「郊外」、substance は「物質」。似ている語に引っかからないよう注意です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DISTINCTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "change the subject ＝ 話題を変える",
+        "yellow"
+      ],
+      [
+        "suburb ＝ 郊外 / substance ＝ 物質",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "話題を変えるは change the subject。日常会話でも使えるので保存してね。"
+  },
+  {
+    "sentence": "If money were not an (i-   ), where would you like to live?",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 2,
+    "choices": [
+      "1. idea",
+      "2. item",
+      "3. issue",
+      "4. image"
+    ],
+    "answer_label": "3. issue",
+    "english_audio_override": "If money were not an ..., where would you like to live?",
+    "display_chunks": [
+      [
+        "If money were not an (i-   ),",
+        "yellow"
+      ],
+      [
+        "where would you like to live?",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "もしお金が問題でないとしたら、どこに住みたいですか？",
+    "literal_translation": "もしお金が問題でないならば、あなたはどこに住みたいでしょうか？",
+    "translation_lines": [
+      [
+        "正解：3. issue",
+        "yellow"
+      ],
+      [
+        "もしお金が問題でないなら",
+        "white"
+      ],
+      [
+        "どこに住みたいですか？",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "not an issue（問題ではない）",
+    "answer_focus_phrase": "money were not",
+    "answer_narration": "正解は3番の issue。もしお金が問題でないとしたら、どこに住みたいですか、となります。",
+    "grammar_summary": "issue（問題・論点）を使った定番表現 If money were not an issue（もしお金が問題でなければ）。仮定法過去の形にも注目。",
+    "core_phrase": "not an issue",
+    "core_meaning": "問題ではない",
+    "key_points": [
+      "issue：問題・論点（money is not an issue＝お金は問題ではない）",
+      "If S were ..., S' would ...：現在の事実に反する仮定法過去",
+      "issue には「発行する・（雑誌の）号」の意味もある"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / VOCAB",
+        "stamp": "問題＝issue",
+        "focus_phrase": "money were not",
+        "main_lines": [
+          [
+            "お金が「問題」でないなら",
+            "white"
+          ],
+          [
+            "money is not an issue",
+            "yellow"
+          ],
+          [
+            "＝ お金は問題ではない",
+            "cyan"
+          ]
+        ],
+        "sub_text": "problem に近い「懸念事項・問題」を表す issue",
+        "narration": "「お金が問題でないなら」は定番表現。i で始まる「問題」なので issue が正解です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCAB",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / GRAMMAR",
+        "stamp": "仮定法過去も確認",
+        "focus_phrase": "were",
+        "main_lines": [
+          [
+            "If money were not 〜",
+            "white"
+          ],
+          [
+            "仮定法過去：現実とは逆の仮定",
+            "yellow"
+          ],
+          [
+            "be動詞は単数でも were が基本",
+            "cyan"
+          ]
+        ],
+        "sub_text": "実際はお金が問題だが「仮にそうでなければ」",
+        "narration": "現実にはお金が問題なので仮定法過去を使い、were と would がセットになっています。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "not an issue ＝ 問題ではない",
+        "yellow"
+      ],
+      [
+        "If S were 〜, would ＝ 仮定法過去",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "お金が問題でないならは If money were not an issue。保存して復習しよう。"
+  },
+  {
+    "sentence": "The teacher said there was still (   ) room for improvement in my essay.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 3,
+    "choices": [
+      "1. a lot",
+      "2. few",
+      "3. many",
+      "4. much"
+    ],
+    "answer_label": "4. much",
+    "english_audio_override": "The teacher said there was still ... room for improvement in my essay.",
+    "display_chunks": [
+      [
+        "The teacher said there was still",
+        "white"
+      ],
+      [
+        "(   ) room for improvement",
+        "yellow"
+      ],
+      [
+        "in my essay.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "先生は、私のエッセイにはまだ改善の余地がたくさんあると言った。",
+    "literal_translation": "先生は私のエッセイの中に改善のための多くの余地がまだあると言った。",
+    "translation_lines": [
+      [
+        "正解：4. much",
+        "yellow"
+      ],
+      [
+        "私のエッセイにはまだ",
+        "white"
+      ],
+      [
+        "改善の余地がたくさんある。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "much room for improvement（多くの改善の余地）",
+    "answer_focus_phrase": "room for improvement",
+    "answer_narration": "正解は4番の much。エッセイにはまだ改善の余地がたくさんあると言った、となります。",
+    "grammar_summary": "「余地・空間」を意味する room は不可算名詞。そのため many / few は不可、a lot は of がないので不可、much が正解。",
+    "core_phrase": "much room for 〜",
+    "core_meaning": "〜の多くの余地",
+    "key_points": [
+      "room（余地・空間）は不可算名詞（部屋の意味のときだけ可算）",
+      "不可算名詞を修飾するので many / few は不可 → much",
+      "a lot は後ろに名詞を置くなら a lot of が必要"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / NOUN",
+        "stamp": "余地の room は不可算",
+        "focus_phrase": "room",
+        "main_lines": [
+          [
+            "room ＝「余地・空間」",
+            "white"
+          ],
+          [
+            "不可算名詞なので much を使う",
+            "yellow"
+          ],
+          [
+            "room for improvement ＝ 改善の余地",
+            "cyan"
+          ]
+        ],
+        "sub_text": "there was（単数扱い）も大きなヒント",
+        "narration": "「余地」という意味の room は不可算名詞。だから many ではなく much を選びます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "UNCOUNTABLE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "a lot のワナ",
+        "focus_phrase": "there was",
+        "main_lines": [
+          [
+            "× a lot room / many room",
+            "strike"
+          ],
+          [
+            "a lot は of がないと名詞修飾不可",
+            "yellow"
+          ],
+          [
+            "〇 a lot of room / much room",
+            "cyan"
+          ]
+        ],
+        "sub_text": "1番の a lot は of が抜けているので即除外",
+        "narration": "a lot は後ろに of がないと名詞を修飾できません。細かいワナに気をつけましょう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "TRAP",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "room（余地）＝ 不可算名詞 → much",
+        "yellow"
+      ],
+      [
+        "room for improvement ＝ 改善の余地",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "余地の room は不可算なので much。定番のひっかけなので保存しておこう。"
+  },
+  {
+    "sentence": "\"Can you tell me where the station is?\" \"I'm sorry but I'm a (   ) here.\"",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 0,
+    "choices": [
+      "1. beginner",
+      "2. regular",
+      "3. local",
+      "4. stranger"
+    ],
+    "answer_label": "4. stranger",
+    "english_audio_override": "Can you tell me where the station is? I'm sorry, but I'm a ... here.",
+    "display_chunks": [
+      [
+        "\"Can you tell me where the station is?\"",
+        "white"
+      ],
+      [
+        "\"I'm sorry but",
+        "cyan"
+      ],
+      [
+        "I'm a (   ) here.\"",
+        "yellow"
+      ]
+    ],
+    "natural_translation": "「駅がどこにあるか教えていただけますか？」「すみませんが、この辺りは不案内でして。」",
+    "literal_translation": "「駅がどこにあるか私に言えますか？」「すみませんが私はここではよそ者です。」",
+    "translation_lines": [
+      [
+        "正解：4. stranger",
+        "yellow"
+      ],
+      [
+        "すみませんが、",
+        "white"
+      ],
+      [
+        "この辺りは不案内でして。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "I'm a stranger here.（この辺りは不案内です）",
+    "answer_focus_phrase": "I'm a",
+    "answer_narration": "正解は4番の stranger。すみませんがこの辺りは不案内でして、という決まり文句です。",
+    "grammar_summary": "道を尋ねられて分からないときの定番表現 I'm a stranger here.（この辺りの地理に不案内です）。",
+    "core_phrase": "I'm a stranger here.",
+    "core_meaning": "この辺りは不案内です",
+    "key_points": [
+      "stranger：見知らぬ人・よそ者・土地に不案内な人",
+      "I'm a stranger here.：この辺りの地理に不案内です",
+      "local（地元の人）・regular（常連客）は文脈と逆"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / IDIOM",
+        "stamp": "道案内の定番表現",
+        "focus_phrase": "where the station is",
+        "main_lines": [
+          [
+            "道を聞かれて答えられないとき",
+            "white"
+          ],
+          [
+            "I'm a stranger here.",
+            "yellow"
+          ],
+          [
+            "＝ この辺りは不案内です",
+            "cyan"
+          ]
+        ],
+        "sub_text": "stranger＝「見知らぬ人」だけでなく「よそ者」",
+        "narration": "道を聞かれて断るときの決まり文句が I'm a stranger here。土地に不案内という意味です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "EXPRESSION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "beginner との違い",
+        "focus_phrase": "here",
+        "main_lines": [
+          [
+            "× I'm a beginner here.",
+            "strike"
+          ],
+          [
+            "beginner ＝ 初心者（技術・学習）",
+            "yellow"
+          ],
+          [
+            "local ＝ 地元の人（意味が逆）",
+            "cyan"
+          ]
+        ],
+        "sub_text": "地理に疎い人に beginner は使わない",
+        "narration": "beginner はスポーツや学習の初心者。土地勘がないときは stranger を使います。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DISTINCTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "I'm a stranger here. ＝ 不案内です",
+        "yellow"
+      ],
+      [
+        "stranger ＝ よそ者・不案内な人",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "この辺りは不案内ですは I'm a stranger here。会話問題で頻出なので保存してね。"
+  },
+  {
+    "sentence": "In many respects the new version is less good than the old one.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 1,
+    "choices": [
+      "1. admirations",
+      "2. considerations",
+      "3. points",
+      "4. honors"
+    ],
+    "answer_label": "3. points",
+    "english_audio_override": "In many respects, the new version is less good than the old one.",
+    "display_chunks": [
+      [
+        "In many respects",
+        "yellow"
+      ],
+      [
+        "the new version is less good",
+        "white"
+      ],
+      [
+        "than the old one.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "多くの点で、新しいバージョンは古いものほど良くない。",
+    "literal_translation": "多くの点において、新しい版は古い版よりも良くない。",
+    "translation_lines": [
+      [
+        "正解：3. points（respects の言い換え）",
+        "yellow"
+      ],
+      [
+        "多くの点で、新しいバージョンは",
+        "white"
+      ],
+      [
+        "古いものほど良くない。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "in many respects ＝ in many points（多くの点で）",
+    "answer_focus_phrase": "In many respects",
+    "answer_narration": "正解は3番の points。respects の言い換えで、多くの点で新しい版は古いものほど良くない、となります。",
+    "grammar_summary": "名詞 respect には「尊敬」のほかに可算名詞として「点・側面（＝point）」の意味がある。in many respects＝多くの点で。",
+    "core_phrase": "in many respects",
+    "core_meaning": "多くの点で（＝points）",
+    "key_points": [
+      "respect（可算名詞）：点・側面（＝point / aspect）",
+      "in many respects ＝ in many points：多くの点で",
+      "in this respect（この点で）・in every respect（あらゆる点で）も頻出"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / PARAPHRASE",
+        "stamp": "respects の言い換え",
+        "focus_phrase": "In many respects",
+        "main_lines": [
+          [
+            "In many respects を言い換えると？",
+            "white"
+          ],
+          [
+            "respects ＝ points（点・側面）",
+            "yellow"
+          ],
+          [
+            "in many respects ＝ 多くの点で",
+            "cyan"
+          ]
+        ],
+        "sub_text": "複数形 respects になっているのが「点」の目印",
+        "narration": "respects の言い換え問題。「点」という意味なので points が正解です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PARAPHRASE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "尊敬ではない！",
+        "focus_phrase": "respects",
+        "main_lines": [
+          [
+            "× admirations / honors（尊敬）",
+            "strike"
+          ],
+          [
+            "in this respect ＝ この点で",
+            "yellow"
+          ],
+          [
+            "in every respect ＝ あらゆる点で",
+            "cyan"
+          ]
+        ],
+        "sub_text": "「尊敬」の respect は不可算で複数形にしない",
+        "narration": "admirations は「尊敬」のワナ。in 〜 respects は必ず「点」と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "TRAP",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "in many respects ＝ 多くの点で",
+        "yellow"
+      ],
+      [
+        "respect（可算）＝ point（点）",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "in many respects は「多くの点で」で points の言い換え。保存して覚えよう。"
+  },
+  {
+    "sentence": "Her ability to use English is marvelous. = She has a good (   ) of English.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 2,
+    "choices": [
+      "1. order",
+      "2. demand",
+      "3. command",
+      "4. sense"
+    ],
+    "answer_label": "3. command",
+    "english_audio_override": "Her ability to use English is marvelous. She has a good ... of English.",
+    "display_chunks": [
+      [
+        "Her ability to use English is marvelous.",
+        "white"
+      ],
+      [
+        "= She has a good (   )",
+        "yellow"
+      ],
+      [
+        "of English.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "彼女の英語を使う能力は素晴らしい。＝彼女は英語を自在に操る力がある。",
+    "literal_translation": "英語を使う彼女の能力は素晴らしい。＝彼女は英語の優れた運用力を持っている。",
+    "translation_lines": [
+      [
+        "正解：3. command",
+        "yellow"
+      ],
+      [
+        "彼女は英語を自在に操る",
+        "white"
+      ],
+      [
+        "能力を持っている。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "have a good command of 〜（〜を自在に操る）",
+    "answer_focus_phrase": "a good",
+    "answer_narration": "正解は3番の command。彼女は英語を自在に操る力がある、という頻出イディオムです。",
+    "grammar_summary": "have a good command of 言語（〜を自由に操る力がある）。command の「命令」以外の重要意味「駆使する力」を問う問題。",
+    "core_phrase": "have a good command of 〜",
+    "core_meaning": "〜を自在に操る力がある",
+    "key_points": [
+      "have a good command of 言語：〜を自在に操る",
+      "command には「命令」のほかに「支配力・運用力」の意味がある",
+      "demand（需要・要求）や order（命令）と混同しない"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / IDIOM",
+        "stamp": "言語を自在に操る",
+        "focus_phrase": "of English",
+        "main_lines": [
+          [
+            "ability to use English の言い換え",
+            "white"
+          ],
+          [
+            "have a good command of 〜",
+            "yellow"
+          ],
+          [
+            "＝ 〜を自在に操る力がある",
+            "cyan"
+          ]
+        ],
+        "sub_text": "言葉を思い通りに指揮・制御するイメージ",
+        "narration": "言語を自在に操る力は have a good command of 〜。大学入試の超頻出熟語です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "demand との違い",
+        "focus_phrase": "has",
+        "main_lines": [
+          [
+            "× have a good demand of",
+            "strike"
+          ],
+          [
+            "command ＝ 指揮・運用力",
+            "yellow"
+          ],
+          [
+            "demand ＝ 要求・需要",
+            "cyan"
+          ]
+        ],
+        "sub_text": "sense of English ではなく command of English",
+        "narration": "demand は「要求・需要」、order は「命令」。語学の運用力は command と覚えましょう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DISTINCTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "have a good command of 〜",
+        "yellow"
+      ],
+      [
+        "＝ 〜を自在に操る力がある",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "英語を自在に操るは have a good command of English。保存して復習してね。"
+  },
+  {
+    "sentence": "The news that her son was run over by a car (   ) her crazy.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 3,
+    "choices": [
+      "1. caused",
+      "2. led",
+      "3. drove",
+      "4. took"
+    ],
+    "answer_label": "3. drove",
+    "english_audio_override": "The news that her son was run over by a car ... her crazy.",
+    "display_chunks": [
+      [
+        "The news that her son was run over by a car",
+        "white"
+      ],
+      [
+        "(   ) her crazy.",
+        "yellow"
+      ]
+    ],
+    "natural_translation": "息子が車にひかれたという知らせが彼女を気が狂いそうにさせた。",
+    "literal_translation": "彼女の息子が車にひかれたという知らせが彼女を狂った状態に追い込んだ。",
+    "translation_lines": [
+      [
+        "正解：3. drove",
+        "yellow"
+      ],
+      [
+        "息子が車にひかれた知らせが",
+        "white"
+      ],
+      [
+        "彼女を気が狂いそうにさせた。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "drive O crazy（Oを狂わせる・追い込む）",
+    "answer_focus_phrase": "her crazy",
+    "answer_narration": "正解は3番の drove。息子が車にひかれた知らせが彼女を気が狂いそうにさせた、となります。",
+    "grammar_summary": "第5文型（SVOC）で「Oを（悪い状態）に追い込む」を表す drive O crazy / mad。cause や lead は形容詞Cを直接とれない。",
+    "core_phrase": "drive O crazy",
+    "core_meaning": "Oを気が狂いそうにさせる",
+    "key_points": [
+      "drive O ＋ 形容詞（crazy / mad）：Oを〜な状態に追い込む",
+      "cause / lead は「動詞 O to do」の形をとり、O＋形容詞は不可",
+      "run over 〜：〜を車でひく（be run over＝ひかれる）"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / PATTERN",
+        "stamp": "SVOC の drive",
+        "focus_phrase": "her crazy",
+        "main_lines": [
+          [
+            "後ろが her（O）＋ crazy（C）",
+            "white"
+          ],
+          [
+            "drive O crazy / mad",
+            "yellow"
+          ],
+          [
+            "＝ Oを気が狂いそうにさせる",
+            "cyan"
+          ]
+        ],
+        "sub_text": "drive には「悪い状態へ追い込む」という意味がある",
+        "narration": "後ろに her crazy と SVOC が続くので、Oを狂わせるという意味の drove が正解です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SVOC",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "cause / lead は不可",
+        "focus_phrase": "The news",
+        "main_lines": [
+          [
+            "× caused / led her crazy",
+            "strike"
+          ],
+          [
+            "cause / lead ＋ O ＋ to do",
+            "yellow"
+          ],
+          [
+            "形容詞をCにとれるのは drive",
+            "cyan"
+          ]
+        ],
+        "sub_text": "drive の過去形は drove（drive-drove-driven）",
+        "narration": "cause や lead は形容詞を直接置けません。drive O crazy で覚えよう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "TRAP",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "drive O crazy ＝ Oを狂わせる",
+        "yellow"
+      ],
+      [
+        "cause / lead ＋ O ＋ 形容詞 は ×",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "Oを狂わせるは drive O crazy。SVOCの定番動詞なので保存してね。"
+  },
+  {
+    "sentence": "This room (   ) a fine view of the mountain.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 0,
+    "choices": [
+      "1. sees",
+      "2. takes",
+      "3. looks",
+      "4. commands"
+    ],
+    "answer_label": "4. commands",
+    "english_audio_override": "This room ... a fine view of the mountain.",
+    "display_chunks": [
+      [
+        "This room (   )",
+        "yellow"
+      ],
+      [
+        "a fine view",
+        "white"
+      ],
+      [
+        "of the mountain.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "この部屋からはその山の素晴らしい眺めが見渡せる。",
+    "literal_translation": "この部屋はその山の素晴らしい眺めを見晴らしている。",
+    "translation_lines": [
+      [
+        "正解：4. commands",
+        "yellow"
+      ],
+      [
+        "この部屋からはその山の",
+        "white"
+      ],
+      [
+        "素晴らしい眺めが見渡せる。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "command a fine view（素晴らしい眺めを見渡せる）",
+    "answer_focus_phrase": "a fine view",
+    "answer_narration": "正解は4番の commands。この部屋からは山の素晴らしい眺めが見渡せる、となります。",
+    "grammar_summary": "場所を主語にして「（景色）を見渡せる・見晴らせる」を表す command a view の定番表現。無生物主語に sees / looks は不可。",
+    "core_phrase": "command a fine view",
+    "core_meaning": "素晴らしい眺めを見渡せる",
+    "key_points": [
+      "場所 ＋ command a view of 〜：〜の眺めを見渡せる",
+      "部屋（無生物）は see や look できない",
+      "have a fine view / overlook the mountain も似た表現"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / VERB",
+        "stamp": "景色を見渡せる",
+        "focus_phrase": "a fine view",
+        "main_lines": [
+          [
+            "主語は This room（場所）",
+            "white"
+          ],
+          [
+            "command a fine view",
+            "yellow"
+          ],
+          [
+            "＝ 素晴らしい眺めを見渡せる",
+            "cyan"
+          ]
+        ],
+        "sub_text": "高い位置から景色を「支配・一望する」イメージ",
+        "narration": "部屋やホテルを主語にして「眺めを見渡せる」と言うときは command a view を使います。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "COLLOCATION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "sees / looks は不可",
+        "focus_phrase": "This room",
+        "main_lines": [
+          [
+            "× This room sees / looks a view",
+            "strike"
+          ],
+          [
+            "部屋は目がないので see できない",
+            "yellow"
+          ],
+          [
+            "look は自動詞で目的語をとれない",
+            "cyan"
+          ]
+        ],
+        "sub_text": "command の多義語知識がそのまま得点になる",
+        "narration": "部屋が主語なので sees は不自然、looks は自動詞で不可。commands が唯一の正解です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "TRAP",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "command a fine view ＝ 眺めが見渡せる",
+        "yellow"
+      ],
+      [
+        "場所が主語 ＋ command ＋ view",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "眺めが見渡せるは command a fine view。入試の超定番なので保存してね。"
+  },
+  {
+    "sentence": "Dave isn't (   ) the phone. He must be out.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 1,
+    "choices": [
+      "1. answering",
+      "2. calling",
+      "3. responding",
+      "4. talking"
+    ],
+    "answer_label": "1. answering",
+    "english_audio_override": "Dave isn't ... the phone. He must be out.",
+    "display_chunks": [
+      [
+        "Dave isn't (   ) the phone.",
+        "yellow"
+      ],
+      [
+        "He must be out.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "デイブが電話に出ない。きっと外出しているに違いない。",
+    "literal_translation": "デイブはその電話に答えていない。彼は外出しているに違いない。",
+    "translation_lines": [
+      [
+        "正解：1. answering",
+        "yellow"
+      ],
+      [
+        "デイブが電話に出ない。",
+        "white"
+      ],
+      [
+        "きっと外出しているに違いない。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "answer the phone（電話に出る）",
+    "answer_focus_phrase": "the phone",
+    "answer_narration": "正解は1番の answering。デイブが電話に出ない、きっと外出しているに違いない、となります。",
+    "grammar_summary": "「電話に出る」は他動詞 answer を使って answer the phone。respond / talk は自動詞なので後ろに the phone を直接置けない。",
+    "core_phrase": "answer the phone",
+    "core_meaning": "電話に出る",
+    "key_points": [
+      "answer the phone：電話に出る（answer the door＝玄関に出る）",
+      "respond は自動詞（respond to 〜）で目的語を直接とれない",
+      "talk も自動詞（talk on the phone＝電話で話す）"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / IDIOM",
+        "stamp": "電話に出る＝answer",
+        "focus_phrase": "the phone",
+        "main_lines": [
+          [
+            "鳴っている電話に出る",
+            "white"
+          ],
+          [
+            "answer the phone",
+            "yellow"
+          ],
+          [
+            "answer the door ＝ 玄関に出る",
+            "cyan"
+          ]
+        ],
+        "sub_text": "answer は他動詞なので前置詞なしでそのまま置く",
+        "narration": "「電話に出る」は answer the phone。玄関に出る answer the door も定番です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "COLLOCATION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "自動詞に注意",
+        "focus_phrase": "isn't",
+        "main_lines": [
+          [
+            "× responding / talking the phone",
+            "strike"
+          ],
+          [
+            "respond to 〜（自動詞）",
+            "yellow"
+          ],
+          [
+            "talk on the phone（電話で話す）",
+            "cyan"
+          ]
+        ],
+        "sub_text": "calling the phone も意味が通らない",
+        "narration": "respond や talk は自動詞なので不可。他動詞の answering が正解です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "TRAP",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "answer the phone ＝ 電話に出る",
+        "yellow"
+      ],
+      [
+        "answer the door ＝ 玄関に出る",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "電話に出るは answer the phone。基本だけど落とせない表現なので保存してね。"
+  },
+  {
+    "sentence": "It suddenly (   ) me that the boat might be washed away by the waves.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 2,
+    "choices": [
+      "1. noticed",
+      "2. thought",
+      "3. struck",
+      "4. left"
+    ],
+    "answer_label": "3. struck",
+    "english_audio_override": "It suddenly ... me that the boat might be washed away by the waves.",
+    "display_chunks": [
+      [
+        "It suddenly (   ) me",
+        "yellow"
+      ],
+      [
+        "that the boat might be washed away",
+        "white"
+      ],
+      [
+        "by the waves.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "ボートが波に流されてしまうかもしれないという考えがふと頭に浮かんだ。",
+    "literal_translation": "そのボートが波によって流されるかもしれないことが突然私を打った。",
+    "translation_lines": [
+      [
+        "正解：3. struck",
+        "yellow"
+      ],
+      [
+        "ボートが波に流されるかもと",
+        "white"
+      ],
+      [
+        "ふと頭に浮かんだ。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "It strikes 人 that ...（〜とふと思い浮かぶ）",
+    "answer_focus_phrase": "It suddenly",
+    "answer_narration": "正解は3番の struck。ボートが波に流されるかもしれないとふと頭に浮かんだ、となります。",
+    "grammar_summary": "形式主語 It を使った重要構文 It strikes 人 that ...（〜という考えが人にふと浮かぶ）。occur to 人 と同じ意味。",
+    "core_phrase": "It strikes 人 that ...",
+    "core_meaning": "〜とふと頭に浮かぶ",
+    "key_points": [
+      "It strikes 人 that ...：〜という考えが〔人〕にふと浮かぶ",
+      "strike の過去形は struck（strike-struck-struck）",
+      "It occurs to 人 that ... との言い換えも超頻出"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / PATTERN",
+        "stamp": "ひらめきの構文",
+        "focus_phrase": "It suddenly",
+        "main_lines": [
+          [
+            "It ＋ 動詞 ＋ me ＋ that節",
+            "white"
+          ],
+          [
+            "It strikes 人 that ...",
+            "yellow"
+          ],
+          [
+            "＝ 〜という考えがふと浮かぶ",
+            "cyan"
+          ]
+        ],
+        "sub_text": "考えが頭を「ポンと打つ」イメージ",
+        "narration": "It＋動詞＋人＋that節で「ふと頭に浮かぶ」を表すのは struck です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PATTERN",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "occur to との違い",
+        "focus_phrase": "me",
+        "main_lines": [
+          [
+            "× It noticed / thought me",
+            "strike"
+          ],
+          [
+            "It struck me that ...",
+            "yellow"
+          ],
+          [
+            "＝ It occurred to me that ...",
+            "cyan"
+          ]
+        ],
+        "sub_text": "occur なら to が必要、strike は前置詞なし",
+        "narration": "notice や think は人が主語。It occurred to me も一緒に覚えよう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PARAPHRASE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "It struck 人 that ... ＝ ふと浮かぶ",
+        "yellow"
+      ],
+      [
+        "＝ It occurred to 人 that ...",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "ふと頭に浮かぶは It struck me that。occurred to との違いも保存して復習しよう。"
+  },
+  {
+    "sentence": "To (   ) it clearly, he is wrong.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 3,
+    "choices": [
+      "1. put",
+      "2. have",
+      "3. try",
+      "4. do"
+    ],
+    "answer_label": "1. put",
+    "english_audio_override": "To ... it clearly, he is wrong.",
+    "display_chunks": [
+      [
+        "To (   ) it clearly,",
+        "yellow"
+      ],
+      [
+        "he is wrong.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "はっきり言えば、彼は間違っている。",
+    "literal_translation": "それを明確に表現すれば、彼は間違っている。",
+    "translation_lines": [
+      [
+        "正解：1. put",
+        "yellow"
+      ],
+      [
+        "はっきり言えば、",
+        "white"
+      ],
+      [
+        "彼は間違っている。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "to put it clearly（はっきり言えば）",
+    "answer_focus_phrase": "it clearly",
+    "answer_narration": "正解は1番の put。はっきり言えば彼は間違っている、という独立不定詞の定番表現です。",
+    "grammar_summary": "put には「置く」のほかに「（言葉で）表現する・述べる」の意味がある。to put it ＋副詞（〜に言えば）は超頻出。",
+    "core_phrase": "to put it clearly",
+    "core_meaning": "はっきり言えば",
+    "key_points": [
+      "put ＝（言葉で）表現する・述べる",
+      "to put it clearly / plainly：はっきり言えば",
+      "to put it briefly（手短に言えば）・mildly（控えめに言えば）も頻出"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / IDIOM",
+        "stamp": "put＝表現する",
+        "focus_phrase": "it clearly",
+        "main_lines": [
+          [
+            "To (   ) it ＋ 副詞,",
+            "white"
+          ],
+          [
+            "to put it clearly",
+            "yellow"
+          ],
+          [
+            "＝ はっきり言えば",
+            "cyan"
+          ]
+        ],
+        "sub_text": "考えを言葉の形に「置く＝表現する」イメージ",
+        "narration": "put は「言葉で表現する」の意味。to put it clearly で「はっきり言えば」です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / BONUS",
+        "stamp": "仲間をまとめて暗記",
+        "focus_phrase": "To",
+        "main_lines": [
+          [
+            "× To have / do it clearly",
+            "strike"
+          ],
+          [
+            "to put it briefly ＝ 手短に言えば",
+            "yellow"
+          ],
+          [
+            "to put it mildly ＝ 控えめに言えば",
+            "cyan"
+          ]
+        ],
+        "sub_text": "文頭で使う独立不定詞の超定番パターン",
+        "narration": "briefly なら「手短に」、mildly なら「控えめに言えば」。セットでまとめて覚えましょう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VARIATIONS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "to put it clearly ＝ はっきり言えば",
+        "yellow"
+      ],
+      [
+        "put ＝ 言葉で表現する",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "はっきり言えばは to put it clearly。英作文でも便利なので保存してね。"
+  },
+  {
+    "sentence": "I instantly (   ) his face, but I couldn't remember his name.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 0,
+    "choices": [
+      "1. realized",
+      "2. understood",
+      "3. acknowledged",
+      "4. recognized"
+    ],
+    "answer_label": "4. recognized",
+    "english_audio_override": "I instantly ... his face, but I couldn't remember his name.",
+    "display_chunks": [
+      [
+        "I instantly (   ) his face,",
+        "yellow"
+      ],
+      [
+        "but I couldn't remember",
+        "white"
+      ],
+      [
+        "his name.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "私はすぐに彼の顔に見覚えがあると分かったが、名前を思い出せなかった。",
+    "literal_translation": "私は即座に彼の顔を認識したが、彼の名前を思い出せなかった。",
+    "translation_lines": [
+      [
+        "正解：4. recognized",
+        "yellow"
+      ],
+      [
+        "すぐに彼の顔だと分かったが、",
+        "white"
+      ],
+      [
+        "名前を思い出せなかった。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "recognize 人・顔（〜だと見分けがつく）",
+    "answer_focus_phrase": "his face",
+    "answer_narration": "正解は4番の recognized。すぐに彼の顔だと分かったが名前を思い出せなかった、となります。",
+    "grammar_summary": "recognize（顔・声などに見覚えがある、〜だと分かる）と realize（事実・状況に気づく）の定番区別問題。",
+    "core_phrase": "recognize one's face",
+    "core_meaning": "〜の顔に見覚えがある",
+    "key_points": [
+      "recognize ＋ 人・顔・声：見覚えがある・〜だと見分けがつく",
+      "realize ＋ 事実・that節：〜に気づく・悟る",
+      "acknowledge：事実・功績を認める"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / VERB",
+        "stamp": "顔・声＝recognize",
+        "focus_phrase": "his face",
+        "main_lines": [
+          [
+            "目的語は his face（顔）",
+            "white"
+          ],
+          [
+            "recognize ＋ 人・顔・声",
+            "yellow"
+          ],
+          [
+            "＝ 見覚えがある・〜だと分かる",
+            "cyan"
+          ]
+        ],
+        "sub_text": "記憶と照合して「あ、あの人だ！」と分かるイメージ",
+        "narration": "顔や声を見て「見覚えがある・誰だか分かる」と言うときは recognize を使います。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VERB",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "realize との違い",
+        "focus_phrase": "instantly",
+        "main_lines": [
+          [
+            "× realized his face",
+            "strike"
+          ],
+          [
+            "realize ＝ 事実・状況に気づく",
+            "yellow"
+          ],
+          [
+            "例：realize my mistake",
+            "cyan"
+          ]
+        ],
+        "sub_text": "realize は後ろに顔や人を直接とらない",
+        "narration": "realize は間違いや事実に気づくときに使います。顔や人には recognize と区別しましょう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DISTINCTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "recognize ＋ 顔・声 ＝ 見覚えがある",
+        "yellow"
+      ],
+      [
+        "realize ＋ 事実 ＝ に気づく",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "顔や声には recognize、事実に気づくのは realize。保存して復習してね。"
+  },
+  {
+    "sentence": "I was deeply (m_______) to see him taking very good care of his old grandmother.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 1,
+    "choices": [
+      "1. made",
+      "2. missed",
+      "3. minded",
+      "4. moved"
+    ],
+    "answer_label": "4. moved",
+    "english_audio_override": "I was deeply ... to see him taking very good care of his old grandmother.",
+    "display_chunks": [
+      [
+        "I was deeply (m_______)",
+        "yellow"
+      ],
+      [
+        "to see him taking very good care",
+        "white"
+      ],
+      [
+        "of his old grandmother.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "彼が年老いた祖母をとても丁寧に世話しているのを見て、私は深く感動した。",
+    "literal_translation": "彼が年老いた祖母のとても良い世話をしているのを見て私は深く心を動かされた。",
+    "translation_lines": [
+      [
+        "正解：4. moved",
+        "yellow"
+      ],
+      [
+        "祖母を丁寧に世話する姿を見て",
+        "white"
+      ],
+      [
+        "私は深く感動した。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "be deeply moved（深く感動する）",
+    "answer_focus_phrase": "deeply",
+    "answer_narration": "正解は4番の moved。祖母を丁寧に世話する姿を見て深く感動した、となります。",
+    "grammar_summary": "感情動詞 move（人の心を動かす・感動させる）の受動態 be deeply moved（深く感動する）。副詞 deeply との相性も抜群。",
+    "core_phrase": "be deeply moved",
+    "core_meaning": "深く感動する",
+    "key_points": [
+      "be (deeply) moved to do：〜して（深く）感動する",
+      "感情動詞は「人＝過去分詞（moved）」「モノ＝現在分詞（moving）」",
+      "be touched（感動する）も同じ使い方をする"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / VERB",
+        "stamp": "心を動かされる",
+        "focus_phrase": "deeply",
+        "main_lines": [
+          [
+            "祖母を世話する姿を見て「感動」",
+            "white"
+          ],
+          [
+            "be deeply moved",
+            "yellow"
+          ],
+          [
+            "＝ 深く感動する・心を動かされる",
+            "cyan"
+          ]
+        ],
+        "sub_text": "deeply（深く）＋ moved は鉄板コロケーション",
+        "narration": "move は「感動させる」の意味。人が主語なら be deeply moved になります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "COLLOCATION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / GRAMMAR",
+        "stamp": "感情の原因の to 不定詞",
+        "focus_phrase": "to see him",
+        "main_lines": [
+          [
+            "× I was deeply moving",
+            "strike"
+          ],
+          [
+            "人＝moved / 映画＝moving",
+            "yellow"
+          ],
+          [
+            "to see 〜 ＝ 〜を見て（原因）",
+            "cyan"
+          ]
+        ],
+        "sub_text": "後ろの to see は感動した理由を表す副詞的用法",
+        "narration": "人が感動するときは過去分詞の moved。後ろの to see は「〜を見て」という感情の原因です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "be deeply moved ＝ 深く感動する",
+        "yellow"
+      ],
+      [
+        "a moving story ＝ 感動的な話",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "深く感動するは be deeply moved。moving との使い分けも保存して復習しよう。"
+  },
+  {
+    "sentence": "You look pale. Go and (   ) a doctor.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 2,
+    "choices": [
+      "1. meet",
+      "2. see",
+      "3. listen",
+      "4. hear"
+    ],
+    "answer_label": "2. see",
+    "english_audio_override": "You look pale. Go and ... a doctor.",
+    "display_chunks": [
+      [
+        "You look pale.",
+        "white"
+      ],
+      [
+        "Go and (   ) a doctor.",
+        "yellow"
+      ]
+    ],
+    "natural_translation": "顔色が悪いよ。医者に診てもらいに行きなよ。",
+    "literal_translation": "あなたは青白く見える。行って医者に診てもらいなさい。",
+    "translation_lines": [
+      [
+        "正解：2. see",
+        "yellow"
+      ],
+      [
+        "顔色が悪いよ。",
+        "white"
+      ],
+      [
+        "医者に診てもらいに行きなよ。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "see a doctor（医者に診てもらう）",
+    "answer_focus_phrase": "a doctor",
+    "answer_narration": "正解は2番の see。顔色が悪いよ、医者に診てもらいに行きなよ、となります。",
+    "grammar_summary": "「医者に診てもらう」は see a doctor。meet a doctor は「（人として）医師に会う」意味になり診察のニュアンスが出ない。",
+    "core_phrase": "see a doctor",
+    "core_meaning": "医者に診てもらう",
+    "key_points": [
+      "see a doctor：医者に診てもらう・診察を受ける",
+      "meet a doctor：医師と（待ち合わせて／初めて）会う",
+      "see a dentist（歯医者に行く）や consult a doctor も定番"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / IDIOM",
+        "stamp": "診察＝see a doctor",
+        "focus_phrase": "a doctor",
+        "main_lines": [
+          [
+            "顔色が悪い → 診察を受ける",
+            "white"
+          ],
+          [
+            "see a doctor",
+            "yellow"
+          ],
+          [
+            "＝ 医者に診てもらう",
+            "cyan"
+          ]
+        ],
+        "sub_text": "専門家に相談・診察してもらうときは see",
+        "narration": "「医者に診てもらう」は英語で see a doctor。診察を受けるニュアンスには see を使います。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "COLLOCATION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "meet との違い",
+        "focus_phrase": "Go and",
+        "main_lines": [
+          [
+            "× Go and meet a doctor.",
+            "strike"
+          ],
+          [
+            "meet ＝ 初対面・待ち合わせて会う",
+            "yellow"
+          ],
+          [
+            "see a dentist ＝ 歯医者に行く",
+            "cyan"
+          ]
+        ],
+        "sub_text": "meet だと「医師の友人と会う」ような意味に",
+        "narration": "meet は初対面や待ち合わせで会うイメージ。診察目的なら必ず see a doctor にしましょう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DISTINCTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "see a doctor ＝ 医者に診てもらう",
+        "yellow"
+      ],
+      [
+        "× meet a doctor（診察には不可）",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "医者に診てもらうは see a doctor。meet との違いを保存して覚えよう。"
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "sentence": "The need or desire that makes a person want to learn is called motivation.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["The need or desire", "yellow"],
+      ["that makes a person", "cyan"],
+      ["want to learn", "cyan"],
+      ["is called motivation.", "yellow"]
+    ],
+    "natural_translation": "人に学びたいと思わせる欲求や願望は、動機づけと呼ばれる。",
+    "literal_translation": "人に学びたいと思わせる必要や欲望は、動機づけと呼ばれる。",
+    "translation_lines": [
+      ["人に学びたいと", "white"],
+      ["思わせる欲求や願望は", "white"],
+      ["動機づけと呼ばれる。", "yellow"]
+    ],
+    "translation_sub_text": "make O do（Oに〜させる）",
+    "answer_narration": "つなげると、人に学びたいと思わせる欲求や願望は、動機づけと呼ばれる、となります。",
+    "grammar_summary": "主語 The need or desire を関係代名詞 that 節が修飾し、節内は使役の make O do（Oに〜させる）で原形 want が続く。文全体は S is called C（SはCと呼ばれる）の受動態。",
+    "core_phrase": "make O do",
+    "core_meaning": "Oに〜させる",
+    "key_points": [
+      "that makes a person want to learn：人に学びたいと思わせる（使役 make）",
+      "make O 原形：want が to なしで続く",
+      "S is called C：SはCと呼ばれる（主語は The need or desire）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / SKELETON",
+        "stamp": "主語と動詞",
+        "focus_phrase": "The need or desire ... is called",
+        "main_lines": [
+          ["S ＝ The need or desire [that ...]", "white"],
+          ["V ＝ is called motivation", "yellow"],
+          ["＝ 欲求や願望は動機づけと呼ばれる", "cyan"]
+        ],
+        "sub_text": "S is called C：SはCと呼ばれる",
+        "narration": "主語は The need or desire、動詞は is called。欲求や願望は、動機づけと呼ばれる、が骨格です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / MAKE O DO",
+        "stamp": "使役の make",
+        "focus_phrase": "makes a person want to learn",
+        "main_lines": [
+          ["× 人を作る", "strike"],
+          ["make ＋ O ＋ 原形", "yellow"],
+          ["＝ 人に学びたいと思わせる", "cyan"]
+        ],
+        "sub_text": "want が to なしの原形",
+        "narration": "make の後に人と原形 want が続く使役。人に学びたいと思わせる欲求、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CAUSATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      ["make O do", "yellow"],
+      ["＝ Oに〜させる", "cyan"]
+    ],
+    "cta_narration": "動詞は is called、make O 原形で〜させる。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "The scientist who has a theory does not sit and wait for experience to show whether his theory is a practical one; instead, he at once puts it to the test of experimentation.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["The scientist who has a theory", "white"],
+      ["does not sit and wait for experience", "yellow"],
+      ["to show whether his theory", "yellow"],
+      ["is a practical one;", "white"],
+      ["instead, he at once puts it", "cyan"],
+      ["to the test of experimentation.", "cyan"]
+    ],
+    "natural_translation": "理論を持つ科学者は、その理論が実用的かどうかを経験が示してくれるのを座って待ったりはしない。そうではなく、すぐに実験で試してみるのだ。",
+    "literal_translation": "理論を持っている科学者は、経験が彼の理論が実用的なものかどうかを示すのを座って待つことはしない。代わりに、彼はすぐにそれを実験の試験にかける。",
+    "translation_lines": [
+      ["科学者は、理論が実用的か", "white"],
+      ["経験が示すのを待ったりせず、", "white"],
+      ["すぐ実験で試すのだ。", "yellow"]
+    ],
+    "translation_sub_text": "wait for O to do（Oが〜するのを待つ）",
+    "answer_narration": "つなげると、科学者は、理論が実用的かを経験が示すのを待ったりせず、すぐに実験で試すのだ、となります。",
+    "grammar_summary": "wait for O to do は『Oが〜するのを待つ』で for O が不定詞の意味上の主語。whether 節は show の目的語。後半の put O to the test は『Oを試す』、one は theory の代用。",
+    "core_phrase": "wait for O to do",
+    "core_meaning": "Oが〜するのを待つ",
+    "key_points": [
+      "wait for experience to show ~：経験が〜を示すのを待つ",
+      "whether ~：〜かどうか（show の目的語）／ one ＝ theory",
+      "put O to the test：Oを試す（the test of experimentation ＝ 実験による検証）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / WAIT FOR",
+        "stamp": "for は意味上の主語",
+        "focus_phrase": "wait for experience to show",
+        "main_lines": [
+          ["× 経験のために待つ", "strike"],
+          ["wait for [経験] to show ~", "yellow"],
+          ["＝ 経験が示すのを待つ", "cyan"]
+        ],
+        "sub_text": "whether ~ ＝ 〜かどうか",
+        "narration": "for の後の経験は不定詞の意味上の主語。理論が実用的かどうか、経験が示すのを待つ、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PUT TO THE TEST",
+        "stamp": "put O to the test",
+        "focus_phrase": "puts it to the test of experimentation",
+        "main_lines": [
+          ["put O to the test ＝ Oを試す", "white"],
+          ["it ＝ his theory", "yellow"],
+          ["＝ すぐに理論を実験で試す", "cyan"]
+        ],
+        "sub_text": "instead ＝ そうではなく",
+        "narration": "put O to the test は O を試す。待つのではなく、すぐに理論を実験で試すのです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["wait for O to do", "yellow"],
+      ["＝ Oが〜するのを待つ", "cyan"]
+    ],
+    "cta_narration": "wait for O to do で待つ、put O to the test で試す。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Pressure on children to disguise their feelings may, in time, lead them to deceive themselves.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["Pressure on children", "yellow"],
+      ["to disguise their feelings", "cyan"],
+      ["may, in time,", "white"],
+      ["lead them", "yellow"],
+      ["to deceive themselves.", "cyan"]
+    ],
+    "natural_translation": "感情を隠すよう子どもに圧力をかけると、やがて子どもは自分自身を欺くようになるかもしれない。",
+    "literal_translation": "子どもたちに対する、彼らの感情を偽れという圧力は、やがて彼らを自分自身を欺くように導くかもしれない。",
+    "translation_lines": [
+      ["感情を隠せという圧力のせいで", "white"],
+      ["子どもはやがて", "white"],
+      ["自分を欺くようになりかねない。", "yellow"]
+    ],
+    "translation_sub_text": "S lead O to do（SのせいでOは〜するようになる）",
+    "answer_narration": "つなげると、感情を隠せという圧力のせいで、子どもはやがて自分を欺くようになりかねない、となります。",
+    "grammar_summary": "主語は Pressure on children to disguise their feelings（感情を隠せという子どもへの圧力）で、to disguise は Pressure を修飾する形容詞的用法。lead O to do は『Oに〜させる』で、無生物主語なので『SによってOは〜する』と訳すと自然。",
+    "core_phrase": "lead O to do",
+    "core_meaning": "Oに〜させる・Oを〜するよう導く",
+    "key_points": [
+      "Pressure ... to disguise：〜せよという圧力（不定詞の形容詞的用法）",
+      "may, in time, lead：in time（やがて）の挿入",
+      "無生物主語＋lead O to do：SのせいでOは〜するようになる"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / SUBJECT",
+        "stamp": "長い主語",
+        "focus_phrase": "Pressure on children to disguise",
+        "main_lines": [
+          ["Pressure (on children) ← to disguise", "white"],
+          ["to disguise ＝ 隠せという", "yellow"],
+          ["＝ 感情を隠せという圧力", "cyan"]
+        ],
+        "sub_text": "不定詞が Pressure を修飾",
+        "narration": "to disguise は Pressure を修飾。子どもへの、感情を隠せという圧力、までが長い主語です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / LEAD O TO DO",
+        "stamp": "無生物主語の訳し方",
+        "focus_phrase": "lead them to deceive themselves",
+        "main_lines": [
+          ["× 圧力が彼らを導く", "strike"],
+          ["S lead O to do", "yellow"],
+          ["＝ SのせいでOは〜するようになる", "cyan"]
+        ],
+        "sub_text": "in time ＝ やがて",
+        "narration": "無生物主語の lead O to do は、圧力のせいで子どもは自分を欺くようになる、と訳すと自然です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR FOCUS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      ["S lead O to do", "yellow"],
+      ["＝ SのせいでOは〜するようになる", "cyan"]
+    ],
+    "cta_narration": "to disguise は圧力を修飾、lead O to do は無生物主語で訳す。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "It never occurs to most of us that a field of wheat is anything but a uniform whole.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["It never occurs to most of us", "yellow"],
+      ["that a field of wheat", "white"],
+      ["is anything but", "cyan"],
+      ["a uniform whole.", "cyan"]
+    ],
+    "natural_translation": "私たちの大半は、小麦畑が一様な全体以外のものだとは思いもしない。",
+    "literal_translation": "私たちのほとんどには、小麦畑が均一な全体以外の何ものかであるということは決して思い浮かばない。",
+    "translation_lines": [
+      ["私たちの大半は、小麦畑が", "white"],
+      ["一様なかたまり以外のものだとは", "white"],
+      ["思いもしない。", "yellow"]
+    ],
+    "translation_sub_text": "It occurs to 人 that ~（人の心に〜が浮かぶ）",
+    "answer_narration": "つなげると、私たちの大半は、小麦畑が一様なかたまり以外のものだとは、思いもしない、となります。",
+    "grammar_summary": "It occurs to 人 that ~ は形式主語構文で『人に〜という考えが浮かぶ』。anything but ~ は通常『決して〜ではない』だが、ここでは否定文 never の中にあるため『〜以外の何か』の意味になる。",
+    "core_phrase": "It occurs to 人 that ~",
+    "core_meaning": "人の心に〜が浮かぶ",
+    "key_points": [
+      "It never occurs to 人 that ~：〜とは思いもしない（It は形式主語）",
+      "anything but ~：否定文中では『〜以外の何か』",
+      "a uniform whole：一様な全体（均一なひとかたまり）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / OCCUR TO",
+        "stamp": "形式主語の It",
+        "focus_phrase": "It never occurs to most of us that",
+        "main_lines": [
+          ["It occurs to 人 that ~", "white"],
+          ["It ＝ that 以下", "yellow"],
+          ["＝ 〜とは決して思いもしない", "cyan"]
+        ],
+        "sub_text": "occur to 人 ＝ 人の心に浮かぶ",
+        "narration": "It は that 以下を指す形式主語。never があるので、私たちの大半は〜とは思いもしない、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / ANYTHING BUT",
+        "stamp": "anything but の罠",
+        "focus_phrase": "is anything but a uniform whole",
+        "main_lines": [
+          ["× 決して一様ではない", "strike"],
+          ["否定文中の anything but ~", "yellow"],
+          ["＝ 〜以外の何か", "cyan"]
+        ],
+        "sub_text": "never と組み合わさって二重否定に注意",
+        "narration": "never の中の anything but は、〜以外の何か。小麦畑が一様なかたまり以外のものだとは思わない、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "TRAP",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      ["It occurs to 人 that ~", "yellow"],
+      ["＝ 人の心に〜が浮かぶ", "cyan"]
+    ],
+    "cta_narration": "It は形式主語、否定文中の anything but は〜以外の何か。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "For the bark is a canine alarm call and is meant for other members of the pack, including the human pack to which the dog belongs.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["For the bark", "yellow"],
+      ["is a canine alarm call", "white"],
+      ["and is meant for", "cyan"],
+      ["other members of the pack,", "white"],
+      ["including the human pack", "white"],
+      ["to which the dog belongs.", "cyan"]
+    ],
+    "natural_translation": "というのも、吠え声は犬の警報の合図であり、その犬が属する人間の群れも含め、群れの他の仲間に向けられたものだからだ。",
+    "literal_translation": "というのは、吠え声は犬の警報の呼び声であり、その犬が所属する人間の群れを含めて、群れの他のメンバーに向けられているからである。",
+    "translation_lines": [
+      ["というのも、吠え声は警報で", "white"],
+      ["犬が属する人間の群れも含め", "white"],
+      ["仲間に向けたものだからだ。", "yellow"]
+    ],
+    "translation_sub_text": "文頭の For ＝ というのも〜だからだ",
+    "answer_narration": "つなげると、というのも、吠え声は警報で、犬が属する人間の群れも含め、仲間に向けたものだからだ、となります。",
+    "grammar_summary": "文頭の For は前置詞ではなく理由を補足する等位接続詞（というのも〜だから）。動詞 is a canine alarm call と is meant for ~ が and で並列。to which the dog belongs は belong to ~ の to が関係代名詞の前に出た形。",
+    "core_phrase": "be meant for ~",
+    "core_meaning": "〜に向けられている",
+    "key_points": [
+      "文頭 For ＋ S V：というのも〜だからだ（接続詞）",
+      "be meant for ~：〜向けである・〜に宛てたものだ",
+      "the human pack to which the dog belongs：belong to ~ の to が前に"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / FOR",
+        "stamp": "接続詞の For",
+        "focus_phrase": "For the bark is",
+        "main_lines": [
+          ["× 吠え声のために", "strike"],
+          ["For ＋ S V ＝ 接続詞", "yellow"],
+          ["＝ というのも〜だからだ", "cyan"]
+        ],
+        "sub_text": "後ろに S V が続けば接続詞",
+        "narration": "For の後に the bark is と S V が続くので接続詞。というのも〜だからだ、と理由を述べます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CONJUNCTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TO WHICH",
+        "stamp": "belong to の to",
+        "focus_phrase": "the human pack to which the dog belongs",
+        "main_lines": [
+          ["the dog belongs to the pack", "white"],
+          ["to the pack → to which", "yellow"],
+          ["＝ 犬が属する人間の群れ", "cyan"]
+        ],
+        "sub_text": "be meant for ~ ＝ 〜に向けられている",
+        "narration": "元は the dog belongs to the pack。犬が属する人間の群れも含めた仲間に向けた警報です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "RELATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["文頭 For ＋ S V", "yellow"],
+      ["＝ というのも〜だからだ", "cyan"]
+    ],
+    "cta_narration": "文頭 For は理由の接続詞、to which は belong to の to。復習用に、いいねと保存をして覚えてね。"
+  }
+]

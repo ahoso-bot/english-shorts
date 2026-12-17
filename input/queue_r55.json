@@ -1,0 +1,366 @@
+[
+  {
+    "sentence": "It is significant that nowhere in the extensive vocabulary of the Indian languages is there a word that corresponds to the word 'religion'.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["It is significant that", "white"],
+      ["nowhere in the extensive vocabulary", "yellow"],
+      ["of the Indian languages", "white"],
+      ["is there a word", "yellow"],
+      ["that corresponds to", "cyan"],
+      ["the word 'religion'.", "cyan"]
+    ],
+    "natural_translation": "アメリカ先住民諸語の豊富な語彙のどこにも、「宗教」という語に相当する言葉が存在しないことは、極めて重大である。",
+    "literal_translation": "インディアンの言語の広範な語彙の中のどこにも、「宗教」という言葉に一致する言葉が存在しないということは重要である。",
+    "translation_lines": [
+      ["先住民諸語の豊富な語彙のどこにも、", "white"],
+      ["「宗教」に当たる語がないことは、", "white"],
+      ["極めて重大である。", "yellow"]
+    ],
+    "translation_sub_text": "nowhere（否定語）文頭による倒置：is there",
+    "answer_narration": "つなげると、先住民諸語の豊富な語彙のどこにも、「宗教」に当たる言葉が存在しないことは、極めて重大である、となります。",
+    "grammar_summary": "that節内で否定副詞 nowhere が文頭に出たため、is there a word と【疑問文の語順（倒置）】になっている。correspond to ~ は『〜に一致する・相当する』。",
+    "core_phrase": "nowhere ... is there a word",
+    "core_meaning": "どこにも言葉が存在しない（倒置）",
+    "key_points": [
+      "否定語 nowhere が文頭 → is there a word（倒置）",
+      "It is significant that ~：〜ということは極めて重大だ",
+      "correspond to ~：〜に相当する・一致する"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / INVERSION",
+        "stamp": "否定語文頭の倒置",
+        "focus_phrase": "nowhere ... is there a word",
+        "main_lines": [
+          ["nowhere（否定副詞）が文頭", "white"],
+          ["there is → is there（疑問文の語順）", "yellow"],
+          ["＝ どこにも言葉が存在しない", "cyan"]
+        ],
+        "sub_text": "否定語が前に出ると主語と動詞が倒置",
+        "narration": "nowhere が文頭に出ているため、there is ではなく is there と倒置。どこにも言葉がない、と強く否定します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "INVERSION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / CORRESPOND TO",
+        "stamp": "correspond to",
+        "focus_phrase": "corresponds to the word 'religion'",
+        "main_lines": [
+          ["a word ← that corresponds to ~", "white"],
+          ["correspond to ＝ 〜に相当する", "yellow"],
+          ["＝ 「宗教」という語に当たる言葉", "cyan"]
+        ],
+        "sub_text": "関係代名詞 that 節が a word を修飾",
+        "narration": "correspond to は〜に相当する。宗教という語に相当する言葉がどこにもない、と修飾します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCABULARY",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["nowhere ＋ 疑問文の語順", "yellow"],
+      ["＝ どこにも〜ない（倒置）", "cyan"]
+    ],
+    "cta_narration": "nowhere が前で倒置、correspond to は相当する。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Hand gestures are astonishingly varied, while the human face, with its myriad of tiny muscles, especially round the eyes and mouth, can convey so much in a single glance.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["Hand gestures are astonishingly varied,", "white"],
+      ["while the human face,", "yellow"],
+      ["with its myriad of tiny muscles,", "cyan"],
+      ["especially round the eyes and mouth,", "white"],
+      ["can convey so much", "yellow"],
+      ["in a single glance.", "white"]
+    ],
+    "natural_translation": "手振りが驚くほど多彩である一方で、人間の顔は、とりわけ目や口の周りにある無数の小さな筋肉によって、一目だけで非常に多くのことを伝えることができる。",
+    "literal_translation": "手の身振りは驚くほど多様であるが、一方人間の顔は、特に目と口の周りの無数の小さな筋肉によって、一瞥で非常に多くのことを伝えることができる。",
+    "translation_lines": [
+      ["手振りが驚くほど多彩な一方、", "white"],
+      ["人間の顔は目や口周りの無数の筋肉で", "white"],
+      ["一目だけで多くを伝えられる。", "yellow"]
+    ],
+    "translation_sub_text": "while（対比）＋ with（手段・付帯状況）",
+    "answer_narration": "つなげると、手振りが驚くほど多彩な一方、人間の顔は目や口周りの無数の筋肉で、一目だけで多くを伝えられる、となります。",
+    "grammar_summary": "接続詞 while は『〜である一方で』という対比を表す。後半の節では主語 the human face と述語動詞 can convey の間に、with句（付帯・手段）と副詞句 especially ~ が長く挿入されている。",
+    "core_phrase": "while S V（対比）",
+    "core_meaning": "〜である一方で",
+    "key_points": [
+      "while：〜である一方で（手振りと顔の対比）",
+      "face と can convey の間の with句は挿入",
+      "myriad of ~：無数の〜 / in a single glance：一目で"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / SKELETON",
+        "stamp": "長い挿入を外す",
+        "focus_phrase": "the human face ... can convey",
+        "main_lines": [
+          ["S ＝ the human face", "white"],
+          ["(with its myriad of tiny muscles)", "yellow"],
+          ["V ＝ can convey so much", "cyan"]
+        ],
+        "sub_text": "カンマに挟まれた with 句を外して骨格を見る",
+        "narration": "face と can convey の間にある筋肉の説明は挿入句。外せば、顔は多くを伝えられる、という骨格です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / WHILE",
+        "stamp": "対比の while",
+        "focus_phrase": "varied, while the human face",
+        "main_lines": [
+          ["× 〜している間に", "strike"],
+          ["while ＝ 〜である一方で（対比）", "yellow"],
+          ["＝ 手振りに対し、顔は〜", "cyan"]
+        ],
+        "sub_text": "手振りと顔の表情を対比している",
+        "narration": "while は〜する間ではなく、対比の〜の一方で。手振りが多彩な一方で、顔は、と対比させます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CONTRAST",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      ["while ＝ 〜である一方で（対比）", "yellow"],
+      ["挿入句を外して骨格を掴む", "cyan"]
+    ],
+    "cta_narration": "while は対比、長い with 句を外して骨格を見る。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "The average observer misses the subtle differences between cultures that are less striking than those of language, clothing, and food, and he tends to assume that these differences do not exist.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["The average observer misses", "yellow"],
+      ["the subtle differences between cultures", "white"],
+      ["that are less striking than", "cyan"],
+      ["those of language, clothing, and food,", "cyan"],
+      ["and he tends to assume", "white"],
+      ["that these differences do not exist.", "white"]
+    ],
+    "natural_translation": "普通の観察者は、言語や服装、食べ物の違いほど目立たない文化間の微妙な差異を見落とし、そうした違いは存在しないと思い込みがちである。",
+    "literal_translation": "平均的な観察者は、言語、衣服、食べ物のそれらよりも顕著でない文化間の微妙な違いを見落とし、そして彼はこれらの違いが存在しないと仮定しがちである。",
+    "translation_lines": [
+      ["普通の人は言語や衣服ほど目立たない", "white"],
+      ["文化間の微妙な違いを見落とし、", "white"],
+      ["存在しないと思い込みがちだ。", "yellow"]
+    ],
+    "translation_sub_text": "those ＝ the differences / tend to do（〜しがちである）",
+    "answer_narration": "つなげると、普通の人は言語や衣服ほど目立たない文化間の微妙な違いを見落とし、存在しないと思い込みがちだ、となります。",
+    "grammar_summary": "that are less striking than those ~ の先行詞は the subtle differences。those は the differences の代用表現。less striking than は劣等比較『〜ほど目立たない』。tend to do は『〜しがちである』。",
+    "core_phrase": "those of ~（代名詞 those）",
+    "core_meaning": "〜の違い（the differences of ~ の代用）",
+    "key_points": [
+      "those ＝ the differences（複数名詞の反復回避）",
+      "that 節の先行詞は cultures ではなく differences",
+      "less striking than ~：〜ほど際立っていない・目立たない",
+      "tend to assume that ~：〜と思い込みがちである"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / ANTECEDENT",
+        "stamp": "that の先行詞は？",
+        "focus_phrase": "differences between cultures that are",
+        "main_lines": [
+          ["× 目立たない文化", "strike"],
+          ["differences (between cultures) ← that", "yellow"],
+          ["＝ 目立たない微妙な違い", "cyan"]
+        ],
+        "sub_text": "that are less striking（複数動詞 are）",
+        "narration": "that are と複数形なので、先行詞は cultures ではなく differences。目立たない微妙な違い、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "RELATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / THOSE",
+        "stamp": "those の正体",
+        "focus_phrase": "those of language, clothing, and food",
+        "main_lines": [
+          ["those ＝ the differences", "white"],
+          ["言語や衣服、食べ物の違い", "yellow"],
+          ["＝ それらほど目立たない違い", "cyan"]
+        ],
+        "sub_text": "繰り返しを避ける those of ~",
+        "narration": "those は the differences の代用。言語や衣服の違いほど目立たない文化の違い、を指しています。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PRONOUN",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["those of ~ ＝ the differences of ~", "yellow"],
+      ["先行詞は直前とは限らない", "cyan"]
+    ],
+    "cta_narration": "先行詞は differences、those は differences の代用。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "When the mechanic bills me for replacing my brakes, and I complain that he did not do what he was supposed to, he replies by pointing out that my car starts now.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["When the mechanic bills me", "white"],
+      ["for replacing my brakes,", "white"],
+      ["and I complain that he did not do", "yellow"],
+      ["what he was supposed to,", "cyan"],
+      ["he replies by pointing out", "white"],
+      ["that my car starts now.", "white"]
+    ],
+    "natural_translation": "修理工がブレーキ交換代を私に請求し、やるべきことをやっていないと私が文句を言うと、彼は「今は車が発進するじゃないですか」と指摘して言い返してくる。",
+    "literal_translation": "整備士がブレーキの交換に対して私に請求書を送り、彼がすることになっていたことを彼がしなかったと私が文句を言うと、彼は私の車が今始動することを指摘することによって返答する。",
+    "translation_lines": [
+      ["整備士が請求し、やるべきことを", "white"],
+      ["していないと私が苦情を言うと、", "white"],
+      ["「車は動く」と彼は指摘してくる。", "yellow"]
+    ],
+    "translation_sub_text": "be supposed to do（代不定詞：to do の省略）",
+    "answer_narration": "つなげると、整備士が代金を請求し、やるべきことをしていないと私が苦情を言うと、今は車が動くじゃないかと指摘してくる、となります。",
+    "grammar_summary": "what he was supposed to (do) は代不定詞で do が省略された関係代名詞節（彼がするはずだったこと）。reply by ~ing は『〜することで答える・言い返す』。bill 人 for ~ は『人に〜の請求をする』。",
+    "core_phrase": "what he was supposed to",
+    "core_meaning": "彼がやるはずだったこと（代不定詞）",
+    "key_points": [
+      "bill 人 for ~：人に〜の請求書を出す",
+      "what he was supposed to (do)：代不定詞（反復 do の省略）",
+      "reply by pointing out that ~：〜と指摘して言い返す"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / SUPPOSED TO",
+        "stamp": "末尾の to の正体",
+        "focus_phrase": "what he was supposed to",
+        "main_lines": [
+          ["was supposed to [do] ← doの省略", "white"],
+          ["代不定詞（to だけ残す）", "yellow"],
+          ["＝ 彼がやるはずだったこと", "cyan"]
+        ],
+        "sub_text": "前出の do を繰り返さない代不定詞",
+        "narration": "to の後ろの do が省略された代不定詞。彼がやるはずだったことをやっていない、と文句を言うわけです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / BY -ING",
+        "stamp": "by pointing out",
+        "focus_phrase": "replies by pointing out that",
+        "main_lines": [
+          ["reply by ~ing ＝ 〜して答える", "white"],
+          ["point out that ~ ＝ 〜と指摘する", "yellow"],
+          ["＝ 車は始動すると指摘して言い返す", "cyan"]
+        ],
+        "sub_text": "my car starts ＝ 車のエンジンがかかる",
+        "narration": "reply by pointing out は、〜と指摘して言い返す。ブレーキではなくエンジン始動を自慢する皮肉な場面です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR FOCUS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["was supposed to (do)", "yellow"],
+      ["＝ やるはずだったこと（代不定詞）", "cyan"]
+    ],
+    "cta_narration": "末尾の to は代不定詞、reply by で言い返す。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "It is the capacity to distinguish between fiction and reality which must be acquired.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["It is the capacity", "yellow"],
+      ["to distinguish between", "cyan"],
+      ["fiction and reality", "cyan"],
+      ["which must be acquired.", "yellow"]
+    ],
+    "natural_translation": "身につけなければならないのは、虚構と現実を区別する能力なのだ。",
+    "literal_translation": "獲得されなければならないのは、虚構と現実の間を区別する能力である。",
+    "translation_lines": [
+      ["身につけなければならないのは、", "white"],
+      ["虚構と現実を区別する能力", "white"],
+      ["なのだ。", "yellow"]
+    ],
+    "translation_sub_text": "It is A which ~（Aこそが〜だ）強調構文",
+    "answer_narration": "つなげると、身につけなければならないのは、虚構と現実を区別する能力なのだ、となります。",
+    "grammar_summary": "It is A which ~ は that の代わりに which を用いた強調構文（強調対象がモノの場合 which も可）。to distinguish between A and B（AとBを区別する）が the capacity を修飾する不定詞形容詞的用法。",
+    "core_phrase": "It is A which ~（強調構文）",
+    "core_meaning": "〜なのはAなのだ",
+    "key_points": [
+      "It is A which ~：that の代わりに which を使った強調構文",
+      "distinguish between A and B：AとBを区別する",
+      "to distinguish は the capacity を修飾"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / CLEFT",
+        "stamp": "which の強調構文",
+        "focus_phrase": "It is the capacity ... which must be",
+        "main_lines": [
+          ["It is [A] which [V ~]", "white"],
+          ["that ではなく which を使う強調構文", "yellow"],
+          ["＝ 獲得すべきなのは A なのだ", "cyan"]
+        ],
+        "sub_text": "強調対象がモノの場合 which も使われる",
+        "narration": "It is と which を外しても文が成立するので強調構文。身につけねばならないのは、この能力なのだ、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CLEFT",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / DISTINGUISH",
+        "stamp": "distinguish between",
+        "focus_phrase": "to distinguish between fiction and reality",
+        "main_lines": [
+          ["the capacity ← to distinguish ...", "white"],
+          ["distinguish between A and B", "yellow"],
+          ["＝ 虚構と現実を区別する能力", "cyan"]
+        ],
+        "sub_text": "不定詞が capacity を後置修飾",
+        "narration": "distinguish between A and B で AとBを区別する。虚構と現実を見分ける能力、と修飾します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["It is A which ~ ＝ Aこそが〜だ", "yellow"],
+      ["distinguish between A and B", "cyan"]
+    ],
+    "cta_narration": "which の強調構文、distinguish between は区別する。復習用に、いいねと保存をして覚えてね。"
+  }
+]

@@ -1,0 +1,131 @@
+{
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "video_codec": "h264_qsv",
+    "audio_codec": "aac",
+    "crf": 20,
+    "qsv_quality": 22,
+    "preset": "veryfast",
+    "target_duration_min": 20,
+    "target_duration_max": 32
+  },
+  "tts": {
+    "engine": "voicevox",
+    "voicevox_speaker_mode": "rotate",
+    "voicevox_speaker_id": 13,
+    "voicevox_speaker_name": "青山龍星（ノーマル）",
+    "voicevox_speed": 1.26,
+    "voicevox_pitch": 0.0,
+    "voicevox_intonation": 1.05,
+    "voicevox_volume": 1.05,
+    "voicevox_speakers": [
+      {
+        "id": 13,
+        "name": "青山龍星（ノーマル）",
+        "credit": "VOICEVOX:青山龍星",
+        "speed": 1.26,
+        "pitch": 0.0,
+        "intonation": 1.05,
+        "volume": 1.05
+      },
+      {
+        "id": 11,
+        "name": "玄野武宏（ノーマル）",
+        "credit": "VOICEVOX:玄野武宏",
+        "speed": 1.22,
+        "pitch": 0.0,
+        "intonation": 1.05,
+        "volume": 1.05
+      },
+      {
+        "id": 21,
+        "name": "剣崎雌雄（ノーマル）",
+        "credit": "VOICEVOX:剣崎雌雄",
+        "speed": 1.22,
+        "pitch": 0.0,
+        "intonation": 1.02,
+        "volume": 1.05
+      },
+      {
+        "id": 2,
+        "name": "四国めたん（ノーマル）",
+        "credit": "VOICEVOX:四国めたん",
+        "speed": 1.20,
+        "pitch": 0.0,
+        "intonation": 1.05,
+        "volume": 1.05
+      },
+      {
+        "id": 8,
+        "name": "春日部つむぎ（ノーマル）",
+        "credit": "VOICEVOX:春日部つむぎ",
+        "speed": 1.20,
+        "pitch": 0.0,
+        "intonation": 1.05,
+        "volume": 1.05
+      }
+    ],
+    "japanese_voice": "ja-JP-KeitaNeural",
+    "english_voice": "en-US-GuyNeural",
+    "rate_ja": "+18%",
+    "rate_en": "+8%",
+    "pitch_ja": "+0Hz",
+    "pitch_en": "+0Hz",
+    "volume": "+0%"
+  },
+  "sfx": {
+    "enabled": true,
+    "volume": 0.28,
+    "dir": "assets/sfx",
+    "mapping": {
+      "hook": "Shutter 5Dm4.mp3",
+      "target": "mixkit-paper-slide-1530.wav",
+      "highlight": "oxidvideos-highlighter-on-paper-sfx-483867.mp3",
+      "insight": "mixkit-fast-writing-3196.wav",
+      "debunk": "mixkit-typewriter-single-mechanical-hit-1384.wav",
+      "rule": "mixkit-light-switch-sound-2579.wav",
+      "success": "1 Click Mouse.mp3",
+      "fanfare": "mixkit-antique-wood-chime-bell-ring-1065.wav",
+      "timer_5s": "timer_5s.mp3"
+    }
+  },
+  "fonts": {
+    "primary_font": "Shippori Mincho",
+    "english_font": "Playfair Display",
+    "title_font": "Shippori Mincho Bold",
+    "code_font": "Consolas"
+  },
+  "colors": {
+    "background": "#F4F2EC",
+    "text_primary": "#141414",
+    "text_secondary": "#5C5953",
+    "accent_yellow": "#141414",
+    "accent_blue": "#3A3834",
+    "accent_green": "#141414",
+    "card_bg": "#ECE9E1",
+    "card_border": "#141414"
+  },
+  "audio": {
+    "bgm_enabled": true,
+    "bgm_mode": "rotate",
+    "bgm_volume": 0.12,
+    "bgm_track_volume_multipliers": {
+      "musinova-glass-buildings-liquid-jungle-breakbeat-drum-and-bass-loopable-edit-358429.mp3": 0.8
+    },
+    "bgm_file": "alex-morgan-acid-jazz-cafe-lounge-groove-573653.mp3",
+    "sfx_enabled": true,
+    "sfx_volume": 0.28
+  },
+  "validation": {
+    "max_retries": 2,
+    "allowed_min_duration": 20.0,
+    "allowed_max_duration": 60.0
+  },
+  "integrations": {
+    "google_sheet_id": "1Xo9OFFjqh47LeB0QJKdg3VCBax4fu5cVOixjoKrBWbU",
+    "google_sheet_tab": "問題リスト",
+    "google_sheet_url": "https://docs.google.com/spreadsheets/d/1Xo9OFFjqh47LeB0QJKdg3VCBax4fu5cVOixjoKrBWbU/edit"
+  }
+}

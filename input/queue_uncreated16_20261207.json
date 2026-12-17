@@ -1,0 +1,1131 @@
+[
+  {
+    "sentence": "What sets our species apart is our brains. We have the facility to absorb, process, and organize extraordinary amounts of information.",
+    "level": "high",
+    "question_format": "idiom_trap",
+    "display_chunks": [
+      ["What sets our species apart", "yellow"],
+      ["is our brains.", "white"],
+      ["We have the facility", "cyan"],
+      ["to absorb, process, and organize extraordinary amounts of information.", "white"]
+    ],
+    "natural_translation": "人類を他の種と際立たせているのは脳である。私たちには、桁外れの量の情報を吸収し、処理し、整理する能力がある。",
+    "literal_translation": "私たちの種を他から引き離すものは私たちの脳である。私たちは桁外れの量の情報を吸収し処理し整理する能力を持っている。",
+    "translation_lines": [
+      ["人類を際立たせているのは脳である。", "yellow"],
+      ["桁外れの情報を吸収・処理・整理する", "white"],
+      ["優れた能力を私たちは持っている。", "cyan"]
+    ],
+    "translation_sub_text": "set A apart ＝ Aを際立たせる ／ facility ＝ 能力（施設ではない）",
+    "answer_narration": "人類を際立たせているのは脳である。桁外れの情報を吸収し、処理し、整理する能力を私たちは持っている、です。",
+    "grammar_summary": "What sets our species apart は関係代名詞whatの主語節で「人類を他と区別するもの」。facility は「施設」ではなく「能力・才能」の意味で、後ろの to 不定詞が修飾している。",
+    "core_phrase": "facility to do / set A apart",
+    "core_meaning": "〜する能力（施設ではない）／ Aを際立たせる",
+    "key_points": [
+      "set A apart：Aを他と区別する・際立たせる",
+      "facility to do：〜する能力・才能（「施設」は誤訳）",
+      "absorb, process, and organize の3動詞並列"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / FACILITY",
+        "stamp": "施設は誤訳",
+        "focus_phrase": "have the facility to absorb",
+        "main_lines": [
+          ["facility ＝ 施設 ✕", "white"],
+          ["have the facility to V", "yellow"],
+          ["＝ Vする能力・才能がある", "cyan"]
+        ],
+        "sub_text": "単数＋to不定詞なら「能力・器用さ」",
+        "narration": "facility を施設と訳すのは定番の罠。to不定詞を伴う単数形は「能力・才能」です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "TRAP",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / SET APART",
+        "stamp": "他と区別",
+        "focus_phrase": "What sets our species apart",
+        "main_lines": [
+          ["set A apart ＝ Aを他と区別する", "yellow"],
+          ["What sets ... apart ＝ 際立たせるもの", "cyan"],
+          ["S（What節）＋ V（is）＋ C（our brains）", "white"]
+        ],
+        "sub_text": "apart は「離れて・別格に」のイメージ",
+        "narration": "set A apart は Aを他と区別し際立たせるという意味。What節全体が主語になります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["facility to do ＝ 〜する能力・才能", "yellow"],
+      ["set A apart ＝ Aを他と区別する・際立たせる", "cyan"]
+    ],
+    "cta_narration": "facility は「能力」の意味も超頻出。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "We have the power to extinguish in an astronomical instant species that took billions of years to evolve.",
+    "level": "high",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["We have the power to extinguish", "yellow"],
+      ["in an astronomical instant", "cyan"],
+      ["species that took billions", "white"],
+      ["of years to evolve.", "white"]
+    ],
+    "natural_translation": "私たちには、進化するのに何十億年もかかった生物種を、天文学的な一瞬のうちに絶滅させる力がある。",
+    "literal_translation": "私たちは天文学的な一瞬で絶滅させる力を持っている、進化するのに何十億年もかかった種を。",
+    "translation_lines": [
+      ["進化に何十億年もかかった生物種を、", "white"],
+      ["天文学的な一瞬のうちに絶滅させる力を", "cyan"],
+      ["私たち人間は持っている。", "yellow"]
+    ],
+    "translation_sub_text": "extinguish [M] species（目的語が長いため前置詞句が先行挿入）",
+    "answer_narration": "進化に何十億年もかかった生物種を、天文学的な一瞬のうちに絶滅させる力を私たちは持っている、です。",
+    "grammar_summary": "他動詞 extinguish の目的語は後ろの species that took billions of years to evolve。目的語が関係詞節を伴って長いため、修飾語句 in an astronomical instant が先に割り込んでいる。",
+    "core_phrase": "extinguish ... species",
+    "core_meaning": "（修飾句を挟んで）〜な種を絶滅させる",
+    "key_points": [
+      "V + [M] + 長いO の語順（in an astronomical instant が挿入）",
+      "extinguish：火を消す → 生物種を絶滅させる",
+      "astronomical instant：天文学的な一瞬（宇宙規模の時間の短さ）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / V + [M] + O",
+        "stamp": "目的語が後ろ",
+        "focus_phrase": "extinguish in an astronomical instant species",
+        "main_lines": [
+          ["V：extinguish（絶滅させる）", "yellow"],
+          ["M：[in an astronomical instant]", "cyan"],
+          ["O：species that took ... to evolve", "white"]
+        ],
+        "sub_text": "Oが長いと修飾語MがVとOの間に割り込む",
+        "narration": "extinguish の目的語は後ろの species。長い目的語を後回しにするため前置詞句が割り込んでいます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / CONTRAST",
+        "stamp": "一瞬と何十億年",
+        "focus_phrase": "in an astronomical instant / billions of years",
+        "main_lines": [
+          ["astronomical instant ＝ 天文学的な一瞬", "yellow"],
+          ["took billions of years ＝ 何十億年もかかった", "cyan"],
+          ["→ 壮大な進化と一瞬の絶滅を対比", "white"]
+        ],
+        "sub_text": "extinguish は「（火を）消す・絶滅させる」",
+        "narration": "天文学的な一瞬と何十億年という鮮やかな対比。extinguish は絶滅させるという意味です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "NUANCE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      ["V + [前置詞句] + 長いO の語順を見抜く", "yellow"],
+      ["extinguish ＝ 絶滅させる・消し去る", "cyan"]
+    ],
+    "cta_narration": "VとOの間の割り込みは長文の定番。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Then Mozart suddenly exploded with a passion for music, filling every bit of space in the house with scribbled figures after he learned the fundamentals of arithmetic.",
+    "level": "high",
+    "question_format": "translation",
+    "display_chunks": [
+      ["Then Mozart suddenly exploded with a passion for music,", "yellow"],
+      ["filling every bit of space in the house with scribbled figures", "cyan"],
+      ["after he learned the fundamentals of arithmetic.", "white"]
+    ],
+    "natural_translation": "その後モーツァルトは突然音楽への情熱を爆発させ、算数の基礎を学ぶと家じゅうのあらゆる隙間を殴り書きの数字で埋め尽くした。",
+    "literal_translation": "それからモーツァルトは突然音楽への情熱で爆発した、算数の基礎を学んだあと家のあらゆる少しの空間を殴り書きの数字で満たしながら。",
+    "translation_lines": [
+      ["モーツァルトは音楽への情熱を爆発させ、", "yellow"],
+      ["算数の基礎を学ぶと家じゅうの隙間を", "white"],
+      ["殴り書きの数字で埋め尽くした。", "cyan"]
+    ],
+    "translation_sub_text": "fill A with B の分詞構文 ＋ scribbled figures（走り書きの数字）",
+    "answer_narration": "その後モーツァルトは突然音楽への情熱を爆発させ、算数の基礎を学ぶと家じゅうの隙間を殴り書きの数字で埋め尽くした、です。",
+    "grammar_summary": "コンマの後の filling A with B は付帯状況・連続動作の分詞構文。figures は後ろに arithmetic（算数）があるため「姿・人物」ではなく「数字」と訳すのが急所。",
+    "core_phrase": "scribbled figures",
+    "core_meaning": "殴り書きの数字（文脈で「数字」と判断）",
+    "key_points": [
+      "explode with ~：〜を爆発させる・〜で一気に熱中する",
+      "filling A with B：AをBで埋め尽くしながら（分詞構文）",
+      "figures：文脈の arithmetic（算数）から「数字」と訳す"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / FIGURES",
+        "stamp": "文脈で数字",
+        "focus_phrase": "scribbled figures ... arithmetic",
+        "main_lines": [
+          ["figure ＝ 姿・人物・図・数字", "white"],
+          ["後ろに arithmetic（算数）がある！", "yellow"],
+          ["→ scribbled figures ＝ 殴り書きの数字", "cyan"]
+        ],
+        "sub_text": "scribble ＝ 走り書き・殴り書きする",
+        "narration": "多義語 figures は後ろの arithmetic から「数字」と判断。殴り書きの数字と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CONTEXT",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 02 / PARTICIPLE",
+        "stamp": "分詞構文",
+        "focus_phrase": ", filling every bit of space ... with",
+        "main_lines": [
+          ["fill A with B ＝ AをBで満たす", "yellow"],
+          ["every bit of space ＝ あらゆる隙間", "cyan"],
+          ["→ 連続動作「〜して、埋め尽くした」", "white"]
+        ],
+        "sub_text": "explode with ~ ＝ 〜を爆発させる",
+        "narration": "コンマ後の filling は分詞構文。fill A with B の形で、家じゅうを埋め尽くしたと続けます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "STRUCTURE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["figures ＋ arithmetic ＝ 数字（多義語の文脈判断）", "yellow"],
+      ["fill A with B ＝ AをBで埋め尽くす", "cyan"]
+    ],
+    "cta_narration": "多義語 figure は文脈で瞬時に訳し分けよう。復習用に、いいねと保存をしてね。"
+  },
+  {
+    "sentence": "When learning like this happens in a chorus or orchestra, the total effect is even more potent.",
+    "level": "standard",
+    "question_format": "grammar_nuance",
+    "display_chunks": [
+      ["When learning like this happens", "white"],
+      ["in a chorus or orchestra,", "white"],
+      ["the total effect is", "yellow"],
+      ["even more potent.", "cyan"]
+    ],
+    "natural_translation": "このような学びが合唱団やオーケストラの中で起きると、全体としての効果はいっそう強力になる。",
+    "literal_translation": "このような学びが合唱団やオーケストラで起きるとき、全体的な効果はさらにいっそう強力である。",
+    "translation_lines": [
+      ["このような学びが合唱団やオーケストラで起きると、", "white"],
+      ["全体としての効果は", "yellow"],
+      ["いっそう強力になる。", "cyan"]
+    ],
+    "translation_sub_text": "even ＋ 比較級（いっそう〜）／ potent ＝ 強力な",
+    "answer_narration": "このような学びが合唱団やオーケストラの中で起きると、全体としての効果はいっそう強力になる、です。",
+    "grammar_summary": "even more potent は「比較級強調の even ＋ 比較級」で「さらにいっそう強力な」。potent はラテン語源で「力を持つ（potential の仲間）」を意味する重要形容詞。",
+    "core_phrase": "even more potent",
+    "core_meaning": "いっそう強力な・影響力の大きい",
+    "key_points": [
+      "even ＋ 比較級：さらに・いっそう〜（「〜でさえ」ではない）",
+      "potent：強力な・効力のある（potential と同語源）",
+      "learning like this：このような学び（動名詞・名詞用法）"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / EVEN + COMP",
+        "stamp": "比較級を強調",
+        "focus_phrase": "even more potent",
+        "main_lines": [
+          ["even ＝ 〜でさえ ✕", "white"],
+          ["even ＋ 比較級（more potent）", "yellow"],
+          ["＝ さらに・いっそう強力な", "cyan"]
+        ],
+        "sub_text": "much / far / even / still ＋ 比較級",
+        "narration": "比較級の前の even は「〜でさえ」ではなく「いっそう・さらに」と強める働きです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 02 / POTENT",
+        "stamp": "語源で暗記",
+        "focus_phrase": "potent",
+        "main_lines": [
+          ["potent ＝ 強力な・効力のある", "yellow"],
+          ["potential（潜在力）と同じ語源 pot-", "cyan"],
+          ["effect is potent ＝ 効果が絶大だ", "white"]
+        ],
+        "sub_text": "薬・影響・議論の強さによく使う",
+        "narration": "potent は potential と同じ「力」の語源。効果や影響力が非常に強いことを表します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCAB",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["even ＋ 比較級 ＝ いっそう・さらに〜", "yellow"],
+      ["potent ＝ 強力な（potential と同語源）", "cyan"]
+    ],
+    "cta_narration": "potent は難関大で頻出の形容詞。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Montaigne believed in the superiority of wisdom — knowing what helps us live happily and morally — over mere learning.",
+    "level": "high",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["Montaigne believed in the superiority of wisdom", "yellow"],
+      ["— knowing what helps us live happily and morally —", "cyan"],
+      ["over mere learning.", "yellow"]
+    ],
+    "natural_translation": "モンテーニュは、単なる学問よりも、私たちが幸福かつ道徳的に生きる助けとなるものを知るという「知恵」の優越性を信じていた。",
+    "literal_translation": "モンテーニュは知恵の優越性を信じていた—私たちが幸福かつ道徳的に生きるのを助けるものを知ること—単なる学問に対する。",
+    "translation_lines": [
+      ["モンテーニュは、幸福かつ道徳的に生きる術を知る", "cyan"],
+      ["「知恵」が単なる学問よりも優れていると", "yellow"],
+      ["信じていた。", "white"]
+    ],
+    "translation_sub_text": "superiority of A [— 同格挿入 —] over B ＝ Bに対するAの優越",
+    "answer_narration": "モンテーニュは、単なる学問よりも、幸福かつ道徳的に生きる術を知る「知恵」の優越性を信じていた、です。",
+    "grammar_summary": "骨格は the superiority of wisdom over mere learning（単なる学問に対する知恵の優越）。ダッシュで囲まれた knowing ... は wisdom の中身を言い換える同格挿入。",
+    "core_phrase": "superiority of A over B",
+    "core_meaning": "Bに対するAの優越性（AがBより優れていること）",
+    "key_points": [
+      "superiority of A over B：Bに対するAの優越",
+      "ダッシュ間（— knowing ... —）は wisdom の同格説明",
+      "believe in ~：〜の価値・存在を信じる ／ mere learning：単なる学問"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / DASH INSERT",
+        "stamp": "挿入を飛ばす",
+        "focus_phrase": "the superiority of wisdom — ... — over mere learning",
+        "main_lines": [
+          ["ダッシュの中を一度カッコでくくる！", "white"],
+          ["superiority of A over B", "yellow"],
+          ["＝ Bに対するAの優越（知恵 ＞ 単なる学問）", "cyan"]
+        ],
+        "sub_text": "of wisdom と over mere learning が呼応",
+        "narration": "ダッシュの間を飛ばすと superiority of A over B が見えます。単なる学問より知恵が上という骨格です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / APPOSITION",
+        "stamp": "知恵の定義",
+        "focus_phrase": "knowing what helps us live happily and morally",
+        "main_lines": [
+          ["knowing ... ＝ wisdom の言い換え", "yellow"],
+          ["help O (to) V ＝ OがVするのを助ける", "cyan"],
+          ["＝ 幸福かつ道徳的に生きる助けとなるものを知ること", "white"]
+        ],
+        "sub_text": "mere ＝ 単なる（否定的なニュアンス）",
+        "narration": "ダッシュ内は知恵の定義。help us live で私たちが生きるのを助けるものを知ることと訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DEFINITION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      ["superiority of A over B ＝ Bに対するAの優越", "yellow"],
+      ["— ... — はいったん飛ばして骨格をつかむ", "cyan"]
+    ],
+    "cta_narration": "ダッシュ挿入を飛ばす癖をつけると精読が速くなります。いいねと保存で復習してね。"
+  },
+  {
+    "sentence": "Would that he were living at this hour.",
+    "level": "expert",
+    "question_format": "idiom_trap",
+    "display_chunks": [
+      ["Would that", "yellow"],
+      ["he were living", "cyan"],
+      ["at this hour.", "white"]
+    ],
+    "natural_translation": "ああ、彼がいまこの時に生きていてくれたならなあ。",
+    "literal_translation": "彼が今この時に生きていればよいのにと願う。",
+    "translation_lines": [
+      ["ああ、彼がいまこの時に", "yellow"],
+      ["生きていてくれたならなあ。", "cyan"]
+    ],
+    "translation_sub_text": "Would that S + 仮定法 ＝ I wish S + 仮定法（〜であればよいのに）",
+    "answer_narration": "ああ、彼がいまこの時に生きていてくれたならなあ、です。",
+    "grammar_summary": "Would that S + 仮定法過去は「〜であればよいのに（≒ I wish S + 仮定法過去）」を表す文語・詩語の重要構文。主語 I が省略された形（I would that ...）。",
+    "core_phrase": "Would that S + 仮定法",
+    "core_meaning": "〜であればよいのに（＝ I wish ...）",
+    "key_points": [
+      "Would that ~：〜であればよいのに（＝ I wish ~）",
+      "he were living：現在の事実に反する仮定法過去進行形",
+      "at this hour：今この時に（詩人ワーズワース『ロンドン1802』の一節）"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / WOULD THAT",
+        "stamp": "願望の仮定法",
+        "focus_phrase": "Would that he were living",
+        "main_lines": [
+          ["疑問文の Would ではない！", "white"],
+          ["Would that ~ ＝ I wish ~", "yellow"],
+          ["＝ 〜であればよいのに！", "cyan"]
+        ],
+        "sub_text": "元の形は I would (wish) that ...",
+        "narration": "文頭の Would that は疑問文ではなく「〜ならよいのに」という願望。I wish と同じ働きです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / SUBJUNCTIVE",
+        "stamp": "仮定法過去",
+        "focus_phrase": "he were living at this hour",
+        "main_lines": [
+          ["he に対して were → 仮定法過去！", "yellow"],
+          ["＝（今は亡いが）今生きていればなあ", "cyan"],
+          ["at this hour ＝ 今この時に", "white"]
+        ],
+        "sub_text": "現在の事実に反する強い願望を表す",
+        "narration": "he に were を使うことで現在の事実に反する願望を表します。今この時に生きていればなあ、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SUBJUNCTIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["Would that S + 仮定法 ＝ 〜であればよいのに", "yellow"],
+      ["he were ~ ＝ 現在の事実に反する願望", "cyan"]
+    ],
+    "cta_narration": "Would that は知っていれば1秒で解ける難関構文。いいねと保存で覚えてね。"
+  },
+  {
+    "sentence": "In normal waking consciousness, the forebrain sorts through various kinds of internal and external sensory data to construct a meaningful view of the world.",
+    "level": "high",
+    "question_format": "translation",
+    "display_chunks": [
+      ["In normal waking consciousness,", "white"],
+      ["the forebrain sorts through", "yellow"],
+      ["various kinds of internal and external sensory data", "white"],
+      ["to construct a meaningful view of the world.", "cyan"]
+    ],
+    "natural_translation": "通常の覚醒意識において、前脳は内外のさまざまな感覚データを分類・選別し、意味のある世界観を構築する。",
+    "literal_translation": "通常の覚醒した意識の中で、前脳はさまざまな種類の内的および外的な感覚データを仕分けする、世界の意味のある見方を構築するために。",
+    "translation_lines": [
+      ["通常の覚醒意識において、前脳は", "white"],
+      ["内外のさまざまな感覚データを選別し、", "yellow"],
+      ["意味のある世界観を構築する。", "cyan"]
+    ],
+    "translation_sub_text": "sort through ~ ＝ 〜を仕分ける・選別する ／ waking consciousness ＝ 覚醒意識",
+    "answer_narration": "通常の覚醒意識において、前脳は内外のさまざまな感覚データを選別し、意味のある世界観を構築する、です。",
+    "grammar_summary": "waking consciousness は「目が覚めている状態の意識（覚醒意識）」。sort through ~ は「（多くの情報などを）調べて仕分ける・選別する」。後半の to construct は目的または結果の不定詞。",
+    "core_phrase": "sort through ~",
+    "core_meaning": "（大量の情報などを）仕分ける・選別する",
+    "key_points": [
+      "waking consciousness：覚醒時の意識（睡眠時と対比）",
+      "sort through ~：〜を徹底的に仕分ける・選別する",
+      "construct a meaningful view of the world：意味のある世界観を構築する"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / SORT THROUGH",
+        "stamp": "選別・仕分け",
+        "focus_phrase": "the forebrain sorts through ... sensory data",
+        "main_lines": [
+          ["sort（名詞：種類）ではなく動詞！", "white"],
+          ["sort through A", "yellow"],
+          ["＝ Aをくまなく調べて仕分ける・選別する", "cyan"]
+        ],
+        "sub_text": "forebrain ＝ 前脳 ／ sensory data ＝ 感覚データ",
+        "narration": "sort は名詞の「種類」ではなく動詞。sort through で大量のデータを仕分け・選別する意味です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PHRASAL VERB",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TO CONSTRUCT",
+        "stamp": "目的・結果",
+        "focus_phrase": "to construct a meaningful view of the world",
+        "main_lines": [
+          ["waking consciousness ＝ 覚醒意識", "yellow"],
+          ["to construct ~ ＝ 〜を構築する（ために）", "cyan"],
+          ["view of the world ＝ 世界観", "white"]
+        ],
+        "sub_text": "前から「選別し、構築する」と訳すと自然",
+        "narration": "to construct は「構築するために」でも「選別して構築する」でもOK。view of the world は世界観です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "TRANSLATION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["sort through ~ ＝ 〜を仕分ける・選別する", "yellow"],
+      ["waking consciousness ＝ 覚醒時の意識", "cyan"]
+    ],
+    "cta_narration": "sort through は評論文の頻出句動詞。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "The trouble is that values even enter into deciding what count as facts — there is a big leap involved in moving from \"raw data\" to a judgement of fact.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["The trouble is that values even enter into deciding", "yellow"],
+      ["what count as facts", "cyan"],
+      ["— there is a big leap involved in moving", "white"],
+      ["from \"raw data\" to a judgement of fact.", "white"]
+    ],
+    "natural_translation": "問題なのは、何が事実とみなされるかを決める段階にさえ価値観が入り込んでくることだ。すなわち、「生データ」から事実判断へ移るには大きな飛躍が伴うのである。",
+    "literal_translation": "問題なのは価値観が事実として数えられるものを決めることの中にさえ入り込むことだ—生データから事実の判断へ移ることに関与した大きな飛躍がある。",
+    "translation_lines": [
+      ["何が事実とみなされるかを決める段階にさえ", "cyan"],
+      ["価値観が入り込むのが問題なのだ。", "yellow"],
+      ["生データから事実判断へは大きな飛躍がある。", "white"]
+    ],
+    "translation_sub_text": "enter into ~（入り込む・関与する）＋ count as ~（〜とみなされる）",
+    "answer_narration": "問題なのは、何が事実とみなされるかを決める段階にさえ価値観が入り込むことだ。生データから事実判断へ移るには大きな飛躍が伴うのである、です。",
+    "grammar_summary": "enter into ~ は「（議論・判断などに）入り込む・影響を与える」。count as ~ は自動詞で「〜とみなされる」。ダッシュ以下は前の主張の根拠説明で、involved in ~ は leap を後置修飾している。",
+    "core_phrase": "enter into ~ / count as ~",
+    "core_meaning": "〜に入り込む・関与する ／ 〜とみなされる",
+    "key_points": [
+      "enter into ~：〜に入り込む・関与する（抽象的な対象に使う）",
+      "what count as facts：何が事実とみなされるか（count が複数扱い）",
+      "a big leap involved in ~：〜に伴う大きな飛躍（過去分詞の後置修飾）"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / COUNT AS",
+        "stamp": "〜とみなされる",
+        "focus_phrase": "values even enter into deciding what count as facts",
+        "main_lines": [
+          ["enter into ~ ＝ 〜に入り込む・影響する", "yellow"],
+          ["count as ~ ＝ 〜とみなされる（数える✕）", "cyan"],
+          ["→ 何が事実とみなされるかの決定に価値観が入る", "white"]
+        ],
+        "sub_text": "count as は評論文の超重要表現",
+        "narration": "count as は「数える」ではなく「〜とみなされる」。価値観が事実の認定にまで入り込むという文脈です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 02 / LEAP INVOLVED",
+        "stamp": "過去分詞修飾",
+        "focus_phrase": "a big leap involved in moving from \"raw data\" to a judgement of fact",
+        "main_lines": [
+          ["a big leap [involved in ~]", "yellow"],
+          ["＝ 〜に伴う大きな飛躍", "cyan"],
+          ["raw data → judgement of fact（生データ→事実判断）", "white"]
+        ],
+        "sub_text": "ダッシュ以下が前の主張の具体的な説明",
+        "narration": "involved in は直前の leap を修飾。生データから事実判断へは大きな飛躍が伴う、と具体化しています。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "MODIFIER",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["count as ~ ＝ 〜とみなされる", "yellow"],
+      ["enter into ~ ＝ 〜に入り込む・関与する", "cyan"]
+    ],
+    "cta_narration": "count as は東大・京大の評論文で超頻出。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "But within seconds, there were a good 20 seagulls, squawking loudly, hanging suspended in the air like live mobiles.",
+    "level": "high",
+    "question_format": "idiom_trap",
+    "display_chunks": [
+      ["But within seconds,", "white"],
+      ["there were a good 20 seagulls,", "yellow"],
+      ["squawking loudly, hanging suspended in the air", "cyan"],
+      ["like live mobiles.", "white"]
+    ],
+    "natural_translation": "だが数秒のうちに、優に20羽ものカモメが現れ、やかましく鳴きながら、生きているモビールのように宙に浮かんで止まっていた。",
+    "literal_translation": "しかし数秒以内に、たっぷり20羽のカモメがいた、大声で鳴きながら、生きているモビールのように空中に吊るされた状態で浮かびながら。",
+    "translation_lines": [
+      ["だが数秒のうちに、優に20羽ものカモメが", "yellow"],
+      ["やかましく鳴きながら、生きているモビールのように", "white"],
+      ["宙に浮かんで止まっていた。", "cyan"]
+    ],
+    "translation_sub_text": "a good ＋ 数字 ＝ 優に〜・たっぷり〜 ／ hang suspended ＝ 宙に浮かぶ",
+    "answer_narration": "だが数秒のうちに、優に20羽ものカモメが現れ、やかましく鳴きながら、生きているモビールのように宙に浮かんでいた、です。",
+    "grammar_summary": "a good + 数詞は「良い」ではなく「たっぷり〜・優に〜（少なくとも〜）」。後半の squawking と hanging は付帯状況の分詞で、hang suspended は「吊るされた状態で浮かんでいる」を表す。",
+    "core_phrase": "a good 20 seagulls",
+    "core_meaning": "優に20羽のカモメ（「良い20羽」は誤訳）",
+    "key_points": [
+      "a good ＋ 数字：たっぷり〜・優に〜（＝ at least）",
+      "squawking loudly, hanging suspended：2つの現在分詞が情景を描写",
+      "live mobiles：生きているモビール（風で揺れる吊り飾り）"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / A GOOD + NUM",
+        "stamp": "良いではない",
+        "focus_phrase": "a good 20 seagulls",
+        "main_lines": [
+          ["良い20羽のカモメ ✕", "white"],
+          ["a good ＋ 数字・数量", "yellow"],
+          ["＝ たっぷり〜・優に〜（少なくとも〜）", "cyan"]
+        ],
+        "sub_text": "例：a good two hours（たっぷり2時間）",
+        "narration": "a good の後ろに数字が来たら「良い」ではなく「たっぷり・優に」。少なくとも20羽という意味です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "TRAP",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PARTICIPLE",
+        "stamp": "情景描写",
+        "focus_phrase": "squawking loudly, hanging suspended in the air",
+        "main_lines": [
+          ["squawk ＝ ガーガー鳴く", "white"],
+          ["hang suspended ＝ 宙に吊るされたように浮かぶ", "yellow"],
+          ["live mobiles ＝ 生きているモビール", "cyan"]
+        ],
+        "sub_text": "分詞を並べて動きと静止を鮮やかに描写",
+        "narration": "squawking と hanging の分詞で情景を描写。hang suspended で宙に浮かんで止まっている様子を表します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IMAGERY",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["a good ＋ 数字 ＝ 優に〜・たっぷり〜", "yellow"],
+      ["hang suspended ＝ 宙に浮かんで止まっている", "cyan"]
+    ],
+    "cta_narration": "a good ＋数字の「優に〜」は入試の定番トラップ。いいねと保存で復習してね。"
+  },
+  {
+    "sentence": "In the beginning, we humans did not settle away from each other.",
+    "level": "standard",
+    "question_format": "translation",
+    "display_chunks": [
+      ["In the beginning,", "white"],
+      ["we humans", "yellow"],
+      ["did not settle away from each other.", "cyan"]
+    ],
+    "natural_translation": "その昔、私たち人間は互いに離れて定住したわけではなかった。",
+    "literal_translation": "初めに、私たち人間は互いから離れて定住しなかった。",
+    "translation_lines": [
+      ["その昔、私たち人間は", "yellow"],
+      ["互いに離れて定住したわけではなかった。", "cyan"]
+    ],
+    "translation_sub_text": "we humans（同格：私たち人間）＋ settle away from ~（離れて定住する）",
+    "answer_narration": "その昔、私たち人間は互いに離れて定住したわけではなかった、です。",
+    "grammar_summary": "we humans は「代名詞＋名詞」の同格で「私たち人間」。settle は自動詞で「定住する・居を構える」を意味し、away from each other と結びついて「互いに離れた場所に定住する」を表す。",
+    "core_phrase": "settle away from ~",
+    "core_meaning": "〜から離れて定住する",
+    "key_points": [
+      "we humans：私たち人間（代名詞＋名詞の同格表現）",
+      "settle（自動詞）：定住する・居を構える",
+      "In the beginning：その昔・人類の始まりの頃"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / APPOSITION",
+        "stamp": "同格のwe",
+        "focus_phrase": "we humans",
+        "main_lines": [
+          ["代名詞（we / you）＋ 複数名詞", "yellow"],
+          ["we humans ＝ 私たち人間", "cyan"],
+          ["例：you students（君たち学生）", "white"]
+        ],
+        "sub_text": "主語なので us ではなく主格の we",
+        "narration": "we humans は代名詞と名詞の同格表現で「私たち人間」。主語の位置なので主格の we を使います。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      },
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 02 / SETTLE",
+        "stamp": "定住する",
+        "focus_phrase": "settle away from each other",
+        "main_lines": [
+          ["settle ＝ 定住する・腰を落ち着ける", "yellow"],
+          ["away from each other ＝ 互いに離れて", "cyan"],
+          ["→ 孤立せず集まって暮らしていたという含み", "white"]
+        ],
+        "sub_text": "settle は「解決する」だけでなく「定住する」も頻出",
+        "narration": "ここでの settle は「定住する」。互いに離れて住んだわけではない、つまり集まって暮らしたという意味です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCAB",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      ["we ＋ 複数名詞 ＝ 私たち〜（同格）", "yellow"],
+      ["settle away from ~ ＝ 〜から離れて定住する", "cyan"]
+    ],
+    "cta_narration": "短い文ほど動詞の意味を正確に押さえよう。復習用に、いいねと保存をしてね。"
+  },
+  {
+    "sentence": "We did not keep to ourselves or to lonely, outer borders.",
+    "level": "high",
+    "question_format": "idiom_trap",
+    "display_chunks": [
+      ["We did not", "white"],
+      ["keep to ourselves", "yellow"],
+      ["or to lonely, outer borders.", "cyan"]
+    ],
+    "natural_translation": "私たちは自分たちだけで閉じこもったり、寂しい辺境の地に留まったりはしなかった。",
+    "literal_translation": "私たちは自分たちだけに留まったり、寂しい外側の境界に留まったりしなかった。",
+    "translation_lines": [
+      ["私たちは自分たちだけで閉じこもったり、", "yellow"],
+      ["寂しい辺境の地に留まったりは", "cyan"],
+      ["しなかった。", "white"]
+    ],
+    "translation_sub_text": "keep to oneself ＝ 人付き合いを避ける・閉じこもる",
+    "answer_narration": "私たちは自分たちだけで閉じこもったり、寂しい辺境の地に留まったりはしなかった、です。",
+    "grammar_summary": "keep to oneself は「人付き合いを避けて自分たちだけで暮らす・閉じこもる」を表す重要イディオム。or の後ろの to lonely, outer borders は前の to ourselves と並列で、どちらも keep にかかる。",
+    "core_phrase": "keep to oneself",
+    "core_meaning": "人付き合いを避ける・自分たちだけで閉じこもる",
+    "key_points": [
+      "keep to oneself：孤立して暮らす・閉じこもる・秘密にする",
+      "keep [to ourselves] or [to lonely, outer borders] の並列",
+      "outer borders：辺境・外縁の地"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / KEEP TO ONESELF",
+        "stamp": "孤立・閉じこもる",
+        "focus_phrase": "keep to ourselves",
+        "main_lines": [
+          ["keep to A ＝ Aに留まる・Aから離れない", "white"],
+          ["keep to oneself", "yellow"],
+          ["＝ 人付き合いを避ける・自分たちだけで閉じこもる", "cyan"]
+        ],
+        "sub_text": "直訳「自分自身に留まる」→ 孤立する",
+        "narration": "keep to oneself は「自分たちだけで閉じこもる・孤立して暮らす」という意味の重要熟語です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 02 / PARALLEL",
+        "stamp": "toの並列",
+        "focus_phrase": "keep to ourselves or to lonely, outer borders",
+        "main_lines": [
+          ["keep ① to ourselves", "yellow"],
+          ["   or ② to lonely, outer borders", "cyan"],
+          ["→ どちらも動詞 keep にかかる並列！", "white"]
+        ],
+        "sub_text": "outer borders ＝ 辺境の地・外縁部",
+        "narration": "or の後ろの to も動詞 keep にかかる並列構造。寂しい辺境に留まったりもしなかった、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PARALLEL",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["keep to oneself ＝ 閉じこもる・人付き合いを避ける", "yellow"],
+      ["keep to A or to B ＝ AにもBにも留まる", "cyan"]
+    ],
+    "cta_narration": "keep to oneself は読解でもリスニングでも頻出。いいねと保存で復習してね。"
+  },
+  {
+    "sentence": "We were curious, drawn to one another, comforted by our similarities and inspired by our differences.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["We were curious,", "yellow"],
+      ["drawn to one another,", "cyan"],
+      ["comforted by our similarities", "white"],
+      ["and inspired by our differences.", "cyan"]
+    ],
+    "natural_translation": "私たちは好奇心旺盛で、互いに惹きつけられ、共通点に安心感を覚え、違いから刺激を受けていた。",
+    "literal_translation": "私たちは好奇心があり、互いに惹きつけられ、私たちの類似点によって慰められ、私たちの相違点によって刺激されていた。",
+    "translation_lines": [
+      ["私たちは好奇心旺盛で、互いに惹かれ合い、", "yellow"],
+      ["共通点に安心感を覚え、", "white"],
+      ["違いから刺激を受けていた。", "cyan"]
+    ],
+    "translation_sub_text": "We were ＋ ①curious ②drawn ③comforted ④inspired（4並列）",
+    "answer_narration": "私たちは好奇心旺盛で、互いに惹かれ合い、共通点に安心感を覚え、違いから刺激を受けていた、です。",
+    "grammar_summary": "be動詞 were に4つの補語（curious / drawn / comforted / inspired）が並列されたリズミカルな文。drawn・comforted・inspired はすべて受動態（または形容詞化した過去分詞）として were を共有している。",
+    "core_phrase": "be drawn to ~",
+    "core_meaning": "〜に惹きつけられる",
+    "key_points": [
+      "We were ＋ A, B, C and D の4並列（過去分詞3つが were を共有）",
+      "be drawn to ~：〜に惹きつけられる（draw ＝ 引く）",
+      "similarities（共通点）と differences（違い）の美しい対比"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / 4-WAY PARALLEL",
+        "stamp": "wereを共有",
+        "focus_phrase": "were curious, drawn ..., comforted ... and inspired ...",
+        "main_lines": [
+          ["We were ① curious（好奇心があり）", "yellow"],
+          ["  ② drawn to ~（〜に惹かれ）", "cyan"],
+          ["  ③ comforted by ~ / ④ inspired by ~", "white"]
+        ],
+        "sub_text": "すべて過去分詞（受動）で were にぶら下がる",
+        "narration": "were の後ろに4つの要素が並列。後半3つは過去分詞で、すべて were を共有した受動の意味です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PARALLEL",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / DRAWN TO",
+        "stamp": "惹きつけられる",
+        "focus_phrase": "drawn to one another",
+        "main_lines": [
+          ["draw ＝ 描く ✕ → 引く・引き寄せる ○", "white"],
+          ["be drawn to ~ ＝ 〜に惹きつけられる", "yellow"],
+          ["similarities（安心）⇔ differences（刺激）", "cyan"]
+        ],
+        "sub_text": "comfort ＝ 安心させる ／ inspire ＝ 刺激する",
+        "narration": "drawn は「描く」ではなく「引き寄せる」の過去分詞。共通点に安心し、違いに刺激を受けるという対比です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCAB",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      ["be drawn to ~ ＝ 〜に惹きつけられる", "yellow"],
+      ["be ＋ 過去分詞の並列でリズムと対比をつかむ", "cyan"]
+    ],
+    "cta_narration": "並列と対比が見えると英文が一気に読みやすくなります。いいねと保存で復習してね。"
+  },
+  {
+    "sentence": "He stares toward the reception room door, willing it to open and Sam to walk through.",
+    "level": "expert",
+    "question_format": "idiom_trap",
+    "display_chunks": [
+      ["He stares toward the reception room door,", "white"],
+      ["willing it to open", "yellow"],
+      ["and Sam to walk through.", "cyan"]
+    ],
+    "natural_translation": "彼は待合室のドアのほうをじっと見つめ、ドアが開いてサムが入ってくるようにと強く念じている。",
+    "literal_translation": "彼は応接室のドアのほうを見つめている、それが開くこととサムが通り抜けて入ってくることを意志の力で念じながら。",
+    "translation_lines": [
+      ["彼は待合室のドアを見つめながら、", "white"],
+      ["ドアが開いてサムが入ってくるようにと", "cyan"],
+      ["強く念じている。", "yellow"]
+    ],
+    "translation_sub_text": "will O to do ＝ Oが〜するように強く念じる（他動詞 will の分詞構文）",
+    "answer_narration": "彼は待合室のドアを見つめながら、ドアが開いてサムが入ってくるようにと強く念じている、です。",
+    "grammar_summary": "ここでの willing は形容詞「〜する気がある（be willing to）」ではなく、他動詞 will（〜を強く願う・念じる）の現在分詞。will O to do の形で、[it to open] と [Sam to walk through] の2つのO+to Vを従えている。",
+    "core_phrase": "will O to do",
+    "core_meaning": "Oが〜するように強く念じる・意志の力で〜させる",
+    "key_points": [
+      "willing ＝ 形容詞「進んで〜する」ではなく、他動詞 will の分詞構文！",
+      "will O to do：Oが〜するように強く念じる",
+      "willing [it to open] and [Sam to walk through] の並列"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / VERB WILL",
+        "stamp": "動詞のwill",
+        "focus_phrase": "willing it to open",
+        "main_lines": [
+          ["be willing to（喜んで〜する）ではない！", "white"],
+          ["他動詞 will O to do の分詞構文", "yellow"],
+          ["＝ Oが〜するように強く念じる", "cyan"]
+        ],
+        "sub_text": "直後に目的語 it があるのが動詞の証拠",
+        "narration": "ここでの willing は形容詞ではなく、他動詞 will の分詞構文。Oが〜するよう強く念じる、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "TRAP",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 02 / PARALLEL O+TO",
+        "stamp": "O+to Vの並列",
+        "focus_phrase": "willing it to open and Sam to walk through",
+        "main_lines": [
+          ["willing ① [it to open]（ドアが開くよう）", "yellow"],
+          ["    and ② [Sam to walk through]（サムが入るよう）", "cyan"],
+          ["→ 2つの O + to V を and で並列", "white"]
+        ],
+        "sub_text": "it ＝ the reception room door",
+        "narration": "it to open と Sam to walk through の2つが並列。ドアが開いてサムが入ってくるよう念じています。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "STRUCTURE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["will O to do ＝ Oが〜するよう強く念じる", "yellow"],
+      ["直後にOがあれば形容詞ではなく他動詞の分詞", "cyan"]
+    ],
+    "cta_narration": "他動詞 will の分詞構文は超上級トラップ。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Exploring a wider emotional vocabulary allows children to come to terms with what is emotionally required for doing better academically.",
+    "level": "high",
+    "question_format": "idiom_trap",
+    "display_chunks": [
+      ["Exploring a wider emotional vocabulary", "white"],
+      ["allows children to come to terms with", "yellow"],
+      ["what is emotionally required", "cyan"],
+      ["for doing better academically.", "white"]
+    ],
+    "natural_translation": "より幅広い感情の語彙を探求することで、子どもたちは学業でより良い成績を収めるために感情面で何が求められるかを受け入れられるようになる。",
+    "literal_translation": "より広い感情の語彙を探求することは、子どもたちが学業的により良くやるために感情的に必要とされるものと折り合いをつけることを可能にする。",
+    "translation_lines": [
+      ["幅広い感情の語彙を探求することで、子どもは", "white"],
+      ["学業でより良い成果を出すために感情面で必要なことを", "cyan"],
+      ["受け入れられるようになる。", "yellow"]
+    ],
+    "translation_sub_text": "come to terms with ~ ＝ 〜を受け入れる・折り合いをつける",
+    "answer_narration": "幅広い感情の語彙を探求することで、子どもたちは学業でより良い成果を出すために感情面で求められることを受け入れられるようになる、です。",
+    "grammar_summary": "無生物主語（Exploring ...）＋ allow O to do で「〜することでOは…できるようになる」。come to terms with ~ は「（困難な現実や課題などを）受け入れる・折り合いをつける」という超頻出イディオム。",
+    "core_phrase": "come to terms with ~",
+    "core_meaning": "〜を受け入れる・〜と折り合いをつける",
+    "key_points": [
+      "come to terms with ~：〜を受け入れる・折り合いをつける",
+      "無生物主語 ＋ allow O to do：〜することでOは…できる",
+      "do better academically：学業面でより良い成果を出す"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / COME TO TERMS",
+        "stamp": "折り合いをつける",
+        "focus_phrase": "come to terms with what is emotionally required",
+        "main_lines": [
+          ["terms ＝ 条件・合意（用語ではない）", "white"],
+          ["come to terms with A", "yellow"],
+          ["＝ Aを受け入れる・Aと折り合いをつける", "cyan"]
+        ],
+        "sub_text": "直訳「Aと合意に達する」→ 受け入れる",
+        "narration": "come to terms with は「〜と合意に達する」が元の意味。そこから「受け入れる・折り合いをつける」と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / INANIMATE S",
+        "stamp": "無生物主語",
+        "focus_phrase": "Exploring ... allows children to ~",
+        "main_lines": [
+          ["S（動名詞）＋ allows O to V", "yellow"],
+          ["＝ 〜することで、OはVできるようになる", "cyan"],
+          ["do better academically ＝ 学業でより良くやる", "white"]
+        ],
+        "sub_text": "「許す」と直訳せず「〜できるようになる」",
+        "narration": "無生物主語の allow O to do は「〜することでOは…できる」。後ろの what 節が with の目的語です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SYNTAX",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["come to terms with ~ ＝ 〜を受け入れる・折り合いをつける", "yellow"],
+      ["S allows O to V ＝ SによってOはVできる", "cyan"]
+    ],
+    "cta_narration": "come to terms with は難関大で毎年出る超重要熟語。いいねと保存で覚えてね。"
+  },
+  {
+    "sentence": "Depending on the moral understanding of the viewer, the picture may represent the tragic or the merely unfortunate, constitute an \"argument\" against any offshore oil drilling or for safer offshore drilling, or be met with plain indifference.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["Depending on the moral understanding", "white"],
+      ["of the viewer, the picture may represent", "yellow"],
+      ["the tragic or the merely unfortunate,", "white"],
+      ["constitute an \"argument\" against any", "cyan"],
+      ["offshore oil drilling or for safer", "cyan"],
+      ["offshore oil drilling, or be met with", "yellow"],
+      ["plain indifference.", "yellow"]
+    ],
+    "natural_translation": "見る人の道徳的理解次第で、その写真は悲劇的なものとも単なる不運とも捉えられ得るし、あらゆる海底油田掘削への反対論や、より安全な掘削を求める「主張」にもなり得るし、あるいは全くの無関心で迎えられることもある。",
+    "literal_translation": "見る人の道徳的理解に応じて、その写真は悲劇的なものあるいは単なる不運なものを表すかもしれないし、あらゆる沖合石油掘削に対するまたはより安全な沖合石油掘削のための「議論」を構成するかもしれないし、あるいは全くの無関心で迎えられるかもしれない。",
+    "translation_lines": [
+      ["見る人の道徳観次第で、その写真は①悲劇や不運を表し、", "yellow"],
+      ["②海底油田掘削への反対や安全化への主張となり、", "cyan"],
+      ["③全くの無関心で迎えられることもある。", "white"]
+    ],
+    "translation_sub_text": "may ①represent ..., ②constitute ..., or ③be met with ...（3動詞並列）",
+    "answer_narration": "見る人の道徳観次第で、その写真は悲劇や単なる不運を表すことも、海底油田掘削への反対や安全化への主張となることも、全くの無関心で迎えられることもある、です。",
+    "grammar_summary": "長い文だが骨格は the picture may [① represent ...], [② constitute ...], or [③ be met with ...] の3並列。the tragic / the merely unfortunate は「the＋形容詞＝〜なもの」。be met with ~ は「〜で迎えられる」。",
+    "core_phrase": "be met with plain indifference",
+    "core_meaning": "〜を表す・〜を構成する・〜で迎えられる（3動詞並列）",
+    "key_points": [
+      "may ①represent, ②constitute, or ③be met with の3並列を見抜く",
+      "the tragic / the merely unfortunate：the＋形容詞で抽象名詞「〜なもの」",
+      "be met with plain indifference：全くの無関心で迎えられる"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / 3-VERB PARALLEL",
+        "stamp": "mayの3並列",
+        "focus_phrase": "may represent ..., constitute ..., or be met with ...",
+        "main_lines": [
+          ["the picture may に動詞が3つ並列！", "white"],
+          ["① represent（表す） ② constitute（構成する）", "yellow"],
+          ["③ or be met with（〜で迎えられる）", "cyan"]
+        ],
+        "sub_text": "コンマ＋動詞原形を見つけたら may の並列",
+        "narration": "37語の長文ですが、骨格は may に3つの動詞句が並ぶだけ。represent、constitute、be met with です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / THE + ADJ",
+        "stamp": "抽象名詞化",
+        "focus_phrase": "the tragic or the merely unfortunate / plain indifference",
+        "main_lines": [
+          ["the ＋ 形容詞 ＝ 抽象的な「〜なもの」", "yellow"],
+          ["against A or for B ＝ A反対・B賛成の主張", "cyan"],
+          ["plain indifference ＝ 全くの無関心", "white"]
+        ],
+        "sub_text": "plain ＝ 全くの・紛れもない（強調）",
+        "narration": "the tragic は「悲劇的なもの」。plain indifference は「全くの無関心」という意味になります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "NUANCE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      ["長文は「助動詞＋動詞原形の並列」で骨格を切る", "yellow"],
+      ["be met with ~ ＝ 〜で迎えられる・〜を招く", "cyan"]
+    ],
+    "cta_narration": "37語の長文も並列が見えれば一瞬で整理できます。いいねと保存で復習してね。"
+  },
+  {
+    "sentence": "There will also be gaps where the old joinings and the new ones do not match.",
+    "level": "standard",
+    "question_format": "translation",
+    "display_chunks": [
+      ["There will also be gaps", "yellow"],
+      ["where the old joinings and the new ones", "cyan"],
+      ["do not match.", "white"]
+    ],
+    "natural_translation": "また、古い継ぎ目と新しい継ぎ目がかみ合わない隙間も生じるだろう。",
+    "literal_translation": "古い接合部と新しいものが一致しない隙間もまたあるだろう。",
+    "translation_lines": [
+      ["また、古い継ぎ目と新しい継ぎ目が", "cyan"],
+      ["かみ合わない隙間も生じるだろう。", "yellow"]
+    ],
+    "translation_sub_text": "gaps where ~（抽象的な場所の関係副詞）＋ ones ＝ joinings",
+    "answer_narration": "また、古い継ぎ目と新しい継ぎ目がかみ合わない隙間も生じるだろう、です。",
+    "grammar_summary": "where は物理的な場所だけでなく gaps（隙間・ずれ）のような抽象的な「箇所・点」も先行詞に取れる関係副詞。the new ones の ones は直前の複数名詞 joinings（継ぎ目・接合部）を指す代名詞。",
+    "core_phrase": "gaps where ~ / the new ones",
+    "core_meaning": "〜する隙間・箇所 ／ 新しい継ぎ目",
+    "key_points": [
+      "gaps where ~：〜するような隙間・ずれ（関係副詞 where）",
+      "the new ones ＝ the new joinings（複数名詞の反復回避）",
+      "do not match：一致しない・かみ合わない"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / WHERE",
+        "stamp": "関係副詞where",
+        "focus_phrase": "gaps where the old joinings and the new ones do not match",
+        "main_lines": [
+          ["where ＝ 場所だけでなく「箇所・隙間・場面」", "yellow"],
+          ["gaps where S V ＝ SがVする隙間", "cyan"],
+          ["後ろに完全な文（S+V）が続く！", "white"]
+        ],
+        "sub_text": "in which の言い換えと考えるとスッキリ",
+        "narration": "関係副詞 where は gaps のような「箇所・隙間」も先行詞に取れます。後ろには完全な文が続きます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      },
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 02 / ONES",
+        "stamp": "指示語の確認",
+        "focus_phrase": "the old joinings and the new ones",
+        "main_lines": [
+          ["the new ones の ones ＝ joinings", "yellow"],
+          ["joining ＝ 継ぎ目・接合部", "cyan"],
+          ["do not match ＝ かみ合わない・一致しない", "white"]
+        ],
+        "sub_text": "複数名詞の繰り返しを避ける代名詞 ones",
+        "narration": "ones は直前の joinings（継ぎ目）を指します。古い継ぎ目と新しい継ぎ目がかみ合わない、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "REFERENCE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      ["gaps where ~ ＝ 〜する隙間・ずれ", "yellow"],
+      ["ones ＝ 直前の複数名詞（joinings）の言い換え", "cyan"]
+    ],
+    "cta_narration": "関係副詞 where と代名詞 ones をセットで押さえよう。いいねと保存で復習してね。"
+  }
+]

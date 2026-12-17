@@ -1,0 +1,352 @@
+[
+  {
+    "sentence": "Much of our current understanding of climate change comes from the work of scientists across many fields.",
+    "level": "standard",
+    "question_format": "idiom_trap",
+    "hook_variant": 0,
+    "source_longform_title": "「work＝仕事」で止まるな！受験英語で差がつく work / works の3つの意味",
+    "display_chunks": [
+      [
+        "Much of our current understanding",
+        "white"
+      ],
+      [
+        "of climate change",
+        "white"
+      ],
+      [
+        "comes from the work of scientists",
+        "yellow"
+      ],
+      [
+        "across many fields.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "気候変動について私たちが現在理解していることの多くは、多くの分野にまたがる科学者たちの研究に由来している。",
+    "literal_translation": "気候変動についての私たちの現在の理解の多くは、多くの分野にまたがる科学者たちの研究から来ている。",
+    "translation_lines": [
+      [
+        "気候変動の現在の理解の多くは、",
+        "white"
+      ],
+      [
+        "多くの分野の科学者たちの",
+        "white"
+      ],
+      [
+        "「研究」に由来している。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "学術文脈の不可算名詞 work ＝「研究」",
+    "answer_narration": "つなげると、気候変動について私たちが現在理解していることの多くは、多くの分野にまたがる科学者たちの研究に由来している、となります。",
+    "grammar_summary": "不可算名詞の work は「仕事・労働」だけでなく、学術・科学の文脈では「研究」の意味で頻出。work on ~ で「〜に関する研究」も重要。",
+    "core_phrase": "the work of scientists",
+    "core_meaning": "科学者たちの研究（名詞・不可算）",
+    "key_points": [
+      "work（名詞・不可算）：仕事、労働、研究、勉強",
+      "学術・科学文脈では「仕事」ではなく「研究」と訳すのが自然",
+      "work on ~ ＝「〜に関する研究」も長文で頻出"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / WORD TRAP",
+        "stamp": "仕事じゃない！",
+        "focus_phrase": "the work of scientists",
+        "main_lines": [
+          [
+            "the work of scientists",
+            "white"
+          ],
+          [
+            "✕ 科学者たちの仕事",
+            "white"
+          ],
+          [
+            "◎ 科学者たちの「研究」",
+            "yellow"
+          ]
+        ],
+        "sub_text": "学術文脈の不可算名詞 work ＝「研究」",
+        "narration": "ここでの work は仕事ではなく研究。科学者や学者の文脈では、不可算名詞で研究と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CORE MEANING",
+        "reveal_start_idx": 1,
+        "camera_motion": "zoom_in",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / USAGE",
+        "stamp": "セットで暗記",
+        "focus_phrase": "work on ~",
+        "main_lines": [
+          [
+            "work（名詞・不可算）",
+            "white"
+          ],
+          [
+            "仕事・労働・研究・勉強",
+            "yellow"
+          ],
+          [
+            "work on ~ ＝ 〜に関する研究",
+            "cyan"
+          ]
+        ],
+        "sub_text": "不可算名詞なので原則 s はつかない",
+        "narration": "不可算名詞の work は仕事や研究。work on で「〜に関する研究」も長文で頻出です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "KEY USAGE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "work（名詞・不可算）",
+        "yellow"
+      ],
+      [
+        "＝ 学術文脈では「研究」",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "学術文脈の work は研究。本編では3つの意味を一気に解説しています。いいねと保存で復習してね。"
+  },
+  {
+    "sentence": "The urge to create is part of human nature, and the results are beautiful works of art or novel solutions to problems.",
+    "level": "standard",
+    "question_format": "grammar_nuance",
+    "hook_variant": 1,
+    "source_longform_title": "「work＝仕事」で止まるな！受験英語で差がつく work / works の3つの意味",
+    "display_chunks": [
+      [
+        "The urge to create",
+        "white"
+      ],
+      [
+        "is part of human nature,",
+        "white"
+      ],
+      [
+        "and the results are beautiful works of art",
+        "yellow"
+      ],
+      [
+        "or novel solutions to problems.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "創り出したいという衝動は人間の本性の一部であり、その結果として、美しい芸術作品や問題に対する斬新な解決策が生み出される。",
+    "literal_translation": "創造したいという衝動は人間の本性の一部であり、その結果は美しい芸術作品や問題に対する斬新な解決策である。",
+    "translation_lines": [
+      [
+        "創造の衝動は人間の本性の一部で、",
+        "white"
+      ],
+      [
+        "美しい「芸術作品」や",
+        "yellow"
+      ],
+      [
+        "問題への斬新な解決策を生む。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "可算名詞・複数形 works ＝「作品」",
+    "answer_narration": "つなげると、創り出したいという衝動は人間の本性の一部であり、その結果として、美しい芸術作品や問題に対する斬新な解決策が生み出される、となります。",
+    "grammar_summary": "work が可算名詞・複数形 works で使われると「作品（芸術作品・文学作品など）」の意味になる。また形容詞 novel は「小説」ではなく「斬新な」。",
+    "core_phrase": "works of art",
+    "core_meaning": "芸術作品（名詞・可算／複数形）",
+    "key_points": [
+      "work（名詞・可算）：作品（複数形 works になりやすい）",
+      "不可算 work（仕事・研究）と s の有無で一発判別",
+      "novel（形容詞）：「小説」ではなく「斬新な・新しい」"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / COUNTABLE",
+        "stamp": "s で意味が激変",
+        "focus_phrase": "beautiful works of art",
+        "main_lines": [
+          [
+            "work（不可算）＝ 仕事・研究",
+            "white"
+          ],
+          [
+            "works（可算・複数）＝ 作品",
+            "yellow"
+          ],
+          [
+            "works of art ＝ 芸術作品",
+            "cyan"
+          ]
+        ],
+        "sub_text": "複数形 works を見たら即「作品」と判断",
+        "narration": "work に s がついて複数形の works になったら、仕事ではなく芸術や文学などの「作品」です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "COUNTABLE RULE",
+        "reveal_start_idx": 1,
+        "camera_motion": "zoom_in",
+        "sfx": "highlight"
+      },
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 02 / BONUS TRAP",
+        "stamp": "小説じゃない！",
+        "focus_phrase": "novel solutions",
+        "main_lines": [
+          [
+            "novel solutions to problems",
+            "white"
+          ],
+          [
+            "形容詞 novel ＝「斬新な」",
+            "yellow"
+          ],
+          [
+            "＝ 問題に対する斬新な解決策",
+            "cyan"
+          ]
+        ],
+        "sub_text": "名詞の前にある novel は形容詞で「新しい・斬新な」",
+        "narration": "後ろの novel も要注意。名詞の前の形容詞なので小説ではなく「斬新な解決策」と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "WORD TRAP",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "works（名詞・可算／複数）",
+        "yellow"
+      ],
+      [
+        "＝ 作品（芸術作品など）",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "複数形の works は作品。本編では3つの意味をまとめて解説中。いいねと保存で復習してね。"
+  },
+  {
+    "sentence": "Being yourself matters; if you try to be someone you're not, it never works.",
+    "level": "standard",
+    "question_format": "idiom_trap",
+    "hook_variant": 2,
+    "source_longform_title": "「work＝仕事」で止まるな！受験英語で差がつく work / works の3つの意味",
+    "display_chunks": [
+      [
+        "Being yourself matters;",
+        "cyan"
+      ],
+      [
+        "if you try to be someone you're not,",
+        "white"
+      ],
+      [
+        "it never works.",
+        "yellow"
+      ]
+    ],
+    "natural_translation": "自分らしくいることが重要だ。自分ではない誰かになろうとしても、決してうまくいかない。",
+    "literal_translation": "自分自身でいることは重要だ。もしあなたが自分ではない誰かになろうとするなら、それは決してうまくいかない。",
+    "translation_lines": [
+      [
+        "自分らしくいることが重要だ。",
+        "white"
+      ],
+      [
+        "自分以外の誰かになろうとしても、",
+        "white"
+      ],
+      [
+        "決して「うまくいかない」。",
+        "yellow"
+      ]
+    ],
+    "translation_sub_text": "動詞 work ＝「うまくいく・機能する・効く」",
+    "answer_narration": "つなげると、自分らしくいることが重要だ。自分ではない誰かになろうとしても、決してうまくいかない、となります。",
+    "grammar_summary": "動詞の work は「働く」だけでなく、方法・計画なら「うまくいく」、薬なら「効く」、機械なら「機能する」という意味で頻出。",
+    "core_phrase": "it never works",
+    "core_meaning": "決してうまくいかない（動詞）",
+    "key_points": [
+      "it never works ＝「決してうまくいかない」",
+      "動詞 work：働く、研究する、うまくいく、機能する、効く",
+      "主語が「薬」なら効く、「機械」なら機能する、と訳し分ける"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / VERB WORK",
+        "stamp": "働くじゃない！",
+        "focus_phrase": "it never works",
+        "main_lines": [
+          [
+            "it never works",
+            "white"
+          ],
+          [
+            "✕ それは決して働かない",
+            "white"
+          ],
+          [
+            "◎ 決して「うまくいかない」",
+            "yellow"
+          ]
+        ],
+        "sub_text": "主語が「モノ・方法・行動」の自動詞 work",
+        "narration": "動詞の work は働くだけじゃない。方法や行動が主語なら「うまくいく」という意味になります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VERB MEANING",
+        "reveal_start_idx": 1,
+        "camera_motion": "zoom_in",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / CORE IMAGE",
+        "stamp": "主語で訳し分け",
+        "focus_phrase": "works",
+        "main_lines": [
+          [
+            "方法・計画 →「うまくいく」",
+            "white"
+          ],
+          [
+            "薬・対策 →「効く」",
+            "yellow"
+          ],
+          [
+            "機械・仕組み →「機能する」",
+            "cyan"
+          ]
+        ],
+        "sub_text": "コアイメージ＝「本来の役割を果たす」",
+        "narration": "薬なら効く、機械なら機能する。本来の役割を果たすイメージで主語に合わせて訳しましょう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CORE IMAGE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "it never works",
+        "yellow"
+      ],
+      [
+        "＝ 決してうまくいかない（効く・機能する）",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "動詞 work の「うまくいく・効く・機能する」。本編では3用法を徹底整理。いいねと保存で復習してね。"
+  }
+]

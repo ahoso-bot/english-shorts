@@ -1,0 +1,719 @@
+[
+  {
+    "sentence": "The capacity for imagining is not exhausted in proportion to what one has experienced, just as little as the number of shapes into which you carve clay, reduces its potential for being shaped into new forms.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["The capacity for imagining is not exhausted", "yellow"],
+      ["in proportion to what one has experienced,", "white"],
+      ["just as little as the number of shapes into which you carve clay,", "cyan"],
+      ["reduces its potential for being shaped into new forms.", "white"]
+    ],
+    "natural_translation": "想像する力は、経験した量に比例して尽きていくものではない。それは、粘土をいくつの形に彫ったかで、粘土が新しい形になる可能性が減らないのと同じである。",
+    "literal_translation": "想像する能力は人が経験したことに比例して使い果たされはしない、粘土を彫り込む形の数がその新しい形に作られる可能性を減らさないのと同様に。",
+    "translation_lines": [
+      ["想像力は経験に比例して尽きはしない。", "yellow"],
+      ["粘土をいくつの形に彫っても、", "white"],
+      ["新しい形になる可能性が減らないのと同じだ。", "cyan"]
+    ],
+    "translation_sub_text": "not A, just as little as B ＝ Bでないのと同様にAでない",
+    "answer_narration": "想像力は経験に比例して尽きはしない。粘土をいくつの形に彫っても、新しい形になる可能性が減らないのと同じだ、です。",
+    "grammar_summary": "just as little as は no more than と同じ発想で、前の否定文と後ろの節をセットで否定する。後半の主語は the number of shapes into which you carve clay、動詞は reduces、its は clay を指す。",
+    "core_phrase": "not A, just as little as B",
+    "core_meaning": "Bでないのと同様にAでない（両方否定）",
+    "key_points": [
+      "not A, just as little as B：Bでないのと同様にAでない",
+      "in proportion to ~：〜に比例して",
+      "主語 the number of shapes into which you carve clay ／ 動詞 reduces"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / JUST AS LITTLE AS",
+        "stamp": "両方を否定",
+        "focus_phrase": "not exhausted ..., just as little as ... reduces",
+        "main_lines": [
+          ["A is not ~, just as little as B ...", "white"],
+          ["≒ no more than（クジラ構文の仲間）", "yellow"],
+          ["＝ Bしないのと同様にAもしない", "cyan"]
+        ],
+        "sub_text": "後ろのBも「〜しない」と否定で訳す",
+        "narration": "just as little as はクジラ構文の仲間。後ろの節も否定で訳し、両方しないと読みます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "NEGATION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 02 / LONG SUBJECT",
+        "stamp": "主語と動詞",
+        "focus_phrase": "the number of shapes into which you carve clay, reduces",
+        "main_lines": [
+          ["S ＝ the number of shapes into which you carve clay", "yellow"],
+          ["V ＝ reduces ／ its ＝ clay's", "cyan"],
+          ["＝ 彫った形の数が可能性を減らす", "white"]
+        ],
+        "sub_text": "コンマの後の reduces が本動詞",
+        "narration": "長い主語の後、コンマの直後の reduces が動詞。its は粘土を指します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["not A, just as little as B ＝ Bと同様にAでない", "yellow"],
+      ["in proportion to ~ ＝ 〜に比例して", "cyan"]
+    ],
+    "cta_narration": "just as little as は両方否定。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "It could not, indeed, have been otherwise; because, instead of restricting itself to the clearer analysis of society as observed in history, sociology has attempted to leap at one stroke beyond it, in the hope of uncovering the ultimate origin of all culture and the universal laws of human behavior.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["It could not, indeed, have been otherwise;", "yellow"],
+      ["because, instead of restricting itself to the clearer analysis", "white"],
+      ["of society as observed in history,", "cyan"],
+      ["sociology has attempted to leap at one stroke beyond it,", "white"],
+      ["in the hope of uncovering the ultimate origin of all culture and the universal laws of human behavior.", "white"]
+    ],
+    "natural_translation": "実際、そうならざるをえなかったのだ。というのも社会学は、歴史の中で観察される社会をより明確に分析することに自らを限定せず、あらゆる文化の究極の起源と人間行動の普遍的法則を明らかにしようと、一足飛びにその分析を越えようとしてきたからである。",
+    "literal_translation": "それは実際、別様ではありえなかった。なぜなら、歴史において観察される社会のより明確な分析に自らを制限する代わりに、社会学は一挙にそれを越えて跳ぼうとしてきたからだ、全文化の究極的起源と人間行動の普遍的法則を発見することを願って。",
+    "translation_lines": [
+      ["そうならざるをえなかったのだ。社会学は", "yellow"],
+      ["歴史の中で観察される社会の分析にとどまらず、", "cyan"],
+      ["一足飛びにそれを越えようとしてきたからだ。", "white"]
+    ],
+    "translation_sub_text": "could not have been otherwise ＋ 名詞 as p.p.",
+    "answer_narration": "そうならざるをえなかった。社会学は、歴史の中で観察される社会の分析にとどまらず、一足飛びにそれを越えようとしてきたからだ、です。",
+    "grammar_summary": "could not have been otherwise は「それ以外ではありえなかった」。society as observed in history は名詞＋as＋過去分詞で「歴史の中で観察されるような社会」と名詞を限定する。beyond it の it は the clearer analysis を指す。",
+    "core_phrase": "society as observed in history",
+    "core_meaning": "歴史の中で観察されるような社会（名詞を限定）",
+    "key_points": [
+      "could not have been otherwise：そうでしかありえなかった",
+      "名詞 ＋ as ＋ 過去分詞：〜されるような（名詞）",
+      "beyond it の it ＝ the clearer analysis"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / OTHERWISE",
+        "stamp": "それ以外ありえない",
+        "focus_phrase": "It could not, indeed, have been otherwise",
+        "main_lines": [
+          ["could not have been ＋ otherwise", "white"],
+          ["otherwise ＝ それ以外の状態で", "yellow"],
+          ["＝ そうならざるをえなかった", "cyan"]
+        ],
+        "sub_text": "過去の事柄の必然性を表す",
+        "narration": "could not have been otherwise は、それ以外ではありえなかった。そうならざるをえなかった、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "NUANCE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 02 / NOUN AS P.P.",
+        "stamp": "名詞を限定する as",
+        "focus_phrase": "society as observed in history",
+        "main_lines": [
+          ["society ＋ as observed in history", "yellow"],
+          ["as (it is) observed ＝ 観察されるような", "cyan"],
+          ["＝ 歴史の中で観察される社会", "white"]
+        ],
+        "sub_text": "接続詞 as の後ろの S＋be が省略",
+        "narration": "名詞の直後の as 過去分詞は、〜されるような名詞。歴史の中で観察される社会、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "AS P.P.",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["could not have been otherwise ＝ そうでしかありえない", "yellow"],
+      ["名詞 as p.p. ＝ 〜されるような名詞", "cyan"]
+    ],
+    "cta_narration": "名詞 as 過去分詞は入試頻出。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "For this delicate balance between reason and emotion to emerge at all, it is essential that the analytical mind should not only be detached from its immediate pressures and be left entirely to itself, but also that, when freed, it should nevertheless retain its full sharpness of perception, in spite of the fact that the trigger of this perception, the urgency of survival, is now absent.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["For this delicate balance between reason and emotion to emerge at all,", "yellow"],
+      ["it is essential that the analytical mind should not only be detached", "white"],
+      ["from its immediate pressures and be left entirely to itself,", "white"],
+      ["but also that, when freed, it should nevertheless retain its full sharpness of perception,", "cyan"],
+      ["in spite of the fact that the trigger of this perception, the urgency of survival, is now absent.", "white"]
+    ],
+    "natural_translation": "理性と感情のこの微妙な均衡がそもそも生まれるためには、分析的な精神が目先の重圧から切り離されて完全に放っておかれるだけでなく、解放されたときにも、知覚のきっかけである生存の切迫性がもはや存在しないにもかかわらず、なお知覚の鋭さを完全に保っていることが不可欠である。",
+    "literal_translation": "理性と感情の間のこの微妙な均衡が少しでも現れるためには、分析的精神がその直接の圧力から切り離され完全に自らに任されるだけでなく、解放されたとき、この知覚の引き金である生存の緊急性が今は欠けているという事実にもかかわらず、それでもその知覚の完全な鋭さを保持することが不可欠である。",
+    "translation_lines": [
+      ["理性と感情の均衡が生まれるには、", "yellow"],
+      ["分析的精神が重圧から切り離されるだけでなく、", "white"],
+      ["解放されても鋭さを保つことが不可欠だ。", "cyan"]
+    ],
+    "translation_sub_text": "For A to V ／ not only (that) ... but also that ...",
+    "answer_narration": "理性と感情の均衡が生まれるには、分析的精神が重圧から切り離されるだけでなく、解放されても知覚の鋭さを保つことが不可欠だ、です。",
+    "grammar_summary": "文頭の For A to V は目的を表す不定詞で「Aが〜するためには」。it is essential that 以下で not only ... but also that ... が that 節を並列し、when freed は when it is freed の省略形。the urgency of survival は the trigger の同格。",
+    "core_phrase": "For A to V, it is essential that ...",
+    "core_meaning": "Aが〜するためには…が不可欠だ",
+    "key_points": [
+      "For A to V（文頭）：Aが〜するためには",
+      "not only ... but also that ...：that節の並列",
+      "when freed ＝ when it is freed（S＋be の省略）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / FOR A TO V",
+        "stamp": "意味上の主語＋目的",
+        "focus_phrase": "For this delicate balance ... to emerge at all",
+        "main_lines": [
+          ["For [this delicate balance] to emerge", "yellow"],
+          ["for A ＝ 不定詞の意味上の主語", "cyan"],
+          ["＝ この均衡が生まれるためには", "white"]
+        ],
+        "sub_text": "at all は「そもそも」と強調",
+        "narration": "文頭の for A to V は、Aが〜するためには。この均衡がそもそも生まれるためには、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PARALLEL THAT",
+        "stamp": "that節の並列",
+        "focus_phrase": "not only be detached ..., but also that, when freed, it should",
+        "main_lines": [
+          ["essential that [not only ...] but also that [...]", "yellow"],
+          ["when freed ＝ when (it is) freed", "cyan"],
+          ["＝ 切り離されるだけでなく、解放後も鋭さを保つ", "white"]
+        ],
+        "sub_text": "長い挿入を飛ばして骨格をつかむ",
+        "narration": "not only と but also that が二つの条件を並べます。when freed は、解放されたときにも、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PARALLEL",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["For A to V ＝ Aが〜するためには", "yellow"],
+      ["when freed ＝ when it is freed", "cyan"]
+    ],
+    "cta_narration": "長文は骨格から。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "In terms of the sensibility to which they appeal, oil paintings may be compared to orchestral, and pencil sketches to solo, music.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["In terms of the sensibility to which they appeal,", "white"],
+      ["oil paintings may be compared to orchestral,", "yellow"],
+      ["and pencil sketches to solo,", "cyan"],
+      ["music.", "yellow"]
+    ],
+    "natural_translation": "訴えかける感性という点から言えば、油絵は管弦楽に、鉛筆のスケッチは独奏曲にたとえられるだろう。",
+    "literal_translation": "それらが訴える感性という点で、油絵はオーケストラの音楽に、そして鉛筆スケッチは独奏の音楽に比較されうる。",
+    "translation_lines": [
+      ["訴えかける感性という点で言えば、", "white"],
+      ["油絵は管弦楽に、", "yellow"],
+      ["鉛筆スケッチは独奏曲にたとえられる。", "cyan"]
+    ],
+    "translation_sub_text": "動詞の省略 ＋ 共通の名詞 music",
+    "answer_narration": "訴えかける感性という点で言えば、油絵は管弦楽に、鉛筆スケッチは独奏曲にたとえられる、です。",
+    "grammar_summary": "and pencil sketches (may be compared) to solo のように、2つ目の節では重複する動詞が省略されている。さらに orchestral と solo は形容詞で、最後の music を共有している。to which they appeal は appeal to the sensibility から。",
+    "core_phrase": "compared to orchestral, and B to solo, music",
+    "core_meaning": "動詞の省略 ＋ 形容詞2つが music を共有",
+    "key_points": [
+      "B to solo ＝ B (may be compared) to solo：動詞の省略",
+      "orchestral, ... solo, music：形容詞2つが music を共有",
+      "the sensibility to which they appeal ← appeal to ~"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / GAPPING",
+        "stamp": "動詞の省略",
+        "focus_phrase": "and pencil sketches to solo",
+        "main_lines": [
+          ["A may be compared to X, and B ∧ to Y", "white"],
+          ["∧ ＝ may be compared（重複を省略）", "yellow"],
+          ["＝ Aは X に、B は Y にたとえられる", "cyan"]
+        ],
+        "sub_text": "A to X, B to Y の対比の形",
+        "narration": "pencil sketches の後ろでは may be compared が省略。油絵はX、スケッチはYにたとえられる、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GAPPING",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / SHARED NOUN",
+        "stamp": "music の共有",
+        "focus_phrase": "orchestral, ... solo, music",
+        "main_lines": [
+          ["orchestral ／ solo ＝ 形容詞", "yellow"],
+          ["→ どちらも最後の music にかかる", "cyan"],
+          ["＝ 管弦楽 ／ 独奏曲", "white"]
+        ],
+        "sub_text": "solo の後のコンマが共有のサイン",
+        "narration": "orchestral と solo は形容詞で、最後の music を共有。管弦楽と独奏曲の対比です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SHARED",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["A to X, and B to Y ＝ 動詞の省略", "yellow"],
+      ["形容詞, 形容詞, 名詞 ＝ 名詞の共有", "cyan"]
+    ],
+    "cta_narration": "省略と共有は難関大の定番。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Were I but capable of conveying to the public half the bold ideas preserved in his notebooks, I should be the source of a greater service to it, than is ever likely to emerge from anything I can publish, unguided by his all but unmatched brilliance.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["Were I but capable of conveying to the public", "yellow"],
+      ["half the bold ideas preserved in his notebooks,", "white"],
+      ["I should be the source of a greater service to it,", "white"],
+      ["than is ever likely to emerge from anything I can publish,", "cyan"],
+      ["unguided by his all but unmatched brilliance.", "cyan"]
+    ],
+    "natural_translation": "彼のノートに残された大胆な発想の半分でも世間に伝えることができさえすれば、ほとんど比類のない彼の才気に導かれずに私が出版できるどんなものから生じそうな貢献よりも、大きな貢献を世間に果たせるだろうに。",
+    "literal_translation": "もし私が彼のノートに保存された大胆な考えの半分を大衆に伝えることさえできれば、私は、ほとんど比類のない彼の才気に導かれずに私が出版できるどんなものから生じそうなよりも大きな貢献の源になるだろう。",
+    "translation_lines": [
+      ["彼の発想の半分でも世に伝えられさえすれば、", "yellow"],
+      ["私の出版物から生じうるどんな貢献よりも", "cyan"],
+      ["大きな貢献を世間に果たせるだろうに。", "white"]
+    ],
+    "translation_sub_text": "Were I but ＝ If I were only ／ 疑似関係代名詞 than",
+    "answer_narration": "彼の発想の半分でも世に伝えられさえすれば、私の出版物から生じうるどんな貢献よりも、大きな貢献を世間に果たせるだろうに、です。",
+    "grammar_summary": "Were I but capable ... は If I were only capable ... の倒置で「〜できさえすれば」。conveying to the public の後に長い目的語 half the bold ideas が後置。than is ever likely to emerge の than は主語の働きをする疑似関係代名詞。all but は「ほとんど」。",
+    "core_phrase": "Were I but capable of ~",
+    "core_meaning": "〜できさえすれば（仮定法の倒置）",
+    "key_points": [
+      "Were I but ＝ If I were only：〜でさえあれば",
+      "than is ever likely to ~：than が主語の働き（疑似関係代名詞）",
+      "all but unmatched ＝ ほとんど比類のない"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / INVERSION",
+        "stamp": "if の省略と倒置",
+        "focus_phrase": "Were I but capable of conveying",
+        "main_lines": [
+          ["If I were only capable of ~", "white"],
+          ["→ Were I but capable of ~", "yellow"],
+          ["＝ 〜できさえすれば（仮定法過去）", "cyan"]
+        ],
+        "sub_text": "but ＝ only（〜だけ・さえ）",
+        "narration": "Were I but は if を省いた倒置で、but は only。〜できさえすれば、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "INVERSION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / THAN + V",
+        "stamp": "疑似関係代名詞 than",
+        "focus_phrase": "a greater service ..., than is ever likely to emerge",
+        "main_lines": [
+          ["a greater service than [is likely to emerge ...]", "yellow"],
+          ["than ＝ 主語の働き（than の直後に動詞）", "cyan"],
+          ["all but unmatched ＝ ほとんど比類のない", "white"]
+        ],
+        "sub_text": "all but ＝ almost（「以外すべて」ではない）",
+        "narration": "than の直後に is が続き、than が主語の働き。all but は、ほとんど、の意味です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "THAN",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["Were I but ~ ＝ 〜でさえあれば", "yellow"],
+      ["all but ＝ ほとんど", "cyan"]
+    ],
+    "cta_narration": "Were I but と all but はセットで暗記。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Yet the citizens of any given era and nation no more question any flaw in it, than if it were a principle on which scholars had always been united.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["Yet the citizens of any given era and nation", "white"],
+      ["no more question any flaw in it,", "yellow"],
+      ["than if it were a principle", "cyan"],
+      ["on which scholars had always been united.", "white"]
+    ],
+    "natural_translation": "しかし、どの時代、どの国の市民も、まるでそれが学者たちの意見が常に一致してきた原理であるかのように、その欠陥を少しも疑わない。",
+    "literal_translation": "しかし、いかなる所与の時代と国民の市民も、それが学者たちが常に一致してきた原理である場合と同様に、その中のいかなる欠陥も疑問視しない。",
+    "translation_lines": [
+      ["どの時代、どの国の市民も、", "white"],
+      ["学者が常に一致してきた原理であるかのように、", "cyan"],
+      ["その欠陥を少しも疑わない。", "yellow"]
+    ],
+    "translation_sub_text": "no more A than if ~ ＝ 〜である場合と同様にAしない",
+    "answer_narration": "どの時代、どの国の市民も、学者が常に一致してきた原理であるかのように、その欠陥を少しも疑わない、です。",
+    "grammar_summary": "no more A than B は「Bと同様にAしない」のクジラ構文。ここでは B が if 節（仮定法過去）になり、「もし〜であったとしても疑わないのと同じくらい、疑わない」→「まるで〜であるかのように少しも疑わない」となる。",
+    "core_phrase": "no more ... than if ~",
+    "core_meaning": "〜である場合と同様に…しない",
+    "key_points": [
+      "no more A than B：Bと同様にAしない（クジラ構文）",
+      "than if it were ~：仮定法過去の if 節が比較対象",
+      "on which scholars had been united ← be united on ~"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / NO MORE THAN",
+        "stamp": "クジラ構文",
+        "focus_phrase": "no more question any flaw in it, than if",
+        "main_lines": [
+          ["S no more V ... than B", "white"],
+          ["→ Bの場合と同様に、Vしない", "yellow"],
+          ["＝ 両方とも否定", "cyan"]
+        ],
+        "sub_text": "「Bより〜しない」は誤訳",
+        "narration": "no more A than B はクジラ構文。Bと同様にAしない、と両方否定で訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "NEGATION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 02 / THAN IF",
+        "stamp": "than＋仮定法",
+        "focus_phrase": "than if it were a principle on which scholars had always been united",
+        "main_lines": [
+          ["than (they would question it) if it were ~", "yellow"],
+          ["it were ＝ 仮定法過去", "cyan"],
+          ["＝ まるで〜であるかのように少しも疑わない", "white"]
+        ],
+        "sub_text": "than の後の主節は省略されている",
+        "narration": "than の後ろは仮定法の if 節。まるで学者が一致してきた原理であるかのように、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SUBJUNCTIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["no more A than B ＝ Bと同様にAでない", "yellow"],
+      ["than if S were ~ ＝ まるで〜かのように", "cyan"]
+    ],
+    "cta_narration": "クジラ構文の応用形は東大頻出。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Yet so instinctive to human beings is impatience in whatever they deeply value, that genuine tolerance has rarely anywhere been fully achieved, except where public apathy, which hates to have its comfort disrupted by ideological disputes, has thrown its weight into the balance.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["Yet so instinctive to human beings is", "yellow"],
+      ["impatience in whatever they deeply value,", "yellow"],
+      ["that genuine tolerance has rarely anywhere been fully achieved,", "white"],
+      ["except where public apathy, which hates to have its comfort disrupted by ideological disputes,", "cyan"],
+      ["has thrown its weight into the balance.", "white"]
+    ],
+    "natural_translation": "しかし、深く大切にしているものについて我慢がきかないのは人間にとってあまりに本能的なので、真の寛容はほとんどどこでも完全に実現されたことがない。例外は、思想上の争いで自らの安楽を乱されるのを嫌う大衆の無関心が、寛容の側に加勢した場合である。",
+    "literal_translation": "しかし、彼らが深く重んじるものなら何であれそれにおける性急さは人間にとってとても本能的なので、真の寛容はどこでもめったに完全に達成されたことがない、思想的論争によって自らの安楽を乱されるのを嫌う大衆の無関心が天秤にその重みを投じた場合を除いて。",
+    "translation_lines": [
+      ["大切なことに我慢がきかないのは本能的で、", "yellow"],
+      ["真の寛容はほとんど実現されてこなかった。", "white"],
+      ["例外は大衆の無関心が加勢した場合だ。", "cyan"]
+    ],
+    "translation_sub_text": "so C is S that ~（補語の倒置）／ except where ~",
+    "answer_narration": "大切なことに我慢がきかないのは本能的なので、真の寛容はほとんど実現されてこなかった。例外は大衆の無関心が加勢した場合だ、です。",
+    "grammar_summary": "S is so C that ~ の補語 so instinctive が文頭に出て、so C is S that ~ の倒置になっている。主語は impatience in whatever they deeply value。except where は「〜する場合を除いて」、have its comfort disrupted は have O p.p.（Oを〜される）。",
+    "core_phrase": "so instinctive ... is S, that ~",
+    "core_meaning": "Sがあまりに本能的なので〜（補語の倒置）",
+    "key_points": [
+      "so C is S that ~：S is so C that ~ の倒置",
+      "S ＝ impatience in whatever they deeply value",
+      "except where ~：〜する場合を除いて ／ have O p.p.：Oを〜される"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / INVERSION",
+        "stamp": "補語の倒置",
+        "focus_phrase": "so instinctive to human beings is impatience",
+        "main_lines": [
+          ["Impatience is so instinctive that ~", "white"],
+          ["→ So instinctive is impatience that ~", "yellow"],
+          ["S ＝ impatience in whatever they value", "cyan"]
+        ],
+        "sub_text": "is の後ろにある名詞が本当の主語",
+        "narration": "so instinctive が前に出た倒置。is の後ろの impatience が主語で、あまりに本能的なので、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "INVERSION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / EXCEPT WHERE",
+        "stamp": "例外の条件",
+        "focus_phrase": "except where public apathy ... has thrown its weight into the balance",
+        "main_lines": [
+          ["except where S V ＝ 〜する場合を除いて", "yellow"],
+          ["throw one's weight into the balance", "cyan"],
+          ["＝ 一方に加勢して形勢を決める", "white"]
+        ],
+        "sub_text": "have its comfort disrupted ＝ 安楽を乱される",
+        "narration": "except where は、〜する場合を除いて。大衆の無関心が加勢した場合だけ寛容が実現した、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "EXCEPT",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["so C is S that ~ ＝ 補語の倒置", "yellow"],
+      ["except where ~ ＝ 〜する場合を除いて", "cyan"]
+    ],
+    "cta_narration": "so C is S の倒置は見抜けると強い。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "These are valid grounds for arguing with her, or advising her, or warning her, or imploring her, but not for forcing her, or visiting her with any penalty in case she act otherwise.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["These are valid grounds for arguing with her,", "white"],
+      ["or advising her, or warning her, or imploring her,", "white"],
+      ["but not for forcing her,", "cyan"],
+      ["or visiting her with any penalty", "yellow"],
+      ["in case she act otherwise.", "yellow"]
+    ],
+    "natural_translation": "これらは、彼女と議論したり、忠告したり、警告したり、懇願したりする正当な理由にはなるが、彼女に強制したり、彼女が違う行動をとった場合に何らかの罰を科したりする理由にはならない。",
+    "literal_translation": "これらは彼女と議論する、あるいは忠告する、あるいは警告する、あるいは懇願するための妥当な根拠だが、彼女を強制する、あるいは彼女が別様に行動する場合に何らかの罰で彼女を訪れるための根拠ではない。",
+    "translation_lines": [
+      ["これらは議論や忠告、懇願の理由にはなるが、", "white"],
+      ["強制したり、違う行動をとった場合に", "cyan"],
+      ["罰を科したりする理由にはならない。", "yellow"]
+    ],
+    "translation_sub_text": "visit A with B ＝ AにBを科す ／ in case + 原形",
+    "answer_narration": "これらは議論や忠告、懇願の理由にはなるが、強制したり、違う行動をとった場合に罰を科したりする理由にはならない、です。",
+    "grammar_summary": "grounds for A, but not for B で「Aの理由にはなるがBの理由にはならない」。visit A with B は「AにB（罰など）を科す」という古風な用法で、「訪問する」ではない。in case she act は仮定法現在（原形）で「彼女が〜する場合には」。",
+    "core_phrase": "visiting her with any penalty",
+    "core_meaning": "彼女に何らかの罰を科す（visit A with B）",
+    "key_points": [
+      "grounds for A, but not for B：Aの理由にはなるがBのではない",
+      "visit A with B：AにB（罰・災い）を科す",
+      "in case she act：仮定法現在（原形）＝ 〜する場合には"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / VISIT A WITH B",
+        "stamp": "訪問ではない",
+        "focus_phrase": "visiting her with any penalty",
+        "main_lines": [
+          ["× 罰を持って彼女を訪問する", "white"],
+          ["visit A with B ＝ AにBを科す", "yellow"],
+          ["＝ 彼女に何らかの罰を科す", "cyan"]
+        ],
+        "sub_text": "B には罰・災い・怒りなどが来る",
+        "narration": "visit A with B は、AにBを科す。訪問すると訳すと誤訳です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "TRAP",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 02 / IN CASE + ROOT",
+        "stamp": "仮定法現在",
+        "focus_phrase": "in case she act otherwise",
+        "main_lines": [
+          ["she act（acts ではない）＝ 原形", "yellow"],
+          ["in case ＝ if（〜の場合には）", "cyan"],
+          ["＝ 彼女が違う行動をとった場合に", "white"]
+        ],
+        "sub_text": "格式ばった文体の仮定法現在",
+        "narration": "she act の act は原形で仮定法現在。彼女が違う行動をとった場合に、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SUBJUNCTIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["visit A with B ＝ AにBを科す", "yellow"],
+      ["in case S 原形 ＝ 〜する場合には", "cyan"]
+    ],
+    "cta_narration": "visit A with B の罠に注意。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "There are sound grounds for not holding her to the obligation: either because it is a case in which she is likely to perform better, when left to her own judgment, than when directed by authorities; or because imposing direction would create worse harms than those it would avert.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["There are sound grounds for not holding her to the obligation:", "white"],
+      ["either because it is a case in which she is likely to perform better,", "white"],
+      ["when left to her own judgment, than when directed by authorities;", "yellow"],
+      ["or because imposing direction would create worse harms", "cyan"],
+      ["than those it would avert.", "cyan"]
+    ],
+    "natural_translation": "彼女にその義務を課さないことには正当な理由がある。それは、当局に指図されるときより自分の判断に任されたときのほうがうまくやれそうな場合だからか、あるいは、指図を押しつければ、それで防げる害よりも大きな害が生じるだろうからである。",
+    "literal_translation": "彼女をその義務に縛らないことには健全な根拠がある。それは、権威によって指示されたときよりも自分自身の判断に任されたときに彼女がよりうまく行いそうな場合であるからか、あるいは指示を課すことがそれが防ぐであろう害よりも悪い害を生むだろうからである。",
+    "translation_lines": [
+      ["彼女に義務を課さない正当な理由がある。", "white"],
+      ["指図されるより任された方がうまくやれるか、", "yellow"],
+      ["指図が防ぐ害より大きな害を生むからだ。", "cyan"]
+    ],
+    "translation_sub_text": "when left ..., than when directed ... ／ either because A or because B",
+    "answer_narration": "彼女に義務を課さない正当な理由がある。指図されるより任された方がうまくやれるか、指図が防ぐ害より大きな害を生むからだ、です。",
+    "grammar_summary": "hold A to B は「AにBを守らせる」。better, when left ..., than when directed ... は when (she is) left と when (she is) directed という2つの状況を比べている。those it would avert は harms (that) it would avert で、it は imposing direction。",
+    "core_phrase": "better, when left ..., than when directed ...",
+    "core_meaning": "指図されるときより任されたときの方がうまく",
+    "key_points": [
+      "hold A to B：AにB（約束・義務）を守らせる",
+      "when (she is) left ..., than when (she is) directed：状況の比較",
+      "those it would avert ＝ harms (that) imposing direction would avert"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / WHEN P.P.",
+        "stamp": "状況どうしの比較",
+        "focus_phrase": "better, when left to her own judgment, than when directed by authorities",
+        "main_lines": [
+          ["better [when left ...] than [when directed ...]", "yellow"],
+          ["when (she is) left ／ when (she is) directed", "cyan"],
+          ["＝ 指図されるより任された時の方がうまく", "white"]
+        ],
+        "sub_text": "比べているのは2つの「とき」",
+        "narration": "better と than の間に when left が割り込む形。指図されるときより、任されたときの方がうまくやれる、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "COMPARISON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / THOSE IT AVERTS",
+        "stamp": "those の正体",
+        "focus_phrase": "worse harms than those it would avert",
+        "main_lines": [
+          ["those ＝ harms（名詞の反復を避ける）", "yellow"],
+          ["it ＝ imposing direction", "cyan"],
+          ["＝ 指図で防げる害より大きな害", "white"]
+        ],
+        "sub_text": "those の後に目的格関係代名詞が省略",
+        "narration": "those は harms、it は指図を押しつけること。それで防げる害より大きな害、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PRONOUN",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["when left ..., than when directed ... ＝ 状況の比較", "yellow"],
+      ["hold A to B ＝ AにBを守らせる", "cyan"]
+    ],
+    "cta_narration": "比較の対象を見抜くのがコツ。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Were a skill a private asset of no worth except to the holder; if to be hindered in the exercise of it were merely a personal loss, it would make some difference whether the loss was imposed only on a few individuals or on many.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["Were a skill a private asset", "yellow"],
+      ["of no worth except to the holder;", "white"],
+      ["if to be hindered in the exercise of it were merely a personal loss,", "yellow"],
+      ["it would make some difference", "cyan"],
+      ["whether the loss was imposed only on a few individuals or on many.", "white"]
+    ],
+    "natural_translation": "もし技能が所有者以外には何の価値もない私的な財産であるなら、つまり、その行使を妨げられることが単なる個人的損失にすぎないのなら、その損失が少数の個人にだけ課されるのか、多数に課されるのかで、いくらか違いが生じるだろう。",
+    "literal_translation": "もし技能が所有者にとって以外は価値のない私的な資産であれば、もしその行使において妨げられることが単に個人的な損失であれば、その損失が少数の個人にのみ課されたか多数に課されたかは、いくらかの違いを生むだろう。",
+    "translation_lines": [
+      ["技能が所有者にしか価値のない私財で、", "yellow"],
+      ["その行使の妨げが個人的損失にすぎないなら、", "white"],
+      ["損失を被る人数で違いが生じるだろう。", "cyan"]
+    ],
+    "translation_sub_text": "Were S C ＝ If S were C ／ to be hindered ＝ 不定詞の主語",
+    "answer_narration": "技能が所有者にしか価値のない私財で、その行使の妨げが個人的損失にすぎないなら、損失を被る人数で違いが生じるだろう、です。",
+    "grammar_summary": "Were a skill a private asset は If a skill were a private asset の倒置。セミコロンの後の if 節も同じ仮定を言い換えたもので、主語は不定詞 to be hindered in the exercise of it。主節 it would make some difference whether A or B は「AかBかで違いが生じる」。",
+    "core_phrase": "Were a skill ...; if to be hindered ... were ...",
+    "core_meaning": "仮定法の倒置と if 節の言い換え並置",
+    "key_points": [
+      "Were S C ＝ If S were C（仮定法過去の倒置）",
+      "to be hindered in the exercise of it：不定詞が if 節の主語",
+      "make some difference whether A or B：AかBかで違いが出る"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / INVERSION",
+        "stamp": "Were S C の倒置",
+        "focus_phrase": "Were a skill a private asset",
+        "main_lines": [
+          ["If a skill were a private asset", "white"],
+          ["→ Were a skill a private asset", "yellow"],
+          ["＝ もし技能が私的な財産なら", "cyan"]
+        ],
+        "sub_text": "Were の後ろに S と C が並ぶ",
+        "narration": "文頭の Were は if を省略した倒置。もし技能が私的な財産であるなら、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "INVERSION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TO-INF SUBJECT",
+        "stamp": "不定詞が主語",
+        "focus_phrase": "if to be hindered in the exercise of it were merely a personal loss",
+        "main_lines": [
+          ["if [to be hindered in the exercise of it] were ~", "yellow"],
+          ["S ＝ その行使を妨げられること", "cyan"],
+          ["＝ 前の Were 節の言い換え", "white"]
+        ],
+        "sub_text": "セミコロンで2つの仮定を並置",
+        "narration": "if の後ろは不定詞が主語。技能の行使を妨げられることが、単なる個人的損失なら、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SUBJECT",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["Were S C ＝ If S were C", "yellow"],
+      ["make some difference whether A or B", "cyan"]
+    ],
+    "cta_narration": "倒置の仮定法は文頭の Were がサイン。復習用に、いいねと保存をして覚えてね。"
+  }
+]

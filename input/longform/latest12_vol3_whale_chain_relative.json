@@ -1,0 +1,499 @@
+{
+  "mode": "compilation",
+  "title": "クジラ構文・無生物主語・連鎖関係詞を攻略する英文解釈 4問チャレンジ",
+  "subtitle": "5秒で構造を掴む｜難関大頻出の重要構文 徹底演習",
+  "level": "expert",
+  "countdown_sec": 5,
+  "thumbnail_headline": "クジラ構文×連鎖関係詞を完全攻略",
+  "thumbnail_sub": "東大・京大レベル含む難関英文解釈 厳選4問チャレンジ",
+  "thumbnail_sample_en": "No one can tell another person in any definite way how he should think, any more than how he ought to breathe or to have his blood circulate.",
+  "intro_narration": "クジラ構文・無生物主語・連鎖関係詞など、難関大で頻出の重要構文4問に挑戦します。まずは問①、制限時間5秒で正確に訳せるか試してみてください。",
+  "outro_narration": "お疲れさまでした。難関構文4問、何問正解できましたか？ぜひコメント欄で結果と感想を教えてください。高評価とチャンネル登録をして、次回の講義も一緒に鍛えていきましょう。",
+  "problems": [
+    {
+      "sentence": "No one can tell another person in any definite way how he should think, any more than how he ought to breathe or to have his blood circulate.",
+      "level": "expert",
+      "question_format": "syntax_complex",
+      "display_chunks": [
+        [
+          "No one can tell another person",
+          "yellow"
+        ],
+        [
+          "in any definite way how he should think,",
+          "white"
+        ],
+        [
+          "any more than",
+          "yellow"
+        ],
+        [
+          "how he ought to breathe",
+          "cyan"
+        ],
+        [
+          "or to have his blood circulate.",
+          "cyan"
+        ]
+      ],
+      "natural_translation": "人がどう息を吸うべきか、あるいは血液をどう循環させるべきかを指示できないのと同様に、人がどう考えるべきかを明確に指図できる人など誰もいない。",
+      "literal_translation": "人がどのように呼吸すべきか、あるいは自分の血液を循環させるべきかを教えることができないのと同様に、いかなる明確な方法においても人がどのように考えるべきかを他の人に教えることができる人は誰もいない。",
+      "translation_lines": [
+        [
+          "呼吸や血液の循環を指示できないのと",
+          "white"
+        ],
+        [
+          "同様に、人がどう考えるべきかを明確に",
+          "white"
+        ],
+        [
+          "指図できる人など誰もいない。",
+          "yellow"
+        ]
+      ],
+      "translation_sub_text": "not ... any more than ~（クジラ構文：〜でないのと同様に…でない）",
+      "answer_narration": "つなげると、呼吸や血液の循環を指示できないのと同様に、人がどう考えるべきかを明確に指図できる人など誰もいない、となります。",
+      "grammar_summary": "No one can ... any more than ~ は【not ... any more than ~】の発展形（クジラ構文）。否定主語 No one を受けて『〜でないのと同様に、…でない』と訳す。後半の have his blood circulate は使役 have ＋ O ＋ 原形不定詞。",
+      "core_phrase": "No one can ... any more than ~",
+      "core_meaning": "〜でないのと同様に…でない（クジラ構文）",
+      "key_points": [
+        "No one can ... any more than ~：クジラ構文の発展形",
+        "tell 人 how ~：人にどう〜すべきかを教える・指示する",
+        "have his blood circulate：使役 have ＋ O ＋ 原形（血液を循環させる）"
+      ],
+      "explanations": [
+        {
+          "type": "syntax_omit",
+          "badge": "POINT 01 / WHALE SYNTAX",
+          "stamp": "クジラ構文を見抜く",
+          "focus_phrase": "No one can ... any more than",
+          "main_lines": [
+            [
+              "No one can ~ any more than ...",
+              "white"
+            ],
+            [
+              "＝ not ... any more than ~",
+              "yellow"
+            ],
+            [
+              "＝ …でないのと同様に〜でない",
+              "cyan"
+            ]
+          ],
+          "sub_text": "否定主語 No one と any more than の呼応",
+          "narration": "No one と any more than でクジラ構文。息の吸い方を指示できないのと同様に、考え方も指図できない、です。",
+          "reveal_effect": "frosted_glass",
+          "reveal_label": "COMPARISON",
+          "reveal_start_idx": 1,
+          "camera_motion": "static",
+          "sfx": "debunk"
+        },
+        {
+          "type": "grammar_nuance",
+          "badge": "POINT 02 / CAUSATIVE HAVE",
+          "stamp": "使役 have ＋ 原形",
+          "focus_phrase": "have his blood circulate",
+          "main_lines": [
+            [
+              "have ＋ [O: his blood] ＋ [原形: circulate]",
+              "white"
+            ],
+            [
+              "血液を循環させる（使役）",
+              "yellow"
+            ],
+            [
+              "＝ 血液をどう巡らせるか",
+              "cyan"
+            ]
+          ],
+          "sub_text": "breathe と have his blood circulate の並列",
+          "narration": "have の後ろに原形 circulate が続く使役。血液をどう循環させるべきか、という無意識の生理現象の例です。",
+          "reveal_effect": "frosted_glass",
+          "reveal_label": "CAUSATIVE",
+          "reveal_start_idx": 1,
+          "camera_motion": "static",
+          "sfx": "insight"
+        }
+      ],
+      "takeaway_lines": [
+        [
+          "No one can ... any more than ~",
+          "yellow"
+        ],
+        [
+          "＝ 〜でないのと同様に…でない",
+          "cyan"
+        ]
+      ],
+      "cta_narration": "クジラ構文を見抜く、使役 have ＋ 原形。復習用に、いいねと保存をして覚えてね。"
+    },
+    {
+      "sentence": "The present stage of human civilization has taken men thousands of years to build, but the entire world can be destroyed in a push-button war of a few hours.",
+      "level": "standard",
+      "question_format": "syntax_complex",
+      "display_chunks": [
+        [
+          "The present stage of human civilization",
+          "yellow"
+        ],
+        [
+          "has taken men thousands of years to build,",
+          "yellow"
+        ],
+        [
+          "but the entire world",
+          "white"
+        ],
+        [
+          "can be destroyed in a push-button war",
+          "cyan"
+        ],
+        [
+          "of a few hours.",
+          "cyan"
+        ]
+      ],
+      "natural_translation": "現在の人類文明の段階を築き上げるのに人間は何千年もの歳月を要したが、全世界はわずか数時間のボタン押し戦争で破壊されうるのだ。",
+      "literal_translation": "人間文明の現在の段階は、人間が建設するのに数千年を奪ったが、全世界は数時間のボタン戦争で破壊されうる。",
+      "translation_lines": [
+        [
+          "現代の人類文明を築くのに何千年も",
+          "white"
+        ],
+        [
+          "かかったが、全世界はわずか数時間の",
+          "white"
+        ],
+        [
+          "ボタン一つの戦争で破壊されうる。",
+          "yellow"
+        ]
+      ],
+      "translation_sub_text": "It takes 人 時間 to do の S takes 人 時間 to build",
+      "answer_narration": "つなげると、現代の人類文明を築くのに何千年もかかったが、全世界はわずか数時間のボタン一つの戦争で破壊されうる、となります。",
+      "grammar_summary": "S has taken 人 時間 to do は『人間がSを築くのに〜の時間がかかった』という構文（Sが build の目的語から主語に移動）。後半は can be destroyed ... in a push-button war of a few hours（数時間のボタン戦争で破壊されうる）。",
+      "core_phrase": "S has taken men 時間 to build",
+      "core_meaning": "Sを築くのに人間は何千年もかかった",
+      "key_points": [
+        "S take 人 時間 to do：Sするのに人が〜の時間を要する",
+        "The present stage of human civilization が build の目的語",
+        "push-button war：ボタン一つで核ミサイルが発射される近代戦争"
+      ],
+      "explanations": [
+        {
+          "type": "syntax_omit",
+          "badge": "POINT 01 / TAKE TIME",
+          "stamp": "take 人 時間 to do",
+          "focus_phrase": "has taken men thousands of years to build",
+          "main_lines": [
+            [
+              "It takes 人 時間 to build S",
+              "white"
+            ],
+            [
+              "S has taken 人 時間 to build",
+              "yellow"
+            ],
+            [
+              "＝ Sを築くのに人間は何千年もかかった",
+              "cyan"
+            ]
+          ],
+          "sub_text": "主語 S が build の目的語の関係",
+          "narration": "文頭の文明が build の目的語。現代の人類文明を築くのに、人間は何千年もかかった、と訳します。",
+          "reveal_effect": "frosted_glass",
+          "reveal_label": "SKELETON",
+          "reveal_start_idx": 1,
+          "camera_motion": "static",
+          "sfx": "highlight"
+        },
+        {
+          "type": "grammar_nuance",
+          "badge": "POINT 02 / PUSH-BUTTON",
+          "stamp": "push-button war",
+          "focus_phrase": "push-button war of a few hours",
+          "main_lines": [
+            [
+              "push-button ＝ ボタン操作一つで行われる",
+              "white"
+            ],
+            [
+              "war of a few hours ＝ 数時間の戦争",
+              "yellow"
+            ],
+            [
+              "＝ わずか数時間のボタン一つの戦争",
+              "cyan"
+            ]
+          ],
+          "sub_text": "何千年の建設と数時間の破壊の対比",
+          "narration": "何千年もかけて築いた文明が、数時間のボタン戦争で一瞬にして破壊される、という痛烈な対比です。",
+          "reveal_effect": "frosted_glass",
+          "reveal_label": "CONTRAST",
+          "reveal_start_idx": 1,
+          "camera_motion": "static",
+          "sfx": "insight"
+        }
+      ],
+      "takeaway_lines": [
+        [
+          "S take 人 時間 to build",
+          "yellow"
+        ],
+        [
+          "＝ Sを築くのに人間は〜の時間を要した",
+          "cyan"
+        ]
+      ],
+      "cta_narration": "S take 人 時間 to do の構文、対比の意図を掴む。復習用に、いいねと保存をして覚えてね。"
+    },
+    {
+      "sentence": "Such opening remarks may also reflect a certain self-restraint or even politeness since they allow either party to depart after a sentence or two if they are in a hurry.",
+      "level": "standard",
+      "question_format": "syntax_complex",
+      "display_chunks": [
+        [
+          "Such opening remarks",
+          "yellow"
+        ],
+        [
+          "may also reflect",
+          "yellow"
+        ],
+        [
+          "a certain self-restraint or even politeness",
+          "white"
+        ],
+        [
+          "since they allow either party",
+          "cyan"
+        ],
+        [
+          "to depart after a sentence or two",
+          "cyan"
+        ],
+        [
+          "if they are in a hurry.",
+          "white"
+        ]
+      ],
+      "natural_translation": "そうした冒頭の言葉は、急いでいる場合にはどちらの当事者も一言二言話した後に立ち去ることを可能にするため、ある種の自制心や、さらには礼儀正しささえも反映しているかもしれない。",
+      "literal_translation": "もし急いでいるならば、1文か2文の後にどちらの側も立ち去ることをそれらが許すので、そのような開始の言葉はまた、ある種の自制、あるいは礼儀正しささえも反映しているかもしれない。",
+      "translation_lines": [
+        [
+          "急ぎなら一言二言で立ち去る余地を",
+          "white"
+        ],
+        [
+          "相手に与えるため、冒頭の挨拶は",
+          "white"
+        ],
+        [
+          "自制心や礼儀正しさの表れでもある。",
+          "yellow"
+        ]
+      ],
+      "translation_sub_text": "allow O to do（Oが〜することを可能にする）",
+      "answer_narration": "つなげると、急ぎなら一言二言で立ち去る余地を与えるため、冒頭の言葉は自制心や礼儀正しさの表れでもある、となります。",
+      "grammar_summary": "since they allow either party to depart は接続詞 since（〜なので）の中に allow O to do（Oが〜するのを可能にする）が含まれる。either party は『当事者のどちらでも』。after a sentence or two は『一言二言のあとで』。",
+      "core_phrase": "allow either party to depart",
+      "core_meaning": "どちらの側も立ち去ることを可能にする",
+      "key_points": [
+        "opening remarks：冒頭の挨拶・切り出しの言葉",
+        "allow O to do：Oが〜するのを許す・可能にする",
+        "either party：双方のどちらの当事者でも",
+        "after a sentence or two：一言二言ののちに"
+      ],
+      "explanations": [
+        {
+          "type": "syntax_omit",
+          "badge": "POINT 01 / ALLOW TO",
+          "stamp": "allow O to do",
+          "focus_phrase": "allow either party to depart",
+          "main_lines": [
+            [
+              "allow ＋ [either party] ＋ [to depart]",
+              "white"
+            ],
+            [
+              "either party ＝ どちらの当事者でも",
+              "yellow"
+            ],
+            [
+              "＝ どちらの側も立ち去ることを可能にする",
+              "cyan"
+            ]
+          ],
+          "sub_text": "無生物主語 they ＝ opening remarks",
+          "narration": "allow O to do は O が立ち去るのを可能にする。急ぎなら一言二言で立ち去る余地を与える、ということです。",
+          "reveal_effect": "frosted_glass",
+          "reveal_label": "CAUSATIVE",
+          "reveal_start_idx": 1,
+          "camera_motion": "static",
+          "sfx": "highlight"
+        },
+        {
+          "type": "grammar_nuance",
+          "badge": "POINT 02 / VOCABULARY",
+          "stamp": "opening remarks",
+          "focus_phrase": "opening remarks / self-restraint",
+          "main_lines": [
+            [
+              "opening remarks ＝ 切り出しの言葉・冒頭挨拶",
+              "white"
+            ],
+            [
+              "self-restraint ＝ 自制心",
+              "yellow"
+            ],
+            [
+              "politeness ＝ 礼儀正しさ",
+              "cyan"
+            ]
+          ],
+          "sub_text": "会話の作法についての重要語彙",
+          "narration": "opening remarks は冒頭の挨拶。相手を引き留めすぎないよう配慮する、英米の会話作法を説明しています。",
+          "reveal_effect": "frosted_glass",
+          "reveal_label": "VOCABULARY",
+          "reveal_start_idx": 1,
+          "camera_motion": "static",
+          "sfx": "insight"
+        }
+      ],
+      "takeaway_lines": [
+        [
+          "allow O to do",
+          "yellow"
+        ],
+        [
+          "＝ Oが〜することを可能にする",
+          "cyan"
+        ]
+      ],
+      "cta_narration": "allow O to do は〜を可能にする、either party はどちらの側でも。復習用に、いいねと保存をして覚えてね。"
+    },
+    {
+      "sentence": "It was held that life was renewed on that day, which was thought magically to repeat one's actual birth.",
+      "level": "expert",
+      "question_format": "syntax_complex",
+      "display_chunks": [
+        [
+          "It was held that",
+          "yellow"
+        ],
+        [
+          "life was renewed on that day,",
+          "white"
+        ],
+        [
+          "which was thought",
+          "cyan"
+        ],
+        [
+          "magically to repeat",
+          "cyan"
+        ],
+        [
+          "one's actual birth.",
+          "white"
+        ]
+      ],
+      "natural_translation": "その日に生命が刷新されると考えられていたが、その日は実際の誕生を呪術的に再現するものとみなされていた。",
+      "literal_translation": "その日に生命が更新されたと考えられており、そしてその日は実際の誕生を魔法のように繰り返すと考えられていた。",
+      "translation_lines": [
+        [
+          "その日に生命が刷新されると考えられ、",
+          "white"
+        ],
+        [
+          "その日は実際の誕生を呪術的に",
+          "white"
+        ],
+        [
+          "再現するものとみなされていた。",
+          "yellow"
+        ]
+      ],
+      "translation_sub_text": "It was held that ~ ＋ 非制限用法 which（連鎖関係詞）",
+      "answer_narration": "つなげると、その日に生命が刷新されると考えられ、その日は実際の誕生を呪術的に再現するものとみなされていた、となります。",
+      "grammar_summary": "It was held that ~ は形式主語構文で『〜と考えられていた・信じられていた』。that day を受ける非制限用法の関係代名詞 which に was thought が挟まり、which was thought to repeat ~（〜を再現すると考えられていた）の連鎖関係詞構造になっている。",
+      "core_phrase": "which was thought to repeat ~",
+      "core_meaning": "〜を再現すると考えられていた（非制限用法）",
+      "key_points": [
+        "It was held that ~：〜と考えられていた（hold that〜の受動態）",
+        ", which was thought magically to repeat ...：that day を受ける非制限用法",
+        "think O to do（Oが〜するとみなす）の受動態 O was thought to do"
+      ],
+      "explanations": [
+        {
+          "type": "syntax_omit",
+          "badge": "POINT 01 / IT WAS HELD",
+          "stamp": "hold that の受動態",
+          "focus_phrase": "It was held that life was renewed",
+          "main_lines": [
+            [
+              "People held that ~（人々は〜と考えた）",
+              "white"
+            ],
+            [
+              "It was held that ~",
+              "yellow"
+            ],
+            [
+              "＝ 〜と考えられていた",
+              "cyan"
+            ]
+          ],
+          "sub_text": "hold は「信じる・みなす」という意味",
+          "narration": "It was held that は、〜と考えられていた。生命がその日に更新されると信じられていた、と訳します。",
+          "reveal_effect": "frosted_glass",
+          "reveal_label": "SKELETON",
+          "reveal_start_idx": 1,
+          "camera_motion": "static",
+          "sfx": "highlight"
+        },
+        {
+          "type": "grammar_nuance",
+          "badge": "POINT 02 / CHAIN RELATIVE",
+          "stamp": "連鎖関係詞の構造",
+          "focus_phrase": "which was thought magically to repeat",
+          "main_lines": [
+            [
+              "that day, which was thought to repeat ~",
+              "white"
+            ],
+            [
+              "was thought ＋ to repeat",
+              "yellow"
+            ],
+            [
+              "＝ 実際の誕生を再現すると考えられていた",
+              "cyan"
+            ]
+          ],
+          "sub_text": "コンマ付き which は前から訳し下ろす",
+          "narration": "コンマ付き which は that day を受けます。そしてその日は、実際の誕生を呪術的に再現するとみなされていたのです。",
+          "reveal_effect": "frosted_glass",
+          "reveal_label": "RELATIVE",
+          "reveal_start_idx": 1,
+          "camera_motion": "static",
+          "sfx": "insight"
+        }
+      ],
+      "takeaway_lines": [
+        [
+          "It was held that ~ ＝ 〜と考えられていた",
+          "yellow"
+        ],
+        [
+          "which was thought to do の訳し下ろし",
+          "cyan"
+        ]
+      ],
+      "cta_narration": "It was held that は考えられていた、which was thought to do は再現するとみなされた。復習用に、いいねと保存をして覚えてね。"
+    }
+  ]
+}

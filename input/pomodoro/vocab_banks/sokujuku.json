@@ -1,0 +1,5428 @@
+{
+  "bank": "sokujuku",
+  "label": "難関大・共通テスト 頻出英熟語",
+  "source_url": "https://ukaru-eigo.com/sokujuku-list/",
+  "count": 1084,
+  "entries": [
+    {
+      "no": 1,
+      "word": "be late for ～",
+      "meaning_ja": "～に遅れる"
+    },
+    {
+      "no": 2,
+      "word": "once in a while",
+      "meaning_ja": "時々"
+    },
+    {
+      "no": 3,
+      "word": "lose oneself in ～",
+      "meaning_ja": "～に没頭する ～に夢中になる"
+    },
+    {
+      "no": 4,
+      "word": "be incapable of ...ing",
+      "meaning_ja": "...することができない"
+    },
+    {
+      "no": 5,
+      "word": "at one's wit's end",
+      "meaning_ja": "途方に暮れて ほとほと困っている"
+    },
+    {
+      "no": 6,
+      "word": "be cut out for 〔to be〕 ～",
+      "meaning_ja": "～に向いている ～に適している"
+    },
+    {
+      "no": 7,
+      "word": "make a contribution to ～",
+      "meaning_ja": "～に貢献〔寄与〕する"
+    },
+    {
+      "no": 8,
+      "word": "turn to ～",
+      "meaning_ja": "～に頼る ～の方へ向く"
+    },
+    {
+      "no": 9,
+      "word": "be suitable for ～",
+      "meaning_ja": "～に適した"
+    },
+    {
+      "no": 10,
+      "word": "in the course of ～",
+      "meaning_ja": "～の間に ～の過程で"
+    },
+    {
+      "no": 11,
+      "word": "get ready for ～",
+      "meaning_ja": "～の準備をする"
+    },
+    {
+      "no": 12,
+      "word": "on the go",
+      "meaning_ja": "（常に忙しく）活動中で"
+    },
+    {
+      "no": 13,
+      "word": "in progress",
+      "meaning_ja": "進行中で"
+    },
+    {
+      "no": 14,
+      "word": "get in contact with ～",
+      "meaning_ja": "～に連絡を取る ～と接触する"
+    },
+    {
+      "no": 15,
+      "word": "lose sight of ～",
+      "meaning_ja": "～を見失う ～を見落とす"
+    },
+    {
+      "no": 16,
+      "word": "in no time",
+      "meaning_ja": "すぐに まもなく"
+    },
+    {
+      "no": 17,
+      "word": "as is often the case (with ～)",
+      "meaning_ja": "（～に）よくあることだが"
+    },
+    {
+      "no": 18,
+      "word": "act on 〔upon〕 ～",
+      "meaning_ja": "～に基づいて行動する ～に作用する"
+    },
+    {
+      "no": 19,
+      "word": "pick out ～",
+      "meaning_ja": "～を選ぶ"
+    },
+    {
+      "no": 20,
+      "word": "be similar to ～",
+      "meaning_ja": "～と似ている"
+    },
+    {
+      "no": 21,
+      "word": "single out ～",
+      "meaning_ja": "～を特に選び出す"
+    },
+    {
+      "no": 22,
+      "word": "have ～ in common (with ...)",
+      "meaning_ja": "（...と）共通の～を持つ （...と）～を共有している"
+    },
+    {
+      "no": 23,
+      "word": "be afraid to do",
+      "meaning_ja": "怖くて...できない"
+    },
+    {
+      "no": 24,
+      "word": "see A as B",
+      "meaning_ja": "AをBとみなす〔考える〕"
+    },
+    {
+      "no": 25,
+      "word": "at first glance",
+      "meaning_ja": "一見したところ 一目見ただけで"
+    },
+    {
+      "no": 26,
+      "word": "be anxious to do",
+      "meaning_ja": "...することを切望する"
+    },
+    {
+      "no": 27,
+      "word": "make haste",
+      "meaning_ja": "慌てる 急ぐ"
+    },
+    {
+      "no": 28,
+      "word": "at (one's) ease",
+      "meaning_ja": "気楽に 安心して"
+    },
+    {
+      "no": 29,
+      "word": "not possibly",
+      "meaning_ja": "どうしても...ない"
+    },
+    {
+      "no": 30,
+      "word": "would rather ～ than ...",
+      "meaning_ja": "...するよりむしろ～したい"
+    },
+    {
+      "no": 31,
+      "word": "the chances are that ...",
+      "meaning_ja": "おそらく...だろう"
+    },
+    {
+      "no": 32,
+      "word": "(just) around 〔round〕 the corner",
+      "meaning_ja": "間近に来て"
+    },
+    {
+      "no": 33,
+      "word": "come into effect",
+      "meaning_ja": "（法律･制度などが）発効する〔実施される〕"
+    },
+    {
+      "no": 34,
+      "word": "become of ～",
+      "meaning_ja": "～はどうなるのだろうか（※通例whatが主語）"
+    },
+    {
+      "no": 35,
+      "word": "at present",
+      "meaning_ja": "現在は"
+    },
+    {
+      "no": 36,
+      "word": "go a long way to 〔toward(s) ; in〕 ～",
+      "meaning_ja": "～に大いに役立つ 効果がある"
+    },
+    {
+      "no": 37,
+      "word": "participate in ～",
+      "meaning_ja": "～に参加する"
+    },
+    {
+      "no": 38,
+      "word": "such as ～",
+      "meaning_ja": "たとえば～（のような）"
+    },
+    {
+      "no": 39,
+      "word": "brush up (on) ～",
+      "meaning_ja": "～（知識・技術など）をやり直す"
+    },
+    {
+      "no": 40,
+      "word": "be content with ～",
+      "meaning_ja": "～に満足している"
+    },
+    {
+      "no": 41,
+      "word": "all of a sudden",
+      "meaning_ja": "突然"
+    },
+    {
+      "no": 42,
+      "word": "at home",
+      "meaning_ja": "家で 本国で"
+    },
+    {
+      "no": 43,
+      "word": "go by",
+      "meaning_ja": "経過する 通り過ぎる"
+    },
+    {
+      "no": 44,
+      "word": "be of no use",
+      "meaning_ja": "まったく役に立たない"
+    },
+    {
+      "no": 45,
+      "word": "by all means",
+      "meaning_ja": "何としても ぜひとも"
+    },
+    {
+      "no": 46,
+      "word": "keep 〔bear〕 ～ in mind",
+      "meaning_ja": "～のことを心に留めておく"
+    },
+    {
+      "no": 47,
+      "word": "～, when ...",
+      "meaning_ja": "～そしてその時..."
+    },
+    {
+      "no": 48,
+      "word": "it is ～ that ...",
+      "meaning_ja": "...することは～である（形式主語のIt）"
+    },
+    {
+      "no": 49,
+      "word": "go on (with ～)",
+      "meaning_ja": "～を続ける 続く"
+    },
+    {
+      "no": 50,
+      "word": "add A to B",
+      "meaning_ja": "AをBに加える"
+    },
+    {
+      "no": 51,
+      "word": "hear of ～",
+      "meaning_ja": "～のうわさを聞く"
+    },
+    {
+      "no": 52,
+      "word": "once upon a time",
+      "meaning_ja": "昔々"
+    },
+    {
+      "no": 53,
+      "word": "keep an eye 〔one's eye(s)〕 on ～",
+      "meaning_ja": "～から目を離さない ～を見張る"
+    },
+    {
+      "no": 54,
+      "word": "go off",
+      "meaning_ja": "去る 爆発する （明かりが）消える"
+    },
+    {
+      "no": 55,
+      "word": "present A with B",
+      "meaning_ja": "AにBを見せる AにBを贈る"
+    },
+    {
+      "no": 56,
+      "word": "next to ～",
+      "meaning_ja": "～に次いで ほとんど"
+    },
+    {
+      "no": 57,
+      "word": "point out that ...",
+      "meaning_ja": "...だと指摘する"
+    },
+    {
+      "no": 58,
+      "word": "account for ～",
+      "meaning_ja": "～を占める ～（の理由）を説明"
+    },
+    {
+      "no": 59,
+      "word": "pay (A) for B",
+      "meaning_ja": "Bの代金（としてA）を支払う"
+    },
+    {
+      "no": 60,
+      "word": "if S were to do",
+      "meaning_ja": "もし...することがあれば〔あっても〕"
+    },
+    {
+      "no": 61,
+      "word": "were it not 〔had it not been〕 for ～",
+      "meaning_ja": "もし～がなければ〔なかったら〕"
+    },
+    {
+      "no": 62,
+      "word": "to one's＋感情を表す名詞",
+      "meaning_ja": "...したことには"
+    },
+    {
+      "no": 63,
+      "word": "be S ～ (or ...)",
+      "meaning_ja": "Sが～であろうと（...であろうと）"
+    },
+    {
+      "no": 64,
+      "word": "not always",
+      "meaning_ja": "必ずしも...（とは限ら）ない"
+    },
+    {
+      "no": 65,
+      "word": "～, so that ...",
+      "meaning_ja": "～それで... ～その結果..."
+    },
+    {
+      "no": 66,
+      "word": "whatever (may) ...",
+      "meaning_ja": "たとえ何が〔を〕...しようと"
+    },
+    {
+      "no": 67,
+      "word": "what is called ～",
+      "meaning_ja": "いわゆる～"
+    },
+    {
+      "no": 68,
+      "word": "in detail",
+      "meaning_ja": "詳細に 詳しく"
+    },
+    {
+      "no": 69,
+      "word": "spend A on 〔for〕 B",
+      "meaning_ja": "A（金・時間）をBに費やす"
+    },
+    {
+      "no": 70,
+      "word": "give ～ a ride 〔lift〕",
+      "meaning_ja": "～を車に乗せてあげる ～を車で送る"
+    },
+    {
+      "no": 71,
+      "word": "in a hurry",
+      "meaning_ja": "急いで 慌てて"
+    },
+    {
+      "no": 72,
+      "word": "watch out (for ～)",
+      "meaning_ja": "（～に）気をつける （～に）用心する"
+    },
+    {
+      "no": 73,
+      "word": "under construction",
+      "meaning_ja": "工事〔建設〕中の"
+    },
+    {
+      "no": 74,
+      "word": "make a mistake",
+      "meaning_ja": "間違える 失敗する"
+    },
+    {
+      "no": 75,
+      "word": "have an 〔a good〕 eye for ～",
+      "meaning_ja": "～に対する鑑識眼〔見る目〕がある"
+    },
+    {
+      "no": 76,
+      "word": "a piece of＋不可算名詞",
+      "meaning_ja": "1つ １点 １件"
+    },
+    {
+      "no": 77,
+      "word": "make a 〔one's〕 living",
+      "meaning_ja": "収入を得る 生計を立てる"
+    },
+    {
+      "no": 78,
+      "word": "second to none",
+      "meaning_ja": "右に出るものはいない"
+    },
+    {
+      "no": 79,
+      "word": "take the trouble to do",
+      "meaning_ja": "わざわざ...する 労を惜しまずに...する"
+    },
+    {
+      "no": 80,
+      "word": "out of date",
+      "meaning_ja": "時代〔流行〕遅れの"
+    },
+    {
+      "no": 81,
+      "word": "for the present",
+      "meaning_ja": "差し当たり とりあえず今は"
+    },
+    {
+      "no": 82,
+      "word": "too ～ (for A) to do",
+      "meaning_ja": "（Aが）...するには～すぎる"
+    },
+    {
+      "no": 83,
+      "word": "a host of ～",
+      "meaning_ja": "たくさんの～ 多数の～"
+    },
+    {
+      "no": 84,
+      "word": "hand down ～",
+      "meaning_ja": "～を手渡す ～を後世に残す"
+    },
+    {
+      "no": 85,
+      "word": "for a while",
+      "meaning_ja": "しばらくの間"
+    },
+    {
+      "no": 86,
+      "word": "hang on (to ～)",
+      "meaning_ja": "（～を）手放さない （～に）しがみつく"
+    },
+    {
+      "no": 87,
+      "word": "in particular",
+      "meaning_ja": "特に"
+    },
+    {
+      "no": 88,
+      "word": "put ～ to use",
+      "meaning_ja": "～を利用〔使用〕する"
+    },
+    {
+      "no": 89,
+      "word": "take up ～",
+      "meaning_ja": "～（割合など）を占める ～（仕事など）を始める"
+    },
+    {
+      "no": 90,
+      "word": "put out ～",
+      "meaning_ja": "～（本など）を出版する ～（火・明かりなど）を消す"
+    },
+    {
+      "no": 91,
+      "word": "adapt A to 〔for〕 B",
+      "meaning_ja": "AをBに適応させる AをBに適合させる"
+    },
+    {
+      "no": 92,
+      "word": "take a chance 〔chances〕",
+      "meaning_ja": "思い切ってやってみる"
+    },
+    {
+      "no": 93,
+      "word": "many a 〔an〕 ～",
+      "meaning_ja": "多くの～"
+    },
+    {
+      "no": 94,
+      "word": "it appears (to ～) that ...",
+      "meaning_ja": "（Aには）...のように見〔思〕える"
+    },
+    {
+      "no": 95,
+      "word": "A as well as B",
+      "meaning_ja": "BだけでなくAも"
+    },
+    {
+      "no": 96,
+      "word": "it costs S ～ (金額) to do",
+      "meaning_ja": "S（人）が...するのに（金額）かかる"
+    },
+    {
+      "no": 97,
+      "word": "be in the habit of ...ing",
+      "meaning_ja": "...する習慣になっている"
+    },
+    {
+      "no": 98,
+      "word": "both A and B",
+      "meaning_ja": "AもBも AとBの両方"
+    },
+    {
+      "no": 99,
+      "word": "at will",
+      "meaning_ja": "意のままに"
+    },
+    {
+      "no": 100,
+      "word": "of one's own accord 〔free will〕",
+      "meaning_ja": "自発的に 自らの自由意思で"
+    },
+    {
+      "no": 101,
+      "word": "be bored with 〔of〕 ～",
+      "meaning_ja": "～に退屈している ～にうんざりしている"
+    },
+    {
+      "no": 102,
+      "word": "see (to it) that ...",
+      "meaning_ja": "...するよう取り計らう〔気をつける〕"
+    },
+    {
+      "no": 103,
+      "word": "to the fullest 〔full〕",
+      "meaning_ja": "十分に 思う存分"
+    },
+    {
+      "no": 104,
+      "word": "with all ～",
+      "meaning_ja": "～ばかりなので ～にもかかわらず"
+    },
+    {
+      "no": 105,
+      "word": "break out",
+      "meaning_ja": "（戦争・災害などが）突然起こる"
+    },
+    {
+      "no": 106,
+      "word": "be true of ～",
+      "meaning_ja": "～に当てはまる"
+    },
+    {
+      "no": 107,
+      "word": "be liable to do",
+      "meaning_ja": "...しやすい傾向にある ...する義務がある"
+    },
+    {
+      "no": 108,
+      "word": "be of interest",
+      "meaning_ja": "興味深い"
+    },
+    {
+      "no": 109,
+      "word": "remember to do",
+      "meaning_ja": "忘れずに...する ...することを覚えておく"
+    },
+    {
+      "no": 110,
+      "word": "not only A but (also) B",
+      "meaning_ja": "AだけでなくBも..."
+    },
+    {
+      "no": 111,
+      "word": "to tell (you) the truth",
+      "meaning_ja": "実を言うと"
+    },
+    {
+      "no": 112,
+      "word": "cannot (help) but do",
+      "meaning_ja": "...しないわけにはいかない どうしても...してしまう"
+    },
+    {
+      "no": 113,
+      "word": "no matter how (S) may ...",
+      "meaning_ja": "どんなに...であろうと"
+    },
+    {
+      "no": 114,
+      "word": "be absorbed in ～",
+      "meaning_ja": "～に没頭する ～に夢中になる"
+    },
+    {
+      "no": 115,
+      "word": "get tired from 〔with〕 ～",
+      "meaning_ja": "～で疲れている"
+    },
+    {
+      "no": 116,
+      "word": "put in ～",
+      "meaning_ja": "～（時間など）を費やす"
+    },
+    {
+      "no": 117,
+      "word": "be compelled to do",
+      "meaning_ja": "...せざるを得ない"
+    },
+    {
+      "no": 118,
+      "word": "go ahead",
+      "meaning_ja": "（許可などを表して）どうぞ 進んで行う"
+    },
+    {
+      "no": 119,
+      "word": "concentrate (A) on B",
+      "meaning_ja": "（Aを）Bに集中する"
+    },
+    {
+      "no": 120,
+      "word": "get on with ～",
+      "meaning_ja": "～を続ける ～をどんどん進める"
+    },
+    {
+      "no": 121,
+      "word": "limit A to B",
+      "meaning_ja": "AをBに制限する AをB内にとどめる"
+    },
+    {
+      "no": 122,
+      "word": "wake (～) up",
+      "meaning_ja": "～を起こす 目がさめる"
+    },
+    {
+      "no": 123,
+      "word": "cure A of B",
+      "meaning_ja": "AのB（病気・悪癖など）をなおす"
+    },
+    {
+      "no": 124,
+      "word": "lead to ～",
+      "meaning_ja": "～を引き起こす"
+    },
+    {
+      "no": 125,
+      "word": "go wrong (with ～)",
+      "meaning_ja": "（～が）うまくいかない"
+    },
+    {
+      "no": 126,
+      "word": "that is (to say)",
+      "meaning_ja": "つまり 言い換えれば ...ならの話だが"
+    },
+    {
+      "no": 127,
+      "word": "S wish ...",
+      "meaning_ja": "...であれば〔あったら〕よいのに"
+    },
+    {
+      "no": 128,
+      "word": "X times as ～ as ...",
+      "meaning_ja": "...のX倍～"
+    },
+    {
+      "no": 129,
+      "word": "the比較級 ～, the比較級...",
+      "meaning_ja": "～すればするほどますます..."
+    },
+    {
+      "no": 130,
+      "word": "be supposed to do",
+      "meaning_ja": "...することになっている ...するものと考えられている"
+    },
+    {
+      "no": 131,
+      "word": "make the best of ～",
+      "meaning_ja": "～（不利な条件）を最大限に活かす"
+    },
+    {
+      "no": 132,
+      "word": "try on ～",
+      "meaning_ja": "～を試着する"
+    },
+    {
+      "no": 133,
+      "word": "blow up (～)",
+      "meaning_ja": "（怒りなど）感情をぶつける 爆発する ～を爆破する"
+    },
+    {
+      "no": 134,
+      "word": "call off ～",
+      "meaning_ja": "～を中止する ～（計画など）を取りやめる"
+    },
+    {
+      "no": 135,
+      "word": "on the air",
+      "meaning_ja": "（テレビ・ラジオで）放送されて"
+    },
+    {
+      "no": 136,
+      "word": "on and on",
+      "meaning_ja": "どんどん 引き続き"
+    },
+    {
+      "no": 137,
+      "word": "(at) first hand",
+      "meaning_ja": "じかに 直接"
+    },
+    {
+      "no": 138,
+      "word": "drive at ～",
+      "meaning_ja": "～を意図する ～を言おうとする"
+    },
+    {
+      "no": 139,
+      "word": "run for ～",
+      "meaning_ja": "～に立候補する"
+    },
+    {
+      "no": 140,
+      "word": "only to do",
+      "meaning_ja": "（その結果〔結局〕）...するだけだ"
+    },
+    {
+      "no": 141,
+      "word": "intended to have＋過去分詞",
+      "meaning_ja": "...するつもりだったのに"
+    },
+    {
+      "no": 142,
+      "word": "to be honest (with you)",
+      "meaning_ja": "正直に言えば 正直なところ"
+    },
+    {
+      "no": 143,
+      "word": "over ～",
+      "meaning_ja": "～をめぐって ～を食べ〔飲み〕ながら"
+    },
+    {
+      "no": 144,
+      "word": "on earth",
+      "meaning_ja": "（疑問詞を強調して）一体全体"
+    },
+    {
+      "no": 145,
+      "word": "neither A nor B",
+      "meaning_ja": "AもBも...ない"
+    },
+    {
+      "no": 146,
+      "word": "lest S (should) ...",
+      "meaning_ja": "...しないように"
+    },
+    {
+      "no": 147,
+      "word": "be accustomed to ～ 〔...ing〕",
+      "meaning_ja": "～に〔...することに〕慣れている"
+    },
+    {
+      "no": 148,
+      "word": "be grateful (to A) for B",
+      "meaning_ja": "Bについて（Aに）感謝している"
+    },
+    {
+      "no": 149,
+      "word": "contribute to ～",
+      "meaning_ja": "～の一因となる ～に貢献する ～に寄付する"
+    },
+    {
+      "no": 150,
+      "word": "more often than not",
+      "meaning_ja": "たいてい しばしば"
+    },
+    {
+      "no": 151,
+      "word": "fall victim to ～",
+      "meaning_ja": "～の犠牲になる ～のえじきになる"
+    },
+    {
+      "no": 152,
+      "word": "come down with ～",
+      "meaning_ja": "～（風邪など）にかかる"
+    },
+    {
+      "no": 153,
+      "word": "be likely to do",
+      "meaning_ja": "...しそうである"
+    },
+    {
+      "no": 154,
+      "word": "in the company of ～",
+      "meaning_ja": "～と一緒に"
+    },
+    {
+      "no": 155,
+      "word": "A is exposed to B",
+      "meaning_ja": "AがBにさらされている"
+    },
+    {
+      "no": 156,
+      "word": "be concerned about 〔for〕 ～",
+      "meaning_ja": "～について懸念している"
+    },
+    {
+      "no": 157,
+      "word": "go out",
+      "meaning_ja": "外出する 消える"
+    },
+    {
+      "no": 158,
+      "word": "go for a walk",
+      "meaning_ja": "散歩に出かける"
+    },
+    {
+      "no": 159,
+      "word": "generally speaking",
+      "meaning_ja": "一般的に言って"
+    },
+    {
+      "no": 160,
+      "word": "no less than ～",
+      "meaning_ja": "～も"
+    },
+    {
+      "no": 161,
+      "word": "what is worse",
+      "meaning_ja": "さらに悪いことには"
+    },
+    {
+      "no": 162,
+      "word": "may want to do",
+      "meaning_ja": "～するとよいでしょう"
+    },
+    {
+      "no": 163,
+      "word": "weather permitting",
+      "meaning_ja": "天気が許せば〔よければ〕"
+    },
+    {
+      "no": 164,
+      "word": "because of ～",
+      "meaning_ja": "～のために"
+    },
+    {
+      "no": 165,
+      "word": "part with ～",
+      "meaning_ja": "～を手放す ～を売り〔譲り〕渡す"
+    },
+    {
+      "no": 166,
+      "word": "for good 〔ever〕",
+      "meaning_ja": "永久に これっきり"
+    },
+    {
+      "no": 167,
+      "word": "～ and so on 〔forth〕",
+      "meaning_ja": "～など"
+    },
+    {
+      "no": 168,
+      "word": "view A as B",
+      "meaning_ja": "AをBとみなす〔考える〕"
+    },
+    {
+      "no": 169,
+      "word": "relieve A of B",
+      "meaning_ja": "AからB（苦痛・困難など）を取り除く"
+    },
+    {
+      "no": 170,
+      "word": "let go of ～",
+      "meaning_ja": "～を手放す ～をあきらめる ～を考えないようにする"
+    },
+    {
+      "no": 171,
+      "word": "hold back ～",
+      "meaning_ja": "～（感情など）を抑える ～を隠す"
+    },
+    {
+      "no": 172,
+      "word": "bring ～ to light",
+      "meaning_ja": "～を明るみに出す"
+    },
+    {
+      "no": 173,
+      "word": "except for ～",
+      "meaning_ja": "～を除けば"
+    },
+    {
+      "no": 174,
+      "word": "carry on (～)",
+      "meaning_ja": "～し続ける 継続する"
+    },
+    {
+      "no": 175,
+      "word": "hold on to ～",
+      "meaning_ja": "～を手離さないでいる がんばる"
+    },
+    {
+      "no": 176,
+      "word": "from time to time",
+      "meaning_ja": "時々"
+    },
+    {
+      "no": 177,
+      "word": "mistake A for B",
+      "meaning_ja": "AをBと間違える"
+    },
+    {
+      "no": 178,
+      "word": "would (often) do",
+      "meaning_ja": "（よく）...したものだ"
+    },
+    {
+      "no": 179,
+      "word": "think over ～",
+      "meaning_ja": "（決断する前に）～をよく考える"
+    },
+    {
+      "no": 180,
+      "word": "turn into ～",
+      "meaning_ja": "～に変わる ～になる"
+    },
+    {
+      "no": 181,
+      "word": "short of ～",
+      "meaning_ja": "～が不足している ～に達していない"
+    },
+    {
+      "no": 182,
+      "word": "at times",
+      "meaning_ja": "時々 たまには"
+    },
+    {
+      "no": 183,
+      "word": "at all",
+      "meaning_ja": "《否定文で》少しも（...ない）"
+    },
+    {
+      "no": 184,
+      "word": "make certain (that... 〔of ～ ; wh-...〕)",
+      "meaning_ja": "確実に...であるようにする"
+    },
+    {
+      "no": 185,
+      "word": "remind A of B",
+      "meaning_ja": "AにBを思い出させる"
+    },
+    {
+      "no": 186,
+      "word": "as such",
+      "meaning_ja": "そういうものとして それ自体"
+    },
+    {
+      "no": 187,
+      "word": "take A as B",
+      "meaning_ja": "AをBとみなす〔受け取る〕"
+    },
+    {
+      "no": 188,
+      "word": "at hand",
+      "meaning_ja": "（時間・空間的に）すぐ近くに"
+    },
+    {
+      "no": 189,
+      "word": "prepare for ～",
+      "meaning_ja": "～に備える ～の準備をする"
+    },
+    {
+      "no": 190,
+      "word": "dispense with ～",
+      "meaning_ja": "～なしで済ませる ～を省く"
+    },
+    {
+      "no": 191,
+      "word": "keep off ～",
+      "meaning_ja": "～に近寄らない ～を避ける"
+    },
+    {
+      "no": 192,
+      "word": "put on ～",
+      "meaning_ja": "～（CDなど）をかけ ～（服など）を身につける ～（体重）を増やす"
+    },
+    {
+      "no": 193,
+      "word": "What ... for?",
+      "meaning_ja": "何のために...？"
+    },
+    {
+      "no": 194,
+      "word": "so as to do",
+      "meaning_ja": "...するために"
+    },
+    {
+      "no": 195,
+      "word": "try ...ing",
+      "meaning_ja": "試しに...してみる"
+    },
+    {
+      "no": 196,
+      "word": "be full of ～",
+      "meaning_ja": "～に満ちている"
+    },
+    {
+      "no": 197,
+      "word": "calm down (～)",
+      "meaning_ja": "静まる ～を静める"
+    },
+    {
+      "no": 198,
+      "word": "indulge in ～",
+      "meaning_ja": "～にふける"
+    },
+    {
+      "no": 199,
+      "word": "be faced with 〔by〕 ～",
+      "meaning_ja": "～に直面している"
+    },
+    {
+      "no": 200,
+      "word": "deal with ～",
+      "meaning_ja": "～を処理する ～に対処する"
+    },
+    {
+      "no": 201,
+      "word": "get through ～",
+      "meaning_ja": "～（困難など）を乗り切る ～を切り抜ける"
+    },
+    {
+      "no": 202,
+      "word": "be of use",
+      "meaning_ja": "役に立つ 有用な"
+    },
+    {
+      "no": 203,
+      "word": "in terms of ～",
+      "meaning_ja": "～の点から ～の立場で"
+    },
+    {
+      "no": 204,
+      "word": "end up ～ 〔...ing〕",
+      "meaning_ja": "結局～〔...すること〕になる"
+    },
+    {
+      "no": 205,
+      "word": "beyond question",
+      "meaning_ja": "疑いの余地がない"
+    },
+    {
+      "no": 206,
+      "word": "take care of ～",
+      "meaning_ja": "～の世話をする"
+    },
+    {
+      "no": 207,
+      "word": "in the end",
+      "meaning_ja": "結局は 最後には"
+    },
+    {
+      "no": 208,
+      "word": "take it easy",
+      "meaning_ja": "気楽にやる 休養を取る"
+    },
+    {
+      "no": 209,
+      "word": "had better do",
+      "meaning_ja": "～した方がいい"
+    },
+    {
+      "no": 210,
+      "word": "be expected to do",
+      "meaning_ja": "...することになっている〔を期待されている〕"
+    },
+    {
+      "no": 211,
+      "word": "enable O to do",
+      "meaning_ja": "Ｏが...できるようにする"
+    },
+    {
+      "no": 212,
+      "word": "yearn 〔long〕 for ～",
+      "meaning_ja": "～を熱望〔切望〕する"
+    },
+    {
+      "no": 213,
+      "word": "at the expense of ～",
+      "meaning_ja": "～を犠牲にして"
+    },
+    {
+      "no": 214,
+      "word": "How come ...?",
+      "meaning_ja": "どうして〔なぜ〕...なのか。"
+    },
+    {
+      "no": 215,
+      "word": "all the way",
+      "meaning_ja": "ずっと"
+    },
+    {
+      "no": 216,
+      "word": "in order",
+      "meaning_ja": "正常な状態で 整然と"
+    },
+    {
+      "no": 217,
+      "word": "come into being 〔existence〕",
+      "meaning_ja": "生まれる 出現する"
+    },
+    {
+      "no": 218,
+      "word": "in a sense 〔way〕",
+      "meaning_ja": "ある意味で"
+    },
+    {
+      "no": 219,
+      "word": "hold on",
+      "meaning_ja": "持続する 電話を切らないでおく"
+    },
+    {
+      "no": 220,
+      "word": "lie in ～",
+      "meaning_ja": "～にある ～に存在する"
+    },
+    {
+      "no": 221,
+      "word": "come to one's senses 〔oneself〕",
+      "meaning_ja": "正気を取り戻す 意識を取り戻す"
+    },
+    {
+      "no": 222,
+      "word": "be sure 〔certain〕 to do",
+      "meaning_ja": "必ず...する"
+    },
+    {
+      "no": 223,
+      "word": "look after ～",
+      "meaning_ja": "気を配る ～の世話をする"
+    },
+    {
+      "no": 224,
+      "word": "never fail to do",
+      "meaning_ja": "必ず...する"
+    },
+    {
+      "no": 225,
+      "word": "having＋過去分詞",
+      "meaning_ja": "...したので（完了分詞構文）"
+    },
+    {
+      "no": 226,
+      "word": "plenty of ～",
+      "meaning_ja": "多くの～ 十分な～"
+    },
+    {
+      "no": 227,
+      "word": "in contrast (to 〔with〕 ～)",
+      "meaning_ja": "（～とは）対照的に"
+    },
+    {
+      "no": 228,
+      "word": "out of breath",
+      "meaning_ja": "息切れして"
+    },
+    {
+      "no": 229,
+      "word": "be equipped with ～",
+      "meaning_ja": "～を備えている ～を装備している"
+    },
+    {
+      "no": 230,
+      "word": "hold one's breath",
+      "meaning_ja": "息を止める （期待・心配などで）固唾を飲んで見守る"
+    },
+    {
+      "no": 231,
+      "word": "take in ～",
+      "meaning_ja": "～を理解する ～を取り入れる"
+    },
+    {
+      "no": 232,
+      "word": "think about 〔of〕 ～",
+      "meaning_ja": "～を思いつく ～のことを考える"
+    },
+    {
+      "no": 233,
+      "word": "back and forth",
+      "meaning_ja": "行ったり来たり 前後〔左右〕に"
+    },
+    {
+      "no": 234,
+      "word": "aside from ～",
+      "meaning_ja": "～は別にして〔除いて〕 ～に加えて"
+    },
+    {
+      "no": 235,
+      "word": "be all ears",
+      "meaning_ja": "一心に耳を傾けている"
+    },
+    {
+      "no": 236,
+      "word": "as soon as ...",
+      "meaning_ja": "...するやいなや"
+    },
+    {
+      "no": 237,
+      "word": "pay attention to ～",
+      "meaning_ja": "～に注意を払う"
+    },
+    {
+      "no": 238,
+      "word": "be sensitive to ～",
+      "meaning_ja": "～に敏感である"
+    },
+    {
+      "no": 239,
+      "word": "be free from ～",
+      "meaning_ja": "～（嫌なこと）を免れている ～がない"
+    },
+    {
+      "no": 240,
+      "word": "confine A to B",
+      "meaning_ja": "AをB内にとどめる AをBに限定する"
+    },
+    {
+      "no": 241,
+      "word": "it follows that ...",
+      "meaning_ja": "（当然）...ということになる"
+    },
+    {
+      "no": 242,
+      "word": "by the way",
+      "meaning_ja": "ところで"
+    },
+    {
+      "no": 243,
+      "word": "first of all",
+      "meaning_ja": "第一に まず"
+    },
+    {
+      "no": 244,
+      "word": "do＋動詞",
+      "meaning_ja": "（強調のdo） 本当に...する"
+    },
+    {
+      "no": 245,
+      "word": "strike A as B",
+      "meaning_ja": "AにBという感じ〔印象〕を与える"
+    },
+    {
+      "no": 246,
+      "word": "complain (to A) about 〔of〕 B",
+      "meaning_ja": "（Aに）Bについて不平を言う"
+    },
+    {
+      "no": 247,
+      "word": "as often as not",
+      "meaning_ja": "たいてい しばしば"
+    },
+    {
+      "no": 248,
+      "word": "come to think of it",
+      "meaning_ja": "考えてみると"
+    },
+    {
+      "no": 249,
+      "word": "be fed up with ～",
+      "meaning_ja": "～にうんざりしている"
+    },
+    {
+      "no": 250,
+      "word": "give A credit for B",
+      "meaning_ja": "BをAの功績とする AのBを正しく評価する"
+    },
+    {
+      "no": 251,
+      "word": "apart from ～",
+      "meaning_ja": "～は別として ～の他は"
+    },
+    {
+      "no": 252,
+      "word": "tell A from B",
+      "meaning_ja": "AとBを区別する"
+    },
+    {
+      "no": 253,
+      "word": "look on 〔upon〕 A as B",
+      "meaning_ja": "AをBであるとみなす"
+    },
+    {
+      "no": 254,
+      "word": "up to ～",
+      "meaning_ja": "～まで"
+    },
+    {
+      "no": 255,
+      "word": "help oneself to ～",
+      "meaning_ja": "～を自由にとって食べる〔飲む〕"
+    },
+    {
+      "no": 256,
+      "word": "break off (～)",
+      "meaning_ja": "～をもぎ取る ～（話など）を急にやめる 別れる"
+    },
+    {
+      "no": 257,
+      "word": "accuse A of B",
+      "meaning_ja": "AをBしたとして非難する AをBの罪で告発する"
+    },
+    {
+      "no": 258,
+      "word": "watch＋O＋...ing",
+      "meaning_ja": "Oが...しているのを見る（知覚動詞）"
+    },
+    {
+      "no": 259,
+      "word": "比較級＋than any other ～",
+      "meaning_ja": "他のどの～よりも..."
+    },
+    {
+      "no": 260,
+      "word": "that 〔those〕 of ～",
+      "meaning_ja": "～のそれ"
+    },
+    {
+      "no": 261,
+      "word": "so that S will 〔can；may〕 ...",
+      "meaning_ja": "Sが...するために"
+    },
+    {
+      "no": 262,
+      "word": "in some ways",
+      "meaning_ja": "ある意味で"
+    },
+    {
+      "no": 263,
+      "word": "at the mercy of ～ 〔＝at one's mercy〕",
+      "meaning_ja": "～のなす〔言う〕がままに"
+    },
+    {
+      "no": 264,
+      "word": "admit to ～",
+      "meaning_ja": "～（事実・罪など）を認める"
+    },
+    {
+      "no": 265,
+      "word": "come to terms with ～",
+      "meaning_ja": "～と折り合いをつける"
+    },
+    {
+      "no": 266,
+      "word": "at issue",
+      "meaning_ja": "論争中の 懸案となっている"
+    },
+    {
+      "no": 267,
+      "word": "find one's way ((in)to ～)",
+      "meaning_ja": "（～に）やっとたどり着く"
+    },
+    {
+      "no": 268,
+      "word": "break up (～)",
+      "meaning_ja": "～をばらばらにする 解散する"
+    },
+    {
+      "no": 269,
+      "word": "transform A into B",
+      "meaning_ja": "AをBへと変化させる 変形させる"
+    },
+    {
+      "no": 270,
+      "word": "turn up",
+      "meaning_ja": "現れる"
+    },
+    {
+      "no": 271,
+      "word": "beyond description",
+      "meaning_ja": "言葉で言い表せないほど"
+    },
+    {
+      "no": 272,
+      "word": "cling to ～",
+      "meaning_ja": "～にしがみつく ～に固執する"
+    },
+    {
+      "no": 273,
+      "word": "take over ～",
+      "meaning_ja": "～を支配する ～を引き継ぐ"
+    },
+    {
+      "no": 274,
+      "word": "impose A on B",
+      "meaning_ja": "AをBに課す 押し付ける"
+    },
+    {
+      "no": 275,
+      "word": "be guilty of ～",
+      "meaning_ja": "～の罪で有罪である"
+    },
+    {
+      "no": 276,
+      "word": "be willing to do",
+      "meaning_ja": "～するのをいとわない"
+    },
+    {
+      "no": 277,
+      "word": "it is (about) time (that) ....",
+      "meaning_ja": "そろそろ...してもよい頃だ"
+    },
+    {
+      "no": 278,
+      "word": "by ～",
+      "meaning_ja": "～までには"
+    },
+    {
+      "no": 279,
+      "word": "have yet to do",
+      "meaning_ja": "まだ...し（てい）ない"
+    },
+    {
+      "no": 280,
+      "word": "there is nothing for it but to do",
+      "meaning_ja": "...するより仕方がない"
+    },
+    {
+      "no": 281,
+      "word": "be familiar with ～",
+      "meaning_ja": "～（物事）をよく知っている"
+    },
+    {
+      "no": 282,
+      "word": "as a (general) rule",
+      "meaning_ja": "概して 普通は"
+    },
+    {
+      "no": 283,
+      "word": "at odds with ～",
+      "meaning_ja": "～と争って ～と反目して"
+    },
+    {
+      "no": 284,
+      "word": "on the whole",
+      "meaning_ja": "概して 大体は"
+    },
+    {
+      "no": 285,
+      "word": "carry out ～",
+      "meaning_ja": "～を実行する ～を果たす"
+    },
+    {
+      "no": 286,
+      "word": "burn down (～)",
+      "meaning_ja": "～を全焼させる 焼け落ちる"
+    },
+    {
+      "no": 287,
+      "word": "set off (～)",
+      "meaning_ja": "～を点火させる 出発する"
+    },
+    {
+      "no": 288,
+      "word": "with 〔in〕 regard to ～",
+      "meaning_ja": "～に関して"
+    },
+    {
+      "no": 289,
+      "word": "look out (for～)",
+      "meaning_ja": "（～に）気をつける 用心する"
+    },
+    {
+      "no": 290,
+      "word": "inform A of 〔about〕 B",
+      "meaning_ja": "AにBを知らせる"
+    },
+    {
+      "no": 291,
+      "word": "prior to ～",
+      "meaning_ja": "～より前に ～に先立って"
+    },
+    {
+      "no": 292,
+      "word": "quite a few",
+      "meaning_ja": "かなり多くの"
+    },
+    {
+      "no": 293,
+      "word": "get rid of ～",
+      "meaning_ja": "～を取り除く"
+    },
+    {
+      "no": 294,
+      "word": "allow for ～",
+      "meaning_ja": "～を考慮に入れる ～を可能にする"
+    },
+    {
+      "no": 295,
+      "word": "as ～ as one can",
+      "meaning_ja": "できるだけ～"
+    },
+    {
+      "no": 296,
+      "word": "on the face of it",
+      "meaning_ja": "一見したところでは"
+    },
+    {
+      "no": 297,
+      "word": "be composed of ～",
+      "meaning_ja": "～から成り立っている"
+    },
+    {
+      "no": 298,
+      "word": "distinguish A from B",
+      "meaning_ja": "AとBを区別する"
+    },
+    {
+      "no": 299,
+      "word": "come into view 〔sight〕",
+      "meaning_ja": "見えるようになる 目に入る"
+    },
+    {
+      "no": 300,
+      "word": "in honor of ～",
+      "meaning_ja": "～に敬意を表して ～を祝って"
+    },
+    {
+      "no": 301,
+      "word": "look for ～",
+      "meaning_ja": "～を探す"
+    },
+    {
+      "no": 302,
+      "word": "refer to ～",
+      "meaning_ja": "～に言及する ～を参照する"
+    },
+    {
+      "no": 303,
+      "word": "amount to ～",
+      "meaning_ja": "（総計）～に達する ～に等しい"
+    },
+    {
+      "no": 304,
+      "word": "in the way 〔in one's way〕",
+      "meaning_ja": "邪魔になって"
+    },
+    {
+      "no": 305,
+      "word": "be anxious for ～",
+      "meaning_ja": "～を切望している"
+    },
+    {
+      "no": 306,
+      "word": "catch up (with ～)",
+      "meaning_ja": "（～に）追いつく"
+    },
+    {
+      "no": 307,
+      "word": "never ～ without ...ing",
+      "meaning_ja": "～すれば必ず...する"
+    },
+    {
+      "no": 308,
+      "word": "must have＋過去分詞",
+      "meaning_ja": "...したに違いない"
+    },
+    {
+      "no": 309,
+      "word": "every time ...",
+      "meaning_ja": "...するたびに"
+    },
+    {
+      "no": 310,
+      "word": "such (a 〔an〕) 形容詞＋名詞＋that ...",
+      "meaning_ja": "大変～なので... ...するくらい～"
+    },
+    {
+      "no": 311,
+      "word": "be associated with ～",
+      "meaning_ja": "～と関係がある"
+    },
+    {
+      "no": 312,
+      "word": "as it were",
+      "meaning_ja": "いわば"
+    },
+    {
+      "no": 313,
+      "word": "tend to do",
+      "meaning_ja": "...する傾向がある"
+    },
+    {
+      "no": 314,
+      "word": "be superior to ～",
+      "meaning_ja": "～より優れている"
+    },
+    {
+      "no": 315,
+      "word": "in proportion (to ～)",
+      "meaning_ja": "（～に）比例して つり合って"
+    },
+    {
+      "no": 316,
+      "word": "on (the 〔an〕) average",
+      "meaning_ja": "平均して 概して"
+    },
+    {
+      "no": 317,
+      "word": "in spite of ～",
+      "meaning_ja": "～にもかかわらず"
+    },
+    {
+      "no": 318,
+      "word": "be connected with 〔to〕 ～",
+      "meaning_ja": "～とつながっている ～と関係がある"
+    },
+    {
+      "no": 319,
+      "word": "for the most part",
+      "meaning_ja": "たいてい 大部分は"
+    },
+    {
+      "no": 320,
+      "word": "all in all",
+      "meaning_ja": "概して 全体として"
+    },
+    {
+      "no": 321,
+      "word": "as for ～",
+      "meaning_ja": "～に関して ～について（言うと）"
+    },
+    {
+      "no": 322,
+      "word": "far from ～",
+      "meaning_ja": "決して～ではない"
+    },
+    {
+      "no": 323,
+      "word": "(on (the) one hand ～,) on the other hand ...",
+      "meaning_ja": "（一方では～）他方では..."
+    },
+    {
+      "no": 324,
+      "word": "not necessarily",
+      "meaning_ja": "必ずしも...（とは限ら）ない"
+    },
+    {
+      "no": 325,
+      "word": "it doesn't matter whether ...",
+      "meaning_ja": "...かどうかは問題〔重要」ではない"
+    },
+    {
+      "no": 326,
+      "word": "keep in touch with ～",
+      "meaning_ja": "～と連絡を取る ～と接触を保つ"
+    },
+    {
+      "no": 327,
+      "word": "all the 比較級 (...)",
+      "meaning_ja": "それだけいっそう〔ますます〕（...）"
+    },
+    {
+      "no": 328,
+      "word": "～ one thing, ... another",
+      "meaning_ja": "～と...は別のことである"
+    },
+    {
+      "no": 329,
+      "word": "on the move",
+      "meaning_ja": "移動中で せわしなく動き回って"
+    },
+    {
+      "no": 330,
+      "word": "at risk",
+      "meaning_ja": "危険にさらされた"
+    },
+    {
+      "no": 331,
+      "word": "on one's 〔the〕 way (to ～)",
+      "meaning_ja": "（～への）途中で"
+    },
+    {
+      "no": 332,
+      "word": "right now 〔away；off〕",
+      "meaning_ja": "現在 今すぐ"
+    },
+    {
+      "no": 333,
+      "word": "at random",
+      "meaning_ja": "無作為に 雑然と でたらめに"
+    },
+    {
+      "no": 334,
+      "word": "abide by ～",
+      "meaning_ja": "～（規則・約束などを）忠実に守る"
+    },
+    {
+      "no": 335,
+      "word": "put down ～",
+      "meaning_ja": "～を下に置く ～を書き留める"
+    },
+    {
+      "no": 336,
+      "word": "as a matter of course",
+      "meaning_ja": "当然のことながら"
+    },
+    {
+      "no": 337,
+      "word": "be all eyes",
+      "meaning_ja": "一心に見る"
+    },
+    {
+      "no": 338,
+      "word": "commit 〔make〕 an error",
+      "meaning_ja": "過ちを犯す 間違える"
+    },
+    {
+      "no": 339,
+      "word": "fail to do",
+      "meaning_ja": "...できない ...しない"
+    },
+    {
+      "no": 340,
+      "word": "it goes without saying that ...",
+      "meaning_ja": "...は言うまでもない"
+    },
+    {
+      "no": 341,
+      "word": "cannot 〔can't〕 help ...ing",
+      "meaning_ja": "...せずにはいられない"
+    },
+    {
+      "no": 342,
+      "word": "see O ...ing",
+      "meaning_ja": "Ｏが...しているのを見る（知覚動詞）"
+    },
+    {
+      "no": 343,
+      "word": "regret ...ing",
+      "meaning_ja": "...したことを後悔する"
+    },
+    {
+      "no": 344,
+      "word": "be familiar to ～",
+      "meaning_ja": "～になじみがある ～によく知られている"
+    },
+    {
+      "no": 345,
+      "word": "dependent on 〔upon〕 ～",
+      "meaning_ja": "～に依存している ～に頼っている"
+    },
+    {
+      "no": 346,
+      "word": "be based on 〔upon〕 ～",
+      "meaning_ja": "～に基づいている"
+    },
+    {
+      "no": 347,
+      "word": "become aware of ～",
+      "meaning_ja": "～に気づく ～を認識する"
+    },
+    {
+      "no": 348,
+      "word": "according to ～",
+      "meaning_ja": "～によると ～に従って"
+    },
+    {
+      "no": 349,
+      "word": "in charge of ～",
+      "meaning_ja": "～を担当して ～の責任者で"
+    },
+    {
+      "no": 350,
+      "word": "be responsible for ～",
+      "meaning_ja": "～の原因である ～に責任がある"
+    },
+    {
+      "no": 351,
+      "word": "be good at ～",
+      "meaning_ja": "～が得意である"
+    },
+    {
+      "no": 352,
+      "word": "～ as well",
+      "meaning_ja": "同様に～ ～もまた"
+    },
+    {
+      "no": 353,
+      "word": "suffer from ～",
+      "meaning_ja": "～を患う ～で苦しむ"
+    },
+    {
+      "no": 354,
+      "word": "(every) now and then 〔again〕",
+      "meaning_ja": "時々"
+    },
+    {
+      "no": 355,
+      "word": "be conscious of ～",
+      "meaning_ja": "～を意識している ～に気づいている"
+    },
+    {
+      "no": 356,
+      "word": "The reason is that ...",
+      "meaning_ja": "その理由は...だからだ"
+    },
+    {
+      "no": 357,
+      "word": "the same ～ as ...",
+      "meaning_ja": "...と同じ（ような）～"
+    },
+    {
+      "no": 358,
+      "word": "provided 〔providing〕 (that) ...",
+      "meaning_ja": "もし...なら"
+    },
+    {
+      "no": 359,
+      "word": "by the time ...",
+      "meaning_ja": "...までには"
+    },
+    {
+      "no": 360,
+      "word": "come about",
+      "meaning_ja": "起こる 生じる"
+    },
+    {
+      "no": 361,
+      "word": "in the first place",
+      "meaning_ja": "まず 第一に"
+    },
+    {
+      "no": 362,
+      "word": "date back to ～",
+      "meaning_ja": "～にさかのぼる"
+    },
+    {
+      "no": 363,
+      "word": "pride oneself on ～",
+      "meaning_ja": "～を誇りに思う ～が自慢である"
+    },
+    {
+      "no": 364,
+      "word": "make A from B",
+      "meaning_ja": "B(原料）からAを作る"
+    },
+    {
+      "no": 365,
+      "word": "fall apart",
+      "meaning_ja": "ばらばらに壊れる 崩壊する"
+    },
+    {
+      "no": 366,
+      "word": "deal in ～",
+      "meaning_ja": "～（商品）を扱う"
+    },
+    {
+      "no": 367,
+      "word": "break in",
+      "meaning_ja": "侵入する 押し入る"
+    },
+    {
+      "no": 368,
+      "word": "in the presence of ～",
+      "meaning_ja": "～の（面）前で ～がいる前で"
+    },
+    {
+      "no": 369,
+      "word": "succeed in ～",
+      "meaning_ja": "～に成功する"
+    },
+    {
+      "no": 370,
+      "word": "be free of ～",
+      "meaning_ja": "～（有害物）を含まない ～（料金・税金など）が免除されている"
+    },
+    {
+      "no": 371,
+      "word": "make for ～",
+      "meaning_ja": "～を生み出す ～に役立つ ～へ向かって行く"
+    },
+    {
+      "no": 372,
+      "word": "no longer ...",
+      "meaning_ja": "もはや...ない"
+    },
+    {
+      "no": 373,
+      "word": "fill out ～",
+      "meaning_ja": "～に（必要事項などを）記入する 記入する"
+    },
+    {
+      "no": 374,
+      "word": "make a reservation",
+      "meaning_ja": "予約する"
+    },
+    {
+      "no": 375,
+      "word": "have a good time (...ing)",
+      "meaning_ja": "（...して）楽しい時を過ごす"
+    },
+    {
+      "no": 376,
+      "word": "not A but B",
+      "meaning_ja": "AではなくBである"
+    },
+    {
+      "no": 377,
+      "word": "believe in ～",
+      "meaning_ja": "～（の存在・人格）を信じる ～の正当性を信じる"
+    },
+    {
+      "no": 378,
+      "word": "lay out ～",
+      "meaning_ja": "～（考えなど）を述べる ～の設計をする"
+    },
+    {
+      "no": 379,
+      "word": "object to ～",
+      "meaning_ja": "～に反対する"
+    },
+    {
+      "no": 380,
+      "word": "feel free to do",
+      "meaning_ja": "自由に...する 遠慮なく...する"
+    },
+    {
+      "no": 381,
+      "word": "live for ～",
+      "meaning_ja": "～のために生きる"
+    },
+    {
+      "no": 382,
+      "word": "make good (on ～)",
+      "meaning_ja": "(～(目的・約束など）を）果たす ～（損失など）を償う 成功する"
+    },
+    {
+      "no": 383,
+      "word": "come to an end",
+      "meaning_ja": "終わる"
+    },
+    {
+      "no": 384,
+      "word": "in private",
+      "meaning_ja": "個人的〔私的〕に"
+    },
+    {
+      "no": 385,
+      "word": "by chance",
+      "meaning_ja": "たまたま 偶然"
+    },
+    {
+      "no": 386,
+      "word": "ask for ～",
+      "meaning_ja": "～（助け・物）を求める ～（人）との（面会・話すこと）を求める"
+    },
+    {
+      "no": 387,
+      "word": "come true",
+      "meaning_ja": "実現する"
+    },
+    {
+      "no": 388,
+      "word": "all the time",
+      "meaning_ja": "いつも その間ずっと"
+    },
+    {
+      "no": 389,
+      "word": "prefer A to B",
+      "meaning_ja": "BよりAを好む"
+    },
+    {
+      "no": 390,
+      "word": "if ... at all",
+      "meaning_ja": "いやしくも〔仮にも〕...したなら"
+    },
+    {
+      "no": 391,
+      "word": "none the 比較級 because ...",
+      "meaning_ja": "...にもかかわらず それでもなお"
+    },
+    {
+      "no": 392,
+      "word": "in general",
+      "meaning_ja": "一般に"
+    },
+    {
+      "no": 393,
+      "word": "be characteristic of ～",
+      "meaning_ja": "～の特徴〔に特有のもの〕である"
+    },
+    {
+      "no": 394,
+      "word": "be certain 〔sure〕 of 〔about〕 ～",
+      "meaning_ja": "～を確信している"
+    },
+    {
+      "no": 395,
+      "word": "out of place",
+      "meaning_ja": "場違いな 間違った場所の〔に〕"
+    },
+    {
+      "no": 396,
+      "word": "in comparison with 〔to〕 ～",
+      "meaning_ja": "～と比較すると"
+    },
+    {
+      "no": 397,
+      "word": "something of a ～",
+      "meaning_ja": "ちょっとした～ かなりの～"
+    },
+    {
+      "no": 398,
+      "word": "at a loss",
+      "meaning_ja": "途方に暮れて"
+    },
+    {
+      "no": 399,
+      "word": "under repair",
+      "meaning_ja": "修理中で"
+    },
+    {
+      "no": 400,
+      "word": "in the future",
+      "meaning_ja": "将来（に） 今後"
+    },
+    {
+      "no": 401,
+      "word": "scores of ～",
+      "meaning_ja": "多数の～"
+    },
+    {
+      "no": 402,
+      "word": "make sense of ～",
+      "meaning_ja": "～を理解する"
+    },
+    {
+      "no": 403,
+      "word": "insist that ...",
+      "meaning_ja": "...だと言い張る"
+    },
+    {
+      "no": 404,
+      "word": "have 〔take〕 a look at ～",
+      "meaning_ja": "～を見る"
+    },
+    {
+      "no": 405,
+      "word": "come by ～",
+      "meaning_ja": "立ち寄る （偶然）手に入れる 通りすぎる"
+    },
+    {
+      "no": 406,
+      "word": "feel obliged to do",
+      "meaning_ja": "...せざるを得ないと感じる"
+    },
+    {
+      "no": 407,
+      "word": "a sheet of ～",
+      "meaning_ja": "1枚の～"
+    },
+    {
+      "no": 408,
+      "word": "yield to ～",
+      "meaning_ja": "～に屈服する ～に敗れる"
+    },
+    {
+      "no": 409,
+      "word": "on purpose",
+      "meaning_ja": "故意に"
+    },
+    {
+      "no": 410,
+      "word": "catch on （to ～)",
+      "meaning_ja": "～（意味など）をつかむ 広まる"
+    },
+    {
+      "no": 411,
+      "word": "in favor of ～",
+      "meaning_ja": "～に賛成して ～の利益となるように"
+    },
+    {
+      "no": 412,
+      "word": "fall back on 〔upon〕 ～",
+      "meaning_ja": "（困ったときに）～に頼る"
+    },
+    {
+      "no": 413,
+      "word": "get the better of ～",
+      "meaning_ja": "～に打ち勝つ"
+    },
+    {
+      "no": 414,
+      "word": "give in (to ～)",
+      "meaning_ja": "（～に）屈する ～に従う"
+    },
+    {
+      "no": 415,
+      "word": "make up one's mind (to do)",
+      "meaning_ja": "（...する）決心をする"
+    },
+    {
+      "no": 416,
+      "word": "on one's own",
+      "meaning_ja": "1人で 独力で"
+    },
+    {
+      "no": 417,
+      "word": "～ where ...",
+      "meaning_ja": "...する（ところの）～"
+    },
+    {
+      "no": 418,
+      "word": "even if 〔though〕 ...",
+      "meaning_ja": "たとえ...であっても"
+    },
+    {
+      "no": 419,
+      "word": "have＋O＋原形",
+      "meaning_ja": "Ｏに...してもらう〔させる〕"
+    },
+    {
+      "no": 420,
+      "word": "either A or B",
+      "meaning_ja": "AかBのどちらか AまたはB"
+    },
+    {
+      "no": 421,
+      "word": "go into effect",
+      "meaning_ja": "（法律などが）発効する 実施される"
+    },
+    {
+      "no": 422,
+      "word": "come of age",
+      "meaning_ja": "成人に達する 大人になる"
+    },
+    {
+      "no": 423,
+      "word": "be free to do",
+      "meaning_ja": "自由に...する 好きなように...できる"
+    },
+    {
+      "no": 424,
+      "word": "for the time being",
+      "meaning_ja": "差し当たり しばらくの間"
+    },
+    {
+      "no": 425,
+      "word": "agree with ～",
+      "meaning_ja": "～（人・意見）に賛成する"
+    },
+    {
+      "no": 426,
+      "word": "bar A from B",
+      "meaning_ja": "AにBを禁止する AをBから締め出す"
+    },
+    {
+      "no": 427,
+      "word": "approve of ～",
+      "meaning_ja": "～をよいと認める ～に賛成する"
+    },
+    {
+      "no": 428,
+      "word": "on 〔in〕 one's behalf",
+      "meaning_ja": "～に代わって ～のために"
+    },
+    {
+      "no": 429,
+      "word": "at heart",
+      "meaning_ja": "心の底では 根は"
+    },
+    {
+      "no": 430,
+      "word": "get involved in 〔with〕 ～",
+      "meaning_ja": "～に巻き込まれる ～に関わる"
+    },
+    {
+      "no": 431,
+      "word": "on the part of ～ 〔on one's part〕",
+      "meaning_ja": "～の方〔側〕では"
+    },
+    {
+      "no": 432,
+      "word": "give way (to ～)",
+      "meaning_ja": "（～に）降参〔屈服〕する （～に）道を譲る"
+    },
+    {
+      "no": 433,
+      "word": "be to do",
+      "meaning_ja": "...することになっている"
+    },
+    {
+      "no": 434,
+      "word": "to be frank (with ～)",
+      "meaning_ja": "（～に）率直に言って"
+    },
+    {
+      "no": 435,
+      "word": "there is no ...ing",
+      "meaning_ja": "...することができない"
+    },
+    {
+      "no": 436,
+      "word": "on ...ing",
+      "meaning_ja": "...するとすぐに"
+    },
+    {
+      "no": 437,
+      "word": "get O to do",
+      "meaning_ja": "Ｏに...してもらう〔させる〕"
+    },
+    {
+      "no": 438,
+      "word": "to say the least (of it)",
+      "meaning_ja": "控えめに言っても"
+    },
+    {
+      "no": 439,
+      "word": "as a whole",
+      "meaning_ja": "全体として"
+    },
+    {
+      "no": 440,
+      "word": "stand out",
+      "meaning_ja": "目立つ 際立つ"
+    },
+    {
+      "no": 441,
+      "word": "what is more",
+      "meaning_ja": "そのうえ さらに"
+    },
+    {
+      "no": 442,
+      "word": "to say nothing of ～",
+      "meaning_ja": "～は言うまでもない"
+    },
+    {
+      "no": 443,
+      "word": "dwell on 〔upon〕 ～",
+      "meaning_ja": "～のことをくよくよ考える 話す"
+    },
+    {
+      "no": 444,
+      "word": "speak out",
+      "meaning_ja": "思い切って意見を述べる"
+    },
+    {
+      "no": 445,
+      "word": "all at once",
+      "meaning_ja": "突然"
+    },
+    {
+      "no": 446,
+      "word": "have ～ in mind",
+      "meaning_ja": "～のことを思って〔意図して〕いる"
+    },
+    {
+      "no": 447,
+      "word": "be satisfied with ～",
+      "meaning_ja": "～に満足している"
+    },
+    {
+      "no": 448,
+      "word": "at any rate",
+      "meaning_ja": "とにかく いずれにせよ"
+    },
+    {
+      "no": 449,
+      "word": "it occurs (to 人) that ...",
+      "meaning_ja": "（人に）...が思い浮かぶ"
+    },
+    {
+      "no": 450,
+      "word": "roughly speaking",
+      "meaning_ja": "大ざっぱに言って"
+    },
+    {
+      "no": 451,
+      "word": "speaking 〔talking〕 of ～",
+      "meaning_ja": "～と言えば"
+    },
+    {
+      "no": 452,
+      "word": "not ... in the least",
+      "meaning_ja": "まったく～ない"
+    },
+    {
+      "no": 453,
+      "word": "show A around B",
+      "meaning_ja": "AにBを案内して回る"
+    },
+    {
+      "no": 454,
+      "word": "take pride in ～",
+      "meaning_ja": "～に誇りを持つ"
+    },
+    {
+      "no": 455,
+      "word": "with pleasure",
+      "meaning_ja": "喜んで"
+    },
+    {
+      "no": 456,
+      "word": "show up",
+      "meaning_ja": "現れる"
+    },
+    {
+      "no": 457,
+      "word": "come out",
+      "meaning_ja": "表明する 現れる 明らかになる"
+    },
+    {
+      "no": 458,
+      "word": "read between the lines",
+      "meaning_ja": "行間を読む 言外の意味を読み取る"
+    },
+    {
+      "no": 459,
+      "word": "wear out ～",
+      "meaning_ja": "～が尽きる ～を疲れさせる"
+    },
+    {
+      "no": 460,
+      "word": "on time",
+      "meaning_ja": "時間通りに"
+    },
+    {
+      "no": 461,
+      "word": "on board",
+      "meaning_ja": "（船・飛行機などに）搭乗して"
+    },
+    {
+      "no": 462,
+      "word": "leave ～ alone",
+      "meaning_ja": "～を放っておく ～を1人にしておく"
+    },
+    {
+      "no": 463,
+      "word": "sit up",
+      "meaning_ja": "寝ないでいる きちんと座る"
+    },
+    {
+      "no": 464,
+      "word": "in time (for ～)",
+      "meaning_ja": "（～に）間に合って"
+    },
+    {
+      "no": 465,
+      "word": "pull up (～)",
+      "meaning_ja": "～（車）を止める 車が止まる"
+    },
+    {
+      "no": 466,
+      "word": "the first time ...",
+      "meaning_ja": "初めて...する時"
+    },
+    {
+      "no": 467,
+      "word": "should have＋過去分詞",
+      "meaning_ja": "...すべきだったのに ...したはずだ"
+    },
+    {
+      "no": 468,
+      "word": "call at ～",
+      "meaning_ja": "～（場所）にちょっと立ち寄る"
+    },
+    {
+      "no": 469,
+      "word": "rain cats and dogs",
+      "meaning_ja": "土砂降りに降る"
+    },
+    {
+      "no": 470,
+      "word": "send for ～",
+      "meaning_ja": "～を呼びにやる"
+    },
+    {
+      "no": 471,
+      "word": "more or less",
+      "meaning_ja": "多少 多かれ少なかれ およそ"
+    },
+    {
+      "no": 472,
+      "word": "watch one's step",
+      "meaning_ja": "足元に気を付ける"
+    },
+    {
+      "no": 473,
+      "word": "（just） in case （...）",
+      "meaning_ja": "...の場合に備えて （通例文末で）万一のために"
+    },
+    {
+      "no": 474,
+      "word": "by far",
+      "meaning_ja": "ずばぬけて ずっと"
+    },
+    {
+      "no": 475,
+      "word": "look up to ～",
+      "meaning_ja": "～を尊敬する"
+    },
+    {
+      "no": 476,
+      "word": "speak well of ～",
+      "meaning_ja": "～のことをよく言う ～をほめる"
+    },
+    {
+      "no": 477,
+      "word": "make A (out) of B",
+      "meaning_ja": "BでAを作る"
+    },
+    {
+      "no": 478,
+      "word": "hear from ～",
+      "meaning_ja": "～から便り〔連絡・電話〕がある"
+    },
+    {
+      "no": 479,
+      "word": "give ～ a call 〔a ring〕",
+      "meaning_ja": "～に電話をかける"
+    },
+    {
+      "no": 480,
+      "word": "let down ～",
+      "meaning_ja": "～の期待を裏切る ～をがっかりさせる"
+    },
+    {
+      "no": 481,
+      "word": "get married (to ～)",
+      "meaning_ja": "（～と）結婚する"
+    },
+    {
+      "no": 482,
+      "word": "adhere to ～",
+      "meaning_ja": "（規則・主義など）を忠実に守る ～を固守する"
+    },
+    {
+      "no": 483,
+      "word": "keep to ～",
+      "meaning_ja": "～から外れない ～を守る"
+    },
+    {
+      "no": 484,
+      "word": "one of these days",
+      "meaning_ja": "そのうち 近いうちに"
+    },
+    {
+      "no": 485,
+      "word": "owe A to B",
+      "meaning_ja": "AはBのおかげである AをBに借りている"
+    },
+    {
+      "no": 486,
+      "word": "come home to ～",
+      "meaning_ja": "痛切に感じられる ～に理解される"
+    },
+    {
+      "no": 487,
+      "word": "～ (名詞)＋that ...",
+      "meaning_ja": "...という～（同格のthat）"
+    },
+    {
+      "no": 488,
+      "word": "it is no use 〔good〕 ...ing",
+      "meaning_ja": "...しても無駄だ"
+    },
+    {
+      "no": 489,
+      "word": "grow up to do",
+      "meaning_ja": "成長して...になる"
+    },
+    {
+      "no": 490,
+      "word": "ought to have＋過去分詞",
+      "meaning_ja": "...すべきだったのに ...したはずだ"
+    },
+    {
+      "no": 491,
+      "word": "without fail",
+      "meaning_ja": "必ず 間違いなく"
+    },
+    {
+      "no": 492,
+      "word": "with ease",
+      "meaning_ja": "容易に 楽々と"
+    },
+    {
+      "no": 493,
+      "word": "attribute A to B",
+      "meaning_ja": "AがBに起因すると考える AをBのせいにする"
+    },
+    {
+      "no": 494,
+      "word": "be equivalent to ～",
+      "meaning_ja": "～に相当する ～に等しい"
+    },
+    {
+      "no": 495,
+      "word": "call for ～",
+      "meaning_ja": "～を呼び求める ～を必要とする"
+    },
+    {
+      "no": 496,
+      "word": "the number of ～ （複数形）",
+      "meaning_ja": "～の数"
+    },
+    {
+      "no": 497,
+      "word": "at a time",
+      "meaning_ja": "1度に 同時に"
+    },
+    {
+      "no": 498,
+      "word": "at (the) most",
+      "meaning_ja": "せいぜい 多くて"
+    },
+    {
+      "no": 499,
+      "word": "be worthy of ～",
+      "meaning_ja": "～に値する"
+    },
+    {
+      "no": 500,
+      "word": "be essential to ～",
+      "meaning_ja": "～にとって不可欠である"
+    },
+    {
+      "no": 501,
+      "word": "write down ～",
+      "meaning_ja": "～を書き留める ～をメモする"
+    },
+    {
+      "no": 502,
+      "word": "go over ～",
+      "meaning_ja": "～を見直す ～を繰り返す ～を調べる"
+    },
+    {
+      "no": 503,
+      "word": "the moment 〔instant； minute; second〕 ...",
+      "meaning_ja": "...するとすぐに ...した瞬間に"
+    },
+    {
+      "no": 504,
+      "word": "What is S like?",
+      "meaning_ja": "Sはどのようなものか。"
+    },
+    {
+      "no": 505,
+      "word": "go for a drive",
+      "meaning_ja": "ドライブに出掛ける"
+    },
+    {
+      "no": 506,
+      "word": "spend ～ (in) ...ing",
+      "meaning_ja": "～（時）を...して過ごす"
+    },
+    {
+      "no": 507,
+      "word": "give out （～）",
+      "meaning_ja": "（体力・忍耐・貯えなどが）尽きる ～を配布する"
+    },
+    {
+      "no": 508,
+      "word": "run out of ～",
+      "meaning_ja": "～を切らす ～がなくなる"
+    },
+    {
+      "no": 509,
+      "word": "take the place of ～",
+      "meaning_ja": "～に取って代わる"
+    },
+    {
+      "no": 510,
+      "word": "by degrees",
+      "meaning_ja": "次第に 徐々に"
+    },
+    {
+      "no": 511,
+      "word": "attend to ～",
+      "meaning_ja": "～の世話をする （～の言うことを注意して聞く）"
+    },
+    {
+      "no": 512,
+      "word": "have ～ on one's mind",
+      "meaning_ja": "～のことを気にかける ～を心配している"
+    },
+    {
+      "no": 513,
+      "word": "in need (of ～)",
+      "meaning_ja": "（～を）必要として"
+    },
+    {
+      "no": 514,
+      "word": "care for ～",
+      "meaning_ja": "～の世話をする"
+    },
+    {
+      "no": 515,
+      "word": "break into ～",
+      "meaning_ja": "急に～し始める ～に押し入る"
+    },
+    {
+      "no": 516,
+      "word": "take 〔have〕 pity on ～",
+      "meaning_ja": "～をかわいそうに思って手を貸す ～に情けをかける"
+    },
+    {
+      "no": 517,
+      "word": "be anxious about ～",
+      "meaning_ja": "～を心配〔憂慮〕している"
+    },
+    {
+      "no": 518,
+      "word": "do without ～",
+      "meaning_ja": "～なしですます"
+    },
+    {
+      "no": 519,
+      "word": "A is not ～ any more than B is ...",
+      "meaning_ja": "Bが...でないのと同様にAは～ない"
+    },
+    {
+      "no": 520,
+      "word": "nothing is as 〔so〕 ～ as A",
+      "meaning_ja": "Aほど～なものはない"
+    },
+    {
+      "no": 521,
+      "word": "What do you say to ...ing?",
+      "meaning_ja": "...するのはどうか。"
+    },
+    {
+      "no": 522,
+      "word": "a great 〔good〕 deal (of ～)",
+      "meaning_ja": "かなりたくさん（の～）"
+    },
+    {
+      "no": 523,
+      "word": "result from ～",
+      "meaning_ja": "～から（結果として）生じる"
+    },
+    {
+      "no": 524,
+      "word": "be filled with ～",
+      "meaning_ja": "～でいっぱいである"
+    },
+    {
+      "no": 525,
+      "word": "be devoid of ～",
+      "meaning_ja": "～がない ～を欠いている"
+    },
+    {
+      "no": 526,
+      "word": "do ～ harm 〔damage〕 ／do harm 〔damage〕 to ～",
+      "meaning_ja": "～に害を与える"
+    },
+    {
+      "no": 527,
+      "word": "turn on ～",
+      "meaning_ja": "～（火・明かり・スイッチなど）をつける"
+    },
+    {
+      "no": 528,
+      "word": "as a result 〔consequence〕 (of ～)",
+      "meaning_ja": "（～の）結果として"
+    },
+    {
+      "no": 529,
+      "word": "deprive A of B",
+      "meaning_ja": "AからBを奪う"
+    },
+    {
+      "no": 530,
+      "word": "rely on 〔upon〕 ～ (for ...)",
+      "meaning_ja": "（...について）～に頼る"
+    },
+    {
+      "no": 531,
+      "word": "go astray",
+      "meaning_ja": "道に迷う （ものが）なくなる"
+    },
+    {
+      "no": 532,
+      "word": "comply with ～",
+      "meaning_ja": "～（規則・命令など）に従う 応じる"
+    },
+    {
+      "no": 533,
+      "word": "turn off ～",
+      "meaning_ja": "～（火・明かりなど）を消す"
+    },
+    {
+      "no": 534,
+      "word": "out of sight",
+      "meaning_ja": "見えないところに〔の〕"
+    },
+    {
+      "no": 535,
+      "word": "cause O to do",
+      "meaning_ja": "Ｏに...させる"
+    },
+    {
+      "no": 536,
+      "word": "come to light",
+      "meaning_ja": "明らかになる 明るみに出る"
+    },
+    {
+      "no": 537,
+      "word": "as many 〔much〕 as ～",
+      "meaning_ja": "～ほど多数〔多量〕の"
+    },
+    {
+      "no": 538,
+      "word": "be worried about ～",
+      "meaning_ja": "～を心配する ～を気にする"
+    },
+    {
+      "no": 539,
+      "word": "take notice of ～",
+      "meaning_ja": "～に注意を払う ～を気に留める"
+    },
+    {
+      "no": 540,
+      "word": "a lot of ～",
+      "meaning_ja": "多数の～ 多量の～"
+    },
+    {
+      "no": 541,
+      "word": "depend on 〔upon〕 ～",
+      "meaning_ja": "～次第である ～を頼りにする"
+    },
+    {
+      "no": 542,
+      "word": "to be sure",
+      "meaning_ja": "確かに なるほど"
+    },
+    {
+      "no": 543,
+      "word": "owing to ～",
+      "meaning_ja": "～が原因で ～のために"
+    },
+    {
+      "no": 544,
+      "word": "interfere with ～",
+      "meaning_ja": "～を妨げる ～の邪魔をする"
+    },
+    {
+      "no": 545,
+      "word": "in addition (to ～)",
+      "meaning_ja": "（～に）加えて さらに"
+    },
+    {
+      "no": 546,
+      "word": "die out",
+      "meaning_ja": "絶滅〔死滅・消滅〕する"
+    },
+    {
+      "no": 547,
+      "word": "take account of ～",
+      "meaning_ja": "～を考慮に入れる"
+    },
+    {
+      "no": 548,
+      "word": "work on ～",
+      "meaning_ja": "～に取り組む ～に影響を与える"
+    },
+    {
+      "no": 549,
+      "word": "as 〔so〕 far as ...",
+      "meaning_ja": "...まで ...する限りでは"
+    },
+    {
+      "no": 550,
+      "word": "it won't be long before ...",
+      "meaning_ja": "すぐに...だろう"
+    },
+    {
+      "no": 551,
+      "word": "under control",
+      "meaning_ja": "制御下に 管理下に"
+    },
+    {
+      "no": 552,
+      "word": "be derived from ～",
+      "meaning_ja": "～に由来する"
+    },
+    {
+      "no": 553,
+      "word": "on account of ～",
+      "meaning_ja": "～のために"
+    },
+    {
+      "no": 554,
+      "word": "make sure （that ...〔of ～ ; wh- ...〕）",
+      "meaning_ja": "～〔...であることを；...かを〕確認する"
+    },
+    {
+      "no": 555,
+      "word": "play a part 〔role〕 in ～",
+      "meaning_ja": "～において役割を果たす"
+    },
+    {
+      "no": 556,
+      "word": "keep up with ～",
+      "meaning_ja": "～に（遅れないで）ついていく"
+    },
+    {
+      "no": 557,
+      "word": "engage in ～",
+      "meaning_ja": "～に従事する ～に関与する"
+    },
+    {
+      "no": 558,
+      "word": "give off ～",
+      "meaning_ja": "～（におい・熱・光など）を発する"
+    },
+    {
+      "no": 559,
+      "word": "prevent ～ from ...ing",
+      "meaning_ja": "～が...するのを妨げる〔防ぐ〕 （主語のために）～は...できない"
+    },
+    {
+      "no": 560,
+      "word": "stay up",
+      "meaning_ja": "寝ないでいる 夜更かしをする"
+    },
+    {
+      "no": 561,
+      "word": "at least",
+      "meaning_ja": "少なくとも"
+    },
+    {
+      "no": 562,
+      "word": "as ～ as possible",
+      "meaning_ja": "できるだけ～"
+    },
+    {
+      "no": 563,
+      "word": "make it a rule to do",
+      "meaning_ja": "...することにしている"
+    },
+    {
+      "no": 564,
+      "word": "take it for granted that ...",
+      "meaning_ja": "...は当然だと思う"
+    },
+    {
+      "no": 565,
+      "word": "have difficulty 〔trouble〕 (in) ...ing",
+      "meaning_ja": "...するのに苦労する"
+    },
+    {
+      "no": 566,
+      "word": "find fault with ～",
+      "meaning_ja": "～のあらを探す"
+    },
+    {
+      "no": 567,
+      "word": "give up ～",
+      "meaning_ja": "～をあきらめる ～をやめる"
+    },
+    {
+      "no": 568,
+      "word": "regardless of ～",
+      "meaning_ja": "～に関係なく ～に構わず"
+    },
+    {
+      "no": 569,
+      "word": "get over ～",
+      "meaning_ja": "～を克服する"
+    },
+    {
+      "no": 570,
+      "word": "look at ～",
+      "meaning_ja": "～を見る"
+    },
+    {
+      "no": 571,
+      "word": "be inferior to ～",
+      "meaning_ja": "～より劣る"
+    },
+    {
+      "no": 572,
+      "word": "on the contrary",
+      "meaning_ja": "それどころか"
+    },
+    {
+      "no": 573,
+      "word": "give rise to ～",
+      "meaning_ja": "～を引き起こす"
+    },
+    {
+      "no": 574,
+      "word": "make an effort 〔efforts〕 (to do)",
+      "meaning_ja": "（...しようと）努力する"
+    },
+    {
+      "no": 575,
+      "word": "make a point of ...ing",
+      "meaning_ja": "必ず...することにしている"
+    },
+    {
+      "no": 576,
+      "word": "each time ...",
+      "meaning_ja": "...するたびに"
+    },
+    {
+      "no": 577,
+      "word": "for nothing",
+      "meaning_ja": "無駄に ただで"
+    },
+    {
+      "no": 578,
+      "word": "feel like ...ing",
+      "meaning_ja": "...したい気がする"
+    },
+    {
+      "no": 579,
+      "word": "when it comes to ～",
+      "meaning_ja": "～のことになると"
+    },
+    {
+      "no": 580,
+      "word": "no matter what (may) ...",
+      "meaning_ja": "たとえ何が〔を〕...しようと"
+    },
+    {
+      "no": 581,
+      "word": "be at home with 〔in；on〕 ～",
+      "meaning_ja": "～に精通している ～をよく知っている"
+    },
+    {
+      "no": 582,
+      "word": "hit on 〔upon〕 ～",
+      "meaning_ja": "～を思いつく"
+    },
+    {
+      "no": 583,
+      "word": "in a row",
+      "meaning_ja": "一列に 連続して"
+    },
+    {
+      "no": 584,
+      "word": "quite a little ～",
+      "meaning_ja": "かなり多量の～ かなりの～"
+    },
+    {
+      "no": 585,
+      "word": "in secret",
+      "meaning_ja": "ひそかに 内緒で"
+    },
+    {
+      "no": 586,
+      "word": "set up ～",
+      "meaning_ja": "～を設置する ～を設立する"
+    },
+    {
+      "no": 587,
+      "word": "break one's promise 〔word〕",
+      "meaning_ja": "約束を破る"
+    },
+    {
+      "no": 588,
+      "word": "drop out of ～",
+      "meaning_ja": "～から手を引く ～から脱落する"
+    },
+    {
+      "no": 589,
+      "word": "go blind",
+      "meaning_ja": "失明する"
+    },
+    {
+      "no": 590,
+      "word": "regard A as B",
+      "meaning_ja": "AをBとみなす"
+    },
+    {
+      "no": 591,
+      "word": "nothing short of ～",
+      "meaning_ja": "～にほかならない"
+    },
+    {
+      "no": 592,
+      "word": "it takes 時間 for 人 to do",
+      "meaning_ja": "～（人）が...するのに～（時間）かかる"
+    },
+    {
+      "no": 593,
+      "word": "～, where ...",
+      "meaning_ja": "～そしてそこで...（関係副詞の非制限用法）"
+    },
+    {
+      "no": 594,
+      "word": "as ～ as any",
+      "meaning_ja": "何〔誰〕にも劣らず～"
+    },
+    {
+      "no": 595,
+      "word": "in the sense that ...",
+      "meaning_ja": "...するという点で"
+    },
+    {
+      "no": 596,
+      "word": "go so far as to do",
+      "meaning_ja": "...しさえする"
+    },
+    {
+      "no": 597,
+      "word": "set out (to do)",
+      "meaning_ja": "...し始める 出発する"
+    },
+    {
+      "no": 598,
+      "word": "in oneself",
+      "meaning_ja": "それ自体〔自身〕"
+    },
+    {
+      "no": 599,
+      "word": "at the sight of ～",
+      "meaning_ja": "～を見て"
+    },
+    {
+      "no": 600,
+      "word": "nothing but ～",
+      "meaning_ja": "～にすぎない ～だけ"
+    },
+    {
+      "no": 601,
+      "word": "get angry",
+      "meaning_ja": "怒る 腹を立てる"
+    },
+    {
+      "no": 602,
+      "word": "keep ～ to oneself",
+      "meaning_ja": "～を秘密にしておく"
+    },
+    {
+      "no": 603,
+      "word": "on (the) condition (that) ...",
+      "meaning_ja": "...という条件で"
+    },
+    {
+      "no": 604,
+      "word": "make believe （...）",
+      "meaning_ja": "（...の）ふりをする （...を）装う"
+    },
+    {
+      "no": 605,
+      "word": "set in",
+      "meaning_ja": "（悪天候。感染などが）始まる 長引く"
+    },
+    {
+      "no": 606,
+      "word": "in turn",
+      "meaning_ja": "結果として 順番に 交替で"
+    },
+    {
+      "no": 607,
+      "word": "not so much A as B",
+      "meaning_ja": "AというよりむしろB"
+    },
+    {
+      "no": 608,
+      "word": "as though 〔if〕 ...",
+      "meaning_ja": "まるで...かのように"
+    },
+    {
+      "no": 609,
+      "word": "be on the verge 〔point〕 of ...ing",
+      "meaning_ja": "今にも...しそうである"
+    },
+    {
+      "no": 610,
+      "word": "may as well do",
+      "meaning_ja": "...する方がよい"
+    },
+    {
+      "no": 611,
+      "word": "look forward to ～",
+      "meaning_ja": "～を楽しみにする ～を期待する"
+    },
+    {
+      "no": 612,
+      "word": "play a trick 〔joke〕 on ～",
+      "meaning_ja": "～をからかう"
+    },
+    {
+      "no": 613,
+      "word": "keep ...ing",
+      "meaning_ja": "...し続ける"
+    },
+    {
+      "no": 614,
+      "word": "go bad",
+      "meaning_ja": "腐る"
+    },
+    {
+      "no": 615,
+      "word": "clear up ～",
+      "meaning_ja": "～（疑問・誤解など）を解く 晴れる"
+    },
+    {
+      "no": 616,
+      "word": "be ignorant of ～",
+      "meaning_ja": "～を知らない"
+    },
+    {
+      "no": 617,
+      "word": "speak of A as B",
+      "meaning_ja": "AのことをBと言う"
+    },
+    {
+      "no": 618,
+      "word": "as to ～",
+      "meaning_ja": "～に関して ～について（言うと）"
+    },
+    {
+      "no": 619,
+      "word": "make fun of ～",
+      "meaning_ja": "～をからかう"
+    },
+    {
+      "no": 620,
+      "word": "in connection with ～",
+      "meaning_ja": "～に関連して"
+    },
+    {
+      "no": 621,
+      "word": "be tired of ～",
+      "meaning_ja": "～にうんざりしている"
+    },
+    {
+      "no": 622,
+      "word": "put up with ～",
+      "meaning_ja": "～に耐える ～を我慢する"
+    },
+    {
+      "no": 623,
+      "word": "pull one's leg",
+      "meaning_ja": "（冗談で）～をからかう"
+    },
+    {
+      "no": 624,
+      "word": "think little 〔nothing； poorly〕 of ～",
+      "meaning_ja": "～を何とも思わない ～を軽んじる"
+    },
+    {
+      "no": 625,
+      "word": "lose one's temper",
+      "meaning_ja": "腹を立てる カッとなる"
+    },
+    {
+      "no": 626,
+      "word": "be said to have＋過去分詞",
+      "meaning_ja": "...だったと言われている"
+    },
+    {
+      "no": 627,
+      "word": "be known for ～",
+      "meaning_ja": "～で知られている"
+    },
+    {
+      "no": 628,
+      "word": "in all",
+      "meaning_ja": "全部で 合計で"
+    },
+    {
+      "no": 629,
+      "word": "for 〔with〕 all ～",
+      "meaning_ja": "～にもかかわらず"
+    },
+    {
+      "no": 630,
+      "word": "nothing less than ～",
+      "meaning_ja": "～にほかならない"
+    },
+    {
+      "no": 631,
+      "word": "anything but ～",
+      "meaning_ja": "まったく〔決して〕～ではない"
+    },
+    {
+      "no": 632,
+      "word": "on top of ～",
+      "meaning_ja": "～に加えて"
+    },
+    {
+      "no": 633,
+      "word": "be peculiar to ～",
+      "meaning_ja": "～に固有である ～に特有のものである"
+    },
+    {
+      "no": 634,
+      "word": "break down (～)",
+      "meaning_ja": "～（食物）を消化する 故障する 崩壊する"
+    },
+    {
+      "no": 635,
+      "word": "see little〔much；nothing〕 of ～",
+      "meaning_ja": "～にあまり会わない〔よく会う；まったく会わない〕"
+    },
+    {
+      "no": 636,
+      "word": "on end",
+      "meaning_ja": "続けて 立て続けに"
+    },
+    {
+      "no": 637,
+      "word": "be addicted to ～",
+      "meaning_ja": "～（薬など）に依存している ～の中毒で"
+    },
+    {
+      "no": 638,
+      "word": "cut back 〔down〕 (on) ～",
+      "meaning_ja": "～を減らす ～を切り詰める"
+    },
+    {
+      "no": 639,
+      "word": "of one's own ...ing",
+      "meaning_ja": "～自身で...した"
+    },
+    {
+      "no": 640,
+      "word": "if S should ...",
+      "meaning_ja": "万一...なら〔でも〕"
+    },
+    {
+      "no": 641,
+      "word": "be native to ～",
+      "meaning_ja": "（動植物が）～の原産である ～になじみがある"
+    },
+    {
+      "no": 642,
+      "word": "be known to ～",
+      "meaning_ja": "～に知られている"
+    },
+    {
+      "no": 643,
+      "word": "by mistake",
+      "meaning_ja": "間違って 誤って"
+    },
+    {
+      "no": 644,
+      "word": "be indispensable to 〔for〕 ～",
+      "meaning_ja": "～にとって不可欠である"
+    },
+    {
+      "no": 645,
+      "word": "avail oneself of ～",
+      "meaning_ja": "～（機会など）を利用する"
+    },
+    {
+      "no": 646,
+      "word": "at first",
+      "meaning_ja": "最初は"
+    },
+    {
+      "no": 647,
+      "word": "push one's way",
+      "meaning_ja": "押しのけて進む"
+    },
+    {
+      "no": 648,
+      "word": "in search of ～",
+      "meaning_ja": "～を探して ～を求めて"
+    },
+    {
+      "no": 649,
+      "word": "be indifferent toward 〔to〕 ～",
+      "meaning_ja": "～に無関心である"
+    },
+    {
+      "no": 650,
+      "word": "do away with ～",
+      "meaning_ja": "～を捨てる 始末する ～を廃止する"
+    },
+    {
+      "no": 651,
+      "word": "in vain",
+      "meaning_ja": "無駄に 効果なく"
+    },
+    {
+      "no": 652,
+      "word": "by way of ～",
+      "meaning_ja": "～を通って ～経由で"
+    },
+    {
+      "no": 653,
+      "word": "thanks to ～",
+      "meaning_ja": "～のおかげで"
+    },
+    {
+      "no": 654,
+      "word": "bring ～ to an end 〔a close〕",
+      "meaning_ja": "～を終わらせる"
+    },
+    {
+      "no": 655,
+      "word": "with a view to ...ing",
+      "meaning_ja": "...するために ...する目的で"
+    },
+    {
+      "no": 656,
+      "word": "apply to ～",
+      "meaning_ja": "～に当てはまる"
+    },
+    {
+      "no": 657,
+      "word": "at one's disposal",
+      "meaning_ja": "～の思うままに"
+    },
+    {
+      "no": 658,
+      "word": "for one thing ～ (, for another ...)",
+      "meaning_ja": "（理由などを挙げて）1つには～（，また1つには...）"
+    },
+    {
+      "no": 659,
+      "word": "make friends with ～",
+      "meaning_ja": "～と友達になる ～と親しくなる"
+    },
+    {
+      "no": 660,
+      "word": "adapt to ～",
+      "meaning_ja": "～に適応する ～に順応する"
+    },
+    {
+      "no": 661,
+      "word": "to put it another way",
+      "meaning_ja": "別の言い方をすれば"
+    },
+    {
+      "no": 662,
+      "word": "search for ～",
+      "meaning_ja": "～を捜し求める"
+    },
+    {
+      "no": 663,
+      "word": "have (a) good command of ～",
+      "meaning_ja": "～を使いこなせる ～（言語など）に堪能である"
+    },
+    {
+      "no": 664,
+      "word": "be preferable to ～",
+      "meaning_ja": "～より望ましい"
+    },
+    {
+      "no": 665,
+      "word": "be acquainted with ～",
+      "meaning_ja": "～を熟知して ～と知り合いである"
+    },
+    {
+      "no": 666,
+      "word": "look up ～ (in the dictionary)",
+      "meaning_ja": "～を（辞書で）調べる"
+    },
+    {
+      "no": 667,
+      "word": "keep at ～",
+      "meaning_ja": "～を根気よく続ける"
+    },
+    {
+      "no": 668,
+      "word": "make progress (in ～)",
+      "meaning_ja": "（～において）進歩する〔進む〕"
+    },
+    {
+      "no": 669,
+      "word": "those who ...",
+      "meaning_ja": "...する人々"
+    },
+    {
+      "no": 670,
+      "word": "not less than ～",
+      "meaning_ja": "少なくとも～"
+    },
+    {
+      "no": 671,
+      "word": "it is said that ...",
+      "meaning_ja": "...と言われている"
+    },
+    {
+      "no": 672,
+      "word": "now (that) ...",
+      "meaning_ja": "今や...なので ...であるからには"
+    },
+    {
+      "no": 673,
+      "word": "shake hands (with ～)",
+      "meaning_ja": "（～と）握手する"
+    },
+    {
+      "no": 674,
+      "word": "provide B for 〔to〕 A",
+      "meaning_ja": "AにBを供給する 提供する"
+    },
+    {
+      "no": 675,
+      "word": "go in for ～",
+      "meaning_ja": "（趣味などとして）～をし始める"
+    },
+    {
+      "no": 676,
+      "word": "be particular about 〔over〕 ～",
+      "meaning_ja": "（好みなどに関して）～にうるさい"
+    },
+    {
+      "no": 677,
+      "word": "drop in (on 人 ; at 場所)",
+      "meaning_ja": "（～に）立ち寄る"
+    },
+    {
+      "no": 678,
+      "word": "see off ～",
+      "meaning_ja": "～を見送る"
+    },
+    {
+      "no": 679,
+      "word": "be senior to ～",
+      "meaning_ja": "～より年上である"
+    },
+    {
+      "no": 680,
+      "word": "in succession",
+      "meaning_ja": "連続して 次々と"
+    },
+    {
+      "no": 681,
+      "word": "put on airs",
+      "meaning_ja": "気取る"
+    },
+    {
+      "no": 682,
+      "word": "all 〔just〕 the same",
+      "meaning_ja": "それでもやはり"
+    },
+    {
+      "no": 683,
+      "word": "rule out ～",
+      "meaning_ja": "～を除外する"
+    },
+    {
+      "no": 684,
+      "word": "take after ～",
+      "meaning_ja": "～を追跡する （人が）～に似ている"
+    },
+    {
+      "no": 685,
+      "word": "be reluctant to do",
+      "meaning_ja": "...したがらない"
+    },
+    {
+      "no": 686,
+      "word": "exchange A for B",
+      "meaning_ja": "AをBと交換する"
+    },
+    {
+      "no": 687,
+      "word": "look ～ in the eye 〔face〕",
+      "meaning_ja": "～の目〔顔〕をまっすぐ見る ～を直視する"
+    },
+    {
+      "no": 688,
+      "word": "the time (～) when ...",
+      "meaning_ja": "...する時"
+    },
+    {
+      "no": 689,
+      "word": "A is no less ～ than B is (...)",
+      "meaning_ja": "Bが...であるのと同様にAは～である AはBに劣らず～である"
+    },
+    {
+      "no": 690,
+      "word": "lay off ～",
+      "meaning_ja": "～を（一時）解雇する"
+    },
+    {
+      "no": 691,
+      "word": "on second thought(s)",
+      "meaning_ja": "考え直して やっぱり"
+    },
+    {
+      "no": 692,
+      "word": "kind〔sort〕 of",
+      "meaning_ja": "いくぶん ちょっと"
+    },
+    {
+      "no": 693,
+      "word": "take a break",
+      "meaning_ja": "休憩する"
+    },
+    {
+      "no": 694,
+      "word": "between you and me",
+      "meaning_ja": "内緒にして"
+    },
+    {
+      "no": 695,
+      "word": "regret to do",
+      "meaning_ja": "残念ながら...する"
+    },
+    {
+      "no": 696,
+      "word": "need not have＋過去分詞",
+      "meaning_ja": "...する必要がなかったのに"
+    },
+    {
+      "no": 697,
+      "word": "use up ～",
+      "meaning_ja": "～を使い尽くす"
+    },
+    {
+      "no": 698,
+      "word": "seeing (that) ...",
+      "meaning_ja": "...であるので"
+    },
+    {
+      "no": 699,
+      "word": "set about ～",
+      "meaning_ja": "～を始める ～に取りかかる"
+    },
+    {
+      "no": 700,
+      "word": "make much of ～",
+      "meaning_ja": "～を重視する ～をもてはやす"
+    },
+    {
+      "no": 701,
+      "word": "show off ～",
+      "meaning_ja": "～を見せびらかす"
+    },
+    {
+      "no": 702,
+      "word": "go on ...ing 〔with ～〕",
+      "meaning_ja": "...し〔～を〕続ける"
+    },
+    {
+      "no": 703,
+      "word": "turn down ～",
+      "meaning_ja": "～を拒絶〔拒否〕する ～を断る"
+    },
+    {
+      "no": 704,
+      "word": "if anything",
+      "meaning_ja": "どちらかと言えば むしろ"
+    },
+    {
+      "no": 705,
+      "word": "boast about 〔of〕 ～",
+      "meaning_ja": "～を自慢する ～を誇る"
+    },
+    {
+      "no": 706,
+      "word": "refrain from ～",
+      "meaning_ja": "～を控える ～をやめる"
+    },
+    {
+      "no": 707,
+      "word": "suspect A of B",
+      "meaning_ja": "AをBであるようだと疑う"
+    },
+    {
+      "no": 708,
+      "word": "die from ～",
+      "meaning_ja": "～（が死因）で死ぬ"
+    },
+    {
+      "no": 709,
+      "word": "all along",
+      "meaning_ja": "最初からずっと"
+    },
+    {
+      "no": 710,
+      "word": "by accident 〔chance〕",
+      "meaning_ja": "たまたま 偶然"
+    },
+    {
+      "no": 711,
+      "word": "Who is it that ...?",
+      "meaning_ja": "...するのはいったい誰か。"
+    },
+    {
+      "no": 712,
+      "word": "accept A as B",
+      "meaning_ja": "AをBとして認める 受け入れる"
+    },
+    {
+      "no": 713,
+      "word": "get in touch with ～",
+      "meaning_ja": "～と連絡を取る"
+    },
+    {
+      "no": 714,
+      "word": "free of charge",
+      "meaning_ja": "無料で"
+    },
+    {
+      "no": 715,
+      "word": "look to ～ (for ...)",
+      "meaning_ja": "（...を求めるのに）～を頼みにする"
+    },
+    {
+      "no": 716,
+      "word": "ask a favor of ～",
+      "meaning_ja": "～にお願いする〔頼む〕"
+    },
+    {
+      "no": 717,
+      "word": "pick up ～",
+      "meaning_ja": "～を取り上げる ～（預けてあるもの）を受け取る ～を（乗り物で）迎えに行く"
+    },
+    {
+      "no": 718,
+      "word": "be absent from ～",
+      "meaning_ja": "～を欠席している"
+    },
+    {
+      "no": 719,
+      "word": "get along (with ～)",
+      "meaning_ja": "（～と）うまくやっていく 暮らしていく"
+    },
+    {
+      "no": 720,
+      "word": "be intent on 〔upon〕 ～",
+      "meaning_ja": "～に没頭している ～をたくらんでいる"
+    },
+    {
+      "no": 721,
+      "word": "behind the times",
+      "meaning_ja": "時代遅れの"
+    },
+    {
+      "no": 722,
+      "word": "decide on 〔upon〕 ～",
+      "meaning_ja": "～を選ぶ ～を決定する"
+    },
+    {
+      "no": 723,
+      "word": "stay away from ～",
+      "meaning_ja": "～に近づかない ～を欠席する"
+    },
+    {
+      "no": 724,
+      "word": "in public",
+      "meaning_ja": "人前で 公然と"
+    },
+    {
+      "no": 725,
+      "word": "let O do",
+      "meaning_ja": "Ｏに...させる（使役動詞）"
+    },
+    {
+      "no": 726,
+      "word": "as ～ as＋数詞",
+      "meaning_ja": "（...と同じほど）も～"
+    },
+    {
+      "no": 727,
+      "word": "at length",
+      "meaning_ja": "詳細に ついに"
+    },
+    {
+      "no": 728,
+      "word": "stand for ～",
+      "meaning_ja": "～を表す ～を象徴する ～を支持する"
+    },
+    {
+      "no": 729,
+      "word": "consist in ～",
+      "meaning_ja": "～にある ～に存在する"
+    },
+    {
+      "no": 730,
+      "word": "dozens of ～",
+      "meaning_ja": "何十もの～ 多数の～"
+    },
+    {
+      "no": 731,
+      "word": "in a word",
+      "meaning_ja": "一言で言えば 要するに"
+    },
+    {
+      "no": 732,
+      "word": "under way",
+      "meaning_ja": "進行中で"
+    },
+    {
+      "no": 733,
+      "word": "get to ～",
+      "meaning_ja": "～に到着する"
+    },
+    {
+      "no": 734,
+      "word": "so to speak 〔say〕",
+      "meaning_ja": "いわば 言ってみれば"
+    },
+    {
+      "no": 735,
+      "word": "make sense",
+      "meaning_ja": "意味を成す 道理にかなう"
+    },
+    {
+      "no": 736,
+      "word": "define A as B",
+      "meaning_ja": "AをBと定義する"
+    },
+    {
+      "no": 737,
+      "word": "out of fashion",
+      "meaning_ja": "すたれた 流行遅れの"
+    },
+    {
+      "no": 738,
+      "word": "one ～, another ...",
+      "meaning_ja": "1つは～，（もう）1つは..."
+    },
+    {
+      "no": 739,
+      "word": "cannot do too ～",
+      "meaning_ja": "いくら～してもしすぎることはない"
+    },
+    {
+      "no": 740,
+      "word": "to begin 〔start〕 with",
+      "meaning_ja": "まず 第一に"
+    },
+    {
+      "no": 741,
+      "word": "need 〔want〕 ...ing",
+      "meaning_ja": "...される必要がある"
+    },
+    {
+      "no": 742,
+      "word": "no sooner ～ than ...",
+      "meaning_ja": "～するとすぐ...する"
+    },
+    {
+      "no": 743,
+      "word": "keep one's word 〔promise〕",
+      "meaning_ja": "約束を守る"
+    },
+    {
+      "no": 744,
+      "word": "forgive A for B",
+      "meaning_ja": "B（過ちや罪など）に関してAを許す 大目に見る"
+    },
+    {
+      "no": 745,
+      "word": "present oneself",
+      "meaning_ja": "出頭する 出席する"
+    },
+    {
+      "no": 746,
+      "word": "punish A for B",
+      "meaning_ja": "Bを理由にAを罰する"
+    },
+    {
+      "no": 747,
+      "word": "make amends for ～",
+      "meaning_ja": "～の償いをする ～の埋め合わせをする"
+    },
+    {
+      "no": 748,
+      "word": "submit to ～",
+      "meaning_ja": "～に従う ～に屈服する"
+    },
+    {
+      "no": 749,
+      "word": "be worthy to do",
+      "meaning_ja": "...するに値する〔ふさわしい〕"
+    },
+    {
+      "no": 750,
+      "word": "fail in ～",
+      "meaning_ja": "～に失敗する ～を怠る"
+    },
+    {
+      "no": 751,
+      "word": "in effect",
+      "meaning_ja": "実際は 事実上"
+    },
+    {
+      "no": 752,
+      "word": "rest on 〔upon〕 ～",
+      "meaning_ja": "～に基づく ～に支えられている"
+    },
+    {
+      "no": 753,
+      "word": "bring ～ into being 〔existence〕",
+      "meaning_ja": "～を生み出す ～（子）を産む"
+    },
+    {
+      "no": 754,
+      "word": "ask A for B",
+      "meaning_ja": "AにBを求める"
+    },
+    {
+      "no": 755,
+      "word": "on 〔in〕 behalf of ～",
+      "meaning_ja": "～の代理として ～のために"
+    },
+    {
+      "no": 756,
+      "word": "What if ...?",
+      "meaning_ja": "...したらどうなるだろうか。"
+    },
+    {
+      "no": 757,
+      "word": "the＋形容詞",
+      "meaning_ja": "（形容詞）の人たち"
+    },
+    {
+      "no": 758,
+      "word": "for the first time",
+      "meaning_ja": "初めて"
+    },
+    {
+      "no": 759,
+      "word": "make do with ～",
+      "meaning_ja": "～で間に合わせる ～で済ませる"
+    },
+    {
+      "no": 760,
+      "word": "come close to ...ing",
+      "meaning_ja": "...しそうになる もう少しで...するところだ"
+    },
+    {
+      "no": 761,
+      "word": "come up with ～",
+      "meaning_ja": "～を思いつく"
+    },
+    {
+      "no": 762,
+      "word": "with respect to ～",
+      "meaning_ja": "～に関して"
+    },
+    {
+      "no": 763,
+      "word": "result in ～",
+      "meaning_ja": "～という結果になる"
+    },
+    {
+      "no": 764,
+      "word": "in practice",
+      "meaning_ja": "実際に（は） 実際上"
+    },
+    {
+      "no": 765,
+      "word": "for instance 〔example〕",
+      "meaning_ja": "例えば"
+    },
+    {
+      "no": 766,
+      "word": "look down upon〔on〕 ～",
+      "meaning_ja": "～を軽蔑する"
+    },
+    {
+      "no": 767,
+      "word": "take off (～)",
+      "meaning_ja": "離陸する ～を脱ぐ 人気が出る"
+    },
+    {
+      "no": 768,
+      "word": "make use of ～",
+      "meaning_ja": "～を活かす"
+    },
+    {
+      "no": 769,
+      "word": "make a difference",
+      "meaning_ja": "重要である"
+    },
+    {
+      "no": 770,
+      "word": "in that ...",
+      "meaning_ja": "...という点において ...だから"
+    },
+    {
+      "no": 771,
+      "word": "not all ～",
+      "meaning_ja": "すべての～が...であるわけではない"
+    },
+    {
+      "no": 772,
+      "word": "whether to do",
+      "meaning_ja": "...すべきかどうか"
+    },
+    {
+      "no": 773,
+      "word": "be confronted with 〔by〕 ～",
+      "meaning_ja": "～に直面している"
+    },
+    {
+      "no": 774,
+      "word": "a couple of ～",
+      "meaning_ja": "2，3の いくつかの"
+    },
+    {
+      "no": 775,
+      "word": "figure out ～",
+      "meaning_ja": "～を考え出す ～を理解する"
+    },
+    {
+      "no": 776,
+      "word": "up to date",
+      "meaning_ja": "最新の 現代的な"
+    },
+    {
+      "no": 777,
+      "word": "be ready for ～",
+      "meaning_ja": "～の準備ができている"
+    },
+    {
+      "no": 778,
+      "word": "in return for ～",
+      "meaning_ja": "～のお返しに"
+    },
+    {
+      "no": 779,
+      "word": "differ from ～",
+      "meaning_ja": "～と異なる"
+    },
+    {
+      "no": 780,
+      "word": "in fact 〔reality〕",
+      "meaning_ja": "実は 実際には"
+    },
+    {
+      "no": 781,
+      "word": "focus on ～",
+      "meaning_ja": "～に集中する ～に焦点を当てる"
+    },
+    {
+      "no": 782,
+      "word": "be famous for ～",
+      "meaning_ja": "～で有名である"
+    },
+    {
+      "no": 783,
+      "word": "think highly of ～",
+      "meaning_ja": "～を高く評価する ～を重視する"
+    },
+    {
+      "no": 784,
+      "word": "on schedule",
+      "meaning_ja": "予定通りに"
+    },
+    {
+      "no": 785,
+      "word": "happen to do",
+      "meaning_ja": "たまたま〔偶然〕...する"
+    },
+    {
+      "no": 786,
+      "word": "it is not until ～ that ...",
+      "meaning_ja": "～して初めて...する"
+    },
+    {
+      "no": 787,
+      "word": "do nothing but do",
+      "meaning_ja": "単に...するだけである"
+    },
+    {
+      "no": 788,
+      "word": "in exchange of 〔for〕 ～",
+      "meaning_ja": "～と引き換えに ～の代わりに"
+    },
+    {
+      "no": 789,
+      "word": "feel for ～",
+      "meaning_ja": "～に同情する"
+    },
+    {
+      "no": 790,
+      "word": "insist on 〔upon〕 ～",
+      "meaning_ja": "～を主張する ～を言い張る"
+    },
+    {
+      "no": 791,
+      "word": "in principle",
+      "meaning_ja": "原則として 原則的には"
+    },
+    {
+      "no": 792,
+      "word": "get away with ～",
+      "meaning_ja": "～を罰を受けずにやってのける ～を持ち逃げする"
+    },
+    {
+      "no": 793,
+      "word": "look into ～",
+      "meaning_ja": "～を調べる"
+    },
+    {
+      "no": 794,
+      "word": "be opposed to ～",
+      "meaning_ja": "～に反対である"
+    },
+    {
+      "no": 795,
+      "word": "keep company with ～",
+      "meaning_ja": "～と交際する"
+    },
+    {
+      "no": 796,
+      "word": "seat oneself",
+      "meaning_ja": "座る 着席する"
+    },
+    {
+      "no": 797,
+      "word": "bring oneself to do",
+      "meaning_ja": "...する気になる"
+    },
+    {
+      "no": 798,
+      "word": "catch sight of ～",
+      "meaning_ja": "～を見かける ～を見つける"
+    },
+    {
+      "no": 799,
+      "word": "keep away from ～",
+      "meaning_ja": "～から離れている ～に近づかない"
+    },
+    {
+      "no": 800,
+      "word": "live a life",
+      "meaning_ja": "生活をする（同族目的語）"
+    },
+    {
+      "no": 801,
+      "word": "at best",
+      "meaning_ja": "よくても せいぜい"
+    },
+    {
+      "no": 802,
+      "word": "with ～ in mind",
+      "meaning_ja": "～を考慮して"
+    },
+    {
+      "no": 803,
+      "word": "get down to ～",
+      "meaning_ja": "～をし始める ～に本腰を入れて取り掛かる"
+    },
+    {
+      "no": 804,
+      "word": "in the meantime",
+      "meaning_ja": "その間に とかくするうちに"
+    },
+    {
+      "no": 805,
+      "word": "couldn't be better",
+      "meaning_ja": "（気分・調子が）最高だ"
+    },
+    {
+      "no": 806,
+      "word": "if ever",
+      "meaning_ja": "（たとえ）あるとしても もし...だとしたら"
+    },
+    {
+      "no": 807,
+      "word": "A is to B what C is to D",
+      "meaning_ja": "AとBの関係はCとDの関係に等しい"
+    },
+    {
+      "no": 808,
+      "word": "but for ～",
+      "meaning_ja": "～を除いて（～以外は） ～がなければ〔～がなかったら〕"
+    },
+    {
+      "no": 809,
+      "word": "not ... either",
+      "meaning_ja": "～も（また）...ない"
+    },
+    {
+      "no": 810,
+      "word": "where to do",
+      "meaning_ja": "どこで〔に〕...すべきか"
+    },
+    {
+      "no": 811,
+      "word": "動詞＋過去分詞",
+      "meaning_ja": "～されて...する（主格補語としての過去分詞）"
+    },
+    {
+      "no": 812,
+      "word": "upon〔on〕＋名詞",
+      "meaning_ja": "...すると（すぐ）"
+    },
+    {
+      "no": 813,
+      "word": "will be ...ing",
+      "meaning_ja": "...しているだろう（未来進行形）"
+    },
+    {
+      "no": 814,
+      "word": "hardly ～ when 〔before〕 ...",
+      "meaning_ja": "～するとすぐ...する"
+    },
+    {
+      "no": 815,
+      "word": "as 〔so〕 long as ...",
+      "meaning_ja": "...する限り ...でさえあれば"
+    },
+    {
+      "no": 816,
+      "word": "for want 〔lack〕 of ～",
+      "meaning_ja": "～の不足のため ～がないので"
+    },
+    {
+      "no": 817,
+      "word": "be apt to do",
+      "meaning_ja": "...しがちだ ...する傾向にある"
+    },
+    {
+      "no": 818,
+      "word": "go bankrupt",
+      "meaning_ja": "破産する"
+    },
+    {
+      "no": 819,
+      "word": "in the face of ～",
+      "meaning_ja": "～に直面して ～にもかかわらず"
+    },
+    {
+      "no": 820,
+      "word": "consist of ～",
+      "meaning_ja": "～から成る"
+    },
+    {
+      "no": 821,
+      "word": "as follows",
+      "meaning_ja": "次の通り（で）"
+    },
+    {
+      "no": 822,
+      "word": "make (both) ends meet",
+      "meaning_ja": "収支を合わせる やり繰りする"
+    },
+    {
+      "no": 823,
+      "word": "make allowances for ～",
+      "meaning_ja": "～を考慮して大目にみる ～を見込む"
+    },
+    {
+      "no": 824,
+      "word": "apply for ～",
+      "meaning_ja": "～に申し込む ～に応募する"
+    },
+    {
+      "no": 825,
+      "word": "hope 〔wish〕 for ～",
+      "meaning_ja": "～を望む"
+    },
+    {
+      "no": 826,
+      "word": "only too ～",
+      "meaning_ja": "とても... 残念ながら..."
+    },
+    {
+      "no": 827,
+      "word": "in trouble",
+      "meaning_ja": "困った 窮地に陥った"
+    },
+    {
+      "no": 828,
+      "word": "aim at ～",
+      "meaning_ja": "～を目指す ～をねらう"
+    },
+    {
+      "no": 829,
+      "word": "be busy ...ing 〔with ～〕",
+      "meaning_ja": "...するのに〔～に〕忙しい"
+    },
+    {
+      "no": 830,
+      "word": "If only ...",
+      "meaning_ja": "...でありさえすればよい〔よかった」のに"
+    },
+    {
+      "no": 831,
+      "word": "out of (one's) control",
+      "meaning_ja": "制御できなくて"
+    },
+    {
+      "no": 832,
+      "word": "in the air",
+      "meaning_ja": "（噂などが）広まって 空中に"
+    },
+    {
+      "no": 833,
+      "word": "coincide with ～",
+      "meaning_ja": "～と同時に起こる ～と一致する"
+    },
+    {
+      "no": 834,
+      "word": "blame A for B",
+      "meaning_ja": "BをAのせいにする BのことでAを非難する"
+    },
+    {
+      "no": 835,
+      "word": "on duty",
+      "meaning_ja": "勤務中で 当直で"
+    },
+    {
+      "no": 836,
+      "word": "pass away",
+      "meaning_ja": "亡くなる"
+    },
+    {
+      "no": 837,
+      "word": "go out of one's way to do",
+      "meaning_ja": "わざわざ...する"
+    },
+    {
+      "no": 838,
+      "word": "live on 〔upon〕 ～",
+      "meaning_ja": "～で生計を立てる ～に頼って生活する"
+    },
+    {
+      "no": 839,
+      "word": "run into 〔across〕 ～",
+      "meaning_ja": "～に偶然出会う"
+    },
+    {
+      "no": 840,
+      "word": "go with ～",
+      "meaning_ja": "～と同調する ～と調和する"
+    },
+    {
+      "no": 841,
+      "word": "try to do",
+      "meaning_ja": "...しようとする ...しようと試みる"
+    },
+    {
+      "no": 842,
+      "word": "in accordance with ～",
+      "meaning_ja": "～に従って〔合致して〕 ～通りに"
+    },
+    {
+      "no": 843,
+      "word": "～ of ...",
+      "meaning_ja": "...という～（同格のof）"
+    },
+    {
+      "no": 844,
+      "word": "If it were not 〔had not been〕 for ～",
+      "meaning_ja": "もし～がないなら〔なかったら〕"
+    },
+    {
+      "no": 845,
+      "word": "forget to do",
+      "meaning_ja": "...することを忘れる"
+    },
+    {
+      "no": 846,
+      "word": "for the purpose of ～",
+      "meaning_ja": "～の目的で"
+    },
+    {
+      "no": 847,
+      "word": "at intervals",
+      "meaning_ja": "間隔をおいて 時折"
+    },
+    {
+      "no": 848,
+      "word": "keep on ...ing",
+      "meaning_ja": "...し続ける"
+    },
+    {
+      "no": 849,
+      "word": "as opposed to ～",
+      "meaning_ja": "～とは対照的に"
+    },
+    {
+      "no": 850,
+      "word": "in preparation for ～",
+      "meaning_ja": "～に備えて ～の準備で"
+    },
+    {
+      "no": 851,
+      "word": "go without ～",
+      "meaning_ja": "～なしで済ませる 我慢する"
+    },
+    {
+      "no": 852,
+      "word": "feed on ～",
+      "meaning_ja": "～を餌にする ～を常食にする"
+    },
+    {
+      "no": 853,
+      "word": "be about to do",
+      "meaning_ja": "（まさに）...しようとしている"
+    },
+    {
+      "no": 854,
+      "word": "give birth to ～",
+      "meaning_ja": "～を生む〔産む〕 ～の原因となる"
+    },
+    {
+      "no": 855,
+      "word": "strictly speaking",
+      "meaning_ja": "厳密に言うと"
+    },
+    {
+      "no": 856,
+      "word": "what we 〔they〕 call",
+      "meaning_ja": "いわゆる"
+    },
+    {
+      "no": 857,
+      "word": "take to ～",
+      "meaning_ja": "～が気に入る （習慣的に）～を始める ～にふける"
+    },
+    {
+      "no": 858,
+      "word": "compare A with 〔to〕 B",
+      "meaning_ja": "AをBと比較する AをBにたとえる"
+    },
+    {
+      "no": 859,
+      "word": "settle down",
+      "meaning_ja": "落ち着く 静まる"
+    },
+    {
+      "no": 860,
+      "word": "name A (B) after C",
+      "meaning_ja": "CにちなんでAを（Bと）名づける"
+    },
+    {
+      "no": 861,
+      "word": "beyond doubt",
+      "meaning_ja": "疑いの余地なく 明らかに"
+    },
+    {
+      "no": 862,
+      "word": "be subject to ～",
+      "meaning_ja": "～に影響を受けやすい ～に従わなければならない"
+    },
+    {
+      "no": 863,
+      "word": "what to do",
+      "meaning_ja": "何を...すべきか"
+    },
+    {
+      "no": 864,
+      "word": "help O (to) do",
+      "meaning_ja": "Ｏが...するのを助ける"
+    },
+    {
+      "no": 865,
+      "word": "How about ～?",
+      "meaning_ja": "～はどうか。"
+    },
+    {
+      "no": 866,
+      "word": "be being＋過去分詞",
+      "meaning_ja": "...されている（進行形の受動態）"
+    },
+    {
+      "no": 867,
+      "word": "have only to do",
+      "meaning_ja": "...しさえすればよい"
+    },
+    {
+      "no": 868,
+      "word": "take notes on ～",
+      "meaning_ja": "～をメモする"
+    },
+    {
+      "no": 869,
+      "word": "of importance",
+      "meaning_ja": "重要な"
+    },
+    {
+      "no": 870,
+      "word": "by hand",
+      "meaning_ja": "（機械でなく）人の手で 手書きで"
+    },
+    {
+      "no": 871,
+      "word": "look back upon 〔on；to〕 ～",
+      "meaning_ja": "～を振り返る ～を回顧する"
+    },
+    {
+      "no": 872,
+      "word": "above all (else)",
+      "meaning_ja": "何よりもまず とりわけ"
+    },
+    {
+      "no": 873,
+      "word": "reflect upon 〔on〕 ～",
+      "meaning_ja": "～についてよく考える ～を振り返る"
+    },
+    {
+      "no": 874,
+      "word": "in other words",
+      "meaning_ja": "言い換えれば すなわち"
+    },
+    {
+      "no": 875,
+      "word": "attach A to B",
+      "meaning_ja": "AをBに取り付ける〔付与する〕"
+    },
+    {
+      "no": 876,
+      "word": "objectively speaking",
+      "meaning_ja": "客観的に言えば"
+    },
+    {
+      "no": 877,
+      "word": "sum up ～",
+      "meaning_ja": "～を要約する"
+    },
+    {
+      "no": 878,
+      "word": "be better off",
+      "meaning_ja": "より良い状態である ...した方がよい"
+    },
+    {
+      "no": 879,
+      "word": "with＋O＋前置詞句",
+      "meaning_ja": "...して（Ｏを～の状態で）"
+    },
+    {
+      "no": 880,
+      "word": "形容詞＋as S is",
+      "meaning_ja": "...けれども"
+    },
+    {
+      "no": 881,
+      "word": "one ～, the other ...",
+      "meaning_ja": "一方は～，もう一方〔残り〕は..."
+    },
+    {
+      "no": 882,
+      "word": "If S had 過去分詞, S would have 過去分詞",
+      "meaning_ja": "もし～だったら，...だっただろうに（仮定法過去完了）"
+    },
+    {
+      "no": 883,
+      "word": "be blessed with ～",
+      "meaning_ja": "～に恵まれている"
+    },
+    {
+      "no": 884,
+      "word": "put (an) emphasis on ～",
+      "meaning_ja": "～に重点を置く"
+    },
+    {
+      "no": 885,
+      "word": "be〔become〕 keen on ～",
+      "meaning_ja": "～に熱中している"
+    },
+    {
+      "no": 886,
+      "word": "instead of ～",
+      "meaning_ja": "～の代わりに"
+    },
+    {
+      "no": 887,
+      "word": "in fashion",
+      "meaning_ja": "流行の"
+    },
+    {
+      "no": 888,
+      "word": "(it is) no wonder (that) ...",
+      "meaning_ja": "...というのも不思議ではない ...なのも当然だ"
+    },
+    {
+      "no": 889,
+      "word": "a number of ～",
+      "meaning_ja": "たくさんの～ いくつかの～"
+    },
+    {
+      "no": 890,
+      "word": "in the long run",
+      "meaning_ja": "長い目で見れば 結局は"
+    },
+    {
+      "no": 891,
+      "word": "stick to ～",
+      "meaning_ja": "～（主義・決定など）に固執する ～にくっつく"
+    },
+    {
+      "no": 892,
+      "word": "have access to ～",
+      "meaning_ja": "～を入手できる ～にアクセスできる"
+    },
+    {
+      "no": 893,
+      "word": "due to ～",
+      "meaning_ja": "～のために ～のせいで"
+    },
+    {
+      "no": 894,
+      "word": "have no choice but to do",
+      "meaning_ja": "...するより仕方がない"
+    },
+    {
+      "no": 895,
+      "word": "frown at",
+      "meaning_ja": "～に向かってまゆをひそめる ～にしかめ面をする"
+    },
+    {
+      "no": 896,
+      "word": "at first sight",
+      "meaning_ja": "一見したところでは 一目で"
+    },
+    {
+      "no": 897,
+      "word": "the last (～) to do",
+      "meaning_ja": "決して...しない～ ...しそうにない～"
+    },
+    {
+      "no": 898,
+      "word": "forget ...ing",
+      "meaning_ja": "...したことを忘れる"
+    },
+    {
+      "no": 899,
+      "word": "make up for ～",
+      "meaning_ja": "～を補う ～の埋め合わせをする"
+    },
+    {
+      "no": 900,
+      "word": "all but ～",
+      "meaning_ja": "ほとんど～ ～以外全部"
+    },
+    {
+      "no": 901,
+      "word": "bring A home to B",
+      "meaning_ja": "BにAを痛感させる"
+    },
+    {
+      "no": 902,
+      "word": "to some 〔a certain〕 extent",
+      "meaning_ja": "ある程度"
+    },
+    {
+      "no": 903,
+      "word": "resort to ～",
+      "meaning_ja": "～に訴える ～に頼る"
+    },
+    {
+      "no": 904,
+      "word": "in view of ～",
+      "meaning_ja": "～を考慮して"
+    },
+    {
+      "no": 905,
+      "word": "bring up ～",
+      "meaning_ja": "～を育てる ～を話題に持ち出す"
+    },
+    {
+      "no": 906,
+      "word": "out of the way",
+      "meaning_ja": "道を外れて 邪魔にならないように"
+    },
+    {
+      "no": 907,
+      "word": "put ～ into 〔in〕 practice",
+      "meaning_ja": "～を実行に移す"
+    },
+    {
+      "no": 908,
+      "word": "at all costs",
+      "meaning_ja": "どんな代償を払っても"
+    },
+    {
+      "no": 909,
+      "word": "out of the question",
+      "meaning_ja": "問題外〔論外〕の まったく不可能な"
+    },
+    {
+      "no": 910,
+      "word": "in ～",
+      "meaning_ja": "～後に ～のうちに ～の間に（期間）"
+    },
+    {
+      "no": 911,
+      "word": "not to speak of ～",
+      "meaning_ja": "～は言うまでもなく"
+    },
+    {
+      "no": 912,
+      "word": "what with A and (what with) B",
+      "meaning_ja": "AやらBやらで"
+    },
+    {
+      "no": 913,
+      "word": "all too ～",
+      "meaning_ja": "あまりにも（...すぎる）"
+    },
+    {
+      "no": 914,
+      "word": "ascribe A to B",
+      "meaning_ja": "Aの原因〔所属〕はBだと考える"
+    },
+    {
+      "no": 915,
+      "word": "identify A with B",
+      "meaning_ja": "AとBを同一視する 関連づけて考える"
+    },
+    {
+      "no": 916,
+      "word": "hold true 〔good〕",
+      "meaning_ja": "当てはまる 適用できる"
+    },
+    {
+      "no": 917,
+      "word": "to the point of ～",
+      "meaning_ja": "～（程度・段階などが）まで"
+    },
+    {
+      "no": 918,
+      "word": "correspond with ～",
+      "meaning_ja": "～と一致する ～と文通する"
+    },
+    {
+      "no": 919,
+      "word": "take charge of ～",
+      "meaning_ja": "～を管理〔担当〕する ～を預かる"
+    },
+    {
+      "no": 920,
+      "word": "let alone ～",
+      "meaning_ja": "～は言うまでもなく ましてや～"
+    },
+    {
+      "no": 921,
+      "word": "by and large",
+      "meaning_ja": "概して 一般に"
+    },
+    {
+      "no": 922,
+      "word": "at work",
+      "meaning_ja": "仕事中で 活動中で"
+    },
+    {
+      "no": 923,
+      "word": "fill in ～",
+      "meaning_ja": "（必要事項を）～に書き込む ～を埋める"
+    },
+    {
+      "no": 924,
+      "word": "once (and) for all",
+      "meaning_ja": "これを最後に きっぱりと"
+    },
+    {
+      "no": 925,
+      "word": "if any",
+      "meaning_ja": "たとえあるにせよ もしあれば"
+    },
+    {
+      "no": 926,
+      "word": "may well do",
+      "meaning_ja": "...するのも当然だ"
+    },
+    {
+      "no": 927,
+      "word": "most 〔one；all；some〕 of wh-",
+      "meaning_ja": "～のほとんど〔1つ／すべて／いくつか〕"
+    },
+    {
+      "no": 928,
+      "word": "it is ～ wh- ...",
+      "meaning_ja": "...かは～だ（疑問詞を導く形式主語のIt）"
+    },
+    {
+      "no": 929,
+      "word": "early on",
+      "meaning_ja": "早い段階で 初期に"
+    },
+    {
+      "no": 930,
+      "word": "in short",
+      "meaning_ja": "要するに"
+    },
+    {
+      "no": 931,
+      "word": "translate A into B",
+      "meaning_ja": "AをBに翻訳する"
+    },
+    {
+      "no": 932,
+      "word": "one (A) after another",
+      "meaning_ja": "（Aが）次から次へと"
+    },
+    {
+      "no": 933,
+      "word": "be different from ～",
+      "meaning_ja": "～と違っている"
+    },
+    {
+      "no": 934,
+      "word": "be unique to ～",
+      "meaning_ja": "～に特有である ～に固有である"
+    },
+    {
+      "no": 935,
+      "word": "be engaged in ～",
+      "meaning_ja": "～にに興じる ～に従事している"
+    },
+    {
+      "no": 936,
+      "word": "one another",
+      "meaning_ja": "お互い（に）"
+    },
+    {
+      "no": 937,
+      "word": "enjoy oneself",
+      "meaning_ja": "楽しく過ごす"
+    },
+    {
+      "no": 938,
+      "word": "in order to do",
+      "meaning_ja": "...するために"
+    },
+    {
+      "no": 939,
+      "word": "do ～ good〔do good to ～〕",
+      "meaning_ja": "～にとってよい ～のためになる"
+    },
+    {
+      "no": 940,
+      "word": "take part in ～",
+      "meaning_ja": "～に参加する"
+    },
+    {
+      "no": 941,
+      "word": "later on",
+      "meaning_ja": "あとで あとになって"
+    },
+    {
+      "no": 942,
+      "word": "be worth ...ing",
+      "meaning_ja": "...する価値がある"
+    },
+    {
+      "no": 943,
+      "word": "take place",
+      "meaning_ja": "起こる 生じる"
+    },
+    {
+      "no": 944,
+      "word": "in person",
+      "meaning_ja": "直接 自分で"
+    },
+    {
+      "no": 945,
+      "word": "substitute A for B",
+      "meaning_ja": "Bの代わりにAを使う"
+    },
+    {
+      "no": 946,
+      "word": "as good as ～",
+      "meaning_ja": "ほとんど～も同然"
+    },
+    {
+      "no": 947,
+      "word": "get on one's nerves",
+      "meaning_ja": "～のかん〔神経〕に障る"
+    },
+    {
+      "no": 948,
+      "word": "make oneself understood",
+      "meaning_ja": "自身（の考え）を理解してもらう"
+    },
+    {
+      "no": 949,
+      "word": "have trouble (in) ...ing",
+      "meaning_ja": "～するのに苦労する"
+    },
+    {
+      "no": 950,
+      "word": "take advantage of ～",
+      "meaning_ja": "～を利用する"
+    },
+    {
+      "no": 951,
+      "word": "turn 〔hand 〕 in ～",
+      "meaning_ja": "～を提出する"
+    },
+    {
+      "no": 952,
+      "word": "help ～ with ...",
+      "meaning_ja": "～の...を手伝う"
+    },
+    {
+      "no": 953,
+      "word": "in demand",
+      "meaning_ja": "需要のある"
+    },
+    {
+      "no": 954,
+      "word": "take on ～",
+      "meaning_ja": "～を引き受ける ～を帯びる"
+    },
+    {
+      "no": 955,
+      "word": "in place of ～",
+      "meaning_ja": "～の代わりに"
+    },
+    {
+      "no": 956,
+      "word": "in any case",
+      "meaning_ja": "どんな場合でも いずれにせよ"
+    },
+    {
+      "no": 957,
+      "word": "make the most of ～",
+      "meaning_ja": "～（有利な条件）を最大限に利用する"
+    },
+    {
+      "no": 958,
+      "word": "give ～ a try",
+      "meaning_ja": "～を試してみる 挑戦してみる"
+    },
+    {
+      "no": 959,
+      "word": "比較級 and 比較級",
+      "meaning_ja": "ますます～"
+    },
+    {
+      "no": 960,
+      "word": "judging from 〔by〕 ～",
+      "meaning_ja": "～から判断すると"
+    },
+    {
+      "no": 961,
+      "word": "go back to ～",
+      "meaning_ja": "～へ戻る ～にさかのぼる"
+    },
+    {
+      "no": 962,
+      "word": "bring about ～",
+      "meaning_ja": "～をもたらす ～を引き起こす"
+    },
+    {
+      "no": 963,
+      "word": "be made of ～",
+      "meaning_ja": "～（材料）でできている"
+    },
+    {
+      "no": 964,
+      "word": "dispose of ～",
+      "meaning_ja": "～を処理する"
+    },
+    {
+      "no": 965,
+      "word": "give away ～",
+      "meaning_ja": "～を（ただで）やる ～（秘密など）をばらす"
+    },
+    {
+      "no": 966,
+      "word": "for free",
+      "meaning_ja": "無料で ただで"
+    },
+    {
+      "no": 967,
+      "word": "in advance",
+      "meaning_ja": "前もって"
+    },
+    {
+      "no": 968,
+      "word": "sympathize with ～",
+      "meaning_ja": "～に同情する"
+    },
+    {
+      "no": 969,
+      "word": "～, which ...",
+      "meaning_ja": "～そしてそれは...（関係代名詞の非制限用法）"
+    },
+    {
+      "no": 970,
+      "word": "used to do",
+      "meaning_ja": "いつも...したものだ 以前は...だった"
+    },
+    {
+      "no": 971,
+      "word": "as ～ as ever",
+      "meaning_ja": "相変わらず～"
+    },
+    {
+      "no": 972,
+      "word": "not ...ing",
+      "meaning_ja": "...しない〔しなかった〕ので（完了動名詞の否定）"
+    },
+    {
+      "no": 973,
+      "word": "hold A by the B",
+      "meaning_ja": "AのBをつかむ"
+    },
+    {
+      "no": 974,
+      "word": "may have＋過去分詞",
+      "meaning_ja": "...したかもしれない"
+    },
+    {
+      "no": 975,
+      "word": "count for ～",
+      "meaning_ja": "～の価値がある ～ほどの重要性を持つ"
+    },
+    {
+      "no": 976,
+      "word": "no more than ～",
+      "meaning_ja": "（数・量などが）たった～ ほんの～"
+    },
+    {
+      "no": 977,
+      "word": "in haste",
+      "meaning_ja": "急いで"
+    },
+    {
+      "no": 978,
+      "word": "at the cost 〔price〕 of ～",
+      "meaning_ja": "～を犠牲にして"
+    },
+    {
+      "no": 979,
+      "word": "care about ～",
+      "meaning_ja": "～に関心がある ～を気にかける"
+    },
+    {
+      "no": 980,
+      "word": "specialize in ～",
+      "meaning_ja": "～を専門に扱う ～を専攻する"
+    },
+    {
+      "no": 981,
+      "word": "make a choice",
+      "meaning_ja": "選択する"
+    },
+    {
+      "no": 982,
+      "word": "(un)suitable for ～",
+      "meaning_ja": "～に適した（適さない）"
+    },
+    {
+      "no": 983,
+      "word": "go on to do",
+      "meaning_ja": "次に...する 続けて...する"
+    },
+    {
+      "no": 984,
+      "word": "on the spot",
+      "meaning_ja": "その場で 即座に"
+    },
+    {
+      "no": 985,
+      "word": "with care",
+      "meaning_ja": "注意して 気をつけて"
+    },
+    {
+      "no": 986,
+      "word": "will have＋過去分詞",
+      "meaning_ja": "...してしまっているだろう（未来完了形）"
+    },
+    {
+      "no": 987,
+      "word": "it seems that ...",
+      "meaning_ja": "...のように見える〔思える〕"
+    },
+    {
+      "no": 988,
+      "word": "it is ～ for O to do",
+      "meaning_ja": "Oが...するのは～"
+    },
+    {
+      "no": 989,
+      "word": "in order that S may 〔can / will〕 ...",
+      "meaning_ja": "...するために"
+    },
+    {
+      "no": 990,
+      "word": "for the sake of ～",
+      "meaning_ja": "～のために"
+    },
+    {
+      "no": 991,
+      "word": "in pursuit of ～",
+      "meaning_ja": "～を探し求めて ～を得ようとして"
+    },
+    {
+      "no": 992,
+      "word": "in store for ～",
+      "meaning_ja": "～を待ち受けて ～に備えて"
+    },
+    {
+      "no": 993,
+      "word": "know ～ by heart",
+      "meaning_ja": "～をそらで覚えている ～を暗記している"
+    },
+    {
+      "no": 994,
+      "word": "inquire into ～",
+      "meaning_ja": "～を調べる"
+    },
+    {
+      "no": 995,
+      "word": "major in ～",
+      "meaning_ja": "～を専攻する"
+    },
+    {
+      "no": 996,
+      "word": "enter into 〔on〕 ～",
+      "meaning_ja": "～（新しい仕事など）を始める ～に取り掛かる"
+    },
+    {
+      "no": 997,
+      "word": "be ready to do",
+      "meaning_ja": "...する用意ができている ...する覚悟がある"
+    },
+    {
+      "no": 998,
+      "word": "keep pace with ～",
+      "meaning_ja": "～に遅れをとらないようにする ～についていく"
+    },
+    {
+      "no": 999,
+      "word": "fall behind （～）",
+      "meaning_ja": "（～に）後れをとる"
+    },
+    {
+      "no": 1000,
+      "word": "a handful of ～",
+      "meaning_ja": "ひと握りの～ 少数の～"
+    },
+    {
+      "no": 1001,
+      "word": "cope with ～",
+      "meaning_ja": "～に対処する"
+    },
+    {
+      "no": 1002,
+      "word": "by no means",
+      "meaning_ja": "決して～ない"
+    },
+    {
+      "no": 1003,
+      "word": "as a matter of fact",
+      "meaning_ja": "実際のところ"
+    },
+    {
+      "no": 1004,
+      "word": "on the rise",
+      "meaning_ja": "上昇中で 増加中で"
+    },
+    {
+      "no": 1005,
+      "word": "supply A with B",
+      "meaning_ja": "AにBを供給する"
+    },
+    {
+      "no": 1006,
+      "word": "take ～ into account 〔consideration〕",
+      "meaning_ja": "～を考慮に入れる"
+    },
+    {
+      "no": 1007,
+      "word": "be lacking 〔wanting〕 in ～",
+      "meaning_ja": "～が〔に〕欠けている"
+    },
+    {
+      "no": 1008,
+      "word": "rob A of B",
+      "meaning_ja": "AからBを強奪する"
+    },
+    {
+      "no": 1009,
+      "word": "be unwilling to do",
+      "meaning_ja": "...することに気が進まない ...したがらない"
+    },
+    {
+      "no": 1010,
+      "word": "share A with B",
+      "meaning_ja": "AをBと共有する 分かち合う"
+    },
+    {
+      "no": 1011,
+      "word": "be consistent with ～",
+      "meaning_ja": "～と一致する"
+    },
+    {
+      "no": 1012,
+      "word": "turn a deaf ear to ～",
+      "meaning_ja": "～に耳を貸さない"
+    },
+    {
+      "no": 1013,
+      "word": "to make matters worse",
+      "meaning_ja": "さらに悪いことには"
+    },
+    {
+      "no": 1014,
+      "word": "manage to do",
+      "meaning_ja": "何とか〔どうにか〕...する"
+    },
+    {
+      "no": 1015,
+      "word": "as of ～",
+      "meaning_ja": "～の時点で ～現在で"
+    },
+    {
+      "no": 1016,
+      "word": "make up ～",
+      "meaning_ja": "～を構成する ～（割合）を占める ～をでっち上げる"
+    },
+    {
+      "no": 1017,
+      "word": "on the increase",
+      "meaning_ja": "増加して"
+    },
+    {
+      "no": 1018,
+      "word": "be bound to do",
+      "meaning_ja": "必ず...する ...する責任がある"
+    },
+    {
+      "no": 1019,
+      "word": "on occasion(s)",
+      "meaning_ja": "時々"
+    },
+    {
+      "no": 1020,
+      "word": "for fear of ～",
+      "meaning_ja": "～を恐れて ～のないように"
+    },
+    {
+      "no": 1021,
+      "word": "in danger of ～",
+      "meaning_ja": "～の危険にさらされて ～の恐れがあって"
+    },
+    {
+      "no": 1022,
+      "word": "have an impact〔 effect；influence〕 on ～",
+      "meaning_ja": "～に影響を及ぼす"
+    },
+    {
+      "no": 1023,
+      "word": "get lost",
+      "meaning_ja": "消える （道に）迷う 途方に暮れる"
+    },
+    {
+      "no": 1024,
+      "word": "be proud of ～",
+      "meaning_ja": "～を誇りにする"
+    },
+    {
+      "no": 1025,
+      "word": "That 〔This〕 is why ...",
+      "meaning_ja": "そういう〔こういう〕わけで..."
+    },
+    {
+      "no": 1026,
+      "word": "not to mention ～",
+      "meaning_ja": "～は言うまでもなく"
+    },
+    {
+      "no": 1027,
+      "word": "～ enough to do",
+      "meaning_ja": "...するのに十分～ ...できるくらい～"
+    },
+    {
+      "no": 1028,
+      "word": "at the moment",
+      "meaning_ja": "現在 今のところ"
+    },
+    {
+      "no": 1029,
+      "word": "as yet",
+      "meaning_ja": "今のところ 現時点では"
+    },
+    {
+      "no": 1030,
+      "word": "run over ～",
+      "meaning_ja": "～（可能性）を考えてみる （車などが）～をひく"
+    },
+    {
+      "no": 1031,
+      "word": "be convinced that ... 〔of ～〕",
+      "meaning_ja": "...であると〔～を〕確信している"
+    },
+    {
+      "no": 1032,
+      "word": "be equal to ～",
+      "meaning_ja": "～に等しい ～をこなすことができる"
+    },
+    {
+      "no": 1033,
+      "word": "be forced to do",
+      "meaning_ja": "...することを強いられる"
+    },
+    {
+      "no": 1034,
+      "word": "add to ～",
+      "meaning_ja": "～を増やす"
+    },
+    {
+      "no": 1035,
+      "word": "it turns out that ...",
+      "meaning_ja": "...だということが判明する"
+    },
+    {
+      "no": 1036,
+      "word": "keep track of ～",
+      "meaning_ja": "～の動向・経緯を追う ～の記録をつける"
+    },
+    {
+      "no": 1037,
+      "word": "find out (about) ～",
+      "meaning_ja": "～についてわかる ～に関して真相を知る"
+    },
+    {
+      "no": 1038,
+      "word": "call up ～",
+      "meaning_ja": "～に電話をかける"
+    },
+    {
+      "no": 1039,
+      "word": "what＋名詞 ...",
+      "meaning_ja": "...するすべての～"
+    },
+    {
+      "no": 1040,
+      "word": "more than＋数量",
+      "meaning_ja": "～より多い"
+    },
+    {
+      "no": 1041,
+      "word": "be in love with ～",
+      "meaning_ja": "～に恋している"
+    },
+    {
+      "no": 1042,
+      "word": "so far",
+      "meaning_ja": "今（まで）のところ"
+    },
+    {
+      "no": 1043,
+      "word": "for oneself",
+      "meaning_ja": "独力で"
+    },
+    {
+      "no": 1044,
+      "word": "live up to ～",
+      "meaning_ja": "～（期待など）に添う"
+    },
+    {
+      "no": 1045,
+      "word": "put off ～",
+      "meaning_ja": "～を嫌にさせる ～を延期する"
+    },
+    {
+      "no": 1046,
+      "word": "at stake",
+      "meaning_ja": "危機に瀕して"
+    },
+    {
+      "no": 1047,
+      "word": "go about ～",
+      "meaning_ja": "～（仕事・問題など）に取り組む"
+    },
+    {
+      "no": 1048,
+      "word": "(as) compared to 〔with〕 ～",
+      "meaning_ja": "～と比べると"
+    },
+    {
+      "no": 1049,
+      "word": "think much of ～",
+      "meaning_ja": "～を高く評価する ～を重んじる"
+    },
+    {
+      "no": 1050,
+      "word": "tell A apart (from B)",
+      "meaning_ja": "（Bと）Aを区別する"
+    },
+    {
+      "no": 1051,
+      "word": "set 〔put；lay〕 aside ～",
+      "meaning_ja": "～をを無視する ～を取っておく"
+    },
+    {
+      "no": 1052,
+      "word": "needless to say",
+      "meaning_ja": "言うまでもなく"
+    },
+    {
+      "no": 1053,
+      "word": "when 〔while〕 ...",
+      "meaning_ja": "...時〔間〕（副詞節におけるS＋beの省略）"
+    },
+    {
+      "no": 1054,
+      "word": "it is not too much to say (that) ...",
+      "meaning_ja": "...と言っても過言ではない"
+    },
+    {
+      "no": 1055,
+      "word": "might as well ～ as ...",
+      "meaning_ja": "...するくらいなら～する方がましだ"
+    },
+    {
+      "no": 1056,
+      "word": "fall in love with ～",
+      "meaning_ja": "～に恋をする"
+    },
+    {
+      "no": 1057,
+      "word": "cheer up ～",
+      "meaning_ja": "～を元気づける ～を励ます"
+    },
+    {
+      "no": 1058,
+      "word": "go through ～",
+      "meaning_ja": "～を経験する ～を通過する"
+    },
+    {
+      "no": 1059,
+      "word": "interact with ～",
+      "meaning_ja": "～と交流〔対話〕する ～（物質などが）と相互作用する"
+    },
+    {
+      "no": 1060,
+      "word": "in brief",
+      "meaning_ja": "要するに"
+    },
+    {
+      "no": 1061,
+      "word": "furnish A with B",
+      "meaning_ja": "AにB（必要な物）を与える 供給する"
+    },
+    {
+      "no": 1062,
+      "word": "provide for 〔against〕 ～",
+      "meaning_ja": "～に与える ～に備える"
+    },
+    {
+      "no": 1063,
+      "word": "be afraid of ～",
+      "meaning_ja": "～を恐れている"
+    },
+    {
+      "no": 1064,
+      "word": "by means of ～",
+      "meaning_ja": "～（の手段）によって"
+    },
+    {
+      "no": 1065,
+      "word": "give (人) a hand",
+      "meaning_ja": "～(人)に手を貸す ～(人)の手助けをする"
+    },
+    {
+      "no": 1066,
+      "word": "stand up",
+      "meaning_ja": "立ち上がる 立っている"
+    },
+    {
+      "no": 1067,
+      "word": "ill at ease",
+      "meaning_ja": "居心地が悪い 落ち着かない"
+    },
+    {
+      "no": 1068,
+      "word": "in any event",
+      "meaning_ja": "いずれにせよ とにかく"
+    },
+    {
+      "no": 1069,
+      "word": "in ...ing",
+      "meaning_ja": "...する時に"
+    },
+    {
+      "no": 1070,
+      "word": "so ～ that ...",
+      "meaning_ja": "大変～なので... ...であるほど～"
+    },
+    {
+      "no": 1071,
+      "word": "count on 〔upon〕 ～",
+      "meaning_ja": "～を当てにする ～に（当然のように）頼る"
+    },
+    {
+      "no": 1072,
+      "word": "dawn on ～",
+      "meaning_ja": "～にとって次第にわかるようになる"
+    },
+    {
+      "no": 1073,
+      "word": "beat about 〔around〕 the bush",
+      "meaning_ja": "遠回しに言う"
+    },
+    {
+      "no": 1074,
+      "word": "make it",
+      "meaning_ja": "うまくいく 間に合う"
+    },
+    {
+      "no": 1075,
+      "word": "contrary to ～",
+      "meaning_ja": "～に反して"
+    },
+    {
+      "no": 1076,
+      "word": "independent of ～",
+      "meaning_ja": "～に頼らない ～から独立した"
+    },
+    {
+      "no": 1077,
+      "word": "at once",
+      "meaning_ja": "すぐに"
+    },
+    {
+      "no": 1078,
+      "word": "compensate for ～",
+      "meaning_ja": "～を埋め合わせる ～（損失など）を補償する"
+    },
+    {
+      "no": 1079,
+      "word": "appeal to A for B..",
+      "meaning_ja": "BのためにAに訴える"
+    },
+    {
+      "no": 1080,
+      "word": "much 〔still〕 less ～",
+      "meaning_ja": "（否定文に続いて）まして～ない"
+    },
+    {
+      "no": 1081,
+      "word": "out of order",
+      "meaning_ja": "故障して 順序がくるって"
+    },
+    {
+      "no": 1082,
+      "word": "stand by ～",
+      "meaning_ja": "～の味方をする"
+    },
+    {
+      "no": 1083,
+      "word": "be suited to ～",
+      "meaning_ja": "～に適した"
+    },
+    {
+      "no": 1084,
+      "word": "on ～",
+      "meaning_ja": "～に（特定の日の朝・晩などに用いる）"
+    }
+  ]
+}

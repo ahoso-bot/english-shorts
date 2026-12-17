@@ -1,0 +1,436 @@
+[
+  {
+    "sentence": "He gave a vivid account of what had happened during the journey.",
+    "level": "standard",
+    "question_format": "idiom_trap",
+    "hook_variant": 0,
+    "display_chunks": [
+      ["He gave a vivid account", "yellow"],
+      ["of what had happened", "white"],
+      ["during the journey.", "cyan"]
+    ],
+    "natural_translation": "彼は旅の間に起きたことを生き生きと説明した。",
+    "literal_translation": "彼は旅の間に起きたことの生き生きとした説明を与えた。",
+    "translation_lines": [
+      ["彼は旅の間に起きたことを", "white"],
+      ["生き生きと「説明」した。", "yellow"]
+    ],
+    "translation_sub_text": "give an account of ~ ＝「〜を説明する」",
+    "answer_narration": "つなげると、彼は旅の間に起きたことを生き生きと説明した、となります。",
+    "grammar_summary": "名詞の account は「口座・アカウント」だけでなく、長文読解では「説明・報告・記事」の意味で頻出。give an account of ~ で「〜を説明する」。",
+    "core_phrase": "give an account of ~",
+    "core_meaning": "〜を説明する（口座ではない）",
+    "key_points": [
+      "account（名詞）：説明、報告、記事（口座や計算だけではない）",
+      "give a vivid account of ~ ＝「〜を生き生きと説明する」",
+      "take ~ into account（〜を考慮する）もセットで頻出"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / WORD TRAP",
+        "stamp": "口座じゃない！",
+        "focus_phrase": "a vivid account",
+        "main_lines": [
+          ["give a vivid account of ~", "white"],
+          ["✕ 生き生きとした口座", "strike"],
+          ["◎ 生き生きとした「説明・報告」", "yellow"]
+        ],
+        "sub_text": "長文での account は「説明・話」が超頻出",
+        "narration": "account は口座だけではありません。物語や論説では、説明や報告と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CORE MEANING",
+        "reveal_start_idx": 1,
+        "camera_motion": "zoom_in",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / IDIOM",
+        "stamp": "セットで暗記",
+        "focus_phrase": "what had happened",
+        "main_lines": [
+          ["give an account of ~ ＝ 〜を説明する", "yellow"],
+          ["take ~ into account ＝ 〜を考慮する", "cyan"]
+        ],
+        "sub_text": "had happened は「説明した」より前の過去完了",
+        "narration": "give an account of で説明する。過去完了の had happened にも注意です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "KEY USAGE",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["give an account of ~", "yellow"],
+      ["＝ 〜を説明する・報告する", "cyan"]
+    ],
+    "cta_narration": "account は説明・報告。いいねと保存で復習してね。"
+  },
+  {
+    "sentence": "She was beside herself with joy when she heard the news.",
+    "level": "standard",
+    "question_format": "idiom_trap",
+    "hook_variant": 1,
+    "display_chunks": [
+      ["She was beside herself", "yellow"],
+      ["with joy", "cyan"],
+      ["when she heard the news.", "white"]
+    ],
+    "natural_translation": "その知らせを聞いたとき、彼女は有頂天になって喜んだ。",
+    "literal_translation": "その知らせを聞いたとき、彼女は喜びで我を忘れていた。",
+    "translation_lines": [
+      ["その知らせを聞いたとき、", "white"],
+      ["彼女は喜びで「我を忘れていた」。", "yellow"]
+    ],
+    "translation_sub_text": "beside oneself ＝「我を忘れて・取り乱して」",
+    "answer_narration": "つなげると、その知らせを聞いたとき、彼女は喜びで我を忘れて有頂天になった、となります。",
+    "grammar_summary": "beside oneself は「自分の横に」と直訳すると意味が通じない重要イディオム。「自分自身の外にいる」イメージから「我を忘れて・取り乱して」を意味する。",
+    "core_phrase": "beside oneself with ~",
+    "core_meaning": "〜で我を忘れて（有頂天で）",
+    "key_points": [
+      "beside oneself ＝「我を忘れて、正気を失って」",
+      "with joy（喜びで）、with anger（怒りで）とセットで使う",
+      "「自分のそばにいる」と直訳しないこと"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / IDIOM TRAP",
+        "stamp": "直訳厳禁！",
+        "focus_phrase": "beside herself",
+        "main_lines": [
+          ["be beside oneself", "white"],
+          ["✕ 自分のそばにいる", "strike"],
+          ["◎ 「我を忘れている」", "yellow"]
+        ],
+        "sub_text": "自分の外に意識が飛び出しているイメージ",
+        "narration": "beside oneself を自分のそばと直訳はNG。正気を失うほど我を忘れるという意味です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CORE IMAGE",
+        "reveal_start_idx": 1,
+        "camera_motion": "zoom_in",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / COLLOCATION",
+        "stamp": "感情とセット",
+        "focus_phrase": "with joy",
+        "main_lines": [
+          ["beside oneself with joy ＝ 有頂天で", "yellow"],
+          ["beside oneself with anger ＝ 激怒して", "cyan"]
+        ],
+        "sub_text": "with＋感情名詞 で原因を表す",
+        "narration": "後ろに with joy が来れば有頂天、with anger なら激怒してとなります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "KEY PATTERN",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["beside oneself with ~", "yellow"],
+      ["＝ 〜で我を忘れて", "cyan"]
+    ],
+    "cta_narration": "beside oneself は我を忘れて。いいねと保存で覚えてね。"
+  },
+  {
+    "sentence": "By the time we arrived at the station, the train (   ) already left.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 0,
+    "choices": [
+      "1. has",
+      "2. had",
+      "3. was",
+      "4. would"
+    ],
+    "answer_label": "2. had",
+    "english_audio_override": "By the time we arrived at the station, the train ... already left.",
+    "display_chunks": [
+      ["By the time we arrived", "white"],
+      ["at the station,", "white"],
+      ["the train (   ) already left.", "yellow"]
+    ],
+    "natural_translation": "私たちが駅に着いたときには、電車はすでに出発してしまっていた。",
+    "literal_translation": "私たちが駅に到着した時までに、その電車はすでに出発していた。",
+    "translation_lines": [
+      ["正解：2. had", "yellow"],
+      ["駅に着いたときには、", "white"],
+      ["電車は「すでに出発していた」。", "cyan"]
+    ],
+    "translation_sub_text": "By the time＋過去形 → 主節は過去完了（had＋p.p.）",
+    "answer_focus_phrase": "arrived",
+    "answer_narration": "正解は2番の had。駅に着いたときには、電車はすでに出発していた、となります。",
+    "grammar_summary": "「私たちが到着した（arrived：過去）」よりも「電車が出発した」方がさらに前の出来事なので、大過去・過去完了の had left を使う定番の時制問題。",
+    "core_phrase": "By the time S V(過去), S had p.p.",
+    "core_meaning": "〜した時にはすでに…していた",
+    "key_points": [
+      "arrived（過去形）が時間の基準点",
+      "「到着」より前に「出発」が完了しているので過去完了 had left",
+      "1. has は現在完了のため過去時制の arrived と合わない"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / TENSE",
+        "stamp": "時制の基準",
+        "focus_phrase": "arrived",
+        "main_lines": [
+          ["arrived ＝ 過去形", "white"],
+          ["× 1. has（現在完了はNG）", "strike"],
+          ["出発は「到着よりさらに前」＝ 大過去", "yellow"]
+        ],
+        "sub_text": "過去の時点より前の完了には had＋過去分詞",
+        "narration": "基準が過去形の arrived。電車が出たのはそれより前なので、現在完了の has は不可です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "TENSE CHECK",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / FORM",
+        "stamp": "能動の完了",
+        "focus_phrase": "already left",
+        "main_lines": [
+          ["× 3. was left（残された＝受動態）", "strike"],
+          ["◎ 2. had already left（過去完了）", "yellow"]
+        ],
+        "sub_text": "by the time＋過去形 と過去完了は超頻出セット",
+        "narration": "was left だと受動態になるため不自然。過去完了の had を選びます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "ANSWER KEY",
+        "reveal_start_idx": 1,
+        "camera_motion": "zoom_in",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["By the time＋過去形", "yellow"],
+      ["→ 過去のさらに前は had＋p.p.", "cyan"]
+    ],
+    "cta_narration": "過去の基準より前なら had＋過去分詞。いいねと保存で復習してね。"
+  },
+  {
+    "sentence": "I am looking forward to (   ) you again at the conference next month.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 1,
+    "choices": [
+      "1. see",
+      "2. seeing",
+      "3. saw",
+      "4. seen"
+    ],
+    "answer_label": "2. seeing",
+    "english_audio_override": "I am looking forward to ... you again at the conference next month.",
+    "display_chunks": [
+      ["I am looking forward to", "yellow"],
+      ["(   ) you again", "white"],
+      ["at the conference next month.", "cyan"]
+    ],
+    "natural_translation": "来月の会議でまたお会いできるのを楽しみにしています。",
+    "literal_translation": "私は来月の会議で再びあなたに会うことを楽しみに待っている。",
+    "translation_lines": [
+      ["正解：2. seeing", "yellow"],
+      ["来月の会議でまたお会いするのを", "white"],
+      ["「楽しみにしています」。", "cyan"]
+    ],
+    "translation_sub_text": "look forward to ~ing（この to は前置詞）",
+    "answer_focus_phrase": "looking forward to",
+    "answer_narration": "正解は2番の seeing。来月の会議でまたお会いできるのを楽しみにしています、となります。",
+    "grammar_summary": "look forward to の to は不定詞ではなく「前置詞」。したがって後ろには動詞の原形ではなく、名詞または動名詞（-ing）を置く入試最頻出のひっかけ問題。",
+    "core_phrase": "look forward to ~ing",
+    "core_meaning": "〜するのを楽しみに待つ（前置詞の to）",
+    "key_points": [
+      "look forward to の to は「前置詞」",
+      "前置詞の後ろは名詞・動名詞（~ing）が必須 → 1. see は典型的な罠",
+      "be used to ~ing / object to ~ing も同じく前置詞の to"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / TRAP",
+        "stamp": "前置詞の to",
+        "focus_phrase": "forward to",
+        "main_lines": [
+          ["look forward to の to ＝ 前置詞", "yellow"],
+          ["× 1. see（原形は不定詞の罠）", "strike"],
+          ["◎ 2. seeing（動名詞）", "cyan"]
+        ],
+        "sub_text": "to の後ろに名詞を置けるなら前置詞",
+        "narration": "look forward to の to は前置詞。後ろには原形ではなく動名詞の seeing を置きます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PREPOSITION TO",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / GROUP",
+        "stamp": "仲間も暗記",
+        "focus_phrase": "looking forward to",
+        "main_lines": [
+          ["be used to ~ing ＝ 〜に慣れている", "white"],
+          ["object to ~ing ＝ 〜に反対する", "cyan"]
+        ],
+        "sub_text": "to＋~ing シリーズは共通テスト・私大の定番",
+        "narration": "be used to ~ing や object to ~ing も同じく前置詞の to です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SAME PATTERN",
+        "reveal_start_idx": 0,
+        "camera_motion": "zoom_in",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["look forward to＋~ing", "yellow"],
+      ["＝ 前置詞の to に動名詞！", "cyan"]
+    ],
+    "cta_narration": "前置詞の to だから seeing。引っかからなかった人はいいねと保存で復習してね。"
+  },
+  {
+    "sentence": "Please remind me to send the report before five o'clock.",
+    "level": "standard",
+    "question_format": "grammar_nuance",
+    "hook_variant": 0,
+    "display_chunks": [
+      ["Please remind me", "yellow"],
+      ["to send the report", "white"],
+      ["before five o'clock.", "cyan"]
+    ],
+    "natural_translation": "5時前にレポートを送るよう、私に思い出させて（リマインドして）ください。",
+    "literal_translation": "5時前にそのレポートを送ることを私に思い出させてください。",
+    "translation_lines": [
+      ["5時前にレポートを送るよう", "white"],
+      ["「私に思い出させて」ください。", "yellow"]
+    ],
+    "translation_sub_text": "remind 人 to do ＝「人に〜するよう思い出させる」",
+    "answer_narration": "つなげると、5時前にレポートを送るよう、私に思い出させてください、となります。",
+    "grammar_summary": "remember（自分で思い出す）と remind（他人に思い出させる）の語法の違い。remind A to do で「Aに〜することを思い出させる」、remind A of B で「AにBを思い出させる」。",
+    "core_phrase": "remind 人 to do",
+    "core_meaning": "人に〜するよう思い出させる",
+    "key_points": [
+      "remember ＝ 自分で思い出す／覚えている",
+      "remind ＝ 人に思い出させる（目的語に「人」をとる）",
+      "remind 人 to do（これからすること）／ remind 人 of 名詞"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / VERB",
+        "stamp": "他動詞の罠",
+        "focus_phrase": "remind me",
+        "main_lines": [
+          ["remember ＝ 自分で思い出す", "white"],
+          ["remind 人 ＝ 人に思い出させる", "yellow"],
+          ["✕ remember me to send", "strike"]
+        ],
+        "sub_text": "「人に」思い出すよう促すのは必ず remind",
+        "narration": "remember は自分で思い出す。誰かに思い出させる時は remind 人 を使います。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CORE DIFFERENCE",
+        "reveal_start_idx": 1,
+        "camera_motion": "zoom_in",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PATTERN",
+        "stamp": "2つの形",
+        "focus_phrase": "to send",
+        "main_lines": [
+          ["remind 人 to do ＝ 〜するよう伝える", "yellow"],
+          ["remind 人 of 名詞 ＝ 〜を連想させる", "cyan"]
+        ],
+        "sub_text": "ビジネス・TOEIC・入試すべてで頻出",
+        "narration": "未来の動作なら to do、過去の記憶や連想なら of 名詞 と使い分けます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "KEY USAGE",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["remind 人 to do", "yellow"],
+      ["＝ 人に〜するよう思い出させる", "cyan"]
+    ],
+    "cta_narration": "remember ではなく remind 人 to do。いいねと保存で復習してね。"
+  },
+  {
+    "sentence": "She suggested that we start early to avoid the traffic jam.",
+    "level": "standard",
+    "question_format": "grammar_nuance",
+    "hook_variant": 1,
+    "display_chunks": [
+      ["She suggested", "yellow"],
+      ["that we start early", "white"],
+      ["to avoid the traffic jam.", "cyan"]
+    ],
+    "natural_translation": "彼女は渋滞を避けるために早く出発しようと提案した。",
+    "literal_translation": "彼女は渋滞を避けるために私たちが早く出発すべきだと提案した。",
+    "translation_lines": [
+      ["渋滞を避けるため", "white"],
+      ["「早く出発しよう」と彼女は提案した。", "yellow"]
+    ],
+    "translation_sub_text": "suggest that S (should) 原形 ／ suggest 人 to do は不可",
+    "answer_narration": "つなげると、彼女は渋滞を避けるために早く出発しようと提案した、となります。",
+    "grammar_summary": "suggest は「人 to do」の形をとれない（advise や tell との最大の違い）。提案を表す that 節では (should)＋動詞の原形 を使うため、過去形 suggested でも start は原形のまま。",
+    "core_phrase": "suggest that S (should) 原形",
+    "core_meaning": "〜するよう提案する（人 to do 不可）",
+    "key_points": [
+      "✕ suggest us to start（suggest 人 to do は文法的に不可）",
+      "◎ suggest that S (should) 動詞の原形",
+      "主節が過去形 suggested でも that 節内の動詞は原形 start"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / USAGE",
+        "stamp": "語法最頻出",
+        "focus_phrase": "suggested that",
+        "main_lines": [
+          ["✕ suggest us to start", "strike"],
+          ["◎ suggest that S (should) 原形", "yellow"],
+          ["suggest は「人 to do」をとれない！", "cyan"]
+        ],
+        "sub_text": "advise 人 to do と混同しやすい超頻出ポイント",
+        "narration": "suggest は人 to do の形をとれません。必ず that 節か動名詞を使います。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR RULE",
+        "reveal_start_idx": 1,
+        "camera_motion": "zoom_in",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / FORM",
+        "stamp": "なぜ原形？",
+        "focus_phrase": "we start",
+        "main_lines": [
+          ["suggested（過去）なのに start（原形）", "yellow"],
+          ["should が省略されているから！", "cyan"]
+        ],
+        "sub_text": "主語が he/she でも starts にならない",
+        "narration": "should が省略されているため、主節が過去でも start は原形のままです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SHOULD OMISSION",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["suggest that S (should) 原形", "yellow"],
+      ["＝ 人 to do は絶対に不可！", "cyan"]
+    ],
+    "cta_narration": "suggest 人 to do はNG、that＋原形。いいねと保存で覚えてね。"
+  }
+]

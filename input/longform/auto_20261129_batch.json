@@ -1,0 +1,877 @@
+[
+  {
+    "mode": "lecture",
+    "title": "「Not when he was a student. Practically never then.」否定省略文×Practicallyの難関和訳を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜短いのに訳せない否定省略文と否定語直前の Practically を解剖",
+    "level": "expert",
+    "thumbnail_headline": "短いのに9割が訳せない！",
+    "thumbnail_sub": "否定省略文 Not when ~ × 否定語直前の Practically",
+    "thumbnail_sample_en": "Not when he was a student. Practically never then.",
+    "intro_narration": "今回は、東大・京大レベルの難関和訳に挑戦します。一見すると中学レベルの短い単語ばかりですが、2文目と3文目に隠れた省略と Practically の意味を見抜けるか、まずは制限時間5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "短い3文に隠れた否定の省略を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、3つの文のつながりと日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 難関構文",
+            "sentence": "Kenji goes to work exhausted. Not when he was a student. Practically never then.",
+            "english_audio": "Kenji goes to work exhausted. Not when he was a student. Practically never then.",
+            "sub_text": "（注）exhausted：疲れ果てて ／ practically：ほとんど（否定語の前で）",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "Kenji goes to work exhausted. Not when he was a student. Practically never then.",
+            "sub_text": "5秒で3文の省略を補って訳してみよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら即減点！よくある誤訳の罠",
+            "left_title": "NG 減点される誤訳",
+            "left_lines": [
+              "① 彼が学生だったときではない",
+              "（Not when ~ に直前の述語を補えず不自然な直訳）",
+              "② そのとき実用的に決してない",
+              "（practically を「実用的に」と誤訳）"
+            ],
+            "right_title": "CHECK 見るべき3つの急所",
+            "right_lines": [
+              "① goes to work exhausted ＝ 擬似補語（疲れ果てた状態で）",
+              "② Not when he was a student ＝ He did not (go ... exhausted) when ~",
+              "③ Practically never then ＝「当時はほとんど一度も〜なかった」"
+            ],
+            "narration": "いかがでしたか？Not when ~ を「学生のときではない」とぶつ切りにしたり、practically を「実用的に」と訳したりした方は要注意です。ここから省略の復元とニュアンスをスッキリ解剖していきましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "前半を解剖：擬似補語 exhausted と否定省略文",
+        "chapter_subtitle": "Not when he was a student. に省略された中身",
+        "chapter_narration": "第2章、1文目の擬似補語と、2文目の否定省略文を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "擬似補語 exhausted と Not when ~ の省略復元",
+            "bullets": [
+              "goes to work exhausted ＝「疲れ果てた状態で出勤する」（主語の状態を表す過去分詞）",
+              "Not when he was a student. ＝ (He did) not (do so / feel exhausted) when he was a student.",
+              "直前の肯定文の内容を受け、「〜のときはそうではなかった」と過去時制で補う"
+            ],
+            "callout": "Not + 副詞節 ＝「〜のときはそうではなかった（前文の述語を否定で復元）」",
+            "narration": "1文目の exhausted は主語 Kenji の状態を表す擬似補語で、「疲れ果てた状態で出勤する」となります。続く Not when he was a student は、直前の内容を受けて「しかし学生時代はそうではなかった」という否定の省略文です。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "1〜2文目の自然な和訳：現在と学生時代の対比",
+            "sentence": "Kenji goes to work exhausted. Not when he was a student.",
+            "english_audio": "Kenji goes to work exhausted. Not when he was a student.",
+            "translation": "ケンジは疲れ果てた状態で出勤する。だが、学生時代はそうではなかった。",
+            "focus_phrase": "Not when he was a student.",
+            "core_phrase": "Not when ~",
+            "core_meaning": "〜のときはそうではなかった（否定省略文）",
+            "note": "goes（現在）と was（過去）の時制の対比を意識して「だが〜」とつなぐと自然。",
+            "narration": "現在と過去の対比を活かして整えると、「ケンジは疲れ果てた状態で出勤する。だが、学生時代はそうではなかった」とすっきりつながります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "後半を解剖：否定語直前の Practically never then.",
+        "chapter_subtitle": "practically ＝ almost と強調の言い直し",
+        "chapter_narration": "第3章、最後の1文 Practically never then. を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "否定語・all・every の前の practically ＝ almost",
+            "bullets": [
+              "practically ＝ 否定語（never / no / nothing）の前では「ほとんど（＝almost）」",
+              "Practically never then. ＝ (He was) practically never (exhausted) then.",
+              "then ＝「その当時（＝学生時代）」を指し、2文目をさらに強めて言い直している"
+            ],
+            "callout": "practically never ＝「ほとんど一度も〜なかった」（実質的にゼロ）",
+            "narration": "practically は「実用的に」ではなく、never や no などの直前では almost と同じ「ほとんど」を意味します。then は学生時代を指し、「当時はほとんど一度もそんなことはなかった」と2文目をダメ押しで強調しています。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "3文目の自然な和訳：学生時代を強調するダメ押し",
+            "sentence": "Practically never then.",
+            "english_audio": "Practically never then.",
+            "translation": "当時はほとんど一度もそんなことはなかったのだ。",
+            "focus_phrase": "Practically never then.",
+            "core_phrase": "practically never",
+            "core_meaning": "ほとんど決して〜ない（＝almost never）",
+            "note": "短文の連続は、口語的・心理的なテンポで「今は疲れているが昔は違った」という対比を際立たせる。",
+            "narration": "省略を補って訳すと、「当時はほとんど一度もそんなことはなかったのだ」となり、現在の疲労感とのコントラストがくっきり浮かび上がります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "対比構造の整理と満点レベルの模範和訳",
+        "chapter_subtitle": "「現在（出勤）」と「過去（学生時代）」のコントラスト",
+        "chapter_narration": "第4章、文全体の構造を整理して、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "comparison",
+            "badge": "STRUCTURE",
+            "title": "3文で作る「今」と「学生時代」の鮮明な対比",
+            "left_title": "現在（goes to work）",
+            "left_lines": [
+              "Kenji goes to work exhausted.",
+              "社会人となった今は",
+              "疲れ果てた状態で毎日出勤している"
+            ],
+            "right_title": "過去（when he was a student / then）",
+            "right_lines": [
+              "Not when he was a student.",
+              "Practically never then.",
+              "学生時代はそうではなく、ほとんど一度もなかった"
+            ],
+            "narration": "短い3文ですが、社会人になって疲れ果てている現在と、ほとんど疲れ知らずだった学生時代を、省略によってテンポよく対比させた洗練された英文です。"
+          },
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "Kenji goes to work exhausted. Not when he was a student. Practically never then.",
+            "translation": "ケンジは疲れ果てた状態で出勤する。だが、学生時代はそうではなかった。当時はほとんど一度もそんなことはなかったのだ。",
+            "core_phrase": "擬似補語 ＋ 否定省略文 Not when ~ ＋ practically never",
+            "core_meaning": "省略された述語を「そうではなかった」と補い、practically＝ほとんど を押さえる",
+            "sub_text": "単語が簡単な文ほど「省略の復元」と「副詞の多義」で差がつく",
+            "narration": "以上を踏まえた模範和訳です。ケンジは疲れ果てた状態で出勤する。だが、学生時代はそうではなかった。当時はほとんど一度もそんなことはなかったのだ。省略を的確に補えれば満点レベルです。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "goes to work exhausted",
+        "meaning": "擬似補語「疲れ果てた状態で出勤する」"
+      },
+      {
+        "label": "02",
+        "phrase": "Not when he was a student.",
+        "meaning": "否定省略文「（だが）学生時代はそうではなかった」"
+      },
+      {
+        "label": "03",
+        "phrase": "Practically never then.",
+        "meaning": "否定語直前の practically＝almost「当時はほとんど一度もなかった」"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。短い英文に隠れた否定の省略と practically の意味は見抜けましたか？また別の難関構文もどんどん解説していくので、高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「can't be overestimated ... have never been brighter」二重の強調・最上級構文を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜誤訳しやすい can't be overestimated と完了×比較級の最上級表現",
+    "level": "expert",
+    "thumbnail_headline": "「過大評価できない」は誤訳！",
+    "thumbnail_sub": "can't be overestimated × have never been 比較級",
+    "thumbnail_sample_en": "benefits ... can't be overestimated, and prospects have never been brighter.",
+    "intro_narration": "今回は、東大・京大レベルの難関構文に挑戦します。受験生が逆の意味に取りがちな can't be overestimated と、後半の have never been brighter を正しく処理できるか、まずは制限時間5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "2つの否定×強調表現を一読で見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の構文と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 難関構文",
+            "sentence": "In this region, the benefits brought by the opening of the high-speed railway can't be overestimated, and prospects have never been brighter.",
+            "english_audio": "In this region, the benefits brought by the opening of the high-speed railway can't be overestimated, and prospects have never been brighter.",
+            "sub_text": "（注）overestimate：過大評価する ／ prospects：見通し・将来性",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "In this region, the benefits brought by the opening of the high-speed railway can't be overestimated, and prospects have never been brighter.",
+            "sub_text": "5秒で2つの否定表現の本当の意味を訳してみよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら即減点！よくある誤訳の罠",
+            "left_title": "NG 減点される誤訳",
+            "left_lines": [
+              "① 恩恵を過大評価してはいけない（大したことない）",
+              "（can't be overestimated を禁止・控えめと誤解）",
+              "② 将来の見通しは決して明るくなかった",
+              "（have never been 比較級 の最上級相当を見落とし）"
+            ],
+            "right_title": "CHECK 見るべき3つの急所",
+            "right_lines": [
+              "① the benefits brought by ... ＝ 過去分詞の後置修飾",
+              "② can't be overestimated ＝「どれほど高く評価してもしすぎることはない」",
+              "③ have never been brighter ＝「これほど明るかったことはかつてない（今が最高）」"
+            ],
+            "narration": "いかがでしたか？can't be overestimated を「過大評価してはいけない」と真逆の意味に取ったり、have never been brighter を「明るくなかった」と訳したりした方は要注意です。2つの構文を順番に解剖していきましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "前半を解剖：can't be overestimated の仕組み",
+        "chapter_subtitle": "cannot ... too much と同じ「どんなに〜してもしすぎない」",
+        "chapter_narration": "第2章、前半の主語のかたまりと can't be overestimated を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "can't be overestimated ＝ 過大評価しようとしてもできない",
+            "bullets": [
+              "overestimate ＝「過大評価する（実際以上に高く見積もる）」",
+              "can't be overestimated ＝「どれだけ高く評価しても評価しすぎることはない」",
+              "つまり「極めて大きい・計り知れない」という最大級の肯定強調"
+            ],
+            "callout": "can't be overstated / exaggerated / emphasized too much も同じ仲間",
+            "narration": "overestimate は「過大評価する」という意味なので、それができないとは「どれだけ高く評価しても、まだ過大評価にはならない」つまり「どれほど高く評価してもしすぎることはない」という最大級の称賛になります。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "前半の自然な和訳：高速鉄道開業の計り知れない恩恵",
+            "sentence": "In this region, the benefits brought by the opening of the high-speed railway can't be overestimated,",
+            "english_audio": "In this region, the benefits brought by the opening of the high-speed railway can't be overestimated.",
+            "translation": "この地域では、高速鉄道の開業がもたらした恩恵はどれほど高く評価してもしすぎることはなく、",
+            "focus_phrase": "can't be overestimated",
+            "core_phrase": "cannot be overestimated",
+            "core_meaning": "どれほど高く評価してもしすぎることはない",
+            "note": "brought by ~ は the benefits を後ろから修飾する過去分詞句。",
+            "narration": "過去分詞 brought by 以下を benefits にかけて整えると、「この地域では、高速鉄道の開業がもたらした恩恵はどれほど高く評価してもしすぎることはなく」となります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "後半を解剖：have never been brighter（否定＋比較級）",
+        "chapter_subtitle": "現在完了＋never＋比較級 ＝「今がこれまでで最も〜」",
+        "chapter_narration": "第3章、後半の and prospects have never been brighter を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "否定語 never ＋ 比較級 ＝ 最上級相当の強調",
+            "bullets": [
+              "prospects（複数形）＝「将来の見通し、前途、将来性」",
+              "have never been brighter (than now) ＝「（今より）明るかったことは一度もない」",
+              "否定語＋比較級で「これまでになく明るい・今が最も明るい」という最上級の意味"
+            ],
+            "callout": "I have never been happier.＝「今が人生で一番幸せだ」と同じ構造",
+            "narration": "have never been brighter の後ろには than now が隠れています。「今より明るかったことはかつて一度もない」つまり「将来の見通しはかつてないほど明るい」という最上級表現です。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：かつてないほど明るい将来性",
+            "sentence": "and prospects have never been brighter.",
+            "english_audio": "and prospects have never been brighter.",
+            "translation": "将来の見通しはかつてないほど明るい。",
+            "focus_phrase": "prospects have never been brighter",
+            "core_phrase": "have never been + 比較級",
+            "core_meaning": "かつてないほど〜だ（今が最も〜）",
+            "note": "「決して明るくなかった」ではなく、プラス方向の最大級の強調。",
+            "narration": "直訳の「これほど明るかったことは一度もない」をこなれた日本語にすると、「将来の見通しはかつてないほど明るい」と力強くまとまります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "全体構造の整理と満点レベルの模範和訳",
+        "chapter_subtitle": "否定の形をとった2つの「最大級の肯定」",
+        "chapter_narration": "第4章、文全体の構造を整理して、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "comparison",
+            "badge": "STRUCTURE",
+            "title": "否定語を使いながら「プラスを最大化」する2連コンボ",
+            "left_title": "前半：can't be overestimated",
+            "left_lines": [
+              "形は否定（can't）だが意味は最大級の肯定",
+              "高速鉄道の開業がもたらした恩恵は",
+              "どれほど高く評価してもしすぎることはない"
+            ],
+            "right_title": "後半：have never been brighter",
+            "right_lines": [
+              "形は否定（never）＋比較級だが最上級相当",
+              "この地域の将来の見通しは",
+              "これまでになく・かつてないほど明るい"
+            ],
+            "narration": "前半も後半も、can't や never という否定語を使いながら、実は「恩恵は計り知れない」「見通しは最高に明るい」というプラス評価を最大化する見事な並列構造になっています。"
+          },
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "In this region, the benefits brought by the opening of the high-speed railway can't be overestimated, and prospects have never been brighter.",
+            "translation": "この地域では、高速鉄道の開業がもたらした恩恵はどれほど高く評価してもしすぎることはなく、将来の見通しはかつてないほど明るい。",
+            "core_phrase": "can't be overestimated ＋ have never been brighter",
+            "core_meaning": "2つの「否定×最大級の肯定」を正確にプラス方向で訳し切る",
+            "sub_text": "逆方向に誤訳しやすい鉄板構文をセットで押さえれば得点源になる",
+            "narration": "以上を踏まえた模範和訳です。この地域では、高速鉄道の開業がもたらした恩恵はどれほど高く評価してもしすぎることはなく、将来の見通しはかつてないほど明るい。2つの強調構文を正しく訳せれば満点です。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "the benefits brought by ~",
+        "meaning": "過去分詞の後置修飾「〜によってもたらされた恩恵」"
+      },
+      {
+        "label": "02",
+        "phrase": "can't be overestimated",
+        "meaning": "「どれほど高く評価してもしすぎることはない」（最大級の肯定）"
+      },
+      {
+        "label": "03",
+        "phrase": "prospects have never been brighter",
+        "meaning": "否定＋比較級＝最上級「将来の見通しはかつてないほど明るい」"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。can't be overestimated と have never been brighter の2つの肯定強調は見抜けましたか？復習用に高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「Only in so far as ..., can you end by ~ing」長大なOnly倒置とend by -ingを完全解剖",
+    "subtitle": "5秒チャレンジ付き｜言い換え挿入を挟んだ Only 文頭倒置と前置詞＋関係代名詞を攻略",
+    "level": "expert",
+    "thumbnail_headline": "長いOnly倒置を見抜けるか？",
+    "thumbnail_sub": "Only in so far as ... , can you end by ~ing",
+    "thumbnail_sample_en": "Only in so far as you begin with a hypothesis ... can you end by confusing it with the truth.",
+    "intro_narration": "今回は、東大・京大レベルの難関構文に挑戦します。文頭の Only in so far as から主節の倒置 can you まで遠く離れた構造と、end by confusing の訳し方を見抜けるか、まずは制限時間5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "長大な副詞節の先頭移動による倒置を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の骨格と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 難関構文",
+            "sentence": "Only in so far as you begin with a hypothesis, that is, in so far as you treat it as something with which you are already comfortable, can you end by confusing it with the truth.",
+            "english_audio": "Only in so far as you begin with a hypothesis, that is, in so far as you treat it as something with which you are already comfortable, can you end by confusing it with the truth.",
+            "sub_text": "（注）in so far as ~：〜する限りにおいて ／ hypothesis：仮説 ／ confuse A with B：AをBと混同する",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "Only in so far as you begin with a hypothesis, that is, in so far as you treat it as something with which you are already comfortable, can you end by confusing it with the truth.",
+            "sub_text": "5秒で主節の倒置 can you の位置を見抜こう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら即減点！よくある誤訳の罠",
+            "left_title": "NG 減点される誤訳",
+            "left_lines": [
+              "① あなたはそれを真理と混同して終われるだろうか？",
+              "（can you を疑問文と誤認し、end by ~ing を直訳）",
+              "② that is 以下がどこにかかるか見失う",
+              "（in so far as の言い換え構造を捉え損ねる）"
+            ],
+            "right_title": "CHECK 見るべき3つの急所",
+            "right_lines": [
+              "① Only + 副詞節（in so far as ~）が文頭 → 主節が can you と倒置",
+              "② that is, in so far as ~ ＝ 直前の in so far as 節の言い換え",
+              "③ end by confusing A with B ＝「結局AをBと混同することになる」"
+            ],
+            "narration": "いかがでしたか？後半の can you を疑問文と勘違いしたり、end by confusing を「混同して終える」と不自然に訳したりした方は要注意です。ここから前半の言い換え構造と後半の倒置をスッキリ解剖していきましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "前半を解剖：Only in so far as ~ と that is の言い換え",
+        "chapter_subtitle": "前置詞＋関係代名詞 with which の処理",
+        "chapter_narration": "第2章、カンマで挟まれた長い Only 副詞節を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "in so far as ~ と that is による言い換え＋with which",
+            "bullets": [
+              "Only in so far as ~ ＝「〜する限りにおいてのみ」",
+              "that is, in so far as ~ ＝「すなわち、〜する限りにおいて」（前の節を具体化して言い換え）",
+              "something with which you are already comfortable ＝ be comfortable with ~「〜に慣れ親しんでいる・しっくりくる」"
+            ],
+            "callout": "treat A as B ＝「AをBとして扱う」（it ＝ a hypothesis）",
+            "narration": "in so far as は「〜する限りにおいて」という接続詞句です。that is を挟んで同じ in so far as で言い換えており、with which は be comfortable with から前置詞が前に出た形なので「すでに慣れ親しんでいるもの」と訳します。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "前半の自然な和訳：仮説を馴染みのあるものとして扱う限りにおいてのみ",
+            "sentence": "Only in so far as you begin with a hypothesis, that is, in so far as you treat it as something with which you are already comfortable,",
+            "english_audio": "Only in so far as you begin with a hypothesis, that is, in so far as you treat it as something with which you are already comfortable.",
+            "translation": "仮説から出発する限りにおいてのみ、すなわち、その仮説をすでに自分が慣れ親しんでいるものとして扱う限りにおいてのみ、",
+            "focus_phrase": "Only in so far as ... that is, in so far as",
+            "core_phrase": "in so far as ~",
+            "core_meaning": "〜する限りにおいて（that is＝すなわち）",
+            "note": "it は a hypothesis を指す。comfortable with ~＝〜に心地よさ・馴染みを感じている。",
+            "narration": "言い換えの対比を活かして訳すと、「仮説から出発する限りにおいてのみ、すなわち、その仮説をすでに自分が慣れ親しんでいるものとして扱う限りにおいてのみ」となります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "後半を解剖：倒置 can you と end by confusing A with B",
+        "chapter_subtitle": "Only 倒置の主節と「結局〜することになる」",
+        "chapter_narration": "第3章、主節の倒置 can you end by confusing it with the truth を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "Only 文頭倒置と end by ~ing の処理",
+            "bullets": [
+              "Only + 副詞節, can you end ... ＝ 文頭 Only に引かれた主節の倒置（疑問文ではない）",
+              "can ＝「〜しうる、〜することもありうる」（可能性の can）",
+              "end by ~ing ＝「結局〜することになる、最後には〜してしまう」（＝end up ~ing）"
+            ],
+            "callout": "confuse A with B ＝「AをBと混同する・取り違える」",
+            "narration": "文頭の Only in so far as のせいで、主節が you can end ではなく can you end と倒置しています。end by ~ing は end up ~ing と同じく「結局〜することになる」という意味なので、「結局それを真理と混同することになりうる」と訳します。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：仮説を真理と混同するに至る",
+            "sentence": "can you end by confusing it with the truth.",
+            "english_audio": "can you end by confusing it with the truth.",
+            "translation": "あなたは結局、その仮説を真理と混同することになりうるのである。",
+            "focus_phrase": "can you end by confusing it with the truth",
+            "core_phrase": "end by ~ing",
+            "core_meaning": "結局〜することになる（＝end up ~ing）",
+            "note": "「仮説を当たり前のものとして受け入れてしまったときに限って、真理と取り違える危険が生じる」という論理。",
+            "narration": "倒置の強調を込めて訳すと、「あなたは結局、その仮説を真理と混同することになりうるのである」とピタッと決まります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "全体構造の整理と満点レベルの模範和訳",
+        "chapter_subtitle": "「Only 副詞節（言い換え付き）」＋「倒置主節」の骨格",
+        "chapter_narration": "第4章、文全体の構造を整理して、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "comparison",
+            "badge": "STRUCTURE",
+            "title": "長文が一気に読める「Only 副詞節 → 倒置主節」の地図",
+            "left_title": "条件：Only in so far as ~",
+            "left_lines": [
+              "仮説から出発する限りにおいてのみ",
+              "（言い換え：that is, in so far as ~）",
+              "＝すでに慣れ親しんでいるものとして扱う限り"
+            ],
+            "right_title": "帰結：can you end by ~ing",
+            "right_lines": [
+              "疑問文ではなく Only による倒置",
+              "end by confusing it with the truth",
+              "＝結局それを真理と混同することになりうる"
+            ],
+            "narration": "文全体を見渡すと、that is による言い換えを挟んで条件を限定し、その限定条件のもとでのみ「仮説を真理と混同する」という帰結が起こりうる、という明快な論理構造になっています。"
+          },
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "Only in so far as you begin with a hypothesis, that is, in so far as you treat it as something with which you are already comfortable, can you end by confusing it with the truth.",
+            "translation": "仮説から出発する限りにおいてのみ、すなわち、その仮説をすでに自分が慣れ親しんでいるものとして扱う限りにおいてのみ、人は結局それを真理と混同することになりうるのである。",
+            "core_phrase": "Only in so far as ~ , can you ＋ end by ~ing",
+            "core_meaning": "長い言い換えを跨ぐ倒置と「結局〜することになる」を見抜く",
+            "sub_text": "一般の you は「人は」と訳すと評論調の洗練された答案になる",
+            "narration": "以上を踏まえた模範和訳です。仮説から出発する限りにおいてのみ、すなわち、その仮説をすでに自分が慣れ親しんでいるものとして扱う限りにおいてのみ、人は結局それを真理と混同することになりうるのである。倒置と end by ~ing を押さえれば満点です。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "Only in so far as ~ , can you ...",
+        "meaning": "Only＋副詞節の文頭移動に伴う主節の倒置「〜する限りにおいてのみ…しうる」"
+      },
+      {
+        "label": "02",
+        "phrase": "something with which you are already comfortable",
+        "meaning": "be comfortable with ~「すでに慣れ親しんでいるもの」"
+      },
+      {
+        "label": "03",
+        "phrase": "end by confusing A with B",
+        "meaning": "「結局AをBと混同することになる」（end by ~ing＝end up ~ing）"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。長い言い換えを挟んだ Only の倒置と end by ~ing は見抜けましたか？復習用に高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「That S, at once A and B, should V」主語That節×判断のshould×at onceを完全解剖",
+    "subtitle": "5秒チャレンジ付き｜at once を「すぐに」と訳すと即アウト！主語That節と感情・判断のshould",
+    "level": "expert",
+    "thumbnail_headline": "「at once」を「すぐに」と訳すな！",
+    "thumbnail_sub": "主語That節 × 判断のshould × at once A and B",
+    "thumbnail_sample_en": "That a leader, at once shrewd and idealistic, should adopt a policy of compromise",
+    "intro_narration": "今回は、東大・京大レベルの難関構文に挑戦します。文頭の That 節、挿入された at once A and B、そして should の意味をすべて正確に見抜けるか、まずは制限時間5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "主語 That 節・at once A and B・判断の should を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の構文と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 難関構文",
+            "sentence": "That a leader, at once shrewd and idealistic, should adopt a policy of compromise is quite understandable, even though we do not know why he does so.",
+            "english_audio": "That a leader, at once shrewd and idealistic, should adopt a policy of compromise is quite understandable, even though we do not know why he does so.",
+            "sub_text": "（注）shrewd：抜け目ない・鋭敏な ／ idealistic：理想主義的な ／ compromise：妥協",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "That a leader, at once shrewd and idealistic, should adopt a policy of compromise is quite understandable, even though we do not know why he does so.",
+            "sub_text": "5秒で主語 That 節の範囲と at once の意味を見抜こう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら即減点！よくある誤訳の罠",
+            "left_title": "NG 減点される誤訳",
+            "left_lines": [
+              "① すぐに抜け目なく理想主義的な指導者",
+              "（at once A and B を「すぐに」と誤訳）",
+              "② 妥協策を採用すべきだということは理解できる",
+              "（判断の should を義務「〜すべき」と誤訳）"
+            ],
+            "right_title": "CHECK 見るべき3つの急所",
+            "right_lines": [
+              "① That ... compromise ＝ 文全体の名詞節主語（S）＋ is（V）",
+              "② at once A and B ＝「Aであると同時にBである（AかつB）」",
+              "③ should adopt ＝ 感情・判断の should「〜する（ということ）は」"
+            ],
+            "narration": "いかがでしたか？at once を「すぐに」と訳したり、should を「採用すべきだ」と義務で訳したりした方は要注意です。ここから3つの急所を順番にスッキリ解剖していきましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "前半を解剖：主語 That 節・at once A and B・判断の should",
+        "chapter_subtitle": "長い主語のかたまりを正確に訳し切る",
+        "chapter_narration": "第2章、主語となっている That 節の中身を丁寧に分解します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "at once A and B と判断の should の見抜き方",
+            "bullets": [
+              "That ... compromise [S] + is [V] quite understandable [C] ＝ 名詞節主語",
+              "at once A and B ＝「Aであると同時にBである（＝both A and B）」※「すぐに」ではない",
+              "understandable（判断・評価の形容詞）と呼応する should ＝「〜するとは・〜するのは」"
+            ],
+            "callout": "It is understandable that S should V の That 節が文頭主語に出た形",
+            "narration": "at once A and B は「Aであると同時にBである」という頻出イディオムで、a leader を後ろから修飾しています。さらに understandable のような評価・判断を表す形容詞とセットの should は義務ではなく、「〜するというのは」と訳すのが鉄則です。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "前半の自然な和訳：抜け目なさと理想主義を兼ね備えた指導者",
+            "sentence": "That a leader, at once shrewd and idealistic, should adopt a policy of compromise is quite understandable,",
+            "english_audio": "That a leader, at once shrewd and idealistic, should adopt a policy of compromise is quite understandable.",
+            "translation": "抜け目がないと同時に理想主義的でもある指導者が妥協策を採用するのは、至極もっともなことであり、",
+            "focus_phrase": "at once shrewd and idealistic, should adopt",
+            "core_phrase": "at once A and B / 判断の should",
+            "core_meaning": "Aであると同時にBである ／ 〜するというのは",
+            "note": "quite understandable＝十分に理解できる・至極もっともだ。",
+            "narration": "主語の That 節を自然な日本語に整えると、「抜け目がないと同時に理想主義的でもある指導者が妥協策を採用するのは、至極もっともなことである」となります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "後半を解剖：even though と代動詞 does so",
+        "chapter_subtitle": "譲歩節の正確な処理と does so の指す内容",
+        "chapter_narration": "第3章、後半の even though 節と代動詞 does so を確認します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "even though と代動詞 does so の復元",
+            "bullets": [
+              "even though ~ ＝「たとえ〜だとしても、〜であるにもかかわらず」",
+              "why he does so ＝「なぜ彼がそうするのか」（間接疑問文）",
+              "does so ＝ 直前の adopt a policy of compromise（妥協策を採用する）を受ける代動詞"
+            ],
+            "callout": "「理由は分からなくても、妥協策をとること自体は理解できる」という譲歩",
+            "narration": "後半の even though は譲歩を表し、does so は直前の adopt a policy of compromise を受けています。「たとえなぜ彼がそうするのか（なぜ妥協策をとるのか）私たちには分からなくても」とつなげます。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：理由は分からずとも納得できる",
+            "sentence": "even though we do not know why he does so.",
+            "english_audio": "even though we do not know why he does so.",
+            "translation": "たとえなぜ彼がそうするのか私たちには分からないとしても。",
+            "focus_phrase": "even though we do not know why he does so",
+            "core_phrase": "do so",
+            "core_meaning": "そうする（＝妥協策を採用する）",
+            "note": "日本語では譲歩節を前に出しても、後ろに続けても自然。",
+            "narration": "「たとえなぜ彼がそうするのか私たちには分からないとしても」と訳せば、前半の「十分に理解できる」と綺麗にかみ合います。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "全体構造の整理と満点レベルの模範和訳",
+        "chapter_subtitle": "主語 That 節 ＋ 述部 ＋ 譲歩節の3ブロック構造",
+        "chapter_narration": "第4章、文全体の構造を整理して、満点レベルの模範和訳を仕上げましょう。",
+        "slides": [
+          {
+            "layout": "comparison",
+            "badge": "STRUCTURE",
+            "title": "主語 That 節の骨格と2つの誤訳ポイント",
+            "left_title": "主節の骨格（S + V + C）",
+            "left_lines": [
+              "S：That a leader (at once shrewd and idealistic) should adopt ...",
+              "V + C：is quite understandable",
+              "→ 指導者が妥協策をとるのは十分に理解できる"
+            ],
+            "right_title": "譲歩節（even though ~）",
+            "right_lines": [
+              "even though we do not know why he does so",
+              "→ たとえなぜ彼がそうするのか",
+              "私たちには分からないとしても"
+            ],
+            "narration": "大きな主語 That 節＋is quite understandable に、even though の譲歩節が添えられた明快な構造です。at once A and B と判断の should の2点を外さなければ確実に得点できます。"
+          },
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "That a leader, at once shrewd and idealistic, should adopt a policy of compromise is quite understandable, even though we do not know why he does so.",
+            "translation": "抜け目がないと同時に理想主義的でもある指導者が妥協策を採用するのは、たとえなぜ彼がそうするのか私たちには分からないとしても、十分に理解できることである。",
+            "core_phrase": "主語 That 節 ＋ at once A and B ＋ 判断の should",
+            "core_meaning": "at once＝同時に、should＝〜するというのは（義務ではない）",
+            "sub_text": "譲歩節を途中に挟むと日本語としてさらに滑らかに仕上がる",
+            "narration": "以上を踏まえた模範和訳です。抜け目がないと同時に理想主義的でもある指導者が妥協策を採用するのは、たとえなぜ彼がそうするのか私たちには分からないとしても、十分に理解できることである。3つの急所を押さえれば満点です。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "That ... compromise is quite understandable",
+        "meaning": "文頭の主語 That 節「〜ということは十分に理解できる」"
+      },
+      {
+        "label": "02",
+        "phrase": "at once shrewd and idealistic",
+        "meaning": "「抜け目がないと同時に理想主義的でもある」（at once A and B）"
+      },
+      {
+        "label": "03",
+        "phrase": "should adopt a policy of compromise",
+        "meaning": "判断・評価の should「妥協策を採用する（というのは）」"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。at once A and B と判断の should は正確に見抜けましたか？復習用に高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「What can be more unfortunate than ... never few in number?」反語比較×緩叙法を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜反語の最上級と never few in number の二重否定ニュアンスを攻略",
+    "level": "expert",
+    "thumbnail_headline": "「never few」の本当の意味は？",
+    "thumbnail_sub": "反語比較 What can be more ~ × 緩叙法 never few in number",
+    "thumbnail_sample_en": "What can be more unfortunate than ... who are therefore never few in number?",
+    "intro_narration": "今回は、東大・京大レベルの難関構文に挑戦します。文頭の反語比較 What can be more unfortunate than と、文末の never few in number の本当の意味を見抜けるか、まずは制限時間5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "反語比較・分詞修飾・関係代名詞並列・緩叙法を一気に解剖",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、長い1文の骨格と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 難関構文",
+            "sentence": "What can be more unfortunate than the fate of an audience like this, always compelled to consume the latest trends of thoroughly mediocre creators who work for profit only, and who are therefore never few in number?",
+            "english_audio": "What can be more unfortunate than the fate of an audience like this, always compelled to consume the latest trends of thoroughly mediocre creators who work for profit only, and who are therefore never few in number?",
+            "sub_text": "（注）compel O to do：Oに〜を強いる ／ mediocre：凡庸な・二流の",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "What can be more unfortunate than the fate of an audience like this, always compelled to consume the latest trends of thoroughly mediocre creators who work for profit only, and who are therefore never few in number?",
+            "sub_text": "5秒で反語比較と never few in number の意味を見抜こう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら即減点！よくある誤訳の罠",
+            "left_title": "NG 減点される誤訳",
+            "left_lines": [
+              "① こんな聴衆の運命より不幸なものは何ですか？",
+              "（反語を単なる質問と取り、最上級の意味を外す）",
+              "② 数が決して少なくない／ほとんどいない",
+              "（never few in number の緩叙法を誤訳・直訳）"
+            ],
+            "right_title": "CHECK 見るべき3つの急所",
+            "right_lines": [
+              "① What can be more unfortunate than X? ＝「Xほど不幸なものがあろうか（ない＝最も不幸）」",
+              "② always compelled to ~ ＝ an audience like this を修飾する過去分詞句",
+              "③ never few in number ＝ 緩叙法「常に数多く存在する（＝always numerous）」"
+            ],
+            "narration": "いかがでしたか？文頭の疑問文をただの質問にしたり、文末の never few in number を「ほとんどいない」と逆転させたりした方は要注意です。ここから前半・後半の構文をスッキリ解剖していきましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "前半を解剖：反語比較と過去分詞の後置修飾",
+        "chapter_subtitle": "What can be more ~ than X? ＝「Xほど〜なものがあろうか」",
+        "chapter_narration": "第2章、前半の反語比較と audience を修飾する過去分詞句を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "反語比較（最上級相当）と過去分詞 compelled",
+            "bullets": [
+              "What can be more unfortunate than X? ＝「Xより不幸なものがあろうか（いや、ない）」",
+              "実質的に「Xほど不幸なものはない（Xが最も不幸だ）」という最上級の強調",
+              "always compelled to consume ~ ＝ an audience like this を後ろから修飾する過去分詞句"
+            ],
+            "callout": "be compelled to do ＝「〜せざるを得ない・〜することを強いられる」",
+            "narration": "What can be more unfortunate than X は反語で、「Xより不幸なものがあろうか、いやない」つまり「Xほど不幸なものはない」という意味になります。カンマ後の always compelled to consume は直前の聴衆を修飾し、「常に消費させられている」と訳します。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "前半の自然な和訳：流行を消費させられ続ける聴衆の運命",
+            "sentence": "What can be more unfortunate than the fate of an audience like this, always compelled to consume the latest trends",
+            "english_audio": "What can be more unfortunate than the fate of an audience like this, always compelled to consume the latest trends.",
+            "translation": "最新の流行を常に消費することを強いられているこのような聴衆の運命ほど、不幸なものがあろうか。",
+            "focus_phrase": "What can be more unfortunate than ... always compelled to",
+            "core_phrase": "What can be more ~ than X?",
+            "core_meaning": "Xほど〜なものがあろうか（いや、ない＝最上級）",
+            "note": "consume the latest trends＝最新の流行を消費する。",
+            "narration": "過去分詞句を聴衆にかけて整えると、「最新の流行を常に消費することを強いられているこのような聴衆の運命ほど、不幸なものがあろうか」と力強い日本語になります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "後半を解剖：関係代名詞の並列と緩叙法 never few in number",
+        "chapter_subtitle": "who ... , and who ... と「決して少なくない＝常に大勢いる」",
+        "chapter_narration": "第3章、creators を修飾する2つの関係代名詞節と、文末の緩叙法を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "2つの who の並列と緩叙法 never few in number",
+            "bullets": [
+              "thoroughly mediocre creators ＝「徹底的に（まったく）凡庸な作り手たち」",
+              "who work for profit only, and who are therefore ~ ＝ 先行詞 creators に2つの who が並列",
+              "never few in number ＝「数において決して少なくない」→ 緩叙法で「常に大勢いる・後を絶たない」"
+            ],
+            "callout": "緩叙法（litotes）：反対語を否定して「大勢いる」を皮肉っぽく強調する修辞",
+            "narration": "thoroughly mediocre creators に、利益のためだけに働く、そしてそれゆえに数が決して少なくない、という2つの who 節が並列してかかります。never few in number は「決して少なくない」つまり「常に大勢いる・後を絶たない」という皮肉の効いた緩叙法です。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：利益目当ての凡庸な作り手が後を絶たない",
+            "sentence": "of thoroughly mediocre creators who work for profit only, and who are therefore never few in number?",
+            "english_audio": "of thoroughly mediocre creators who work for profit only, and who are therefore never few in number?",
+            "translation": "利益のためだけに働き、それゆえ常に大勢存在する、まったく凡庸な作り手たちの（最新の流行を）",
+            "focus_phrase": "who are therefore never few in number",
+            "core_phrase": "never few in number",
+            "core_meaning": "決して少なくない＝常に大勢存在する（緩叙法）",
+            "note": "therefore＝利益目当てなら誰でも参入できるからこそ、凡庸な作り手は常に大勢いるという皮肉。",
+            "narration": "「利益のためだけに働き、それゆえ常に大勢存在する、まったく凡庸な作り手たちの」と訳せば、筆者の辛辣な皮肉がしっかり伝わります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "全体構造の整理と満点レベルの模範和訳",
+        "chapter_subtitle": "入れ子状の修飾構造を後ろから前にスッキリ整える",
+        "chapter_narration": "第4章、文全体の構造を整理して、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "comparison",
+            "badge": "STRUCTURE",
+            "title": "長い1文を3層に分解する修飾マップ",
+            "left_title": "外枠：反語比較＋聴衆の運命",
+            "left_lines": [
+              "What can be more unfortunate than the fate of an audience",
+              "→ こんな聴衆の運命ほど不幸なものがあろうか",
+              "（always compelled to consume the latest trends）"
+            ],
+            "right_title": "内側：凡庸な作り手（2つの who）",
+            "right_lines": [
+              "thoroughly mediocre creators",
+              "① who work for profit only（利益目当て）",
+              "② and who are therefore never few in number（ゆえに常に大勢いる）"
+            ],
+            "narration": "長い1文に見えますが、「反語比較の外枠」「聴衆を修飾する分詞句」「作り手を修飾する2つの who 節」の3層に分解すれば、構造は驚くほどシンプルです。"
+          },
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "What can be more unfortunate than the fate of an audience like this, always compelled to consume the latest trends of thoroughly mediocre creators who work for profit only, and who are therefore never few in number?",
+            "translation": "利益のためだけに働き、それゆえ常に大勢存在するまったく凡庸な作り手たちの最新の流行を、絶えず消費することを強いられているこのような聴衆の運命ほど、不幸なものがあろうか。",
+            "core_phrase": "反語比較 What can be more ~ ＋ 緩叙法 never few in number",
+            "core_meaning": "「〜ほど不幸なものがあろうか」と「常に大勢存在する」を的確に訳す",
+            "sub_text": "2つの who の並列と皮肉な緩叙法を押さえれば記述答案でも満点",
+            "narration": "以上を踏まえた模範和訳です。利益のためだけに働き、それゆえ常に大勢存在するまったく凡庸な作り手たちの最新の流行を、絶えず消費することを強いられているこのような聴衆の運命ほど、不幸なものがあろうか。反語比較と緩叙法を押さえれば満点です。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "What can be more unfortunate than X?",
+        "meaning": "反語比較＝最上級相当「Xほど不幸なものがあろうか（いや、ない）」"
+      },
+      {
+        "label": "02",
+        "phrase": "always compelled to consume ~",
+        "meaning": "過去分詞の後置修飾「常に〜を消費することを強いられている」"
+      },
+      {
+        "label": "03",
+        "phrase": "never few in number",
+        "meaning": "緩叙法（二重否定の強調）「決して少なくない＝常に大勢存在する」"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。反語比較と緩叙法 never few in number は見抜けましたか？復習用に高評価とチャンネル登録もよろしくお願いします。"
+  }
+]

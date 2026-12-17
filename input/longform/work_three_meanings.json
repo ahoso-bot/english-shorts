@@ -1,0 +1,179 @@
+{
+  "mode": "lecture",
+  "title": "「work＝仕事」で止まるな！受験英語で差がつく work / works の3つの意味",
+  "subtitle": "5秒チャレンジ×3問｜「研究」「作品」「うまくいく」を品詞と文脈で一発判別",
+  "level": "standard",
+  "thumbnail_headline": "「work＝仕事」で止まるな！",
+  "thumbnail_sub": "品詞と文脈で見抜く「研究・作品・うまくいく」の3用法",
+  "thumbnail_sample_en": "the work of scientists / works of art / it never works",
+  "intro_narration": "突然ですが、英文に出てくる work をすべて「仕事」や「働く」と訳していませんか？今回は、入試長文で差がつく work と works の3つの重要用法を、5秒チャレンジ3問で一気に攻略します。",
+  "sections": [
+    {
+      "chapter_title": "Q.031：学術文脈の work（名詞・不可算）",
+      "chapter_subtitle": "「仕事」ではなく「研究」と訳すサイン",
+      "chapter_narration": "第1章、Q.031に挑戦しましょう。まずは音声を聴きながら、文中の work をどう訳すか考えてみてください。",
+      "slides": [
+        {
+          "layout": "question",
+          "badge": "Q.031 / 5秒チャレンジ",
+          "sentence": "Much of our current understanding of climate change comes from the work of scientists across many fields.",
+          "english_audio": "Much of our current understanding of climate change comes from the work of scientists across many fields.",
+          "sub_text": "the work of scientists の work をどう訳す？",
+          "skip_shorts": true
+        },
+        {
+          "layout": "countdown",
+          "badge": "THINK TIME (5s)",
+          "fixed_duration": 5.0,
+          "sfx": "timer_5s",
+          "sentence": "Much of our current understanding of climate change comes from the work of scientists across many fields.",
+          "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+          "skip_shorts": true
+        },
+        {
+          "layout": "answer",
+          "badge": "Q.031 / ANSWER",
+          "stamp": "work ＝ 研究",
+          "sentence": "Much of our current understanding of climate change comes from the work of scientists across many fields.",
+          "translation": "気候変動について私たちが現在理解していることの多くは、多くの分野にまたがる科学者たちの研究に由来している。",
+          "core_phrase": "the work of scientists",
+          "core_meaning": "科学者たちの研究（名詞・不可算）",
+          "sub_text": "学術文脈では「仕事」ではなく「研究」が定番",
+          "narration": "答えは「研究」です。気候変動について私たちが現在理解していることの多くは、多くの分野にまたがる科学者たちの研究に由来している、となります。"
+        },
+        {
+          "layout": "concept",
+          "badge": "POINT 01 / UNCOUNTABLE NOUN",
+          "title": "不可算名詞の work は「仕事・労働・研究・勉強」",
+          "bullets": [
+            "scientists や researchers と一緒に出たら「研究」と訳すのが自然",
+            "不可算名詞なので原則として a work や複数形にはしない",
+            "work on ~ で「〜に関する研究」という形も長文で頻出"
+          ],
+          "callout": "学術・科学の文脈 ＋ 不可算の work ＝「研究」",
+          "narration": "不可算名詞の work には仕事や労働だけでなく、研究や勉強という意味があります。科学者や学者の文脈なら迷わず「研究」と訳し、work on で「〜に関する研究」もセットで押さえましょう。"
+        }
+      ]
+    },
+    {
+      "chapter_title": "Q.032：複数形 works の正体（名詞・可算）",
+      "chapter_subtitle": "s がついた瞬間に意味が切り替わる",
+      "chapter_narration": "第2章、Q.032です。今度は s がついた works が登場します。音声を聴いて意味を考えてみてください。",
+      "slides": [
+        {
+          "layout": "question",
+          "badge": "Q.032 / 5秒チャレンジ",
+          "sentence": "The urge to create is part of human nature, and the results are beautiful works of art or novel solutions to problems.",
+          "english_audio": "The urge to create is part of human nature, and the results are beautiful works of art or novel solutions to problems.",
+          "sub_text": "複数形の works が表す意味は？",
+          "skip_shorts": true
+        },
+        {
+          "layout": "countdown",
+          "badge": "THINK TIME (5s)",
+          "fixed_duration": 5.0,
+          "sfx": "timer_5s",
+          "sentence": "The urge to create is part of human nature, and the results are beautiful works of art or novel solutions to problems.",
+          "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+          "skip_shorts": true
+        },
+        {
+          "layout": "answer",
+          "badge": "Q.032 / ANSWER",
+          "stamp": "works ＝ 作品",
+          "sentence": "The urge to create is part of human nature, and the results are beautiful works of art or novel solutions to problems.",
+          "translation": "創り出したいという衝動は人間の本性の一部であり、その結果として、美しい芸術作品や問題に対する斬新な解決策が生み出される。",
+          "core_phrase": "works of art",
+          "core_meaning": "芸術作品（名詞・可算／複数形）",
+          "sub_text": "可算名詞・複数形 works は「作品」（novel＝斬新な）",
+          "narration": "答えは「作品」です。創り出したいという衝動は人間の本性の一部であり、その結果として、美しい芸術作品や問題に対する斬新な解決策が生み出される、となります。"
+        },
+        {
+          "layout": "comparison",
+          "badge": "POINT 02 / NOUN COMPARISON",
+          "title": "名詞の work：不可算と可算の決定的な違い",
+          "left_title": "不可算名詞 work",
+          "left_lines": [
+            "数えられない（s がつかない）",
+            "意味：仕事・労働・研究・勉強",
+            "例：the work of scientists",
+            "（科学者たちの研究）"
+          ],
+          "right_title": "可算名詞 work / works",
+          "right_lines": [
+            "数えられる（複数形 works になりやすい）",
+            "意味：作品（芸術・文学・音楽など）",
+            "例：beautiful works of art",
+            "（美しい芸術作品）"
+          ],
+          "narration": "名詞の work は数えられるかどうかで見分けます。s がつかない不可算なら仕事や研究。a work や複数形の works になっていたら、芸術作品や文学作品などの「作品」と即座に判断しましょう。"
+        }
+      ]
+    },
+    {
+      "chapter_title": "Q.033：動詞 work の重要用法「うまくいく」",
+      "chapter_subtitle": "主語によって「うまくいく・機能する・効く」に変化",
+      "chapter_narration": "第3章、最後の問題 Q.033 です。今度は動詞の work に注目して聴いてみてください。",
+      "slides": [
+        {
+          "layout": "question",
+          "badge": "Q.033 / 5秒チャレンジ",
+          "sentence": "Being yourself matters; if you try to be someone you're not, it never works.",
+          "english_audio": "Being yourself matters; if you try to be someone you're not, it never works.",
+          "sub_text": "it never works を自然な日本語にすると？",
+          "skip_shorts": true
+        },
+        {
+          "layout": "countdown",
+          "badge": "THINK TIME (5s)",
+          "fixed_duration": 5.0,
+          "sfx": "timer_5s",
+          "sentence": "Being yourself matters; if you try to be someone you're not, it never works.",
+          "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+          "skip_shorts": true
+        },
+        {
+          "layout": "answer",
+          "badge": "Q.033 / ANSWER",
+          "stamp": "work ＝ うまくいく",
+          "sentence": "Being yourself matters; if you try to be someone you're not, it never works.",
+          "translation": "自分らしくいることが重要だ。自分ではない誰かになろうとしても、決してうまくいかない。",
+          "core_phrase": "it never works",
+          "core_meaning": "決してうまくいかない（動詞）",
+          "sub_text": "主語が「モノ・方法・状況」のときの自動詞 work",
+          "narration": "答えは「うまくいく」です。自分らしくいることが重要だ。自分ではない誰かになろうとしても、決してうまくいかない、と訳せばバッチリです。"
+        },
+        {
+          "layout": "concept",
+          "badge": "POINT 03 / VERB WORK",
+          "title": "動詞の work は「主語」に合わせて訳し分ける",
+          "bullets": [
+            "方法・計画・行動が主語 →「うまくいく」（it never works）",
+            "機械・システムが主語 →「機能する・作動する」",
+            "薬・対策が主語 →「効く・効果がある」（人が主語なら「働く・研究する」）"
+          ],
+          "callout": "「本来の役割を果たす」が動詞 work のコアイメージ",
+          "narration": "動詞の work のコアは「本来の役割をしっかり果たす」ことです。だから方法なら「うまくいく」、機械なら「機能する」、薬なら「効く」と、主語に合わせて自然な日本語に切り替えましょう。"
+        }
+      ]
+    }
+  ],
+  "summary_items": [
+    {
+      "label": "01",
+      "phrase": "work（名詞・不可算）",
+      "meaning": "仕事・労働・研究・勉強（work on ~ ＝〜に関する研究）"
+    },
+    {
+      "label": "02",
+      "phrase": "work / works（名詞・可算）",
+      "meaning": "作品（複数形 works になりやすい・芸術作品など）"
+    },
+    {
+      "label": "03",
+      "phrase": "work（動詞）",
+      "meaning": "働く・研究する・うまくいく・機能する・効く"
+    }
+  ],
+  "outro_narration": "お疲れさまでした。work と works の3つの意味、品詞と文脈で見分けられるようになりましたか？3問中何問できたか、ぜひコメント欄で教えてください。高評価とチャンネル登録もよろしくお願いします。"
+}

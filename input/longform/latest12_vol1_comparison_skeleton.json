@@ -1,0 +1,490 @@
+{
+  "mode": "compilation",
+  "title": "比較・形式主語・SVC骨格を見抜く英文解釈 4問チャレンジ",
+  "subtitle": "5秒で構造を掴む｜比例構文・並列・in common 徹底演習",
+  "level": "high",
+  "countdown_sec": 5,
+  "thumbnail_headline": "比例構文×形式主語を見抜けるか？",
+  "thumbnail_sub": "5秒で骨格を掴む英文解釈 厳選4問チャレンジ",
+  "thumbnail_sample_en": "The more that is learnt about what the poor really need and want, the clearer it becomes that the family is more vital for them than for anybody else.",
+  "intro_narration": "比例構文・形式主語・比較表現など、長文読解で差がつく厳選4問に挑戦します。まずは問①、制限時間5秒で構造を見抜いてみてください。",
+  "outro_narration": "お疲れさまでした。4問中何問正解できましたか？一番難しかった問題番号をぜひコメント欄で教えてください。高評価とチャンネル登録もよろしくお願いします。",
+  "problems": [
+    {
+      "sentence": "The more that is learnt about what the poor really need and want, the clearer it becomes that the family is more vital for them than for anybody else.",
+      "level": "expert",
+      "question_format": "syntax_complex",
+      "display_chunks": [
+        [
+          "The more that is learnt",
+          "yellow"
+        ],
+        [
+          "about what the poor really need and want,",
+          "white"
+        ],
+        [
+          "the clearer it becomes",
+          "yellow"
+        ],
+        [
+          "that the family is more vital",
+          "cyan"
+        ],
+        [
+          "for them than for anybody else.",
+          "cyan"
+        ]
+      ],
+      "natural_translation": "貧しい人々が真に必要とし求めているものについて学べば学ぶほど、家族が他の誰にとってよりも彼らにとって極めて重要であることが、ますます明らかになる。",
+      "literal_translation": "貧しい人々が実際に必要とし欲しているものについて学ばれることが多ければ多いほど、家族が他の誰にとってもよりも彼らにとってより不可欠であるということが、より明確になる。",
+      "translation_lines": [
+        [
+          "貧しい人々が真に求めるものを知るほど、",
+          "white"
+        ],
+        [
+          "誰よりも彼らにとって家族こそが",
+          "white"
+        ],
+        [
+          "不可欠であると、より明白になる。",
+          "yellow"
+        ]
+      ],
+      "translation_sub_text": "the 比較級 ~, the 比較級 … ＋ 形式主語 it",
+      "answer_narration": "つなげると、貧しい人々が真に求めるものを知るほど、誰よりも彼らにとって家族が不可欠だと、より明白になる、となります。",
+      "grammar_summary": "the 比較級 S V, the 比較級 S V（〜すればするほど…）構文。後半節の it becomes clearer that ~ は形式主語 it を用いた構文で、clearer が the と共に文頭に出ている。than for anybody else は for them との対比。",
+      "core_phrase": "The more ~, the clearer it becomes that ...",
+      "core_meaning": "〜するほど、…であることがより明確になる",
+      "key_points": [
+        "The more ..., the clearer ...：比例構文（〜するほど、ますます…）",
+        "the clearer it becomes that ~：形式主語 it（that節が真主語）",
+        "for them than for anybody else：前置詞句どうしの対比"
+      ],
+      "explanations": [
+        {
+          "type": "syntax_omit",
+          "badge": "POINT 01 / THE MORE THE",
+          "stamp": "比例 ＋ 形式主語",
+          "focus_phrase": "The more ... the clearer it becomes that",
+          "main_lines": [
+            [
+              "The more ~ ＝ 学べば学ぶほど",
+              "white"
+            ],
+            [
+              "the clearer [it] becomes [that ~]",
+              "yellow"
+            ],
+            [
+              "＝ that以下であることが明白になる",
+              "cyan"
+            ]
+          ],
+          "sub_text": "it becomes clearer that の clearer が前置",
+          "narration": "the 比較級が2つの比例構文。後半は it becomes clearer that の clearer が前に出た形です。",
+          "reveal_effect": "frosted_glass",
+          "reveal_label": "PROPORTION",
+          "reveal_start_idx": 1,
+          "camera_motion": "static",
+          "sfx": "debunk"
+        },
+        {
+          "type": "grammar_nuance",
+          "badge": "POINT 02 / THAN FOR",
+          "stamp": "前置詞句の対比",
+          "focus_phrase": "more vital for them than for anybody else",
+          "main_lines": [
+            [
+              "more vital [for them]",
+              "white"
+            ],
+            [
+              "than [for anybody else]",
+              "yellow"
+            ],
+            [
+              "＝ 他の誰にとってよりも彼らにとって",
+              "cyan"
+            ]
+          ],
+          "sub_text": "for them と for anybody else の対応",
+          "narration": "than の後ろに for があるのは for them と対比しているから。誰にとってよりも彼らにとって、です。",
+          "reveal_effect": "frosted_glass",
+          "reveal_label": "PARALLEL",
+          "reveal_start_idx": 1,
+          "camera_motion": "static",
+          "sfx": "insight"
+        }
+      ],
+      "takeaway_lines": [
+        [
+          "the 比較級, the 比較級",
+          "yellow"
+        ],
+        [
+          "形式主語 it と that節の呼応",
+          "cyan"
+        ]
+      ],
+      "cta_narration": "the 比較級が2つで比例、than の後の前置詞の一致を見る。復習用に、いいねと保存をして覚えてね。"
+    },
+    {
+      "sentence": "The picture that emerges from the process is a structure of space.",
+      "level": "standard",
+      "question_format": "syntax_complex",
+      "display_chunks": [
+        [
+          "The picture",
+          "yellow"
+        ],
+        [
+          "that emerges from the process",
+          "cyan"
+        ],
+        [
+          "is a structure of space.",
+          "yellow"
+        ]
+      ],
+      "natural_translation": "その過程から浮かび上がってくる全体像は、空間の構造である。",
+      "literal_translation": "そのプロセスから現れる絵（全体像）は、空間の構造である。",
+      "translation_lines": [
+        [
+          "その過程から浮かび上がってくる",
+          "white"
+        ],
+        [
+          "全体像は、",
+          "white"
+        ],
+        [
+          "空間の構造である。",
+          "yellow"
+        ]
+      ],
+      "translation_sub_text": "picture（絵ではなく『全体像・状況』）",
+      "answer_narration": "つなげると、その過程から浮かび上がってくる全体像は、空間の構造である、となります。",
+      "grammar_summary": "主語 The picture を関係代名詞節 that emerges from the process が修飾し、動詞 is に続く SVC 構造。picture は『絵・写真』だけでなく『全体像・情勢・見取り図』の意味で頻出。",
+      "core_phrase": "The picture that emerges",
+      "core_meaning": "浮かび上がってくる全体像",
+      "key_points": [
+        "The picture (that emerges ~) is ...：主語と動詞の骨格",
+        "picture：絵ではなく『全体像・状況』",
+        "emerge from ~：〜から現れる・浮かび上がる"
+      ],
+      "explanations": [
+        {
+          "type": "syntax_omit",
+          "badge": "POINT 01 / SKELETON",
+          "stamp": "主語と動詞",
+          "focus_phrase": "The picture that emerges ... is",
+          "main_lines": [
+            [
+              "S ＝ The picture [that emerges ~]",
+              "white"
+            ],
+            [
+              "V ＝ is ／ C ＝ a structure of space",
+              "yellow"
+            ],
+            [
+              "＝ 浮かび上がる像は空間の構造だ",
+              "cyan"
+            ]
+          ],
+          "sub_text": "that節を挟んだシンプルなSVC構文",
+          "narration": "that 節を挟んで動詞は is。過程から浮かび上がる像は、空間の構造である、というシンプルな文型です。",
+          "reveal_effect": "frosted_glass",
+          "reveal_label": "SKELETON",
+          "reveal_start_idx": 1,
+          "camera_motion": "static",
+          "sfx": "highlight"
+        },
+        {
+          "type": "grammar_nuance",
+          "badge": "POINT 02 / PICTURE",
+          "stamp": "picture の意味",
+          "focus_phrase": "The picture that emerges",
+          "main_lines": [
+            [
+              "× 過程から現れる絵画",
+              "strike"
+            ],
+            [
+              "picture ＝ 全体像・状況・情勢",
+              "yellow"
+            ],
+            [
+              "＝ 浮かび上がってくる全体像",
+              "cyan"
+            ]
+          ],
+          "sub_text": "文脈に応じた抽象的な訳語の選択",
+          "narration": "picture は絵画ではなく全体像や情勢。思考や理論の文脈では、全体像、と訳すと綺麗です。",
+          "reveal_effect": "frosted_glass",
+          "reveal_label": "VOCABULARY",
+          "reveal_start_idx": 1,
+          "camera_motion": "static",
+          "sfx": "debunk"
+        }
+      ],
+      "takeaway_lines": [
+        [
+          "picture ＝ 全体像・状況",
+          "yellow"
+        ],
+        [
+          "that節を外して SVC を掴む",
+          "cyan"
+        ]
+      ],
+      "cta_narration": "picture は全体像、that 節を外して主語と動詞を見る。復習用に、いいねと保存をして覚えてね。"
+    },
+    {
+      "sentence": "It is natural to assume that someone must give orders to make sure that the \"right\" products are produced in the \"right\" amounts and available at the \"right\" places.",
+      "level": "standard",
+      "question_format": "syntax_complex",
+      "display_chunks": [
+        [
+          "It is natural to assume that",
+          "white"
+        ],
+        [
+          "someone must give orders",
+          "yellow"
+        ],
+        [
+          "to make sure that",
+          "cyan"
+        ],
+        [
+          "the \"right\" products are produced",
+          "white"
+        ],
+        [
+          "in the \"right\" amounts",
+          "white"
+        ],
+        [
+          "and available at the \"right\" places.",
+          "cyan"
+        ]
+      ],
+      "natural_translation": "「適切な」製品が「適切な」量だけ生産され「適切な」場所で手に入るように、誰かが指示を出さねばならないと思い込むのも無理はない。",
+      "literal_translation": "「適切な」製品が「適切な」量で生産され、「適切な」場所で入手可能であることを確実にするために誰かが命令を出さなければならないと仮定することは自然である。",
+      "translation_lines": [
+        [
+          "「適切な」製品が適量生産され、",
+          "white"
+        ],
+        [
+          "適所で手に入るよう誰かが指示を",
+          "white"
+        ],
+        [
+          "出すはずだと考えるのも無理はない。",
+          "yellow"
+        ]
+      ],
+      "translation_sub_text": "make sure that ~（〜であることを確実にする）",
+      "answer_narration": "つなげると、適切な製品が適量生産され適所で手に入るよう、誰かが指示を出すはずだと考えるのも無理はない、となります。",
+      "grammar_summary": "It is natural to assume that ~ は『〜と考えるのも無理はない・当然だ』。to make sure that は目的を表す不定詞。that節内で are produced（受動態）と (are) available（形容詞）が and で並列している。",
+      "core_phrase": "to make sure that ~",
+      "core_meaning": "〜であることを確実にするために",
+      "key_points": [
+        "It is natural to assume that ~：〜と考えるのも自然だ（無理はない）",
+        "to make sure that ~：〜を確実にするために（目的の不定詞）",
+        "are produced and (are) available：述語の並列"
+      ],
+      "explanations": [
+        {
+          "type": "syntax_omit",
+          "badge": "POINT 01 / MAKE SURE",
+          "stamp": "make sure that",
+          "focus_phrase": "orders to make sure that",
+          "main_lines": [
+            [
+              "give orders ← [to make sure that ~]",
+              "white"
+            ],
+            [
+              "make sure that ~ ＝ 〜を確実にする",
+              "yellow"
+            ],
+            [
+              "＝ 確実に〜となるよう指示を出す",
+              "cyan"
+            ]
+          ],
+          "sub_text": "to make sure は目的を表す",
+          "narration": "to make sure that は、確実に〜となるように。指示を出す目的を後ろから説明しています。",
+          "reveal_effect": "frosted_glass",
+          "reveal_label": "PURPOSE",
+          "reveal_start_idx": 1,
+          "camera_motion": "static",
+          "sfx": "highlight"
+        },
+        {
+          "type": "grammar_nuance",
+          "badge": "POINT 02 / PARALLEL PREDICATE",
+          "stamp": "are produced and available",
+          "focus_phrase": "are produced ... and available",
+          "main_lines": [
+            [
+              "products [are produced in ~ amounts]",
+              "white"
+            ],
+            [
+              "and [(are) available at ~ places]",
+              "yellow"
+            ],
+            [
+              "＝ 生産され、手に入るように",
+              "cyan"
+            ]
+          ],
+          "sub_text": "are が省略された述語の並列",
+          "narration": "are produced と (are) available の並列。適切な量で生産され、適切な場所で入手可能になる、です。",
+          "reveal_effect": "frosted_glass",
+          "reveal_label": "PARALLEL",
+          "reveal_start_idx": 1,
+          "camera_motion": "static",
+          "sfx": "insight"
+        }
+      ],
+      "takeaway_lines": [
+        [
+          "It is natural to assume that ~",
+          "yellow"
+        ],
+        [
+          "make sure that ＝ 〜を確実にする",
+          "cyan"
+        ]
+      ],
+      "cta_narration": "make sure that は確実にする、述語の並列を見抜く。復習用に、いいねと保存をして覚えてね。"
+    },
+    {
+      "sentence": "Yet, in spite of these and other major differences, Australia and the United States have more in common with each other than either one has with most of the rest of the world.",
+      "level": "standard",
+      "question_format": "syntax_complex",
+      "display_chunks": [
+        [
+          "Yet, in spite of these and other major differences,",
+          "white"
+        ],
+        [
+          "Australia and the United States",
+          "yellow"
+        ],
+        [
+          "have more in common with each other",
+          "yellow"
+        ],
+        [
+          "than either one has",
+          "cyan"
+        ],
+        [
+          "with most of the rest of the world.",
+          "cyan"
+        ]
+      ],
+      "natural_translation": "しかし、こうした相違や他の大きな違いにもかかわらず、オーストラリアとアメリカは、世界の他の大部分の国々と共有する共通点よりも、互いに共有する共通点の方が多い。",
+      "literal_translation": "しかしながら、これらや他の主要な違いにもかかわらず、オーストラリアと合衆国は、世界の残りの大部分とどちらか一方が持っているよりも、お互いにより多くの共通点を持っている。",
+      "translation_lines": [
+        [
+          "大きな違いがあるにもかかわらず、",
+          "white"
+        ],
+        [
+          "豪と米は、世界の他の大半の国と",
+          "white"
+        ],
+        [
+          "共有するより多くの共通点を持つ。",
+          "yellow"
+        ]
+      ],
+      "translation_sub_text": "have more in common with A than B",
+      "answer_narration": "つなげると、大きな違いがあるにもかかわらず、豪と米は、世界の他の大半の国と共有するより多くの共通点を持つ、となります。",
+      "grammar_summary": "have A in common with B（Bと共通してAを持つ）の比較級 have more in common with A than with B。Australia and the United States（二国間）と either one has with ~（一方が他国と）を比較している。",
+      "core_phrase": "have more in common with A than B",
+      "core_meaning": "BとよりAと共通点が多い",
+      "key_points": [
+        "have ~ in common with ...：…と共通して〜を持つ",
+        "more in common with each other than either one has with ~：比較構造",
+        "in spite of ~：〜にもかかわらず"
+      ],
+      "explanations": [
+        {
+          "type": "syntax_omit",
+          "badge": "POINT 01 / IN COMMON",
+          "stamp": "have in common",
+          "focus_phrase": "have more in common with each other",
+          "main_lines": [
+            [
+              "have [more] in common with each other",
+              "white"
+            ],
+            [
+              "have ~ in common with ...",
+              "yellow"
+            ],
+            [
+              "＝ 互いに多くの共通点を持つ",
+              "cyan"
+            ]
+          ],
+          "sub_text": "more は共通点が多いという比較級",
+          "narration": "have in common with は〜と共通点を持つ。more が入って、お互いにより多くの共通点を持つ、です。",
+          "reveal_effect": "frosted_glass",
+          "reveal_label": "IDIOM",
+          "reveal_start_idx": 1,
+          "camera_motion": "static",
+          "sfx": "highlight"
+        },
+        {
+          "type": "grammar_nuance",
+          "badge": "POINT 02 / COMPARISON",
+          "stamp": "than 以下の対比",
+          "focus_phrase": "than either one has with",
+          "main_lines": [
+            [
+              "have more with each other",
+              "white"
+            ],
+            [
+              "than [either one has with the world]",
+              "yellow"
+            ],
+            [
+              "＝ 他の国々と共有するよりも",
+              "cyan"
+            ]
+          ],
+          "sub_text": "each other と either one has with ~ の比較",
+          "narration": "豪米の二国間で共有する点の方が、世界の他の大部分の国々と共有する点よりも多い、という比較です。",
+          "reveal_effect": "frosted_glass",
+          "reveal_label": "COMPARISON",
+          "reveal_start_idx": 1,
+          "camera_motion": "static",
+          "sfx": "insight"
+        }
+      ],
+      "takeaway_lines": [
+        [
+          "have more in common with A than B",
+          "yellow"
+        ],
+        [
+          "＝ BとよりAと共通点が多い",
+          "cyan"
+        ]
+      ],
+      "cta_narration": "have in common with は共通点を持つ、than 以下の対比を捉える。復習用に、いいねと保存をして覚えてね。"
+    }
+  ]
+}

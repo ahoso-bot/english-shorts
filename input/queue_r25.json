@@ -1,0 +1,367 @@
+[
+  {
+    "sentence": "For my own part I find that the longer I know people the more they puzzle me; my oldest friends are just those of whom I can say that I don't know anything about them.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["For my own part I find that", "white"],
+      ["the longer I know people", "yellow"],
+      ["the more they puzzle me;", "yellow"],
+      ["my oldest friends are just those", "white"],
+      ["of whom I can say that", "cyan"],
+      ["I don't know anything about them.", "cyan"]
+    ],
+    "natural_translation": "私自身について言えば、人は長く知れば知るほどますますわからなくなる。最も古い友人たちこそ、まさに何も知らないと言える人たちなのだ。",
+    "literal_translation": "私自身としては、人々を長く知れば知るほど、彼らは私をますます困惑させるとわかる。私の最も古い友人たちは、まさに彼らについて何も知らないと私が言える人たちである。",
+    "translation_lines": [
+      ["人は長く知るほど", "white"],
+      ["ますますわからなくなる。", "white"],
+      ["旧友こそ何も知らないと言える人だ。", "yellow"]
+    ],
+    "translation_sub_text": "the 比較級 ~, the 比較級 …（〜するほど…）",
+    "answer_narration": "つなげると、人は長く知れば知るほどわからなくなる。最も古い友人こそ、何も知らないと言える人たちだ、となります。",
+    "grammar_summary": "the 比較級 S V, the 比較級 S V（〜すればするほど…）の比例構文と、those of whom I can say that ~ の前置詞＋関係代名詞（say of A that ~：Aについて〜と言う）が組み合わさった文。",
+    "core_phrase": "the longer ..., the more ...",
+    "core_meaning": "長く〜するほど、ますます…",
+    "key_points": [
+      "the longer I know people, the more they puzzle me：知れば知るほど不可解になる",
+      "those of whom ...：whom の先行詞は those（＝人々）",
+      "say of A that ~：Aについて〜と言う → of が関係詞の前に出た形"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / PROPORTION",
+        "stamp": "比例の the 比較級",
+        "focus_phrase": "the longer ... the more",
+        "main_lines": [
+          ["the longer I know people", "white"],
+          ["the more they puzzle me", "yellow"],
+          ["＝ 知るほど、わからなくなる", "cyan"]
+        ],
+        "sub_text": "the 比較級 ~, the 比較級 …（〜するほど…）",
+        "narration": "the 比較級が2つ並ぶ比例構文。人は長く知れば知るほど、ますますわからなくなる、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PROPORTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / OF WHOM",
+        "stamp": "of whom の正体",
+        "focus_phrase": "those of whom I can say",
+        "main_lines": [
+          ["I can say of them that ~", "white"],
+          ["of them → of whom", "yellow"],
+          ["＝ 何も知らないと言える人たち", "cyan"]
+        ],
+        "sub_text": "say of A that ~：Aについて〜と言う",
+        "narration": "元は say of them that。何も知らないと言える人こそ旧友だ、という逆説です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR FOCUS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["the 比較級, the 比較級", "yellow"],
+      ["＝ 〜するほど、ますます…", "cyan"]
+    ],
+    "cta_narration": "the 比較級が2つで比例、of whom は say of A の of。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "As soon as they left home, the father arranged for an adequate income to be provided for each of them, but insisted that apart from this they should be financially self-supporting.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["As soon as they left home,", "white"],
+      ["the father arranged for", "yellow"],
+      ["an adequate income to be provided", "yellow"],
+      ["for each of them,", "white"],
+      ["but insisted that apart from this", "cyan"],
+      ["they should be financially self-supporting.", "cyan"]
+    ],
+    "natural_translation": "子どもたちが家を出るとすぐ、父親はそれぞれに十分な収入が与えられるよう手配したが、それ以外は経済的に自立すべきだと主張した。",
+    "literal_translation": "彼らが家を出るとすぐに、父親は十分な収入が彼らそれぞれのために提供されるように手配したが、これとは別に彼らは経済的に自活すべきだと主張した。",
+    "translation_lines": [
+      ["家を出るとすぐ、父は各自に", "white"],
+      ["十分な収入が出るよう手配したが、", "white"],
+      ["それ以外は自立せよと主張した。", "yellow"]
+    ],
+    "translation_sub_text": "arrange for O to do（Oが〜するよう手配する）",
+    "answer_narration": "つなげると、家を出るとすぐ、父は各自に十分な収入が出るよう手配したが、それ以外は経済的に自立すべきだと主張した、となります。",
+    "grammar_summary": "arrange for O to be done（Oが〜されるよう手配する）で for O が不定詞の意味上の主語。insist that S (should) 原形 は主張・要求の that 節。apart from this は『これを除いて』。",
+    "core_phrase": "arrange for O to be done",
+    "core_meaning": "Oが〜されるよう手配する",
+    "key_points": [
+      "arrange for O to do：for O が不定詞の意味上の主語",
+      "insist that S should ~：〜すべきだと主張する（要求の should）",
+      "apart from this：これ（＝仕送り）を除いて"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / ARRANGE FOR",
+        "stamp": "for は意味上の主語",
+        "focus_phrase": "arranged for an adequate income to be provided",
+        "main_lines": [
+          ["× 収入のために手配した", "strike"],
+          ["arrange for [収入] to be provided", "yellow"],
+          ["＝ 収入が与えられるよう手配", "cyan"]
+        ],
+        "sub_text": "for O to do：O が〜するように",
+        "narration": "for の後ろの収入は不定詞の意味上の主語。収入が与えられるよう手配した、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / INSIST THAT",
+        "stamp": "主張の should",
+        "focus_phrase": "insisted that ... should be",
+        "main_lines": [
+          ["insist that S should ~", "white"],
+          ["apart from this ＝ 仕送り以外は", "yellow"],
+          ["＝ 経済的に自立すべきだと主張", "cyan"]
+        ],
+        "sub_text": "insist that S (should) 原形",
+        "narration": "insist that の中の should は要求を表す。仕送り以外は自立すべきだ、と主張したわけです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR FOCUS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["arrange for O to do", "yellow"],
+      ["＝ Oが〜するよう手配する", "cyan"]
+    ],
+    "cta_narration": "arrange for O to do で手配、insist that S should で主張。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Few things are more satisfying than work that makes a person an essential part of the family, community, or world, and in which one receives recognition for contributing toward the common good.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["Few things are more satisfying", "yellow"],
+      ["than work that makes a person", "white"],
+      ["an essential part of the family,", "white"],
+      ["community, or world,", "white"],
+      ["and in which one receives recognition", "cyan"],
+      ["for contributing toward the common good.", "cyan"]
+    ],
+    "natural_translation": "人を家族や地域社会、世界に欠かせない一員にしてくれ、公共の利益への貢献が認められる仕事ほど、満足感を与えてくれるものはほとんどない。",
+    "literal_translation": "人を家族、共同体、あるいは世界の不可欠な一部にし、その中で人が公益に貢献したことで評価を受ける仕事よりも満足のいくものはほとんどない。",
+    "translation_lines": [
+      ["人を不可欠な一員にし、貢献が", "white"],
+      ["認められる仕事ほど", "white"],
+      ["満足できるものはほとんどない。", "yellow"]
+    ],
+    "translation_sub_text": "Few things are more ~ than A（Aほど〜なものはほとんどない）",
+    "answer_narration": "つなげると、人を社会に欠かせない一員にし、貢献が認められる仕事ほど、満足できるものはほとんどない、となります。",
+    "grammar_summary": "Few things are more 形容詞 than A は『Aほど〜なものはほとんどない』という比較級による最上級表現。先行詞 work を that makes ... と in which ... の2つの関係詞節が and で並列して修飾している。",
+    "core_phrase": "Few things are more ~ than A",
+    "core_meaning": "Aほど〜なものはほとんどない",
+    "key_points": [
+      "Few things are more satisfying than ~：比較級で最上級の意味",
+      "work を2つの関係詞節（that makes ... / in which ...）が修飾",
+      "make O C：人を不可欠な一員にする / recognition for ~ing：〜したことへの評価"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / SUPERLATIVE",
+        "stamp": "比較級で最上級",
+        "focus_phrase": "Few things are more satisfying than",
+        "main_lines": [
+          ["× 満足できるものは少ない", "strike"],
+          ["Few things are more ~ than A", "yellow"],
+          ["＝ Aほど〜なものはほとんどない", "cyan"]
+        ],
+        "sub_text": "否定的な主語＋比較級 ＝ 最上級の意味",
+        "narration": "Few things と比較級の組み合わせは最上級の意味。この仕事ほど満足できるものはない、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SUPERLATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TWO CLAUSES",
+        "stamp": "関係詞節の並列",
+        "focus_phrase": "work that ... and in which ...",
+        "main_lines": [
+          ["work ← that makes a person ...", "white"],
+          ["work ← and in which one receives ...", "yellow"],
+          ["先行詞はどちらも work", "cyan"]
+        ],
+        "sub_text": "in which ＝ その仕事の中で",
+        "narration": "that 節と in which 節が and で並び、どちらも work を修飾。一員にし、貢献が認められる仕事です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR FOCUS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["Few things are more ~ than A", "yellow"],
+      ["＝ Aほど〜なものはほとんどない", "cyan"]
+    ],
+    "cta_narration": "Few things と比較級で最上級、関係詞節は2つとも work を修飾。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "This arises from the different ways in which they consider things and events, and the resulting effects upon their minds.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["This arises from", "yellow"],
+      ["the different ways", "white"],
+      ["in which they consider things and events,", "cyan"],
+      ["and the resulting effects", "white"],
+      ["upon their minds.", "white"]
+    ],
+    "natural_translation": "これは、彼らが物事や出来事をどう考えるかの違いと、その結果として心に生じる影響から生じている。",
+    "literal_translation": "これは、彼らが物や出来事を考察する異なった方法と、その結果生じる彼らの心への影響から起こる。",
+    "translation_lines": [
+      ["これは、物事の考え方の違いと", "white"],
+      ["その結果心に生じる影響から", "white"],
+      ["生じている。", "yellow"]
+    ],
+    "translation_sub_text": "arise from A and B（AとBから生じる）",
+    "answer_narration": "つなげると、これは、物事や出来事の考え方の違いと、その結果心に生じる影響から生じている、となります。",
+    "grammar_summary": "arise from ~（〜から生じる）の目的語が the different ways ... と the resulting effects ... の2つで、and で並列している。the ways in which S V は『S が V する方法』。",
+    "core_phrase": "arise from A and B",
+    "core_meaning": "AとBから生じる",
+    "key_points": [
+      "arise from ~：〜から生じる（原因を導く）",
+      "the ways in which they consider ~：〜を考える方法（in which ＝ how）",
+      "from の目的語は the different ways と the resulting effects の2つ"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / IN WHICH",
+        "stamp": "in which ＝ 方法",
+        "focus_phrase": "the different ways in which",
+        "main_lines": [
+          ["they consider things in the ways", "white"],
+          ["the ways in which S V", "yellow"],
+          ["＝ S が V する方法", "cyan"]
+        ],
+        "sub_text": "the way(s) in which ＝ how",
+        "narration": "元は they consider things in the ways。in which 以下で、物事を考える方法、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR FOCUS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 02 / PARALLEL",
+        "stamp": "and は何と何？",
+        "focus_phrase": "and the resulting effects",
+        "main_lines": [
+          ["× events and the resulting effects", "strike"],
+          ["from [the ways] and [the effects]", "yellow"],
+          ["＝ 考え方の違いと心への影響", "cyan"]
+        ],
+        "sub_text": "from の目的語が2つ並ぶ",
+        "narration": "and は events とではなく the ways とつながる。考え方の違いと、心への影響から生じるのです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PARALLEL",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      ["arise from A and B", "yellow"],
+      ["＝ AとBから生じる", "cyan"]
+    ],
+    "cta_narration": "in which は方法、and は from の目的語どうしを結ぶ。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "They found religions, great or small, or they produce literature and art, or they do disinterested scientific research, or they may be what are called \"ordinary people\", who are creative in their private lives.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["They found religions, great or small,", "yellow"],
+      ["or they produce literature and art,", "white"],
+      ["or they do disinterested scientific research,", "cyan"],
+      ["or they may be what are called", "white"],
+      ["\"ordinary people\", who are creative", "white"],
+      ["in their private lives.", "white"]
+    ],
+    "natural_translation": "彼らは大小の宗教を創始したり、文学や芸術を生み出したり、私心のない科学研究をしたり、あるいはいわゆる「普通の人々」として私生活で創造的であったりする。",
+    "literal_translation": "彼らは大小の宗教を創設する、あるいは文学や芸術を生み出す、あるいは私心のない科学研究を行う、あるいはいわゆる「普通の人々」であるかもしれず、その人たちは私生活において創造的である。",
+    "translation_lines": [
+      ["大小の宗教を創始したり、", "white"],
+      ["文学や芸術、私心なき研究をしたり、", "white"],
+      ["私生活で創造的な普通の人だったり。", "yellow"]
+    ],
+    "translation_sub_text": "found ＝ 創設する（find の過去形ではない）",
+    "answer_narration": "つなげると、彼らは宗教を創始したり、芸術や研究を生んだり、あるいは私生活で創造的な、いわゆる普通の人々だったりする、となります。",
+    "grammar_summary": "found は find の過去形ではなく『創設する』という規則動詞の現在形（後続の produce / do と時制が揃う）。disinterested は『私心のない・公平な』、what are called ~ は『いわゆる〜』。",
+    "core_phrase": "found religions",
+    "core_meaning": "宗教を創始する",
+    "key_points": [
+      "found：find の過去形ではなく『創設する』（found-founded-founded）",
+      "produce / do と並ぶので現在形と判断できる",
+      "disinterested＝私心のない（uninterested＝無関心 と区別）",
+      "what are called ~：いわゆる〜"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / FOUND",
+        "stamp": "found の罠",
+        "focus_phrase": "They found religions",
+        "main_lines": [
+          ["× 彼らは宗教を見つけた", "strike"],
+          ["found ＝ 創設する（現在形）", "yellow"],
+          ["＝ 大小の宗教を創始する", "cyan"]
+        ],
+        "sub_text": "後続の produce / do が現在形",
+        "narration": "found は find の過去形ではなく、創設するという動詞。後ろの produce が現在形なのがヒントです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "TRAP WORD",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / VOCABULARY",
+        "stamp": "disinterested の意味",
+        "focus_phrase": "disinterested / what are called",
+        "main_lines": [
+          ["× 興味のない研究", "strike"],
+          ["disinterested ＝ 私心のない", "yellow"],
+          ["what are called ＝ いわゆる", "cyan"]
+        ],
+        "sub_text": "uninterested（無関心）と区別",
+        "narration": "disinterested は無関心ではなく私心のない。what are called は、いわゆる、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCABULARY",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["found ＝ 創設する", "yellow"],
+      ["disinterested ＝ 私心のない", "cyan"]
+    ],
+    "cta_narration": "found は創設する、disinterested は私心のない。復習用に、いいねと保存をして覚えてね。"
+  }
+]

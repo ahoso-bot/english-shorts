@@ -1,0 +1,2434 @@
+[
+  {
+    "sentence": "I agree (_______) your opinion about the taxes.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 0,
+    "choices": [
+      "1. with",
+      "2. to",
+      "3. on",
+      "4. for"
+    ],
+    "answer_label": "1. with",
+    "english_audio_override": "I agree ... your opinion about the taxes.",
+    "display_chunks": [
+      [
+        "I agree (_______)",
+        "yellow"
+      ],
+      [
+        "your opinion",
+        "white"
+      ],
+      [
+        "about the taxes.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "税金に関するあなたの意見に賛成です。",
+    "literal_translation": "私は税金についてのあなたの意見に同意する。",
+    "translation_lines": [
+      [
+        "正解：1. with",
+        "yellow"
+      ],
+      [
+        "税金に関するあなたの意見に",
+        "white"
+      ],
+      [
+        "賛成です。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "agree with 人・意見（〜に賛成する）",
+    "answer_focus_phrase": "your opinion",
+    "answer_narration": "正解は1番の with。税金に関するあなたの意見に賛成です、となります。",
+    "grammar_summary": "agree with は「人・意見」に賛成する、agree to は「提案・計画」に応じる、agree on は「条件・議題」で合意する、という前置詞の使い分けが問われる定番問題。",
+    "core_phrase": "agree with 人・意見",
+    "core_meaning": "〜に賛成する",
+    "key_points": [
+      "agree with ＋ 人・意見：〜に賛成する（今回は your opinion）",
+      "agree to ＋ 提案・申し出：〜に同意する・応じる",
+      "agree on ＋ 議題・条件：〜について合意する"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / PREPOSITION",
+        "stamp": "後ろの名詞を見る",
+        "focus_phrase": "your opinion",
+        "main_lines": [
+          [
+            "後ろは your opinion（意見）",
+            "white"
+          ],
+          [
+            "agree with ＋ 人・意見",
+            "yellow"
+          ],
+          [
+            "＝ 〜に賛成する",
+            "cyan"
+          ]
+        ],
+        "sub_text": "意見や人に賛成するときは with",
+        "narration": "空欄の後ろは your opinion。人や意見に賛成するときは agree with を使います。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PREPOSITION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "to との違い",
+        "focus_phrase": "agree",
+        "main_lines": [
+          [
+            "× agree to your opinion",
+            "strike"
+          ],
+          [
+            "agree to ＋ 提案・計画",
+            "yellow"
+          ],
+          [
+            "agree on ＋ 議題・条件",
+            "cyan"
+          ]
+        ],
+        "sub_text": "proposal（提案）なら to、opinion（意見）なら with",
+        "narration": "提案に応じるときは to、条件で合意するときは on。意見は with とセットで覚えましょう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DISTINCTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "agree with 人・意見",
+        "yellow"
+      ],
+      [
+        "agree to 提案・計画",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "人や意見は agree with、提案は agree to。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "We were surprised at his willingness to agree (_______) our proposal.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 1,
+    "choices": [
+      "1. with",
+      "2. to",
+      "3. on",
+      "4. at"
+    ],
+    "answer_label": "2. to",
+    "english_audio_override": "We were surprised at his willingness to agree ... our proposal.",
+    "display_chunks": [
+      [
+        "We were surprised at",
+        "white"
+      ],
+      [
+        "his willingness to agree (_______)",
+        "yellow"
+      ],
+      [
+        "our proposal.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "彼が私たちの提案に進んで応じてくれたことに驚いた。",
+    "literal_translation": "私たちは私たちの提案に同意しようとする彼の意欲に驚いた。",
+    "translation_lines": [
+      [
+        "正解：2. to",
+        "yellow"
+      ],
+      [
+        "彼が私たちの提案に進んで",
+        "white"
+      ],
+      [
+        "応じてくれたことに驚いた。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "agree to 提案・申し出（〜に同意する・応じる）",
+    "answer_focus_phrase": "our proposal",
+    "answer_narration": "正解は2番の to。彼が私たちの提案に進んで応じてくれたことに驚いた、となります。",
+    "grammar_summary": "後ろに our proposal（提案）が来ているため、提案・申し出・計画に応じる意味の agree to を選ぶ。willingness to do は「進んで〜する気があること」。",
+    "core_phrase": "agree to 提案・申し出",
+    "core_meaning": "〜に同意する・応じる",
+    "key_points": [
+      "agree to ＋ 提案・申し出・計画（proposal / plan / offer など）",
+      "agree with ＋ 人・意見（person / opinion / idea など）と混同注意",
+      "willingness to do：進んで〜しようとする気持ち"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / PREPOSITION",
+        "stamp": "提案には to",
+        "focus_phrase": "our proposal",
+        "main_lines": [
+          [
+            "後ろは our proposal（提案）",
+            "white"
+          ],
+          [
+            "agree to ＋ 提案・計画",
+            "yellow"
+          ],
+          [
+            "＝ 〜に同意する・応じる",
+            "cyan"
+          ]
+        ],
+        "sub_text": "proposal / plan / offer の前は to",
+        "narration": "空欄の後ろは our proposal。提案や申し出に応じるときは agree to を選びます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PREPOSITION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / VOCAB",
+        "stamp": "willingness",
+        "focus_phrase": "willingness",
+        "main_lines": [
+          [
+            "be willing to do",
+            "white"
+          ],
+          [
+            "→ willingness to do",
+            "yellow"
+          ],
+          [
+            "＝ 進んで〜する気があること",
+            "cyan"
+          ]
+        ],
+        "sub_text": "「喜んで〜する」の名詞形も頻出",
+        "narration": "willingness は「進んで〜する気持ち」。提案に快く応じた、というニュアンスです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCAB CHECK",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "agree to ＋ 提案・計画",
+        "yellow"
+      ],
+      [
+        "＝ 〜に同意する・応じる",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "提案に応じるのは agree to。with との違いを、いいねと保存で復習してね。"
+  },
+  {
+    "sentence": "There was no one in the shop to wait (_______) me. (= serve)",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 2,
+    "choices": [
+      "1. for",
+      "2. on",
+      "3. to",
+      "4. with"
+    ],
+    "answer_label": "2. on",
+    "english_audio_override": "There was no one in the shop to wait ... me.",
+    "display_chunks": [
+      [
+        "There was no one in the shop",
+        "white"
+      ],
+      [
+        "to wait (_______) me.",
+        "yellow"
+      ],
+      [
+        "(= serve)",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "その店には私を接客してくれる人が誰もいなかった。",
+    "literal_translation": "私に仕える（接客する）人はその店に誰もいなかった。",
+    "translation_lines": [
+      [
+        "正解：2. on",
+        "yellow"
+      ],
+      [
+        "その店には私を接客してくれる人が",
+        "white"
+      ],
+      [
+        "誰もいなかった。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "wait on 人（〜の世話をする・接客する）",
+    "answer_focus_phrase": "wait",
+    "answer_narration": "正解は2番の on。その店には私を接客してくれる人が誰もいなかった、となります。",
+    "grammar_summary": "wait for は「〜を待つ」だが、wait on 人 は「〜の世話をする・接客する（＝serve）」という意味の超頻出熟語。waiter（ウェイター）の語源にもつながる。",
+    "core_phrase": "wait on 人",
+    "core_meaning": "〜の世話をする・接客する",
+    "key_points": [
+      "wait on 人 ＝ serve 人（〜に接客する・給仕する・世話をする）",
+      "wait for 人（〜を待つ）と混同するひっかけ問題の定番",
+      "in the shop や (= serve) の文脈ヒントを見逃さない"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / IDIOM TRAP",
+        "stamp": "for は罠！",
+        "focus_phrase": "wait",
+        "main_lines": [
+          [
+            "× wait for me（私を待つ）",
+            "strike"
+          ],
+          [
+            "wait on me ＝ serve me",
+            "yellow"
+          ],
+          [
+            "＝ 私に接客する・世話をする",
+            "cyan"
+          ]
+        ],
+        "sub_text": "店での接客なら wait on 人",
+        "narration": "wait を見て reflex で for を選ぶのは罠。店での接客は wait on 人 を使います。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM KEY",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / MEMORY",
+        "stamp": "waiter で暗記",
+        "focus_phrase": "in the shop",
+        "main_lines": [
+          [
+            "waiter ＝ 給仕する人",
+            "white"
+          ],
+          [
+            "wait on ＝ そばに仕える",
+            "yellow"
+          ],
+          [
+            "→ 接客する・世話をする",
+            "cyan"
+          ]
+        ],
+        "sub_text": "waiter の語源でイメージすれば忘れない",
+        "narration": "ウェイターの語源が wait on。客のそばに仕えて接客する、とイメージすると忘れません。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "MEMORY TIP",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "wait on 人 ＝ serve",
+        "yellow"
+      ],
+      [
+        "＝ 〜を接客する・世話をする",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "wait on 人 で接客する。wait for との違いを、いいねと保存で覚えてね。"
+  },
+  {
+    "sentence": "Patients often die simply because they (y_______) to their diseases.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 0,
+    "choices": [
+      "1. yell",
+      "2. yearn",
+      "3. yield",
+      "4. yawn"
+    ],
+    "answer_label": "3. yield",
+    "english_audio_override": "Patients often die simply because they ... to their diseases.",
+    "display_chunks": [
+      [
+        "Patients often die",
+        "white"
+      ],
+      [
+        "simply because they (y_______)",
+        "yellow"
+      ],
+      [
+        "to their diseases.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "患者はただ病気に屈してしまうせいで亡くなることがよくある。",
+    "literal_translation": "患者は単に彼らが病気に屈するという理由でしばしば死ぬ。",
+    "translation_lines": [
+      [
+        "正解：3. yield",
+        "yellow"
+      ],
+      [
+        "患者はただ病気に屈してしまうせいで",
+        "white"
+      ],
+      [
+        "亡くなることがよくある。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "yield to 〜（〜に屈する・負ける）",
+    "answer_focus_phrase": "to their diseases",
+    "answer_narration": "正解は3番の yield。患者はただ病気に屈してしまうせいで亡くなることがよくある、となります。",
+    "grammar_summary": "yield to 〜 は「〜に屈する・譲歩する（＝give in to 〜）」。他動詞 yield（産出する・もたらす）との多義語としても大学入試で頻出。",
+    "core_phrase": "yield to 〜",
+    "core_meaning": "〜に屈する・負ける",
+    "key_points": [
+      "自動詞 yield to 〜：〜に屈する、〜に負ける（＝give in to 〜）",
+      "他動詞 yield ＋ 名詞：〜を産出する、〜をもたらす",
+      "yearn for（〜を切望する）や yell at（〜に怒鳴る）と区別"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / VERB + TO",
+        "stamp": "yield to 〜",
+        "focus_phrase": "to their diseases",
+        "main_lines": [
+          [
+            "yield to 〜",
+            "yellow"
+          ],
+          [
+            "＝ 〜に屈する・負ける",
+            "cyan"
+          ],
+          [
+            "（＝ give in to 〜）",
+            "white"
+          ]
+        ],
+        "sub_text": "誘惑・圧力・病気などに屈するときに使う",
+        "narration": "yield to で「〜に屈する」。誘惑や圧力、病気に負けてしまう文脈で頻出の動詞です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "KEY VERB",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / DOUBLE MEANING",
+        "stamp": "他動詞も頻出",
+        "focus_phrase": "Patients",
+        "main_lines": [
+          [
+            "自動詞：yield to 〜（屈する）",
+            "yellow"
+          ],
+          [
+            "他動詞：yield 名詞（産出する）",
+            "cyan"
+          ],
+          [
+            "例：yield good results",
+            "white"
+          ]
+        ],
+        "sub_text": "to があれば「屈する」、目的語があれば「産出する」",
+        "narration": "yield は他動詞だと「結果や作物を生み出す」。to があるかどうかで見分けられます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "POLYSEMY",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "yield to 〜",
+        "yellow"
+      ],
+      [
+        "＝ 〜に屈する・負ける",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "yield to で「〜に屈する」。他動詞の「生み出す」とセットで、いいねと保存をしてね。"
+  },
+  {
+    "sentence": "My cousin Bob majored (_______) French in college.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 1,
+    "choices": [
+      "1. on",
+      "2. at",
+      "3. in",
+      "4. for"
+    ],
+    "answer_label": "3. in",
+    "english_audio_override": "My cousin Bob majored ... French in college.",
+    "display_chunks": [
+      [
+        "My cousin Bob",
+        "white"
+      ],
+      [
+        "majored (_______) French",
+        "yellow"
+      ],
+      [
+        "in college.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "いとこのボブは大学でフランス語を専攻した。",
+    "literal_translation": "私のいとこのボブは大学でフランス語を専攻した。",
+    "translation_lines": [
+      [
+        "正解：3. in",
+        "yellow"
+      ],
+      [
+        "いとこのボブは大学で",
+        "white"
+      ],
+      [
+        "フランス語を専攻した。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "major in 専攻科目（〜を専攻する）",
+    "answer_focus_phrase": "majored",
+    "answer_narration": "正解は3番の in。いとこのボブは大学でフランス語を専攻した、となります。",
+    "grammar_summary": "major in 〜 は「（大学などで）〜を専攻する」を表す定番熟語。specialize in 〜（〜を専門とする）と同じく分野を表す前置詞 in をとる。",
+    "core_phrase": "major in 〜",
+    "core_meaning": "〜を専攻する",
+    "key_points": [
+      "major in ＋ 学問分野：〜を専攻する",
+      "specialize in 〜（〜を専門とする）と同じく分野の in",
+      "名詞の major（専攻科目）と動詞の major in を混同しない"
+    ],
+    "explanations": [
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 01 / PREPOSITION",
+        "stamp": "分野の in",
+        "focus_phrase": "majored",
+        "main_lines": [
+          [
+            "major in ＋ 専攻科目",
+            "yellow"
+          ],
+          [
+            "＝ 〜を専攻する",
+            "cyan"
+          ],
+          [
+            "× major on / major at",
+            "strike"
+          ]
+        ],
+        "sub_text": "学問分野の中に入るイメージで in",
+        "narration": "専攻するは major in。学問分野の中を極めるイメージで、前置詞は必ず in を使います。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PREPOSITION",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / RELATED",
+        "stamp": "類義語も in",
+        "focus_phrase": "French",
+        "main_lines": [
+          [
+            "major in 〜（専攻する）",
+            "yellow"
+          ],
+          [
+            "specialize in 〜（専門とする）",
+            "cyan"
+          ],
+          [
+            "どちらも前置詞は in！",
+            "white"
+          ]
+        ],
+        "sub_text": "セットで押さえると入試で強い",
+        "narration": "specialize in も同じ in。分野を表す動詞は in とセットで覚えると効率的です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SET PHRASE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "major in 〜",
+        "yellow"
+      ],
+      [
+        "＝ 〜を専攻する",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "major in で「〜を専攻する」。specialize in と一緒に、いいねと保存で覚えてね。"
+  },
+  {
+    "sentence": "The number of applicants (a_______) (_______) 10,000. (= totaled)",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 2,
+    "choices": [
+      "1. accounted on",
+      "2. added for",
+      "3. applied to",
+      "4. amounted to"
+    ],
+    "answer_label": "4. amounted to",
+    "english_audio_override": "The number of applicants ... ... ten thousand.",
+    "display_chunks": [
+      [
+        "The number of applicants",
+        "white"
+      ],
+      [
+        "(a_______) (_______) 10,000.",
+        "yellow"
+      ],
+      [
+        "(= totaled)",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "応募者数は合計1万人に達した。",
+    "literal_translation": "応募者の数は総計1万人になった。",
+    "translation_lines": [
+      [
+        "正解：4. amounted to",
+        "yellow"
+      ],
+      [
+        "応募者数は合計1万人に",
+        "white"
+      ],
+      [
+        "達した。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "amount to 〜（総計〜になる・〜に等しい）",
+    "answer_focus_phrase": "10,000",
+    "answer_narration": "正解は4番の amounted to。応募者数は合計1万人に達した、となります。",
+    "grammar_summary": "amount to 〜 は「総計〜になる（＝total / add up to 〜）」。後ろに数値が来るときは合計額・合計数、抽象名詞なら「結局〜に等しい」という意味になる。",
+    "core_phrase": "amount to 〜",
+    "core_meaning": "総計〜になる",
+    "key_points": [
+      "amount to ＋ 数値 ＝ total（総計〜になる）",
+      "過去形 totaled に合わせて amounted to に時制を揃える",
+      "amount to ＋ 抽象名詞 ＝ 結局〜に等しい（例：amount to the same thing）"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / IDIOM",
+        "stamp": "総計〜になる",
+        "focus_phrase": "10,000",
+        "main_lines": [
+          [
+            "amount to ＋ 数値",
+            "yellow"
+          ],
+          [
+            "＝ 総計〜になる（＝ total）",
+            "cyan"
+          ],
+          [
+            "時制に注意：amounted to",
+            "white"
+          ]
+        ],
+        "sub_text": "(= totaled) に合わせて過去形にする",
+        "narration": "amount to で「総計〜になる」。ヒントが過去形の totaled なので、amounted to にします。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "KEY IDIOM",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / BONUS",
+        "stamp": "抽象的な意味も",
+        "focus_phrase": "The number",
+        "main_lines": [
+          [
+            "amount to the same thing",
+            "yellow"
+          ],
+          [
+            "＝ 結局同じことになる",
+            "cyan"
+          ],
+          [
+            "「合計して〜に至る」が核！",
+            "white"
+          ]
+        ],
+        "sub_text": "長文読解では「結局〜に等しい」の意味も頻出",
+        "narration": "長文では「結局〜に等しい」の意味も頻出。合計してそこに到達する、がコアイメージです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CORE IMAGE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "amount to 〜",
+        "yellow"
+      ],
+      [
+        "＝ 総計〜になる・〜に等しい",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "amount to で総計〜になる。時制の ed も忘れずに、いいねと保存をしてね。"
+  },
+  {
+    "sentence": "The more civilization advances, the more people long (_______) nature.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 0,
+    "choices": [
+      "1. to",
+      "2. for",
+      "3. at",
+      "4. with"
+    ],
+    "answer_label": "2. for",
+    "english_audio_override": "The more civilization advances, the more people long ... nature.",
+    "display_chunks": [
+      [
+        "The more civilization advances,",
+        "white"
+      ],
+      [
+        "the more people",
+        "white"
+      ],
+      [
+        "long (_______) nature.",
+        "yellow"
+      ]
+    ],
+    "natural_translation": "文明が進歩すればするほど、人々は自然を切望するようになる。",
+    "literal_translation": "文明がより進めば進むほど、人々はより自然を切望する。",
+    "translation_lines": [
+      [
+        "正解：2. for",
+        "yellow"
+      ],
+      [
+        "文明が進歩すればするほど、",
+        "white"
+      ],
+      [
+        "人々は自然を切望する。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "long for 〜（〜を切望する）",
+    "answer_focus_phrase": "long",
+    "answer_narration": "正解は2番の for。文明が進歩すればするほど、人々は自然を切望するようになる、となります。",
+    "grammar_summary": "動詞の long は「切望する」という意味で、名詞が続くときは long for 〜、動詞が続くときは long to do を使う。the more ~, the more ... の比例構文もポイント。",
+    "core_phrase": "long for 〜",
+    "core_meaning": "〜を切望する",
+    "key_points": [
+      "動詞 long for ＋ 名詞：〜を切望する（＝yearn for 〜）",
+      "long to do（〜することを切望する）との使い分けに注意",
+      "The more S V, the more S V：〜すればするほどますます…"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / VERB LONG",
+        "stamp": "動詞の long",
+        "focus_phrase": "long",
+        "main_lines": [
+          [
+            "long は形容詞だけじゃない！",
+            "white"
+          ],
+          [
+            "long for ＋ 名詞",
+            "yellow"
+          ],
+          [
+            "＝ 〜を切望する",
+            "cyan"
+          ]
+        ],
+        "sub_text": "後ろが名詞 nature なので for を選ぶ",
+        "narration": "ここでの long は動詞で「切望する」。後ろが名詞の nature なので for が入ります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VERB USAGE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / FOR vs TO",
+        "stamp": "後ろの品詞で判別",
+        "focus_phrase": "nature",
+        "main_lines": [
+          [
+            "long for ＋ 名詞",
+            "yellow"
+          ],
+          [
+            "long to ＋ 動詞の原形",
+            "cyan"
+          ],
+          [
+            "「求める」の前置詞は for！",
+            "white"
+          ]
+        ],
+        "sub_text": "hope for / wish for / ask for と同じ for",
+        "narration": "動詞の原形なら long to、名詞なら long for。求める気持ちの for と覚えておきましょう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DISTINCTION",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "long for ＋ 名詞",
+        "yellow"
+      ],
+      [
+        "＝ 〜を切望する",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "名詞には long for、動詞には long to。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Bill (a_______) for a scholarship but he wasn't successful.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 1,
+    "choices": [
+      "1. approved",
+      "2. appealed",
+      "3. appointed",
+      "4. applied"
+    ],
+    "answer_label": "4. applied",
+    "english_audio_override": "Bill ... for a scholarship, but he wasn't successful.",
+    "display_chunks": [
+      [
+        "Bill (a_______) for a scholarship",
+        "yellow"
+      ],
+      [
+        "but he wasn't",
+        "white"
+      ],
+      [
+        "successful.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "ビルは奨学金に応募したが、うまくいかなかった。",
+    "literal_translation": "ビルは奨学金に申し込んだが、成功しなかった。",
+    "translation_lines": [
+      [
+        "正解：4. applied",
+        "yellow"
+      ],
+      [
+        "ビルは奨学金に応募したが、",
+        "white"
+      ],
+      [
+        "うまくいかなかった。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "apply for 〜（〜に申し込む・応募する）",
+    "answer_focus_phrase": "for a scholarship",
+    "answer_narration": "正解は4番の applied。ビルは奨学金に応募したが、うまくいかなかった、となります。",
+    "grammar_summary": "apply for 〜 は「（職・奨学金・許可などに）申し込む・応募する」。apply to 〜（〜に当てはまる／〜に出願する）との違いも入試で頻出。",
+    "core_phrase": "apply for 〜",
+    "core_meaning": "〜に申し込む・応募する",
+    "key_points": [
+      "apply for ＋ 求めるもの（仕事・奨学金など）：〜に応募する",
+      "後半の wasn't に合わせて過去形 applied にする",
+      "apply to ＋ 対象：〜に当てはまる／〜（機関）に出願する"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / IDIOM",
+        "stamp": "応募する",
+        "focus_phrase": "for a scholarship",
+        "main_lines": [
+          [
+            "apply for ＋ 奨学金・職",
+            "yellow"
+          ],
+          [
+            "＝ 〜に応募する・申し込む",
+            "cyan"
+          ],
+          [
+            "過去形：wasn't → applied",
+            "white"
+          ]
+        ],
+        "sub_text": "scholarship（奨学金）に応募するは apply for",
+        "narration": "apply for で「〜に応募する」。後ろが過去形の wasn't なので applied にします。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "KEY IDIOM",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / FOR vs TO",
+        "stamp": "apply to との違い",
+        "focus_phrase": "Bill",
+        "main_lines": [
+          [
+            "apply for ＋ 欲しいもの",
+            "yellow"
+          ],
+          [
+            "apply to ＋ 提出先・当てはまる対象",
+            "cyan"
+          ],
+          [
+            "例：apply to a university",
+            "white"
+          ]
+        ],
+        "sub_text": "「何をもらいたいか」は for、「どこへ出すか」は to",
+        "narration": "欲しいものには for、提出先の大学などには to。「当てはまる」も apply to です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DISTINCTION",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "apply for 〜（応募する）",
+        "yellow"
+      ],
+      [
+        "apply to 〜（当てはまる）",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "apply for で応募する、apply to で当てはまる。復習用に、いいねと保存をしてね。"
+  },
+  {
+    "sentence": "It took me more than a week to get (_______) my headache. (= recover from)",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 2,
+    "choices": [
+      "1. over",
+      "2. through",
+      "3. away",
+      "4. off"
+    ],
+    "answer_label": "1. over",
+    "english_audio_override": "It took me more than a week to get ... my headache.",
+    "display_chunks": [
+      [
+        "It took me more than a week",
+        "white"
+      ],
+      [
+        "to get (_______) my headache.",
+        "yellow"
+      ],
+      [
+        "(= recover from)",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "頭痛から回復するのに1週間以上かかった。",
+    "literal_translation": "頭痛を乗り越えるのに私には1週間以上かかった。",
+    "translation_lines": [
+      [
+        "正解：1. over",
+        "yellow"
+      ],
+      [
+        "頭痛から回復するのに",
+        "white"
+      ],
+      [
+        "1週間以上かかった。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "get over 〜（病気・ショックから立ち直る）",
+    "answer_focus_phrase": "my headache",
+    "answer_narration": "正解は1番の over。頭痛から回復するのに1週間以上かかった、となります。",
+    "grammar_summary": "get over 〜 は「（病気・困難・ショックなど）を乗り越える・回復する（＝recover from / overcome）」。壁を乗り越える over のイメージが鍵。",
+    "core_phrase": "get over 〜",
+    "core_meaning": "〜から立ち直る・治す",
+    "key_points": [
+      "get over 〜 ＝ recover from 〜 / overcome 〜（回復する・乗り越える）",
+      "get through 〜（仕事などを終える・試験に受かる）と区別",
+      "It takes 人 時間 to do：人が〜するのに時間がかかる"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / PHRASAL VERB",
+        "stamp": "壁を乗り越える",
+        "focus_phrase": "my headache",
+        "main_lines": [
+          [
+            "get over 〜 ＝ recover from 〜",
+            "yellow"
+          ],
+          [
+            "＝ 病気・ショックから立ち直る",
+            "cyan"
+          ],
+          [
+            "over ＝ 山や壁を乗り越える",
+            "white"
+          ]
+        ],
+        "sub_text": "頭痛・風邪・失恋などを乗り越える",
+        "narration": "get over で「病気やショックから立ち直る」。over の「壁を乗り越える」イメージです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PHRASAL VERB",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "through との違い",
+        "focus_phrase": "It took me",
+        "main_lines": [
+          [
+            "× get through my headache",
+            "strike"
+          ],
+          [
+            "get through ＝ 終える・合格する",
+            "yellow"
+          ],
+          [
+            "get over ＝ 回復する・克服する",
+            "cyan"
+          ]
+        ],
+        "sub_text": "recover from の言い換えなら迷わず get over",
+        "narration": "get through は「仕事や試験を通り抜けて終える」。回復するなら迷わず get over です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DISTINCTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "get over 〜",
+        "yellow"
+      ],
+      [
+        "＝ 〜から立ち直る・回復する",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "get over で病気や困難を乗り越える。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "A friendly clerk carefully explained how to (f_______) out the forms to receive a tax refund.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 0,
+    "choices": [
+      "1. figure",
+      "2. find",
+      "3. fill",
+      "4. fall"
+    ],
+    "answer_label": "3. fill",
+    "english_audio_override": "A friendly clerk carefully explained how to ... out the forms to receive a tax refund.",
+    "display_chunks": [
+      [
+        "A friendly clerk carefully explained",
+        "white"
+      ],
+      [
+        "how to (f_______) out the forms",
+        "yellow"
+      ],
+      [
+        "to receive a tax refund.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "親切な係員が、税金の還付を受けるための書類の記入方法を丁寧に説明してくれた。",
+    "literal_translation": "親切な職員は税還付を受け取るために書類に記入する方法を注意深く説明した。",
+    "translation_lines": [
+      [
+        "正解：3. fill",
+        "yellow"
+      ],
+      [
+        "親切な係員が、税金還付の",
+        "white"
+      ],
+      [
+        "書類の記入方法を丁寧に説明した。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "fill out 書類（書類に必要事項を記入する）",
+    "answer_focus_phrase": "out the forms",
+    "answer_narration": "正解は3番の fill。親切な係員が、税金の還付を受けるための書類の記入方法を丁寧に説明してくれた、となります。",
+    "grammar_summary": "fill out the forms は「（書類・用紙など）に必要事項をすべて記入する」。out には「最後まで完全に」というニュアンスがある。",
+    "core_phrase": "fill out 〜",
+    "core_meaning": "（書類に）記入する",
+    "key_points": [
+      "fill out ＋ form / application：書類に必要事項を記入する",
+      "fill in（空欄を埋める）とほぼ同義（米では fill out が一般的）",
+      "find out（見つけ出す）／ figure out（理解する）と区別"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / PHRASAL VERB",
+        "stamp": "書類に記入する",
+        "focus_phrase": "out the forms",
+        "main_lines": [
+          [
+            "fill out the forms",
+            "yellow"
+          ],
+          [
+            "＝ 書類に必要事項を記入する",
+            "cyan"
+          ],
+          [
+            "out ＝ 最後まで完全に埋める",
+            "white"
+          ]
+        ],
+        "sub_text": "forms（書類・申込用紙）が来たら fill out",
+        "narration": "fill out で「書類に記入する」。out には「空欄を最後まで完全に埋める」イメージがあります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PHRASAL VERB",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / COMPARE",
+        "stamp": "f〜 out を整理",
+        "focus_phrase": "tax refund",
+        "main_lines": [
+          [
+            "fill out ＝ 書類に記入する",
+            "yellow"
+          ],
+          [
+            "find out ＝ 事実を突き止める",
+            "white"
+          ],
+          [
+            "figure out ＝ 答えを理解する",
+            "cyan"
+          ]
+        ],
+        "sub_text": "どれも超頻出の f〜 out 熟語",
+        "narration": "find out は突き止める、figure out は理解する。書類なら迷わず fill out です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "VOCAB SET",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "fill out the forms",
+        "yellow"
+      ],
+      [
+        "＝ 書類に必要事項を記入する",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "書類に記入するは fill out。find out や figure out と区別して、いいねと保存をしてね。"
+  },
+  {
+    "sentence": "It is easy to make plans, but difficult to (_______) them out. (= perform)",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 1,
+    "choices": [
+      "1. give",
+      "2. put",
+      "3. turn",
+      "4. carry"
+    ],
+    "answer_label": "4. carry",
+    "english_audio_override": "It is easy to make plans, but difficult to ... them out.",
+    "display_chunks": [
+      [
+        "It is easy to make plans,",
+        "white"
+      ],
+      [
+        "but difficult to (_______) them out.",
+        "yellow"
+      ],
+      [
+        "(= perform)",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "計画を立てるのは簡単だが、実行するのは難しい。",
+    "literal_translation": "計画を作ることは易しいが、それらを遂行することは難しい。",
+    "translation_lines": [
+      [
+        "正解：4. carry",
+        "yellow"
+      ],
+      [
+        "計画を立てるのは簡単だが、",
+        "white"
+      ],
+      [
+        "実行するのは難しい。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "carry out 〜（計画・実験などを実行する）",
+    "answer_focus_phrase": "them out",
+    "answer_narration": "正解は4番の carry。計画を立てるのは簡単だが、実行するのは難しい、となります。",
+    "grammar_summary": "carry out 〜 は「（計画・調査・命令など）を実行する・遂行する（＝perform / execute）」。代名詞 them が入るときは carry them out の語順になる。",
+    "core_phrase": "carry out 〜",
+    "core_meaning": "〜を実行する・遂行する",
+    "key_points": [
+      "carry out ＋ plan / survey / order ＝ perform（実行する）",
+      "目的語が代名詞（them）のときは carry them out の語順",
+      "put out（火を消す）／ turn out（〜とわかる）と区別"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / PHRASAL VERB",
+        "stamp": "計画を実行する",
+        "focus_phrase": "them out",
+        "main_lines": [
+          [
+            "carry out a plan",
+            "yellow"
+          ],
+          [
+            "＝ 計画を実行・遂行する",
+            "cyan"
+          ],
+          [
+            "（＝ perform / execute）",
+            "white"
+          ]
+        ],
+        "sub_text": "計画を最後まで運び切るイメージ",
+        "narration": "carry out で「実行する」。計画を最後まで運び切る、というイメージで覚えましょう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PHRASAL VERB",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / WORD ORDER",
+        "stamp": "代名詞の語順",
+        "focus_phrase": "make plans",
+        "main_lines": [
+          [
+            "○ carry them out",
+            "yellow"
+          ],
+          [
+            "× carry out them",
+            "strike"
+          ],
+          [
+            "代名詞は動詞と副詞の間！",
+            "cyan"
+          ]
+        ],
+        "sub_text": "put out＝火を消す／give out＝配る・尽きる",
+        "narration": "目的語が代名詞 them なので、動詞と out の間に挟んで carry them out になります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "WORD ORDER",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "carry out 〜 ＝ perform",
+        "yellow"
+      ],
+      [
+        "＝ 〜を実行する・遂行する",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "carry out で計画を実行する。代名詞の語順もセットで、いいねと保存をしてね。"
+  },
+  {
+    "sentence": "I tried to carry (_______) the investigation on my own. (= continue)",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 2,
+    "choices": [
+      "1. off",
+      "2. on",
+      "3. out",
+      "4. away"
+    ],
+    "answer_label": "2. on",
+    "english_audio_override": "I tried to carry ... the investigation on my own.",
+    "display_chunks": [
+      [
+        "I tried to carry (_______)",
+        "yellow"
+      ],
+      [
+        "the investigation on my own.",
+        "white"
+      ],
+      [
+        "(= continue)",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "私は自力で調査を続けようとした。",
+    "literal_translation": "私は自分自身でその調査を続行しようと試みた。",
+    "translation_lines": [
+      [
+        "正解：2. on",
+        "yellow"
+      ],
+      [
+        "私は自力で調査を",
+        "white"
+      ],
+      [
+        "続けようとした。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "carry on 〜（〜を続ける・続行する）",
+    "answer_focus_phrase": "carry",
+    "answer_narration": "正解は2番の on。私は自力で調査を続けようとした、となります。",
+    "grammar_summary": "carry on 〜 は「〜を続ける・続行する（＝continue）」。副詞 on の「継続（go on / keep on）」のイメージと結びついている。",
+    "core_phrase": "carry on 〜",
+    "core_meaning": "〜を続ける・続行する",
+    "key_points": [
+      "carry on 〜 ＝ continue 〜（〜を続ける・続行する）",
+      "carry out 〜（実行する）との使い分けに注意（今回は = continue）",
+      "on my own ＝ by myself（自力で・独力で）"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / PHRASAL VERB",
+        "stamp": "継続の on",
+        "focus_phrase": "carry",
+        "main_lines": [
+          [
+            "carry on 〜 ＝ continue",
+            "yellow"
+          ],
+          [
+            "＝ 〜を続ける・続行する",
+            "cyan"
+          ],
+          [
+            "go on / keep on と同じ on！",
+            "white"
+          ]
+        ],
+        "sub_text": "on のコアイメージは「途切れず続ける」",
+        "narration": "ヒントが continue なので、継続を表す on を入れて carry on が正解です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PHRASAL VERB",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / COMPARE",
+        "stamp": "carry 系を比較",
+        "focus_phrase": "on my own",
+        "main_lines": [
+          [
+            "carry on ＝ 続ける",
+            "yellow"
+          ],
+          [
+            "carry out ＝ 実行する",
+            "cyan"
+          ],
+          [
+            "on my own ＝ 自力で",
+            "white"
+          ]
+        ],
+        "sub_text": "carry off（うまくやり遂げる・さらう）も要チェック",
+        "narration": "carry out は実行する、carry on は続ける。on my own「自力で」も定番表現です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "COMPARE",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "carry on 〜 ＝ continue",
+        "yellow"
+      ],
+      [
+        "＝ 〜を続ける・続行する",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "carry on で続ける、carry out で実行する。違いを、いいねと保存で覚えてね。"
+  },
+  {
+    "sentence": "They had better cut (_______) their living expenses. (= reduce)",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 0,
+    "choices": [
+      "1. out",
+      "2. off",
+      "3. down",
+      "4. in"
+    ],
+    "answer_label": "3. down",
+    "english_audio_override": "They had better cut ... their living expenses.",
+    "display_chunks": [
+      [
+        "They had better",
+        "white"
+      ],
+      [
+        "cut (_______) their living expenses.",
+        "yellow"
+      ],
+      [
+        "(= reduce)",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "彼らは生活費を切り詰めたほうがいい。",
+    "literal_translation": "彼らは自分たちの生活費を削減するほうがよい。",
+    "translation_lines": [
+      [
+        "正解：3. down",
+        "yellow"
+      ],
+      [
+        "彼らは生活費を",
+        "white"
+      ],
+      [
+        "切り詰めたほうがいい。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "cut down 〜（〜を切り詰める・削減する）",
+    "answer_focus_phrase": "living expenses",
+    "answer_narration": "正解は3番の down。彼らは生活費を切り詰めたほうがいい、となります。",
+    "grammar_summary": "cut down 〜（または cut down on 〜）は「〜を切り詰める・削減する（＝reduce）」。cut off（遮断する）や cut in（割り込む）と区別する。",
+    "core_phrase": "cut down 〜",
+    "core_meaning": "〜を切り詰める・削減する",
+    "key_points": [
+      "cut down (on) 〜 ＝ reduce 〜（費用・量などを削減する）",
+      "cut off ＝ 切り離す・遮断する（電気・通信など）",
+      "had better ＋ 動詞の原形：〜したほうがいい"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / PHRASAL VERB",
+        "stamp": "削減の down",
+        "focus_phrase": "living expenses",
+        "main_lines": [
+          [
+            "cut down 〜 ＝ reduce 〜",
+            "yellow"
+          ],
+          [
+            "＝ 〜を切り詰める・削減する",
+            "cyan"
+          ],
+          [
+            "down ＝ 量や水準を下げる",
+            "white"
+          ]
+        ],
+        "sub_text": "cut down on 〜 の形もよく使う",
+        "narration": "cut down で「切り詰める・削減する」。down で水準を下げるイメージそのままです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PHRASAL VERB",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "cut off との違い",
+        "focus_phrase": "had better",
+        "main_lines": [
+          [
+            "× cut off（遮断する・切り離す）",
+            "strike"
+          ],
+          [
+            "cut down ＝ 減らす・削減する",
+            "yellow"
+          ],
+          [
+            "cut in ＝ 話や列に割り込む",
+            "cyan"
+          ]
+        ],
+        "sub_text": "living expenses（生活費）を減らすなら down",
+        "narration": "cut off は電気や供給を完全に遮断する意味。生活費を減らすなら cut down です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DISTINCTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "cut down (on) 〜",
+        "yellow"
+      ],
+      [
+        "＝ 〜を切り詰める・削減する",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "生活費を削減するは cut down。cut off との違いを、いいねと保存で覚えてね。"
+  },
+  {
+    "sentence": "I (l_______) my umbrella (_______) in the train.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 1,
+    "choices": [
+      "1. left / behind",
+      "2. left / out",
+      "3. laid / off",
+      "4. let / down"
+    ],
+    "answer_label": "1. left / behind",
+    "english_audio_override": "I ... my umbrella ... in the train.",
+    "display_chunks": [
+      [
+        "I (l_______) my umbrella",
+        "yellow"
+      ],
+      [
+        "(_______) in the train.",
+        "yellow"
+      ]
+    ],
+    "natural_translation": "私は電車に傘を置き忘れてしまった。",
+    "literal_translation": "私は電車の中に傘を後ろに残してきた。",
+    "translation_lines": [
+      [
+        "正解：1. left / behind",
+        "yellow"
+      ],
+      [
+        "私は電車に傘を",
+        "white"
+      ],
+      [
+        "置き忘れてしまった。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "leave A behind（Aを置き忘れる・残していく）",
+    "answer_focus_phrase": "my umbrella",
+    "answer_narration": "正解は1番の left と behind。私は電車に傘を置き忘れてしまった、となります。",
+    "grammar_summary": "leave A behind は「Aを置き忘れる・後に残していく」。場所が書かれているときは forget ではなく leave を使うのが英語の大原則。",
+    "core_phrase": "leave A behind",
+    "core_meaning": "Aを置き忘れる",
+    "key_points": [
+      "leave A behind：Aを置き忘れる、Aを後に残していく",
+      "場所（in the train）を伴う「置き忘れる」は forget ではなく leave",
+      "過去形 left のスペルと leave out（省く）との違いに注意"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / IDIOM",
+        "stamp": "後ろに残す",
+        "focus_phrase": "my umbrella",
+        "main_lines": [
+          [
+            "leave A behind",
+            "yellow"
+          ],
+          [
+            "＝ Aを置き忘れる・残していく",
+            "cyan"
+          ],
+          [
+            "behind ＝ 自分の後ろに残す",
+            "white"
+          ]
+        ],
+        "sub_text": "傘を自分の後ろに残して降りたイメージ",
+        "narration": "leave A behind で「Aを置き忘れる」。自分の後ろに傘を残して降りたイメージです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "KEY IDIOM",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / TRAP",
+        "stamp": "forget は不可",
+        "focus_phrase": "in the train",
+        "main_lines": [
+          [
+            "× forgot my umbrella in the train",
+            "strike"
+          ],
+          [
+            "場所あり → leave を使う！",
+            "yellow"
+          ],
+          [
+            "leave out ＝ 省く・削除する",
+            "cyan"
+          ]
+        ],
+        "sub_text": "英作文でも超頻出の leave vs forget",
+        "narration": "in the train のように場所があるときは forget ではなく leave。英作文でも超頻出です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR RULE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "leave A behind",
+        "yellow"
+      ],
+      [
+        "＝ Aを置き忘れる",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "置き忘れるは leave A behind。場所ありで forget は使わない点も、いいねと保存で覚えてね。"
+  },
+  {
+    "sentence": "These two lines should be left (_______).",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 2,
+    "choices": [
+      "1. over",
+      "2. off",
+      "3. behind",
+      "4. out"
+    ],
+    "answer_label": "4. out",
+    "english_audio_override": "These two lines should be left ...",
+    "display_chunks": [
+      [
+        "These two lines",
+        "white"
+      ],
+      [
+        "should be left (_______).",
+        "yellow"
+      ]
+    ],
+    "natural_translation": "この2行は削除する（省く）べきだ。",
+    "literal_translation": "これら2つの行は外に残される（省かれる）べきである。",
+    "translation_lines": [
+      [
+        "正解：4. out",
+        "yellow"
+      ],
+      [
+        "この2行は削除する",
+        "white"
+      ],
+      [
+        "（省く）べきだ。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "leave out 〜（〜を省く・削除する＝omit）",
+    "answer_focus_phrase": "left",
+    "answer_narration": "正解は4番の out。この2行は削除するべきだ、となります。",
+    "grammar_summary": "leave out 〜 は「〜を省く・削除する・抜かす（＝omit）」。ここでは受動態 be left out（省かれる・削除される）の形になっている。",
+    "core_phrase": "leave out 〜",
+    "core_meaning": "〜を省く・削除する",
+    "key_points": [
+      "leave out 〜 ＝ omit 〜（〜を省く、削除する、仲間外れにする）",
+      "受動態 be left out：省かれる、削除される",
+      "leave off（やめる）／ leave over（残す）と区別"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / PHRASAL VERB",
+        "stamp": "外に出す＝省く",
+        "focus_phrase": "left",
+        "main_lines": [
+          [
+            "leave out 〜 ＝ omit 〜",
+            "yellow"
+          ],
+          [
+            "＝ 〜を省く・削除する",
+            "cyan"
+          ],
+          [
+            "out ＝ 枠の外に残すイメージ",
+            "white"
+          ]
+        ],
+        "sub_text": "受動態 should be left out で「削除すべき」",
+        "narration": "leave out で「省く・削除する」。文章の枠の外に残す、というイメージで覚えられます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PHRASAL VERB",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / COMPARE",
+        "stamp": "leave 系を整理",
+        "focus_phrase": "These two lines",
+        "main_lines": [
+          [
+            "leave out ＝ 省く・削除する",
+            "yellow"
+          ],
+          [
+            "leave off ＝ やめる・中断する",
+            "white"
+          ],
+          [
+            "leave behind ＝ 置き忘れる",
+            "cyan"
+          ]
+        ],
+        "sub_text": "be left out は「仲間外れにされる」の意味も",
+        "narration": "leave off は中断する、leave behind は置き忘れる。文章の行を削除するなら leave out です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "COMPARE",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "leave out 〜 ＝ omit",
+        "yellow"
+      ],
+      [
+        "＝ 〜を省く・削除する",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "leave out で「省く・削除する」。leave behind との違いも、いいねと保存で復習してね。"
+  },
+  {
+    "sentence": "We cannot (r_______) out the possibility that civil war will break out in that country. (= exclude)",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 0,
+    "choices": [
+      "1. run",
+      "2. rule",
+      "3. reach",
+      "4. roll"
+    ],
+    "answer_label": "2. rule",
+    "english_audio_override": "We cannot ... out the possibility that civil war will break out in that country.",
+    "display_chunks": [
+      [
+        "We cannot (r_______) out",
+        "yellow"
+      ],
+      [
+        "the possibility that civil war",
+        "white"
+      ],
+      [
+        "will break out in that country.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "その国で内戦が勃発する可能性を否定（除外）することはできない。",
+    "literal_translation": "私たちはその国で内戦が勃発するという可能性を除外できない。",
+    "translation_lines": [
+      [
+        "正解：2. rule",
+        "yellow"
+      ],
+      [
+        "その国で内戦が勃発する可能性を",
+        "white"
+      ],
+      [
+        "除外することはできない。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "rule out 〜（〜を除外する・否定する）",
+    "answer_focus_phrase": "the possibility",
+    "answer_narration": "正解は2番の rule。その国で内戦が勃発する可能性を除外することはできない、となります。",
+    "grammar_summary": "rule out 〜 は「（可能性・選択肢など）を除外する・否定する（＝exclude）」。同格の that 節（the possibility that ~）や break out（勃発する）も頻出表現。",
+    "core_phrase": "rule out 〜",
+    "core_meaning": "〜を除外する・否定する",
+    "key_points": [
+      "rule out ＋ possibility / option ＝ exclude（除外する・否定する）",
+      "the possibility that S V：〜という可能性（同格の that）",
+      "break out：（戦争・火事・疫病などが）勃発する"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / PHRASAL VERB",
+        "stamp": "可能性を除外する",
+        "focus_phrase": "the possibility",
+        "main_lines": [
+          [
+            "rule out a possibility",
+            "yellow"
+          ],
+          [
+            "＝ 可能性を除外・否定する",
+            "cyan"
+          ],
+          [
+            "（＝ exclude）",
+            "white"
+          ]
+        ],
+        "sub_text": "線で消して枠外（out）に出すイメージ",
+        "narration": "rule out で「除外する」。定規で線を引いて選択肢から外す、が元のイメージです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PHRASAL VERB",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / BONUS",
+        "stamp": "break out も頻出",
+        "focus_phrase": "break out",
+        "main_lines": [
+          [
+            "the possibility that S V",
+            "white"
+          ],
+          [
+            "＝ 〜という可能性（同格）",
+            "yellow"
+          ],
+          [
+            "break out ＝ 勃発する",
+            "cyan"
+          ]
+        ],
+        "sub_text": "ニュース英語や大学入試長文の定番セット",
+        "narration": "that は同格、break out は内戦や火事が「勃発する」。ニュース英語でも超定番です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "BONUS CHECK",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "rule out 〜 ＝ exclude",
+        "yellow"
+      ],
+      [
+        "＝ 〜を除外する・否定する",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "rule out で可能性を除外する。break out とセットで、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "He speaks so fast that I can't (t_______) (_______) what he says.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 1,
+    "choices": [
+      "1. turn / out",
+      "2. take / out",
+      "3. tell / out",
+      "4. talk / out"
+    ],
+    "answer_label": "3. tell / out",
+    "english_audio_override": "He speaks so fast that I can't ... ... what he says.",
+    "display_chunks": [
+      [
+        "He speaks so fast that",
+        "white"
+      ],
+      [
+        "I can't (t_______) (_______)",
+        "yellow"
+      ],
+      [
+        "what he says.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "彼は話すのがとても速いので、何を言っているのか聞き取れない。",
+    "literal_translation": "彼はとても速く話すので、私は彼が言うことを理解できない。",
+    "translation_lines": [
+      [
+        "正解：3. tell / out",
+        "yellow"
+      ],
+      [
+        "彼は話すのがとても速いので、",
+        "white"
+      ],
+      [
+        "何を言っているのか聞き取れない。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "tell [make] out 〜（〜を理解する・聞き取る）",
+    "answer_focus_phrase": "what he says",
+    "answer_narration": "正解は3番の tell と out。彼は話すのがとても速いので、何を言っているのか聞き取れない、となります。",
+    "grammar_summary": "tell out 〜（より一般的には make out 〜）は「（ぼんやりしたもの・早口など）を理解する・聞き取る・見分ける」。so ~ that can't ...（とても〜なので…できない）構文も基本。",
+    "core_phrase": "tell [make] out 〜",
+    "core_meaning": "〜を理解する・聞き取る",
+    "key_points": [
+      "tell out / make out 〜：〜を聞き取る・理解する・見分ける",
+      "so fast that I can't ...：とても速いので〜できない",
+      "take out（取り出す）／ turn out（〜と判明する）と区別"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / PHRASAL VERB",
+        "stamp": "聞き取る・理解する",
+        "focus_phrase": "what he says",
+        "main_lines": [
+          [
+            "tell out / make out 〜",
+            "yellow"
+          ],
+          [
+            "＝ 〜を聞き取る・理解する",
+            "cyan"
+          ],
+          [
+            "tell ＝ 見分ける・識別する",
+            "white"
+          ]
+        ],
+        "sub_text": "make out の言い換えとして入試で出題",
+        "narration": "tell には「見分ける」という意味があり、tell out や make out で「聞き取る・理解する」になります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PHRASAL VERB",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / SYNTAX",
+        "stamp": "so ~ that",
+        "focus_phrase": "so fast that",
+        "main_lines": [
+          [
+            "so fast that I can't ~",
+            "yellow"
+          ],
+          [
+            "＝ とても速いので〜できない",
+            "cyan"
+          ],
+          [
+            "＝ too fast for me to ~",
+            "white"
+          ]
+        ],
+        "sub_text": "make out what he says が最もよく使われる形",
+        "narration": "so fast that can't で「速すぎて〜できない」。make out とセットで押さえておきましょう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SYNTAX CHECK",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "tell [make] out 〜",
+        "yellow"
+      ],
+      [
+        "＝ 〜を理解する・聞き取る",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "tell out と make out で「聞き取る・理解する」。復習用に、いいねと保存をしてね。"
+  },
+  {
+    "sentence": "She will (t_______) (_______) the responsibility if they start the project.",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 2,
+    "choices": [
+      "1. take / out",
+      "2. take / in",
+      "3. take / off",
+      "4. take / on"
+    ],
+    "answer_label": "4. take / on",
+    "english_audio_override": "She will ... ... the responsibility if they start the project.",
+    "display_chunks": [
+      [
+        "She will (t_______) (_______)",
+        "yellow"
+      ],
+      [
+        "the responsibility",
+        "white"
+      ],
+      [
+        "if they start the project.",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "彼らがそのプロジェクトを始めれば、彼女がその責任を引き受けるだろう。",
+    "literal_translation": "もし彼らがプロジェクトを始めれば、彼女はその責任を引き受けるだろう。",
+    "translation_lines": [
+      [
+        "正解：4. take / on",
+        "yellow"
+      ],
+      [
+        "プロジェクトを始めれば、",
+        "white"
+      ],
+      [
+        "彼女が責任を引き受けるだろう。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "take on 〜（仕事・責任などを引き受ける）",
+    "answer_focus_phrase": "the responsibility",
+    "answer_narration": "正解は4番の take と on。プロジェクトを始めれば、彼女がその責任を引き受けるだろう、となります。",
+    "grammar_summary": "take on 〜 は「（仕事・責任など）を引き受ける」「（様相・性質）を帯びる」「（人）を雇う」を表す超重要句動詞。肩の上（on）に責任を乗せるイメージ。",
+    "core_phrase": "take on 〜",
+    "core_meaning": "（仕事・責任）を引き受ける",
+    "key_points": [
+      "take on ＋ 仕事・責任：〜を引き受ける",
+      "take on の他の重要意味：〜（様相）を帯びる／（人）を雇う",
+      "take in（理解する・だます）／ take off（離陸する・脱ぐ）と区別"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / PHRASAL VERB",
+        "stamp": "肩に背負う on",
+        "focus_phrase": "the responsibility",
+        "main_lines": [
+          [
+            "take on ＋ 仕事・責任",
+            "yellow"
+          ],
+          [
+            "＝ 〜を引き受ける",
+            "cyan"
+          ],
+          [
+            "on ＝ 自分の肩に乗せるイメージ",
+            "white"
+          ]
+        ],
+        "sub_text": "responsibility（責任）と相性抜群",
+        "narration": "take on で「責任や仕事を引き受ける」。自分の肩の上に乗せて背負うイメージです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PHRASAL VERB",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / COMPARE",
+        "stamp": "take 系を整理",
+        "focus_phrase": "start the project",
+        "main_lines": [
+          [
+            "take on ＝ 引き受ける・帯びる",
+            "yellow"
+          ],
+          [
+            "take in ＝ 理解する・だます",
+            "white"
+          ],
+          [
+            "take off ＝ 脱ぐ・離陸する",
+            "cyan"
+          ]
+        ],
+        "sub_text": "take on a new meaning（新たな意味を帯びる）も頻出",
+        "narration": "take in はだます・理解する、take off は脱ぐ・離陸する。責任を背負うのは take on です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "COMPARE",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "take on 〜",
+        "yellow"
+      ],
+      [
+        "＝ （責任・仕事）を引き受ける",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "責任を引き受けるは take on。take in や take off と区別して、いいねと保存をしてね。"
+  },
+  {
+    "sentence": "He (t_______) (_______) his father's business. (= succeeded to)",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 0,
+    "choices": [
+      "1. took / over",
+      "2. took / up",
+      "3. took / after",
+      "4. took / off"
+    ],
+    "answer_label": "1. took / over",
+    "english_audio_override": "He ... ... his father's business.",
+    "display_chunks": [
+      [
+        "He (t_______) (_______)",
+        "yellow"
+      ],
+      [
+        "his father's business.",
+        "white"
+      ],
+      [
+        "(= succeeded to)",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "彼は父親の事業を引き継いだ。",
+    "literal_translation": "彼は彼の父の事業を引き継いだ。",
+    "translation_lines": [
+      [
+        "正解：1. took / over",
+        "yellow"
+      ],
+      [
+        "彼は父親の事業を",
+        "white"
+      ],
+      [
+        "引き継いだ。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "take over 〜（〜を引き継ぐ・継承する）",
+    "answer_focus_phrase": "father's business",
+    "answer_narration": "正解は1番の took と over。彼は父親の事業を引き継いだ、となります。",
+    "grammar_summary": "take over 〜 は「（事業・仕事・地位など）を引き継ぐ・乗っ取る（＝succeed to 〜）」。前の人からバトンを渡されて（over）受け取るイメージ。",
+    "core_phrase": "take over 〜",
+    "core_meaning": "〜を引き継ぐ・継承する",
+    "key_points": [
+      "take over 〜 ＝ succeed to 〜（事業・地位を引き継ぐ）",
+      "過去形 succeeded に合わせて took over にする",
+      "take after（〜に似ている）／ take up（始める・占める）と区別"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / PHRASAL VERB",
+        "stamp": "引き継ぐ",
+        "focus_phrase": "father's business",
+        "main_lines": [
+          [
+            "take over 〜 ＝ succeed to 〜",
+            "yellow"
+          ],
+          [
+            "＝ 事業・地位を引き継ぐ",
+            "cyan"
+          ],
+          [
+            "時制に注意：took over",
+            "white"
+          ]
+        ],
+        "sub_text": "hand over（引き渡す）と対になる表現",
+        "narration": "take over で「引き継ぐ」。渡す側が hand over、受け取る側が take over と対になります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PHRASAL VERB",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / COMPARE",
+        "stamp": "take 系を比較",
+        "focus_phrase": "succeeded to",
+        "main_lines": [
+          [
+            "take over ＝ 引き継ぐ",
+            "yellow"
+          ],
+          [
+            "take up ＝ （時間・場所）を占める",
+            "white"
+          ],
+          [
+            "take after ＝ （親に）似ている",
+            "cyan"
+          ]
+        ],
+        "sub_text": "succeed to 〜（〜を継承する）も頻出熟語",
+        "narration": "take after は親に似ている、take up は時間や場所を取る。事業を引き継ぐのは take over です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "COMPARE",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "take over 〜 ＝ succeed to",
+        "yellow"
+      ],
+      [
+        "＝ 〜を引き継ぐ・継承する",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "事業を引き継ぐは take over。hand over とペアで、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "I'm sorry I've (t_______) (_______) so much of your time. (= occupied)",
+    "level": "standard",
+    "question_format": "fill_in_blank",
+    "hook_variant": 1,
+    "choices": [
+      "1. taken / on",
+      "2. taken / over",
+      "3. taken / up",
+      "4. taken / in"
+    ],
+    "answer_label": "3. taken / up",
+    "english_audio_override": "I'm sorry I've ... ... so much of your time.",
+    "display_chunks": [
+      [
+        "I'm sorry I've (t_______) (_______)",
+        "yellow"
+      ],
+      [
+        "so much of your time.",
+        "white"
+      ],
+      [
+        "(= occupied)",
+        "cyan"
+      ]
+    ],
+    "natural_translation": "お時間をたくさん取ってしまってすみません。",
+    "literal_translation": "あなたの時間の多くを占めてしまって申し訳ありません。",
+    "translation_lines": [
+      [
+        "正解：3. taken / up",
+        "yellow"
+      ],
+      [
+        "お時間をたくさん取ってしまって",
+        "white"
+      ],
+      [
+        "すみません。",
+        "cyan"
+      ]
+    ],
+    "translation_sub_text": "take up 時間・場所（〜を取る・占める）",
+    "answer_focus_phrase": "so much of your time",
+    "answer_narration": "正解は3番の taken と up。お時間をたくさん取ってしまってすみません、となります。",
+    "grammar_summary": "take up 〜 は「（時間・場所）を取る・占める（＝occupy）」「（趣味・仕事）を始める」。現在完了 I've の後ろなので過去分詞 taken を使う点にも注意。",
+    "core_phrase": "take up 時間・場所",
+    "core_meaning": "〜を取る・占める",
+    "key_points": [
+      "take up ＋ 時間・場所 ＝ occupy（〜を取る・占める）",
+      "I've（＝I have）の後ろなので過去分詞 taken up にする",
+      "take up ＋ 趣味・スポーツ：〜を始める（例：take up golf）"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / PHRASAL VERB",
+        "stamp": "時間・場所を取る",
+        "focus_phrase": "so much of your time",
+        "main_lines": [
+          [
+            "take up ＋ 時間・場所",
+            "yellow"
+          ],
+          [
+            "＝ 〜を取る・占める（＝ occupy）",
+            "cyan"
+          ],
+          [
+            "I've の後ろ → taken up",
+            "white"
+          ]
+        ],
+        "sub_text": "会話でも超定番のフレーズ",
+        "narration": "take up で「時間や場所を取る」。I've の後ろなので過去分詞の taken up にします。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PHRASAL VERB",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / BONUS",
+        "stamp": "「始める」も頻出",
+        "focus_phrase": "I'm sorry",
+        "main_lines": [
+          [
+            "① 時間・場所を占める",
+            "yellow"
+          ],
+          [
+            "② 趣味・仕事を始める",
+            "cyan"
+          ],
+          [
+            "例：take up tennis",
+            "white"
+          ]
+        ],
+        "sub_text": "take up の2大意味をセットで暗記！",
+        "narration": "take up には「趣味や仕事を始める」の意味も。2大意味をセットで覚えておきましょう。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DOUBLE MEANING",
+        "reveal_start_idx": 0,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      [
+        "take up 時間・場所",
+        "yellow"
+      ],
+      [
+        "＝ 〜を取る・占める",
+        "cyan"
+      ]
+    ],
+    "cta_narration": "時間を取るは take up。趣味を始めるの意味もセットで、いいねと保存をしてね。"
+  }
+]

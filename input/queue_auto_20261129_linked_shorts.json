@@ -1,0 +1,362 @@
+[
+  {
+    "sentence": "Kenji goes to work exhausted. Not when he was a student. Practically never then.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "source_longform_title": "「Not when he was a student. Practically never then.」否定省略文×Practicallyの難関和訳を完全解剖",
+    "display_chunks": [
+      ["Kenji goes to work exhausted.", "white"],
+      ["Not when he was a student.", "yellow"],
+      ["Practically never", "cyan"],
+      ["then.", "yellow"]
+    ],
+    "natural_translation": "ケンジは疲れ果てた状態で出勤する。だが、学生時代はそうではなかった。当時はほとんど一度もそんなことはなかったのだ。",
+    "literal_translation": "ケンジは疲れ果てて出勤する。学生のときはそうではなかった。その当時はほとんど決してなかった。",
+    "translation_lines": [
+      ["ケンジは疲れ果てて出勤する。", "white"],
+      ["だが学生時代はそうではなかった。", "yellow"],
+      ["当時はほとんど一度もなかったのだ。", "cyan"]
+    ],
+    "translation_sub_text": "否定省略文 Not when ~ ＋ 否定語直前の Practically",
+    "answer_narration": "つなげると、ケンジは疲れ果てて出勤する。だが学生時代はそうではなかった。当時はほとんど一度もなかった、です。",
+    "grammar_summary": "Not when ~ は前文の述語を補う否定省略文（〜のときはそうではなかった）。否定語 never の直前の practically は「ほとんど（almost）」。",
+    "core_phrase": "Not when ~ / Practically never",
+    "core_meaning": "〜のときはそうではなかった／ほとんど一度もない",
+    "key_points": [
+      "goes to work exhausted：擬似補語（疲れ果てた状態で）",
+      "Not when ~：前文の述語を補う否定省略文",
+      "practically never：否定語直前の practically＝ほとんど"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / OMISSION",
+        "stamp": "否定省略文",
+        "focus_phrase": "Not when he was a student.",
+        "main_lines": [
+          ["× 彼が学生だったときではない", "strike"],
+          ["Not (exhausted) when he was a student", "yellow"],
+          ["＝ 学生時代はそうではなかった", "cyan"]
+        ],
+        "sub_text": "直前の述語を否定・過去時制で復元",
+        "narration": "Not when 以下は否定省略文。直前の内容を受けて、学生時代はそうではなかった、と補います。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "OMISSION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / ADVERB",
+        "stamp": "Practically の罠",
+        "focus_phrase": "Practically never then.",
+        "main_lines": [
+          ["× 実用的に決してない", "strike"],
+          ["practically ＋ 否定語 ＝ almost", "yellow"],
+          ["＝ 当時はほとんど一度もなかった", "cyan"]
+        ],
+        "sub_text": "never / no の直前では「ほとんど」",
+        "narration": "否定語 never の直前の practically はほとんど。当時はほとんど一度もなかった、と強調しています。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "NUANCE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["Not when ~ ＝ 〜のときはそうでない", "yellow"],
+      ["practically never ＝ ほとんど一度もない", "cyan"]
+    ],
+    "cta_narration": "短い英文ほど省略と副詞の多義が勝負。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "In this region, the benefits brought by the opening of the high-speed railway can't be overestimated, and prospects have never been brighter.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "source_longform_title": "「can't be overestimated ... have never been brighter」二重の強調・最上級構文を完全解剖",
+    "display_chunks": [
+      ["In this region, the benefits brought by the opening of the high-speed railway", "white"],
+      ["can't be overestimated,", "yellow"],
+      ["and prospects", "white"],
+      ["have never been brighter.", "cyan"]
+    ],
+    "natural_translation": "この地域では、高速鉄道の開業がもたらした恩恵はどれほど高く評価してもしすぎることはなく、将来の見通しはかつてないほど明るい。",
+    "literal_translation": "この地域では高速鉄道の開業によってもたらされた恩恵は過大評価しすぎることはできず、見通しはこれほど明るかったことは一度もない。",
+    "translation_lines": [
+      ["高速鉄道の開業がもたらした恩恵は", "white"],
+      ["どれほど高く評価してもしすぎることはなく、", "yellow"],
+      ["将来の見通しはかつてないほど明るい。", "cyan"]
+    ],
+    "translation_sub_text": "can't be overestimated ＋ have never been 比較級",
+    "answer_narration": "つなげると、高速鉄道の開業の恩恵はどれほど高く評価してもしすぎることはなく、将来の見通しはかつてないほど明るい、です。",
+    "grammar_summary": "can't be overestimated は「どれほど高く評価してもしすぎることはない」。have never been 比較級 は「かつてないほど〜だ（最上級相当）」。",
+    "core_phrase": "can't be overestimated / have never been brighter",
+    "core_meaning": "どれほど高く評価してもしすぎない／かつてないほど明るい",
+    "key_points": [
+      "can't be overestimated：最大級の肯定強調",
+      "have never been 比較級：否定＋比較級＝最上級",
+      "prospects：将来の見通し・将来性"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / EMPHASIS",
+        "stamp": "過大評価できない？",
+        "focus_phrase": "can't be overestimated",
+        "main_lines": [
+          ["× 過大評価してはいけない", "strike"],
+          ["can't be overestimated", "yellow"],
+          ["＝ どれほど高く評価してもしすぎない", "cyan"]
+        ],
+        "sub_text": "形は否定だが意味は最大級の肯定",
+        "narration": "can't be overestimated は過大評価しようとしてもできない、つまりどれほど高く評価してもしすぎない、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "EMPHASIS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 02 / SUPERLATIVE",
+        "stamp": "否定 ＋ 比較級",
+        "focus_phrase": "have never been brighter",
+        "main_lines": [
+          ["× 決して明るくなかった", "strike"],
+          ["have never been brighter (than now)", "yellow"],
+          ["＝ かつてないほど明るい（今が最高）", "cyan"]
+        ],
+        "sub_text": "否定語＋比較級は最上級相当",
+        "narration": "have never been brighter は今より明るかったことはない、つまりかつてないほど明るい、という最上級です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SUPERLATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["can't be overestimated ＝ 評価しすぎない", "yellow"],
+      ["never been 比較級 ＝ かつてないほど〜", "cyan"]
+    ],
+    "cta_narration": "否定の形をとる2つの最大級肯定、逆訳に注意。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Only in so far as you begin with a hypothesis, that is, in so far as you treat it as something with which you are already comfortable, can you end by confusing it with the truth.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "source_longform_title": "「Only in so far as ..., can you end by ~ing」長大なOnly倒置とend by -ingを完全解剖",
+    "display_chunks": [
+      ["Only in so far as you begin with a hypothesis,", "yellow"],
+      ["that is, in so far as you treat it as something with which you are already comfortable,", "white"],
+      ["can you", "yellow"],
+      ["end by confusing it with the truth.", "cyan"]
+    ],
+    "natural_translation": "仮説から出発する限りにおいてのみ、すなわち、その仮説をすでに自分が慣れ親しんでいるものとして扱う限りにおいてのみ、人は結局それを真理と混同することになりうるのである。",
+    "literal_translation": "仮説から始める限りにおいてのみ、すなわちすでに馴染んでいるものとして扱う限りにおいてのみ、あなたはそれを真理と混同することで終わりうる。",
+    "translation_lines": [
+      ["仮説を馴染みあるものとして扱う", "white"],
+      ["限りにおいてのみ、人は結局それを", "yellow"],
+      ["真理と混同することになりうる。", "cyan"]
+    ],
+    "translation_sub_text": "Only 副詞節の文頭倒置 ＋ end by ~ing",
+    "answer_narration": "つなげると、仮説をすでに慣れ親しんだものとして扱う限りにおいてのみ、人は結局それを真理と混同することになりうる、です。",
+    "grammar_summary": "Only in so far as ~ が文頭に出たため主節が can you と倒置（疑問文ではない）。end by ~ing は「結局〜することになる」。",
+    "core_phrase": "Only in so far as ..., can you end by ~ing",
+    "core_meaning": "〜する限りにおいてのみ、結局…することになりうる",
+    "key_points": [
+      "Only in so far as ~ , can you：文頭 Only に伴う倒置",
+      "that is, in so far as ~：直前の節の言い換え",
+      "end by ~ing：結局〜することになる（＝end up ~ing）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_inversion",
+        "badge": "POINT 01 / INVERSION",
+        "stamp": "Only の長距離倒置",
+        "focus_phrase": "Only in so far as ... can you",
+        "main_lines": [
+          ["× 混同して終われるだろうか？（疑問文）", "strike"],
+          ["Only + 副詞節, can you V（倒置）", "yellow"],
+          ["＝ 〜する限りにおいてのみ…しうる", "cyan"]
+        ],
+        "sub_text": "that is の言い換えを跨いで主節が倒置",
+        "narration": "文頭の Only に引かれて can you と倒置しています。疑問文ではなく、〜する限りにおいてのみ、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "INVERSION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 02 / IDIOM",
+        "stamp": "end by ~ing",
+        "focus_phrase": "end by confusing it with the truth",
+        "main_lines": [
+          ["end by ~ing ＝ end up ~ing", "yellow"],
+          ["confuse A with B ＝ AをBと混同する", "white"],
+          ["＝ 結局それを真理と混同することになる", "cyan"]
+        ],
+        "sub_text": "「混同して終える」ではなく「結局〜になる」",
+        "narration": "end by ~ing は end up ~ing と同じ。結局それを真理と混同することになる、とスッキリ訳せます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["Only 副詞節, can you ＝ 倒置", "yellow"],
+      ["end by ~ing ＝ 結局〜することになる", "cyan"]
+    ],
+    "cta_narration": "長い挿入を跨ぐ Only 倒置と end by ~ing をセットで攻略。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "That a leader, at once shrewd and idealistic, should adopt a policy of compromise is quite understandable, even though we do not know why he does so.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "source_longform_title": "「That S, at once A and B, should V」主語That節×判断のshould×at onceを完全解剖",
+    "display_chunks": [
+      ["That a leader,", "white"],
+      ["at once shrewd and idealistic,", "yellow"],
+      ["should adopt a policy of compromise", "cyan"],
+      ["is quite understandable, even though we do not know why he does so.", "white"]
+    ],
+    "natural_translation": "抜け目がないと同時に理想主義的でもある指導者が妥協策を採用するのは、たとえなぜ彼がそうするのか私たちには分からないとしても、十分に理解できることである。",
+    "literal_translation": "抜け目ないと同時に理想主義的な指導者が妥協の政策を採用するということは、なぜそうするか分からなくても、かなり理解できる。",
+    "translation_lines": [
+      ["抜け目がないと同時に理想主義的な指導者が", "yellow"],
+      ["妥協策を採用するのは、理由は分からずとも", "cyan"],
+      ["十分に理解できることである。", "white"]
+    ],
+    "translation_sub_text": "主語 That 節 ＋ at once A and B ＋ 判断の should",
+    "answer_narration": "つなげると、抜け目がないと同時に理想主義的な指導者が妥協策をとるのは、理由は分からずとも十分に理解できる、です。",
+    "grammar_summary": "That ... compromise が主語の名詞節。at once A and B は「Aであると同時にB」。understandable と呼応する should は判断の should（〜するのは）。",
+    "core_phrase": "at once A and B / 判断の should",
+    "core_meaning": "Aであると同時にBである／〜するというのは",
+    "key_points": [
+      "at once A and B：AかつB（「すぐに」ではない）",
+      "That ... compromise is：長い名詞節主語",
+      "判断の should：義務ではなく「〜するのは」"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / IDIOM",
+        "stamp": "at once の罠",
+        "focus_phrase": "at once shrewd and idealistic",
+        "main_lines": [
+          ["× すぐに抜け目なく理想主義的な", "strike"],
+          ["at once A and B ＝ both A and B", "yellow"],
+          ["＝ 抜け目がないと同時に理想主義的な", "cyan"]
+        ],
+        "sub_text": "A and B と来たら「〜であると同時に」",
+        "narration": "at once A and B はすぐにではなく、Aであると同時にBである。抜け目がないと同時に理想主義的な、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "IDIOM",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / SHOULD",
+        "stamp": "判断の should",
+        "focus_phrase": "should adopt ... is quite understandable",
+        "main_lines": [
+          ["× 採用すべきだということは理解できる", "strike"],
+          ["understandable と呼応する should", "yellow"],
+          ["＝ 妥協策を採用する（というのは）", "cyan"]
+        ],
+        "sub_text": "評価・判断の形容詞とセットの should",
+        "narration": "understandable と組む should は義務ではなく判断の should。妥協策を採用するのは、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SHOULD",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["at once A and B ＝ Aであると同時にB", "yellow"],
+      ["判断の should ＝ 〜するというのは", "cyan"]
+    ],
+    "cta_narration": "at once A and B と判断の should は難関大の鉄板セット。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "What can be more unfortunate than the fate of an audience like this, always compelled to consume the latest trends of thoroughly mediocre creators who work for profit only, and who are therefore never few in number?",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "source_longform_title": "「What can be more unfortunate than ... never few in number?」反語比較×緩叙法を完全解剖",
+    "display_chunks": [
+      ["What can be more unfortunate than", "yellow"],
+      ["the fate of an audience like this, always compelled to consume the latest trends", "white"],
+      ["of thoroughly mediocre creators who work for profit only,", "white"],
+      ["and who are therefore never few in number?", "cyan"]
+    ],
+    "natural_translation": "利益のためだけに働き、それゆえ常に大勢存在するまったく凡庸な作り手たちの最新の流行を、絶えず消費することを強いられているこのような聴衆の運命ほど、不幸なものがあろうか。",
+    "literal_translation": "利益のためだけに働きそれゆえ数において決して少なくない全く凡庸な作り手たちの最新流行を常に消費させられるこのような聴衆の運命より何が不幸でありえようか。",
+    "translation_lines": [
+      ["利益目当てで常に大勢いる凡庸な作り手の", "cyan"],
+      ["流行を消費させられ続ける聴衆の運命ほど、", "white"],
+      ["不幸なものがあろうか（いや、ない）。", "yellow"]
+    ],
+    "translation_sub_text": "反語比較（最上級相当）＋ 緩叙法 never few in number",
+    "answer_narration": "つなげると、利益目当てで常に大勢いる凡庸な作り手の流行を消費させられる聴衆の運命ほど、不幸なものがあろうか、です。",
+    "grammar_summary": "What can be more unfortunate than X? は反語で「Xほど不幸なものはない」。never few in number は緩叙法で「常に大勢存在する」。",
+    "core_phrase": "What can be more ~ than X? / never few in number",
+    "core_meaning": "Xほど〜なものがあろうか／常に大勢存在する",
+    "key_points": [
+      "What can be more ~ than X?：反語比較＝最上級",
+      "compelled to consume：過去分詞の後置修飾",
+      "never few in number：緩叙法（決して少なくない＝大勢いる）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / RHETORICAL",
+        "stamp": "反語 ＝ 最上級",
+        "focus_phrase": "What can be more unfortunate than",
+        "main_lines": [
+          ["× 不幸なものは何ですか？（質問）", "strike"],
+          ["What can be more ~ than X?（反語）", "yellow"],
+          ["＝ Xほど不幸なものがあろうか（最も不幸）", "cyan"]
+        ],
+        "sub_text": "答えが「ない」と決まっている最上級強調",
+        "narration": "What can be more ~ than X は反語。Xほど不幸なものがあろうか、つまり最も不幸だ、という意味です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "RHETORICAL",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / LITOTES",
+        "stamp": "緩叙法の皮肉",
+        "focus_phrase": "never few in number",
+        "main_lines": [
+          ["× 数がほとんどいない", "strike"],
+          ["never few ＝ 決して少なくない（緩叙法）", "yellow"],
+          ["＝ 常に大勢存在する・後を絶たない", "cyan"]
+        ],
+        "sub_text": "反対語を否定して「大勢いる」を強調",
+        "narration": "never few in number は決して少なくない、つまり常に大勢存在するという皮肉の効いた緩叙法です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "LITOTES",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["What can be more ~ ＝ 〜ほど…はない", "yellow"],
+      ["never few in number ＝ 常に大勢いる", "cyan"]
+    ],
+    "cta_narration": "反語比較と緩叙法 never few は評論の定番表現。復習用に、いいねと保存をして覚えてね。"
+  }
+]

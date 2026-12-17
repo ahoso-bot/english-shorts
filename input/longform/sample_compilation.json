@@ -1,0 +1,51 @@
+{
+  "mode": "compilation",
+  "title": "難関大・英文解釈 2問チャレンジ",
+  "subtitle": "5秒で見抜く構文の急所",
+  "level": "high",
+  "countdown_sec": 3,
+  "problems": [
+    {
+      "sentence": "Little did I dream that we would meet again here.",
+      "level": "high",
+      "question_format": "syntax_complex",
+      "natural_translation": "私たちがここで再会するなどとは、夢にも思わなかった。",
+      "core_phrase": "Little did I dream",
+      "core_meaning": "〜とは夢にも思わなかった",
+      "explanations": [
+        {
+          "badge": "POINT 01",
+          "stamp": "否定語倒置",
+          "focus_phrase": "Little did I dream",
+          "main_lines": [
+            ["Little ＝「ほとんど〜ない」", "white"],
+            ["否定語が文頭 → V＋S の倒置", "yellow"]
+          ],
+          "sub_text": "did I dream は疑問文ではなく強調の倒置",
+          "narration": "文頭のLittleは否定語です。後ろがdid I dreamと倒置し、夢にも思わなかったという意味になります。"
+        }
+      ]
+    },
+    {
+      "sentence": "This is the last thing I expected to hear from you.",
+      "level": "high",
+      "question_format": "idiom_trap",
+      "natural_translation": "それは君から聞くとは到底思っていなかったことだ。",
+      "core_phrase": "the last thing ...",
+      "core_meaning": "決して〜しそうにないこと",
+      "explanations": [
+        {
+          "badge": "POINT 01",
+          "stamp": "最上級の否定ニュアンス",
+          "focus_phrase": "the last thing",
+          "main_lines": [
+            ["the last ＝「最後の」ではない", "white"],
+            ["「最も〜しそうにない」の強調", "yellow"]
+          ],
+          "sub_text": "直訳すると意味が真逆になりやすい定番トラップ",
+          "narration": "the last thingは「最後のこと」ではなく、「最もあり得ないこと」という強い否定のニュアンスになります。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "sentence": "You can never study shallow commentary too little, nor classic philosophy too much.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "source_longform_title": "「never ... too little, nor ... too much」cannot...too変形×nor動詞省略を完全解剖",
+    "display_chunks": [
+      ["You can never study", "yellow"],
+      ["shallow commentary", "white"],
+      ["too little,", "yellow"],
+      ["nor classic philosophy too much.", "cyan"]
+    ],
+    "natural_translation": "浅薄な論評はどれほど少なく学んでも少なすぎることはなく、また古典哲学はどれほど多く学んでも学びすぎることはない。",
+    "literal_translation": "浅薄な論評を少なすぎるほど学ぶことは決してできず、また古典哲学を多すぎるほど学ぶこともできない。",
+    "translation_lines": [
+      ["浅薄な論評はどれほど少なく学んでも", "yellow"],
+      ["少なすぎることはなく、古典哲学は", "white"],
+      ["どれほど多く学んでも学びすぎない。", "cyan"]
+    ],
+    "translation_sub_text": "can never ... too little ＋ nor 以下の動詞省略",
+    "answer_narration": "つなげると、浅薄な論評はどれほど少なく学んでも少なすぎることはなく、古典哲学はどれほど多く学んでも学びすぎることはない、です。",
+    "grammar_summary": "can never V too little は cannot ... too の変形（どれほど少なくVしても少なすぎない）。nor 以下は can you study の省略で too much と対比。",
+    "core_phrase": "never ... too little, nor ... too much",
+    "core_meaning": "どれほど少なくしても少なすぎず、どれほど多くしても多すぎない",
+    "key_points": [
+      "can never V too little：どれほど少なくVしても少なすぎない",
+      "nor (can you study) ... too much：動詞省略＋対比",
+      "shallow commentary vs. classic philosophy"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / CANNOT TOO",
+        "stamp": "too little の罠",
+        "focus_phrase": "can never study ... too little",
+        "main_lines": [
+          ["× 少ししか学ばないことはできない", "strike"],
+          ["can never V too little", "yellow"],
+          ["＝ どれほど少なく学んでも少なすぎない", "cyan"]
+        ],
+        "sub_text": "cannot ... too の型は little でも同じ",
+        "narration": "can never ... too little はどれほど少なく学んでも少なすぎることはない、つまり読まないほどよいです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CANNOT TOO",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 02 / OMISSION",
+        "stamp": "nor 以下の省略",
+        "focus_phrase": "nor classic philosophy too much",
+        "main_lines": [
+          ["nor (can you study) classic philosophy", "yellow"],
+          ["too much ＝ 学びすぎることはない", "cyan"],
+          ["too little と too much の鮮烈な対比", "white"]
+        ],
+        "sub_text": "nor が前の can never study を引き継ぐ",
+        "narration": "nor の後ろには can you study が省略。古典哲学はどれほど学んでも学びすぎることはない、と対比します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "OMISSION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["never ... too little ＝ 少なすぎない", "yellow"],
+      ["nor 以下 ＝ can you study の省略", "cyan"]
+    ],
+    "cta_narration": "too little と too much の対比は難関大の定番。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Those alone allow themselves to be puffed up with arrogance, who, incapable of producing art by their own efforts, busy themselves with pointing out minor flaws in its technique, or are able to recite what others have achieved.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "source_longform_title": "「Those alone ... who, incapable of ~」先行詞Thoseとwhoの遠距離分離を完全解剖",
+    "display_chunks": [
+      ["Those alone", "yellow"],
+      ["allow themselves to be puffed up with arrogance,", "white"],
+      ["who, incapable of producing art by their own efforts,", "cyan"],
+      ["busy themselves with pointing out minor flaws in its technique, or are able to recite what others have achieved.", "white"]
+    ],
+    "natural_translation": "傲慢になって思い上がってしまうのは、自力で芸術を生み出すことができないために、その技法の些細な欠点を指摘することに躍起になったり、他人が成し遂げた業績を暗唱して語れるにすぎなかったりする人々だけである。",
+    "literal_translation": "自力で芸術を作れず技法の些細な欠点指摘に忙しくしたり他人の業績を暗唱できたりする人々だけが、自分を傲慢で膨れ上がらせる。",
+    "translation_lines": [
+      ["自力で芸術を作れず欠点探しや受け売りに走る", "cyan"],
+      ["人々だけが、傲慢になって", "yellow"],
+      ["思い上がってしまうのである。", "white"]
+    ],
+    "translation_sub_text": "先行詞 Those と who の遠距離分離 ＋ 形容詞句挿入",
+    "answer_narration": "つなげると、自力で芸術を作れず欠点探しや受け売りに走る人々だけが、傲慢になって思い上がってしまう、です。",
+    "grammar_summary": "名詞直後の alone は「〜だけ（only）」。文頭の Those とカンマ後の who が遠距離分離し、incapable of ~ が挿入されている。",
+    "core_phrase": "Those alone ... , who ~",
+    "core_meaning": "〜する人々だけが…する（先行詞と関係詞の分離）",
+    "key_points": [
+      "Those alone ＝「〜する人々だけ」（孤独ではない）",
+      "Those ... , who ~：先行詞と関係詞の遠距離分離",
+      ", incapable of ~ ,：理由を表す形容詞句の挿入"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / SEPARATION",
+        "stamp": "遠距離分離",
+        "focus_phrase": "Those alone ... , who",
+        "main_lines": [
+          ["× 孤独な人々が傲慢さを許す", "strike"],
+          ["Those (who ...) alone ＝ 〜する人々だけ", "yellow"],
+          ["長い who 節を後ろに回した分離構造", "cyan"]
+        ],
+        "sub_text": "名詞＋alone ＝ only（〜だけ）",
+        "narration": "名詞直後の alone は〜だけ。カンマ後の who は文頭の Those を先行詞とする遠距離分離です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SEPARATION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / INSERTION",
+        "stamp": "形容詞句の挿入",
+        "focus_phrase": "who, incapable of producing art ..., busy",
+        "main_lines": [
+          ["who (, incapable of ~ ,) busy ... or are able", "yellow"],
+          ["挿入を括弧でくくると S-V が一気に見える", "cyan"],
+          ["＝ 自力で作れず欠点探しや暗唱に走る人々", "white"]
+        ],
+        "sub_text": "挿入を飛ばして who の動詞2つを捉える",
+        "narration": "incapable of 以下を括弧でくくると、who の動詞 busy と are able が並列しているのが見えます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "INSERTION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["Those alone ... , who ＝ 〜する人々だけ", "yellow"],
+      ["挿入を括弧でくくり動詞並列を掴む", "cyan"]
+    ],
+    "cta_narration": "先行詞と関係詞の遠距離分離は長文の定番。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "Hence that observation of the critic that there is nothing so trivial, so routine or subtle but that our manner of handling it creeps in and exposes us.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "source_longform_title": "「nothing so ~ but that ...」同格that×二重否定but thatの難関和訳を完全解剖",
+    "display_chunks": [
+      ["Hence that observation of the critic that", "white"],
+      ["there is nothing so trivial, so routine or subtle", "yellow"],
+      ["but that", "yellow"],
+      ["our manner of handling it creeps in and exposes us.", "cyan"]
+    ],
+    "natural_translation": "それゆえ、どれほど些細で、ありふれていたり微妙だったりする事柄であっても、それを扱う私たちのやり方が忍び込んで本性をさらけ出さないものはない、というその批評家のあの言葉が生まれるのである。",
+    "literal_translation": "それゆえ、扱い方が忍び込んで私たちを暴かないほど些細・日常的・微妙なものは何もないというその批評家のあの見解がある。",
+    "translation_lines": [
+      ["どれほど些細で日常的な事柄であっても、", "white"],
+      ["扱い方が忍び込んで本性をさらけ出さないものはない", "yellow"],
+      ["という批評家のあの言葉が生まれるのだ。", "cyan"]
+    ],
+    "translation_sub_text": "同格の that ＋ 二重否定 nothing so ~ but that",
+    "answer_narration": "つなげると、どれほど些細なことでも扱い方が忍び込んで本性をさらけ出さないものはない、という批評家のあの言葉が生まれる、です。",
+    "grammar_summary": "Hence＋名詞は「それゆえ〜がある」。nothing so A but that S V は二重否定で「SがVしないほどAなものは何もない（どんなAでも必ずSがVする）」。",
+    "core_phrase": "nothing so ~ but that ...",
+    "core_meaning": "…しないほど〜なものは何もない（どんなものでも必ず…する）",
+    "key_points": [
+      "Hence + 名詞：動詞省略「それゆえ〜がある」",
+      "observation ... that ~：同格の that 節",
+      "nothing so A but that S V：二重否定＝強い全称肯定"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / DOUBLE NEGATIVE",
+        "stamp": "but that の正体",
+        "focus_phrase": "nothing so trivial ... but that",
+        "main_lines": [
+          ["× 些細なものは何もない、しかし〜", "strike"],
+          ["but that ＝ that ... not（否定接続詞）", "yellow"],
+          ["＝ 〜しないほど些細なものは何もない", "cyan"]
+        ],
+        "sub_text": "二重否定＝「どんなものでも必ず〜する」",
+        "narration": "but that は否定を含む接続詞。〜しないほど些細なものは何もない、つまりどんなものでも必ず〜する、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "DOUBLE NEGATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / APPOSITION",
+        "stamp": "Hence ＋ 同格",
+        "focus_phrase": "Hence that observation of the critic that",
+        "main_lines": [
+          ["Hence + 名詞 ＝ それゆえ〜が生まれる", "yellow"],
+          ["observation ... that ~ ＝ 〜という見解", "cyan"],
+          ["expose us ＝ 私たちの本性をさらけ出す", "white"]
+        ],
+        "sub_text": "動詞省略の Hence と同格の that",
+        "narration": "文頭の Hence＋名詞はそれゆえ〜が生まれる。後ろの that は批評家の見解の中身を表す同格です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "APPOSITION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["nothing so ~ but that ＝ 必ず〜する", "yellow"],
+      ["Hence＋名詞 ＝ それゆえ〜が生じる", "cyan"]
+    ],
+    "cta_narration": "二重否定 nothing so ~ but that は難関大評論の要。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "You are certainly right in pointing to the deep emotional insecurities of modern consumers; but advertising appears to me to be not so much a remedy as an exploitation of those insecurities.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "source_longform_title": "「not so much a remedy as an exploitation of ~」not so much A as B×共通修飾を完全解剖",
+    "display_chunks": [
+      ["You are certainly right in pointing to the deep emotional insecurities of modern consumers;", "white"],
+      ["but advertising appears to me to be", "white"],
+      ["not so much a remedy as an exploitation", "yellow"],
+      ["of those insecurities.", "cyan"]
+    ],
+    "natural_translation": "現代の消費者が抱く深い心理的不安を指摘している点で、あなたは確かに正しい。しかし、広告とは私には、そうした不安の解決策というよりもむしろ、それにつけ込む悪用であるように思われる。",
+    "literal_translation": "現代消費者の深い感情的不安を指摘する点であなたは確かに正しいが、広告は私にはそれらの不安の悪用ほど解決策ではないように思われる。",
+    "translation_lines": [
+      ["消費者の深い心理的不安の指摘は確かだが、", "white"],
+      ["広告は私にはその不安の解決策というよりむしろ", "yellow"],
+      ["それにつけ込む悪用であるように思われる。", "cyan"]
+    ],
+    "translation_sub_text": "not so much A as B ＋ 共通修飾 of those insecurities",
+    "answer_narration": "つなげると、現代消費者の深い心理的不安の指摘は正しいが、広告はその解決策というよりむしろ悪用であるように思われる、です。",
+    "grammar_summary": "not so much A as B は「AというよりもむしろB」。文末の of those insecurities は remedy と exploitation の両方に共通してかかる。",
+    "core_phrase": "not so much A as B",
+    "core_meaning": "AというよりもむしろB（＋共通修飾 of ~）",
+    "key_points": [
+      "be right in ~ing：〜する点において正しい",
+      "not so much A as B：AというよりもむしろB",
+      "of those insecurities：A・B両方にかかる共通修飾"
+    ],
+    "explanations": [
+      {
+        "type": "idiom_trap",
+        "badge": "POINT 01 / CONTRAST",
+        "stamp": "not so much A as B",
+        "focus_phrase": "not so much a remedy as an exploitation",
+        "main_lines": [
+          ["× 悪用ほど多くの解決策ではない", "strike"],
+          ["not so much A as B", "yellow"],
+          ["＝ A（解決策）というよりむしろB（悪用）", "cyan"]
+        ],
+        "sub_text": "筆者が主張したいのは B の側",
+        "narration": "not so much A as B はAというよりもむしろB。解決策というよりむしろ悪用、と対比させます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "CONTRAST",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 02 / SHARED MODIFIER",
+        "stamp": "共通修飾の罠",
+        "focus_phrase": "a remedy as an exploitation of those insecurities",
+        "main_lines": [
+          ["(a remedy / an exploitation)", "yellow"],
+          ["＋ of those insecurities（両方に係る）", "cyan"],
+          ["＝ そうした不安の解決策というより悪用", "white"]
+        ],
+        "sub_text": "remedy の側にも「不安の」を補って訳す",
+        "narration": "文末の of those insecurities は remedy と exploitation の両方に共通してかかる点を見落とさないで。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SHARED",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["not so much A as B ＝ AよりむしろB", "yellow"],
+      ["of ~ は A・B 両方にかかる共通修飾", "cyan"]
+    ],
+    "cta_narration": "not so much A as B と共通修飾のセットで和訳の精度アップ。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "How carefully you ought to guard against letting abstract doubts undermine in the minds of the public, and ultimately strip from it, something which is a vital source of hope and stability, something which, in its daily struggle, it needs so much, even more than we do.",
+    "level": "expert",
+    "question_format": "syntax_complex",
+    "source_longform_title": "「undermine ..., and strip from it, something」目的語共有・後置×the public＝itを完全解剖",
+    "display_chunks": [
+      ["How carefully you ought to guard against letting abstract doubts", "white"],
+      ["undermine in the minds of the public, and ultimately strip from it,", "yellow"],
+      ["something which is a vital source of hope and stability,", "cyan"],
+      ["something which, in its daily struggle, it needs so much, even more than we do.", "white"]
+    ],
+    "natural_translation": "希望と安定の不可欠な源であり、日々の苦闘の中で一般大衆が私たち以上に切実に必要としているものを、抽象的な疑念が大衆の心の中でむしばみ、ついには大衆から奪い去ってしまうままにしないよう、あなたはどれほど慎重に用心すべきことか。",
+    "literal_translation": "抽象的な疑念が民衆の心の中でむしばみ最終的にそれから奪うのを許さないようどれほど慎重に用心すべきか、希望と安定の重要な源であり日々の苦闘でそれが私たち以上に必要とするものを。",
+    "translation_lines": [
+      ["希望と安定の源で大衆が切実に必要とするものを、", "cyan"],
+      ["抽象的な疑念が大衆の心でむしばみ奪い去らないよう、", "yellow"],
+      ["どれほど慎重に用心すべきことか。", "white"]
+    ],
+    "translation_sub_text": "2他動詞の目的語共有・後置 ＋ 集合名詞 the public＝it",
+    "answer_narration": "つなげると、希望と安定の源で大衆が切実に必要とするものを、抽象的な疑念がむしばみ奪い去らないよう、どれほど慎重に用心すべきことか、です。",
+    "grammar_summary": "undermine と strip の2つの他動詞が、後ろの長い目的語 something 以下を共有・後置している。it / its はすべて集合名詞 the public を指す。",
+    "core_phrase": "undermine ..., and strip from it, O",
+    "core_meaning": "2他動詞の目的語共有・後置 ／ the public＝it",
+    "key_points": [
+      "undermine ..., and strip from it, O：共通目的語の後置",
+      "the public ＝ it / its（集合名詞を単数で受ける）",
+      "something ..., something ...：同格の反復強調"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / SHARED OBJECT",
+        "stamp": "目的語共有・後置",
+        "focus_phrase": "undermine ..., and strip from it, something",
+        "main_lines": [
+          ["[undermine in ...] and [strip from it]", "yellow"],
+          ["共通の目的語 O ＝ 後ろの something 以下", "cyan"],
+          ["＝ Oをむしばみ、ついにOを奪い去る", "white"]
+        ],
+        "sub_text": "長い目的語を前置詞句の後ろへ回す",
+        "narration": "undermine と strip は2つとも他動詞。後ろの長い something 以下が両方の共通目的語です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SHARED OBJECT",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PRONOUN",
+        "stamp": "it の正体",
+        "focus_phrase": "the public ... from it ... in its daily struggle, it needs",
+        "main_lines": [
+          ["from it / its daily struggle / it needs", "yellow"],
+          ["すべて集合名詞 the public（一般大衆）", "cyan"],
+          ["even more than we do ＝ 私たち以上に", "white"]
+        ],
+        "sub_text": "the public は単数 it / its で受ける",
+        "narration": "繰り返し出てくる it と its はすべて集合名詞 the public。大衆が私たち以上に必要とするもの、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PRONOUN",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["V1 ..., and V2 ..., O ＝ 目的語共有・後置", "yellow"],
+      ["the public ＝ 単数 it / its で受ける", "cyan"]
+    ],
+    "cta_narration": "目的語共有・後置と the public＝it は超難関大の鉄板。復習用に、いいねと保存をして覚えてね。"
+  }
+]

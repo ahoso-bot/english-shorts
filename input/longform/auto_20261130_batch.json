@@ -1,0 +1,877 @@
+[
+  {
+    "mode": "lecture",
+    "title": "「never ... too little, nor ... too much」cannot...too変形×nor動詞省略を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜短いのに訳せない never ... too little と nor 以下の省略構造を解剖",
+    "level": "expert",
+    "thumbnail_headline": "「too little」と「too much」の罠！",
+    "thumbnail_sub": "can never ... too little × nor 以下の動詞省略",
+    "thumbnail_sample_en": "You can never study shallow commentary too little, nor classic philosophy too much.",
+    "intro_narration": "今回は、東大・京大レベルの難関構文に挑戦します。単語はどれも基本的ですが、can never ... too little と後半の nor classic philosophy too much の対比を正確に訳せるか、まずは制限時間5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "cannot ... too の変形と nor 以下の省略を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、前半と後半の対比構造と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 難関構文",
+            "sentence": "You can never study shallow commentary too little, nor classic philosophy too much.",
+            "english_audio": "You can never study shallow commentary too little, nor classic philosophy too much.",
+            "sub_text": "（注）shallow：浅薄な・薄っぺらい ／ commentary：論評・解説",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "You can never study shallow commentary too little, nor classic philosophy too much.",
+            "sub_text": "5秒で too little と too much の対比を訳してみよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら即減点！よくある誤訳の罠",
+            "left_title": "NG 減点される誤訳",
+            "left_lines": [
+              "① 浅薄な論評を少ししか学ばないことはできない",
+              "（can never ... too little を直訳して意味が逆転）",
+              "② 古典哲学を学びすぎてもいけない",
+              "（nor に can never study の省略が引き継がれる点を見落とし）"
+            ],
+            "right_title": "CHECK 見るべき3つの急所",
+            "right_lines": [
+              "① can never V ... too little ＝「どれほど少なくVしてもしすぎることはない」",
+              "② nor (can you study) classic philosophy too much ＝ 助動詞＋S＋V の省略",
+              "③ 浅薄な論評は読まないほどよく、古典哲学は学ぶほどよいという鮮烈な対比"
+            ],
+            "narration": "いかがでしたか？too little や nor 以下の意味が逆になってしまった方は要注意です。ここから cannot ... too 構文の仕組みと後半の省略をスッキリ解剖していきましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "前半を解剖：can never ... too little の仕組み",
+        "chapter_subtitle": "「どれだけ少なくしても少なすぎることはない」＝少ないほどよい",
+        "chapter_narration": "第2章、前半の You can never study shallow commentary too little を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "cannot / can never ... too ~ の原理と too little",
+            "bullets": [
+              "can never V too much ＝「どんなに多くVしても、Vしすぎることはない」",
+              "can never V too little ＝「どんなに少なくVしても、少なすぎることはない」",
+              "つまり「浅薄な論評はどれほど学ばなくても学び足りないということはない（読まないに越したことはない）」"
+            ],
+            "callout": "too の後ろが little に変わっても、「〜しすぎることはない」の型は同じ！",
+            "narration": "can never ... too much なら「どれだけ多くしても多すぎることはない」です。今回は too little なので、「どれだけ少なくしても少なすぎることはない」、つまり浅薄な論評は読まないに越したことはないという意味になります。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "前半の自然な和訳：浅薄な論評はいくら避けても避けすぎることはない",
+            "sentence": "You can never study shallow commentary too little,",
+            "english_audio": "You can never study shallow commentary too little.",
+            "translation": "浅薄な論評はどれほど少なく学んでも少なすぎることはなく、",
+            "focus_phrase": "can never study ... too little",
+            "core_phrase": "can never V too little",
+            "core_meaning": "どれほど少なくVしても少なすぎることはない",
+            "note": "「いくら学ばなくても学び足りないということはない」と訳しても非常に自然。",
+            "narration": "「浅薄な論評はどれほど少なく学んでも少なすぎることはない」、あるいは「いくら学ばなくても学び足りないということはない」と訳すとバッチリです。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "後半を解剖：nor 以下の動詞省略と too much の対比",
+        "chapter_subtitle": "nor (can you study) classic philosophy too much",
+        "chapter_narration": "第3章、後半の nor classic philosophy too much に隠れた省略を復元します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "nor が引き継ぐ can (you) study と too much",
+            "bullets": [
+              "nor ＝「また〜も…ない」（前の否定文 never を受ける等位接続詞）",
+              "nor (can you study) classic philosophy too much ＝ can you study が省略されている",
+              "意味は「古典哲学はどれほど多く学んでも学びすぎることはない」"
+            ],
+            "callout": "never ... too little（少なすぎない）vs. nor ... too much（多すぎない）",
+            "narration": "nor の後ろには can you study が省略されています。つまり「また、古典哲学はどれほど多く学んでも学びすぎることはない」となり、前半の too little と鮮やかな鏡像の対比を作ります。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：古典哲学はどれほど学んでも学びすぎることはない",
+            "sentence": "nor classic philosophy too much.",
+            "english_audio": "nor classic philosophy too much.",
+            "translation": "また古典哲学はどれほど多く学んでも学びすぎることはない。",
+            "focus_phrase": "nor classic philosophy too much",
+            "core_phrase": "nor (can you study) ... too much",
+            "core_meaning": "また〜はどれほど多く学んでも学びすぎることはない",
+            "note": "nor 自体に否定が含まれるため、never の役割をそのまま引き継いでいる。",
+            "narration": "省略を補って訳すと、「また古典哲学はどれほど多く学んでも学びすぎることはない」と、格言のような力強い対句になります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "対比構造の整理と満点レベルの模範和訳",
+        "chapter_subtitle": "浅薄な論評（too little）vs. 古典哲学（too much）",
+        "chapter_narration": "第4章、文全体の対比構造を整理して、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "comparison",
+            "badge": "STRUCTURE",
+            "title": "たった14語で完成する「鏡像の対比」",
+            "left_title": "前半：shallow commentary",
+            "left_lines": [
+              "You can never study ... too little",
+              "浅薄な論評は",
+              "どれほど少なく学んでも少なすぎることはない"
+            ],
+            "right_title": "後半：classic philosophy",
+            "right_lines": [
+              "nor (can you study) ... too much",
+              "古典哲学は",
+              "どれほど多く学んでも学びすぎることはない"
+            ],
+            "narration": "浅薄な論評は読まないほどよく、古典哲学は学ぶほどよい。たった14語で対比を極限まで研ぎ澄ませた名文です。"
+          },
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "You can never study shallow commentary too little, nor classic philosophy too much.",
+            "translation": "浅薄な論評はどれほど少なく学んでも少なすぎることはなく、また古典哲学はどれほど多く学んでも学びすぎることはない。",
+            "core_phrase": "can never ... too little ＋ nor (can you study) ... too much",
+            "core_meaning": "「〜しすぎることはない」の型を too little と too much の両方で見抜く",
+            "sub_text": "nor 以下の省略復元と対比のメリハリが満点の決め手",
+            "narration": "以上を踏まえた模範和訳です。浅薄な論評はどれほど少なく学んでも少なすぎることはなく、また古典哲学はどれほど多く学んでも学びすぎることはない。対比と省略を押さえれば満点です。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "can never V ... too little",
+        "meaning": "「どれほど少なくVしても少なすぎることはない」（cannot...too の変形）"
+      },
+      {
+        "label": "02",
+        "phrase": "nor (can you study) ... too much",
+        "meaning": "nor 以下の助動詞・主語・動詞の省略「また〜はどれほど多く学んでも学びすぎない」"
+      },
+      {
+        "label": "03",
+        "phrase": "shallow commentary vs. classic philosophy",
+        "meaning": "「浅薄な論評」と「古典哲学」の鮮明な対比"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。can never ... too little と nor 以下の省略は見抜けましたか？復習用に高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「Those alone ... who, incapable of ~」先行詞Thoseとwhoの遠距離分離を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜Those ... who の遠距離分離・形容詞句挿入・or の並列を一気に攻略",
+    "level": "expert",
+    "thumbnail_headline": "Those と who が離れすぎ！",
+    "thumbnail_sub": "先行詞 Those と who の遠距離分離 × 形容詞句挿入",
+    "thumbnail_sample_en": "Those alone allow themselves to be puffed up with arrogance, who, incapable of ...",
+    "intro_narration": "今回は、東大・京大レベルの難関構文に挑戦します。文頭の Those alone とカンマの後ろに遠く離れた関係代名詞 who のつながり、そして挿入された形容詞句を見抜けるか、まずは制限時間5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "先行詞 Those と関係代名詞 who の遠距離分離を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の骨格と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 難関構文",
+            "sentence": "Those alone allow themselves to be puffed up with arrogance, who, incapable of producing art by their own efforts, busy themselves with pointing out minor flaws in its technique, or are able to recite what others have achieved.",
+            "english_audio": "Those alone allow themselves to be puffed up with arrogance, who, incapable of producing art by their own efforts, busy themselves with pointing out minor flaws in its technique, or are able to recite what others have achieved.",
+            "sub_text": "（注）puff up：うぬぼれさせる ／ arrogance：傲慢 ／ busy oneself with ~：〜に没頭する ／ recite：暗唱・列挙する",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "Those alone allow themselves to be puffed up with arrogance, who, incapable of producing art by their own efforts, busy themselves with pointing out minor flaws in its technique, or are able to recite what others have achieved.",
+            "sub_text": "5秒で who の先行詞と動詞の並列を見抜こう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら即減点！よくある誤訳の罠",
+            "left_title": "NG 減点される誤訳",
+            "left_lines": [
+              "① 孤独な人々が傲慢さを許す",
+              "（名詞直後の alone＝「〜だけ」を「孤独な」と誤訳）",
+              "② arrogance の後ろの who が何を指すか迷子になる",
+              "（Those ... who の遠距離分離と incapable of ~ の挿入を見落とし）"
+            ],
+            "right_title": "CHECK 見るべき3つの急所",
+            "right_lines": [
+              "① Those alone ... , who ~ ＝「〜する人々だけが…する」（先行詞と関係詞の分離）",
+              "② , incapable of producing art ... , ＝ 分詞構文相当の形容詞句挿入",
+              "③ who [busy themselves with ~] or [are able to recite ~] ＝ 動詞句の並列"
+            ],
+            "narration": "いかがでしたか？Those alone を「孤独な人々」と訳したり、arrogance の後ろに突然現れる who に戸惑ったりした方は要注意です。ここから前半・後半の構造をスッキリ解剖していきましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "前半を解剖：Those alone と allow themselves to be puffed up",
+        "chapter_subtitle": "名詞直後の alone ＝「〜だけ」と頭でっかち回避の分離",
+        "chapter_narration": "第2章、主節の骨格である Those alone allow themselves to be puffed up with arrogance を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "Those alone ... , who ~ の分離構造と alone の意味",
+            "bullets": [
+              "名詞＋alone ＝「〜だけ、〜のみ」（＝only those）※「孤独な」ではない",
+              "allow oneself to be puffed up with arrogance ＝「自分が傲慢で思い上がるままにする・うぬぼれる」",
+              "who 以下が長いため、主語が頭でっかちになるのを避けて who 節が後ろに分離されている"
+            ],
+            "callout": "Those (who ...) alone allow themselves ~ が元の語順！",
+            "narration": "名詞の直後に置かれた alone は only と同じ「〜だけ」です。そしてカンマの後ろの who は直前の arrogance ではなく、文頭の Those を先行詞とする制限用法の関係代名詞で、長すぎる修飾節を後ろに回した形です。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "主節の自然な和訳：傲慢で思い上がるのは〜な人々だけだ",
+            "sentence": "Those alone allow themselves to be puffed up with arrogance,",
+            "english_audio": "Those alone allow themselves to be puffed up with arrogance.",
+            "translation": "傲慢になって思い上がってしまうのは、（〜するような）人々だけである。",
+            "focus_phrase": "Those alone allow themselves to be puffed up with arrogance",
+            "core_phrase": "Those alone ... , who ~",
+            "core_meaning": "〜する人々だけが…する（先行詞と関係詞の分離）",
+            "note": "be puffed up with arrogance＝傲慢で（風船のように）膨れ上がる・思い上がる。",
+            "narration": "「傲慢になって思い上がってしまうのは、〜するような人々だけである」と、who 節の内容を先行詞 Those にかけて訳すのがポイントです。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "後半を解剖：形容詞句の挿入と who 節内の or 並列",
+        "chapter_subtitle": "incapable of ~ の挿入を括弧でくくると S-V が見える",
+        "chapter_narration": "第3章、長い who 節の内部構造を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "挿入 , incapable of ~ , と2つの動詞（busy / are able）",
+            "bullets": [
+              ", incapable of producing art by their own efforts, ＝「自力で芸術を生み出すことができないため」（理由の挿入）",
+              "V1：busy themselves with pointing out minor flaws in its technique ＝「技法の些細な欠点を指摘することに躍起になる」",
+              "V2：or are able to recite what others have achieved ＝「あるいは他人が成し遂げたことを暗唱して語れる（だけの）」"
+            ],
+            "callout": "its technique の its ＝ 直前の art（芸術の技法）を指す",
+            "narration": "who の直後に挿入された incapable of ~ を括弧でくくると、who の動詞が busy themselves と are able to recite の2つ並列していることが一気に見えます。自分で作品を作れないからこそ、他人の欠点探しや受け売りに走る人々を指しています。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "who 節の自然な和訳：自力で作れず欠点探しや受け売りに走る人々",
+            "sentence": "who, incapable of producing art by their own efforts, busy themselves with pointing out minor flaws in its technique, or are able to recite what others have achieved.",
+            "english_audio": "who, incapable of producing art by their own efforts, busy themselves with pointing out minor flaws in its technique, or are able to recite what others have achieved.",
+            "translation": "自力で芸術を生み出すことができないため、その技法の些細な欠点を指摘することに躍起になったり、他人が成し遂げた業績を暗唱して語れるにすぎなかったりする（人々）",
+            "focus_phrase": "who, incapable of producing art ... busy themselves ... or are able to recite",
+            "core_phrase": "busy oneself with ~ing",
+            "core_meaning": "〜することに没頭する・躍起になる",
+            "note": "or は busy themselves と are able to recite の2つの述部を対等につないでいる。",
+            "narration": "挿入句を理由として前に出し、2つの動詞句を並べると、「自力で芸術を生み出すことができないため、その技法の些細な欠点を指摘することに躍起になったり、他人の業績を暗唱して語れるにすぎなかったりする人々」となります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "全体構造の整理と満点レベルの模範和訳",
+        "chapter_subtitle": "「who 節（どんな人々か）」→「Those alone（そういう人々だけが思い上がる）」",
+        "chapter_narration": "第4章、文全体の構造を整理して、満点レベルの模範和訳を仕上げましょう。",
+        "slides": [
+          {
+            "layout": "comparison",
+            "badge": "STRUCTURE",
+            "title": "遠距離分離を元に戻すと骨格がくっきり見える",
+            "left_title": "先行詞＋関係詞節（Those ... who）",
+            "left_lines": [
+              "自力で芸術を生み出せないため、",
+              "① 技法の些細な欠点指摘に躍起になる",
+              "② または他人の業績を暗唱できる（だけの）人々"
+            ],
+            "right_title": "主節の述部（alone allow themselves ~）",
+            "right_lines": [
+              "Those alone allow themselves to be puffed up with arrogance",
+              "→ そうした人々だけが",
+              "傲慢になって思い上がってしまうのだ"
+            ],
+            "narration": "遠く離れた Those と who をつなぎ直せば、「自力で創作できず、欠点探しや受け売りに走る人々だけが、傲慢になって思い上がるのだ」という鋭い芸術論が浮かび上がります。"
+          },
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "Those alone allow themselves to be puffed up with arrogance, who, incapable of producing art by their own efforts, busy themselves with pointing out minor flaws in its technique, or are able to recite what others have achieved.",
+            "translation": "傲慢になって思い上がってしまうのは、自力で芸術を生み出すことができないために、その技法の些細な欠点を指摘することに躍起になったり、他人が成し遂げた業績を暗唱して語れるにすぎなかったりする人々だけである。",
+            "core_phrase": "Those alone ... , who ~ ＋ incapable of ~ の挿入",
+            "core_meaning": "先行詞と関係詞の分離を見抜き、alone＝「〜だけ」を正確に訳す",
+            "sub_text": "「〜するのは…な人々だけである」と強調構文風に訳すと日本語が引き締まる",
+            "narration": "以上を踏まえた模範和訳です。傲慢になって思い上がってしまうのは、自力で芸術を生み出すことができないために、その技法の些細な欠点を指摘することに躍起になったり、他人が成し遂げた業績を暗唱して語れるにすぎなかったりする人々だけである。分離構造を見抜ければ満点です。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "Those alone ... , who ~",
+        "meaning": "先行詞と関係詞の遠距離分離「〜する人々だけが…する」（alone＝only）"
+      },
+      {
+        "label": "02",
+        "phrase": ", incapable of producing art by their own efforts,",
+        "meaning": "形容詞句の挿入（理由）「自力で芸術を生み出すことができないため」"
+      },
+      {
+        "label": "03",
+        "phrase": "busy themselves with ~ing or are able to recite ~",
+        "meaning": "who 節内の動詞並列「〜に躍起になったり、…を暗唱して語れたりする」"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。Those と who の遠距離分離と incapable of ~ の挿入は見抜けましたか？復習用に高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「nothing so ~ but that ...」同格that×二重否定but thatの難関和訳を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜直訳すると意味不明な nothing so ~ but that ... を一撃で理解",
+    "level": "expert",
+    "thumbnail_headline": "「but that」を直訳するな！",
+    "thumbnail_sub": "同格のthat × 二重否定 nothing so ~ but that ...",
+    "thumbnail_sample_en": "there is nothing so trivial, so routine or subtle but that our manner of handling it creeps in",
+    "intro_narration": "今回は、東大・京大レベルの難関構文に挑戦します。文頭の同格の that と、直訳すると意味が通らなくなる二重否定 nothing so ~ but that ... を見抜けるか、まずは制限時間5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "同格の that と二重否定 nothing so ~ but that ... を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、全体の構文と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 難関構文",
+            "sentence": "Hence that observation of the critic that there is nothing so trivial, so routine or subtle but that our manner of handling it creeps in and exposes us.",
+            "english_audio": "Hence that observation of the critic that there is nothing so trivial, so routine or subtle but that our manner of handling it creeps in and exposes us.",
+            "sub_text": "（注）hence：それゆえ（動詞省略） ／ trivial：些細な ／ subtle：微妙な ／ creep in：忍び込む",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "Hence that observation of the critic that there is nothing so trivial, so routine or subtle but that our manner of handling it creeps in and exposes us.",
+            "sub_text": "5秒で nothing so ~ but that ... の意味を組み立てよう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら即減点！よくある誤訳の罠",
+            "left_title": "NG 減点される誤訳",
+            "left_lines": [
+              "① 些細なものは何もない、しかし私たちの扱い方が忍び込む",
+              "（but that を逆接「しかし」と誤訳して文が崩壊）",
+              "② 文全体に動詞がないように見えて混乱する",
+              "（Hence + 名詞句 の動詞省略を見落とし）"
+            ],
+            "right_title": "CHECK 見るべき3つの急所",
+            "right_lines": [
+              "① Hence + 名詞句 ＝「それゆえ〜がある・〜が生じる」（動詞省略）",
+              "② that observation of the critic that ~ ＝「〜という批評家のあの言葉（同格）」",
+              "③ nothing so A but that S V ＝「SがVしないほどAなものは何もない（どんなAなものでも必ずSがVする）」"
+            ],
+            "narration": "いかがでしたか？but that を「しかし」と訳して意味が通らなくなったり、文頭に動詞がなくて戸惑ったりした方は要注意です。ここから2つの急所をスッキリ解剖していきましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "前半を解剖：Hence＋名詞句 と 同格の that",
+        "chapter_subtitle": "Hence that observation of the critic that ...",
+        "chapter_narration": "第2章、文頭の Hence と同格の that の構造を確認します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "Hence＋名詞句の省略と「あの〜という見解（同格）」",
+            "bullets": [
+              "Hence + 名詞 ＝「それゆえ〜がある／〜という言葉が生まれる」（comes などの動詞省略）",
+              "that observation of the critic ＝「その批評家のあの見解・言葉」（that＝既知の「あの」）",
+              "直後の that 以下 ＝ observation の具体的な中身を説明する同格の that 節"
+            ],
+            "callout": "Hence + 名詞 は評論で頻出の「それゆえ〜（がある）」という慣用表現",
+            "narration": "Hence の後ろに名詞句だけが来るときは「それゆえ〜がある・〜という言葉が生まれる」という動詞省略の慣用表現です。続く that 以下は、批評家の observation（見解・言葉）の中身を説明する同格節です。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "前半の自然な和訳：それゆえ批評家のあの見解が生まれる",
+            "sentence": "Hence that observation of the critic that",
+            "english_audio": "Hence that observation of the critic.",
+            "translation": "それゆえ、「〜」というその批評家のあの言葉（見解）が生まれるのである。",
+            "focus_phrase": "Hence that observation of the critic that",
+            "core_phrase": "Hence + 名詞 / 同格の that",
+            "core_meaning": "それゆえ〜がある ／ 〜という（見解）",
+            "note": "observation＝観察に基づく発言・見解・言葉。",
+            "narration": "「それゆえ、〜というその批評家のあの言葉が生まれるのである」と枠組みを作れば、あとは that 節の中身を綺麗にはめ込むだけです。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "後半を解剖：二重否定 nothing so ~ but that ...",
+        "chapter_subtitle": "but that ＝ that ... not（〜しないほど…なものは何もない）",
+        "chapter_narration": "第3章、最大の山場である nothing so ~ but that ... を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "nothing so A but that S V ＝ どんなにAなものでも必ずSがVする",
+            "bullets": [
+              "but that ＝ 否定を含む接続詞（＝that ... not「〜しないほど」）",
+              "nothing so trivial, so routine or subtle ＝「どれほど些細で、ありふれていたり微妙だったりするものでも」",
+              "our manner of handling it creeps in and exposes us ＝「それを扱う私たちの態度が忍び込み、私たちの本性をさらけ出す」"
+            ],
+            "callout": "二重否定（nothing ... but that）＝ 強い全称肯定「どんなものでも必ず〜する」",
+            "narration": "nothing so A but that S V は「SがVしないほどAなものは何もない」という二重否定で、裏返せば「どれほどAなものであっても、必ずSがVする」という意味になります。些細でありふれた事柄でも、扱い方に人柄が滲み出て本性が露わになるという鋭い指摘です。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：どれほど些細なことでも扱い方が本性をさらけ出す",
+            "sentence": "there is nothing so trivial, so routine or subtle but that our manner of handling it creeps in and exposes us.",
+            "english_audio": "there is nothing so trivial, so routine or subtle but that our manner of handling it creeps in and exposes us.",
+            "translation": "どれほど些細で、ありふれていたり微妙だったりする事柄であっても、それを扱う私たちのやり方が忍び込んで私たちの本性をさらけ出さないものはない。",
+            "focus_phrase": "nothing so trivial, so routine or subtle but that",
+            "core_phrase": "nothing so A but that S V",
+            "core_meaning": "SがVしないほどAなものは何もない（どんなにAでも必ずSがVする）",
+            "note": "expose us＝私たち（の本性・人柄）をさらけ出す、暴き出す。",
+            "narration": "二重否定を活かして訳すと、「どれほど些細で、ありふれていたり微妙だったりする事柄であっても、それを扱う私たちのやり方が忍び込んで本性をさらけ出さないものはない」と格調高くまとまります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "全体構造の整理と満点レベルの模範和訳",
+        "chapter_subtitle": "「Hence＋同格の枠」＋「二重否定 nothing so ~ but that」",
+        "chapter_narration": "第4章、文全体の構造を整理して、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "comparison",
+            "badge": "STRUCTURE",
+            "title": "二重否定を「全称肯定」に読み替える思考回路",
+            "left_title": "文字通りの構造（二重否定）",
+            "left_lines": [
+              "nothing so trivial, routine or subtle",
+              "but that (= that ... not) our manner creeps in",
+              "→ 扱い方が忍び込まないほど些細なものは何もない"
+            ],
+            "right_title": "本質的な意味（強い肯定）",
+            "right_lines": [
+              "どんなに些細で日常的・微妙なことでも",
+              "それを扱う私たちのやり方が必ず忍び込み、",
+              "私たちの本性をさらけ出してしまう"
+            ],
+            "narration": "nothing と否定接続詞 but that の組み合わせを見たら、「〜しないものはない＝どんなものでも必ず〜する」と即座に変換できるようになれば、難関大の評論和訳は怖くありません。"
+          },
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "Hence that observation of the critic that there is nothing so trivial, so routine or subtle but that our manner of handling it creeps in and exposes us.",
+            "translation": "それゆえ、どれほど些細で、ありふれていたり微妙だったりする事柄であっても、それを扱う私たちのやり方が忍び込んで本性をさらけ出さないものはない、というその批評家のあの言葉が生まれるのである。",
+            "core_phrase": "Hence + 名詞 ＋ 同格の that ＋ nothing so ~ but that",
+            "core_meaning": "but that＝that ... not を見抜き、二重否定を自然な日本語にする",
+            "sub_text": "expose us を「私たちの本性をさらけ出す」と補うと表現力も満点",
+            "narration": "以上を踏まえた模範和訳です。それゆえ、どれほど些細で、ありふれていたり微妙だったりする事柄であっても、それを扱う私たちのやり方が忍び込んで本性をさらけ出さないものはない、というその批評家のあの言葉が生まれるのである。二重否定を正確に処理できれば満点です。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "Hence + 名詞句",
+        "meaning": "動詞省略の慣用表現「それゆえ〜がある／〜が生じる」"
+      },
+      {
+        "label": "02",
+        "phrase": "that observation of the critic that ~",
+        "meaning": "同格の that 節「〜というその批評家のあの見解（言葉）」"
+      },
+      {
+        "label": "03",
+        "phrase": "nothing so A but that S V",
+        "meaning": "二重否定「SがVしないほどAなものは何もない（どんなAでも必ずSがVする）」"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。同格の that と二重否定 nothing so ~ but that は見抜けましたか？復習用に高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「not so much a remedy as an exploitation of ~」not so much A as B×共通修飾を完全解剖",
+    "subtitle": "5秒チャレンジ付き｜not so much A as B と後ろの of those insecurities の共通修飾を攻略",
+    "level": "expert",
+    "thumbnail_headline": "「AというよりむしろB」＋共通修飾！",
+    "thumbnail_sub": "not so much A as B × of those insecurities の係り先",
+    "thumbnail_sample_en": "advertising appears to me to be not so much a remedy as an exploitation of those insecurities.",
+    "intro_narration": "今回は、東大・京大レベルの難関構文に挑戦します。頻出構文 not so much A as B に加えて、文末の of those insecurities がどこにかかるかを正確に見抜けるか、まずは制限時間5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "not so much A as B と共通修飾語の構造を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、セミコロン前後の対比と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 難関構文",
+            "sentence": "You are certainly right in pointing to the deep emotional insecurities of modern consumers; but advertising appears to me to be not so much a remedy as an exploitation of those insecurities.",
+            "english_audio": "You are certainly right in pointing to the deep emotional insecurities of modern consumers; but advertising appears to me to be not so much a remedy as an exploitation of those insecurities.",
+            "sub_text": "（注）insecurity：不安（感） ／ remedy：治療薬・解決策 ／ exploitation：搾取・悪用",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "You are certainly right in pointing to the deep emotional insecurities of modern consumers; but advertising appears to me to be not so much a remedy as an exploitation of those insecurities.",
+            "sub_text": "5秒で not so much A as B と of ~ の係り先を見抜こう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら即減点！よくある誤訳の罠",
+            "left_title": "NG 減点される誤訳",
+            "left_lines": [
+              "① 広告はそれらの不安の悪用ほど多くの解決策ではない",
+              "（not so much A as B をただの原級比較と誤訳）",
+              "② a remedy が「何の解決策か」を訳し落とす",
+              "（of those insecurities の共通修飾を見落とし）"
+            ],
+            "right_title": "CHECK 見るべき3つの急所",
+            "right_lines": [
+              "① right in ~ing ＝「〜する点において正しい」",
+              "② not so much A as B ＝「AというよりもむしろB」",
+              "③ (a remedy / an exploitation) of those insecurities ＝ 共通修飾"
+            ],
+            "narration": "いかがでしたか？not so much A as B を「BほどAではない」と直訳したり、a remedy に「それらの不安に対する」が共通にかかる点を見落としたりした方は要注意です。ここからスッキリ解剖していきましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "前半を解剖：certainly right in pointing to ~（譲歩の肯定）",
+        "chapter_subtitle": "セミコロン＋but につながる「確かに〜だが」の展開",
+        "chapter_narration": "第2章、セミコロンより前の前半部分を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "be right in ~ing と certainly ... ; but の譲歩構造",
+            "bullets": [
+              "be right in ~ing ＝「〜する点において正しい、〜と指摘するのはもっともだ」",
+              "point to ~ ＝「〜を指し示す、〜を指摘する」",
+              "certainly ... ; but ~ ＝「確かに〜だが、しかし…」という典型的な譲歩→主張の型"
+            ],
+            "callout": "deep emotional insecurities ＝「深い心理的（感情的な）不安」",
+            "narration": "be right in pointing to ~ は「〜を指摘する点において正しい」です。certainly とセミコロン後の but が呼応しており、「確かに現代消費者の深い心理的不安を指摘している点は正しいが、しかし〜」と相手の意見を一度認めてから本論に入ります。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "前半の自然な和訳：現代消費者の深い不安の指摘は確かにもっとも",
+            "sentence": "You are certainly right in pointing to the deep emotional insecurities of modern consumers;",
+            "english_audio": "You are certainly right in pointing to the deep emotional insecurities of modern consumers.",
+            "translation": "現代の消費者が抱く深い心理的不安を指摘している点で、あなたは確かに正しい。",
+            "focus_phrase": "certainly right in pointing to the deep emotional insecurities",
+            "core_phrase": "be right in ~ing",
+            "core_meaning": "〜する点において正しい",
+            "note": "insecurities（複数形）＝さまざまな不安感。",
+            "narration": "「現代の消費者が抱く深い心理的不安を指摘している点で、あなたは確かに正しい」と自然な日本語に整えられます。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "後半を解剖：not so much A as B と共通修飾 of those insecurities",
+        "chapter_subtitle": "A（remedy）にも B（exploitation）にもかかる of ~",
+        "chapter_narration": "第3章、後半の not so much A as B と共通修飾語を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "not so much A as B ＋ 共通修飾 of those insecurities",
+            "bullets": [
+              "appear to me to be ~ ＝「私には〜であるように思われる」",
+              "not so much A as B ＝「AというよりもむしろB」",
+              "of those insecurities は A（a remedy）と B（an exploitation）の両方に共通してかかる！"
+            ],
+            "callout": "「そうした不安の解決策というよりも、むしろそうした不安につけ込む搾取（悪用）」",
+            "narration": "not so much A as B は「AというよりもむしろB」という最重要構文です。しかも文末の of those insecurities は直前の exploitation だけでなく、A の remedy にも共通してかかるため、「そうした不安の解決策というよりも、むしろそれにつけ込む悪用」と訳すのが満点のコツです。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：不安の解決策というよりむしろ不安の悪用",
+            "sentence": "but advertising appears to me to be not so much a remedy as an exploitation of those insecurities.",
+            "english_audio": "but advertising appears to me to be not so much a remedy as an exploitation of those insecurities.",
+            "translation": "しかし、広告とは私には、そうした不安の解決策というよりもむしろ、それにつけ込む悪用であるように思われる。",
+            "focus_phrase": "not so much a remedy as an exploitation of those insecurities",
+            "core_phrase": "not so much A as B",
+            "core_meaning": "AというよりもむしろB",
+            "note": "exploitation＝（弱みにつけ込む）悪用・搾取。remedy（治療薬・解決策）との対比が鮮やか。",
+            "narration": "共通修飾を補って訳すと、「しかし、広告とは私には、そうした不安の解決策というよりもむしろ、それにつけ込む悪用であるように思われる」と非常に説得力のある訳になります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "全体構造の整理と満点レベルの模範和訳",
+        "chapter_subtitle": "「譲歩（certainly）」→「逆接（but）」→「対比（not so much A as B）」",
+        "chapter_narration": "第4章、文全体の構造を整理して、満点レベルの模範和訳を確認しましょう。",
+        "slides": [
+          {
+            "layout": "comparison",
+            "badge": "STRUCTURE",
+            "title": "「解決策（A）」vs.「悪用（B）」の対比＋共通修飾",
+            "left_title": "否定される側 A：a remedy",
+            "left_lines": [
+              "not so much a remedy (of those insecurities)",
+              "そうした深い心理的不安に対する",
+              "解決策（治療薬）というよりも"
+            ],
+            "right_title": "主張される側 B：an exploitation",
+            "right_lines": [
+              "as an exploitation of those insecurities",
+              "むしろそうした不安につけ込む",
+              "悪用（搾取）であるように私には思われる"
+            ],
+            "narration": "英語では共通の目的語や修飾語を後ろに1回だけ置くのが自然ですが、日本語に訳すときは A と B の両方に意味がかかるように補うと、論理が格段にクリアになります。"
+          },
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "You are certainly right in pointing to the deep emotional insecurities of modern consumers; but advertising appears to me to be not so much a remedy as an exploitation of those insecurities.",
+            "translation": "現代の消費者が抱く深い心理的不安を指摘している点で、あなたは確かに正しい。しかし、広告とは私には、そうした不安の解決策というよりもむしろ、それにつけ込む悪用であるように思われる。",
+            "core_phrase": "not so much A as B ＋ 共通修飾 of those insecurities",
+            "core_meaning": "「AというよりむしろB」と、後ろからの共通修飾を訳文に反映させる",
+            "sub_text": "remedy（解決策）と exploitation（悪用・搾取）の対比を際立たせれば満点",
+            "narration": "以上を踏まえた模範和訳です。現代の消費者が抱く深い心理的不安を指摘している点で、あなたは確かに正しい。しかし、広告とは私には、そうした不安の解決策というよりもむしろ、それにつけ込む悪用であるように思われる。共通修飾まで意識できれば満点です。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "be right in pointing to ~",
+        "meaning": "「〜を指摘する点において正しい」（certainly ... ; but の譲歩構造）"
+      },
+      {
+        "label": "02",
+        "phrase": "not so much A as B",
+        "meaning": "「AというよりもむしろB」（頻出の対比構文）"
+      },
+      {
+        "label": "03",
+        "phrase": "(a remedy / an exploitation) of those insecurities",
+        "meaning": "共通修飾語「そうした不安の（解決策というよりむしろ悪用）」"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。not so much A as B と of those insecurities の共通修飾は見抜けましたか？復習用に高評価とチャンネル登録もよろしくお願いします。"
+  },
+  {
+    "mode": "lecture",
+    "title": "「undermine ..., and strip from it, something」目的語共有・後置×the public＝itを完全解剖",
+    "subtitle": "5秒チャレンジ付き｜2つの他動詞の目的語共有・後置と集合名詞 the public＝it を攻略",
+    "level": "expert",
+    "thumbnail_headline": "目的語が遠く後ろに共有！",
+    "thumbnail_sub": "undermine ..., and strip from it, O × 集合名詞 the public＝it",
+    "thumbnail_sample_en": "undermine in the minds of the public, and ultimately strip from it, something which ...",
+    "intro_narration": "今回は、東大・京大レベルの超難関構文に挑戦します。2つの他動詞 undermine と strip が後ろの長い目的語 something を共有する構造と、単数代名詞 it が何を指すかを見抜けるか、まずは制限時間5秒で試してみてください。",
+    "sections": [
+      {
+        "chapter_title": "問①：まずは5秒チャレンジ！この英文を和訳せよ",
+        "chapter_subtitle": "2つの他動詞の目的語共有・後置と the public＝it を見抜く",
+        "chapter_narration": "第1章、まずは問①に挑戦しましょう。音声を聴きながら、長い1文の骨格と日本語訳を頭の中で組み立ててみてください。",
+        "slides": [
+          {
+            "layout": "question",
+            "badge": "問① / 難関構文",
+            "sentence": "How carefully you ought to guard against letting abstract doubts undermine in the minds of the public, and ultimately strip from it, something which is a vital source of hope and stability, something which, in its daily struggle, it needs so much, even more than we do.",
+            "english_audio": "How carefully you ought to guard against letting abstract doubts undermine in the minds of the public, and ultimately strip from it, something which is a vital source of hope and stability, something which, in its daily struggle, it needs so much, even more than we do.",
+            "sub_text": "（注）guard against ~ing：〜しないよう用心する ／ undermine：徐々にむしばむ ／ strip O from A：AからOを奪う",
+            "skip_shorts": true
+          },
+          {
+            "layout": "countdown",
+            "badge": "THINK TIME (5s)",
+            "fixed_duration": 5.0,
+            "sfx": "timer_5s",
+            "sentence": "How carefully you ought to guard against letting abstract doubts undermine in the minds of the public, and ultimately strip from it, something which is a vital source of hope and stability, something which, in its daily struggle, it needs so much, even more than we do.",
+            "sub_text": "5秒で undermine と strip の共通目的語と it の指示対象を見抜こう",
+            "skip_shorts": true
+          },
+          {
+            "layout": "comparison",
+            "badge": "TRAP CHECK",
+            "title": "こう訳したら即減点！よくある誤訳の罠",
+            "left_title": "NG 減点される誤訳",
+            "left_lines": [
+              "① undermine と strip の目的語がバラバラになる",
+              "（後ろの something ... が両方の共通目的語であることを見落とし）",
+              "② it / its を「抽象的な疑念」や「心」と誤認する",
+              "（集合名詞 the public ＝ 単数 it の対応を見落とし）"
+            ],
+            "right_title": "CHECK 見るべき3つの急所",
+            "right_lines": [
+              "① How carefully you ought to guard against ~ ＝ 感嘆文「どれほど慎重に用心すべきことか」",
+              "② [undermine in ...,] and [ultimately strip from it,] + 共通目的語 something ...",
+              "③ it / its ＝ the public（一般大衆・民衆）／ something が同格で2回反復"
+            ],
+            "narration": "いかがでしたか？undermine の直後に目的語が見当たらず迷子になったり、何度も出てくる it が何を指すか混乱したりした方は要注意です。ここから構造を3つのパーツに分けてスッキリ解剖していきましょう。"
+          }
+        ]
+      },
+      {
+        "chapter_title": "前半を解剖：感嘆文と2つの他動詞の目的語共有・後置",
+        "chapter_subtitle": "letting abstract doubts [undermine ..., and strip from it,] O",
+        "chapter_narration": "第2章、文頭の感嘆文と、undermine と strip の共通目的語構造を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 01",
+            "title": "guard against letting O V と2他動詞の共通目的語",
+            "bullets": [
+              "How carefully you ought to guard against ~ing ＝「〜しないように、どれほど慎重に用心すべきことか」",
+              "letting abstract doubts [V1] and [V2] + O ＝「抽象的な疑念がOをV1し、さらにV2するままにさせること」",
+              "V1：undermine (in the minds of the public) ／ V2：ultimately strip (from it) → 共通目的語 O ＝ something ..."
+            ],
+            "callout": "目的語 something ... が非常に長いため、前置詞句の後ろに後置・共有されている！",
+            "narration": "undermine の直後に目的語がなく前置詞句 in the minds of the public が入っているのは、次の strip from it と共通の長い目的語 something 以下を後ろに回しているからです。これが英文解釈の超重要パターン「目的語共有・後置」です。"
+          },
+          {
+            "layout": "example",
+            "badge": "FIRST HALF",
+            "title": "前半の骨格：抽象的な疑念が民衆の心からそれをむしばみ奪う",
+            "sentence": "How carefully you ought to guard against letting abstract doubts undermine in the minds of the public, and ultimately strip from it,",
+            "english_audio": "How carefully you ought to guard against letting abstract doubts undermine in the minds of the public, and ultimately strip from it.",
+            "translation": "抽象的な疑念が、一般大衆の心の中で（あるものを）むしばみ、ついには大衆からそれを奪い去ってしまうままにしないよう、あなたはどれほど慎重に用心すべきことか。",
+            "focus_phrase": "undermine in the minds of the public, and ultimately strip from it,",
+            "core_phrase": "V1 + (M1), and V2 + (M2), + 共通O",
+            "core_meaning": "2つの他動詞が後ろの長い目的語を共有・後置する構造",
+            "note": "from it の it ＝ the public（一般大衆）。集合名詞を単数 it で受けている。",
+            "narration": "undermine と strip の後ろに目的語「あるもの」を補って読むと、抽象的な疑念が一般大衆の心の中でそれをむしばみ、ついには大衆から奪い去ってしまう、という流れがくっきり見えます。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "後半を解剖：something の同格反復と the public ＝ it / its",
+        "chapter_subtitle": "something which ... , something which ... , even more than we do",
+        "chapter_narration": "第3章、共通目的語である2つの something 節と代名詞 it / its を解剖します。",
+        "slides": [
+          {
+            "layout": "concept",
+            "badge": "GRAMMAR 02",
+            "title": "something の同格反復と集合名詞 the public＝it / its",
+            "bullets": [
+              "something which is a vital source of hope and stability ＝「希望と安定の不可欠な源であるもの」",
+              ", something which, in its daily struggle, it needs so much ＝ 同格の反復「日々の苦闘の中で大衆が非常に必要としているもの」",
+              "even more than we do ＝「私たち以上に（do＝need it の代動詞）」※its / it ＝ すべて the public"
+            ],
+            "callout": "the public（一般大衆）は単数の it / its で受けるのが英語の定番！",
+            "narration": "something がカンマを挟んで2回繰り返されているのは同格の強調です。さらに in its daily struggle, it needs so much の its と it はすべて the public を指し、最後の we do は「私たちが必要としている以上に」と代動詞で受けています。"
+          },
+          {
+            "layout": "example",
+            "badge": "SECOND HALF",
+            "title": "後半の自然な和訳：希望と安定の源であり大衆が切実に必要とするもの",
+            "sentence": "something which is a vital source of hope and stability, something which, in its daily struggle, it needs so much, even more than we do.",
+            "english_audio": "something which is a vital source of hope and stability, something which, in its daily struggle, it needs so much, even more than we do.",
+            "translation": "希望と安定の不可欠な源であり、日々の苦闘の中で一般大衆が私たち以上に切実に必要としているもの",
+            "focus_phrase": "something which ... , something which, in its daily struggle, it needs so much",
+            "core_phrase": "the public ＝ it / its ＋ something の同格反復",
+            "core_meaning": "一般大衆を単数 it で受け、目的語の重要性を2回畳みかけて強調",
+            "note": "we do ＝ we need it（知識人・書き手側である「私たち」と一般大衆 the public の対比）。",
+            "narration": "2つの something をなめらかにつなぐと、「希望と安定の不可欠な源であり、日々の苦闘の中で一般大衆が私たち以上に切実に必要としているもの」と感動的な日本語になります。",
+            "skip_shorts": true
+          }
+        ]
+      },
+      {
+        "chapter_title": "全体構造の整理と満点レベルの模範和訳",
+        "chapter_subtitle": "「V1＋V2」と「共通目的語 O（同格2連）」を合体させる",
+        "chapter_narration": "第4章、文全体の構造を整理して、満点レベルの模範和訳を仕上げましょう。",
+        "slides": [
+          {
+            "layout": "comparison",
+            "badge": "STRUCTURE",
+            "title": "超長文を一望する「共通目的語＋同格反復」の設計図",
+            "left_title": "前半：2つの他動詞（V1 & V2）",
+            "left_lines": [
+              "How carefully you ought to guard against letting abstract doubts",
+              "① undermine in the minds of the public",
+              "② and ultimately strip from it (= the public)"
+            ],
+            "right_title": "後半：共通目的語 O（同格反復）",
+            "right_lines": [
+              "① something which is a vital source of hope and stability",
+              "② something which, in its daily struggle, it needs so much",
+              "even more than we do (need it)"
+            ],
+            "narration": "長大な1文ですが、2つの他動詞が後ろの共通目的語 something を共有し、さらに it / its がすべて the public を指していると見抜ければ、一本の筋道がくっきり通ります。"
+          },
+          {
+            "layout": "answer",
+            "badge": "MODEL ANSWER",
+            "stamp": "満点レベルの模範和訳",
+            "sentence": "How carefully you ought to guard against letting abstract doubts undermine in the minds of the public, and ultimately strip from it, something which is a vital source of hope and stability, something which, in its daily struggle, it needs so much, even more than we do.",
+            "translation": "希望と安定の不可欠な源であり、日々の苦闘の中で一般大衆が私たち以上に切実に必要としているものを、抽象的な疑念が大衆の心の中でむしばみ、ついには大衆から奪い去ってしまうままにしないよう、あなたはどれほど慎重に用心すべきことか。",
+            "core_phrase": "2他動詞の共通目的語・後置 ＋ 集合名詞 the public ＝ it",
+            "core_meaning": "後ろの長い something を undermine と strip の両方の目的語として訳す",
+            "sub_text": "感嘆文 How carefully ... ought to の語調まで再現できれば完璧",
+            "narration": "以上を踏まえた模範和訳です。希望と安定の不可欠な源であり、日々の苦闘の中で一般大衆が私たち以上に切実に必要としているものを、抽象的な疑念が大衆の心の中でむしばみ、ついには大衆から奪い去ってしまうままにしないよう、あなたはどれほど慎重に用心すべきことか。目的語共有と it の指示を見抜ければ満点です。"
+          }
+        ]
+      }
+    ],
+    "summary_items": [
+      {
+        "label": "01",
+        "phrase": "undermine ..., and ultimately strip from it, something",
+        "meaning": "2つの他動詞の目的語共有・後置（something が両方の目的語）"
+      },
+      {
+        "label": "02",
+        "phrase": "the public ＝ it / its",
+        "meaning": "集合名詞 the public（一般大衆）を単数代名詞 it / its で受ける"
+      },
+      {
+        "label": "03",
+        "phrase": "How carefully you ought to guard against ~ing",
+        "meaning": "感嘆文「〜しないようどれほど慎重に用心すべきことか」"
+      }
+    ],
+    "outro_narration": "お疲れさまでした。2つの他動詞の目的語共有・後置と the public＝it は見抜けましたか？復習用に高評価とチャンネル登録もよろしくお願いします。"
+  }
+]

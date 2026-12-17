@@ -1,0 +1,962 @@
+[
+  {
+    "id": "q001",
+    "quote": "It always seems impossible until it's done.",
+    "author": "Nelson Mandela / ネルソン・マンデラ",
+    "translation_ja": "何事も成し遂げるまでは不可能に思えるものである。",
+    "vocab_note": "seem + 形容詞（〜のように思える） / until it's done（成し遂げられるまで）",
+    "tags": ["resilience", "exam", "action"]
+  },
+  {
+    "id": "q002",
+    "quote": "There are no shortcuts to any place worth going.",
+    "author": "Beverly Sills / ビバリー・シルズ",
+    "translation_ja": "行く価値のある場所に近道はない。",
+    "vocab_note": "shortcut to ~（〜への近道） / worth ~ing（〜する価値がある）",
+    "tags": ["habit", "exam", "learning"]
+  },
+  {
+    "id": "q003",
+    "quote": "Continuous effort - not strength or intelligence - is the key to unlocking our potential.",
+    "author": "Winston Churchill / ウィンストン・チャーチル",
+    "translation_ja": "絶え間ぬ努力こそが、力や知性ではなく、私たちの潜在能力を開花させる鍵である。",
+    "vocab_note": "the key to ~ing（〜することへの鍵 ※toは前置詞） / unlock potential（潜在能力を開花させる）",
+    "tags": ["habit", "resilience", "exam"]
+  },
+  {
+    "id": "q004",
+    "quote": "Believe you can and you're halfway there.",
+    "author": "Theodore Roosevelt / セオドア・ルーズベルト",
+    "translation_ja": "自分ならできると信じれば、半分は達成したようなものだ。",
+    "vocab_note": "命令文 + and（〜しなさい、そうすれば） / halfway there（道半ばまで来ている）",
+    "tags": ["morning", "action", "resilience"]
+  },
+  {
+    "id": "q005",
+    "quote": "Success is the sum of small efforts, repeated day in and day out.",
+    "author": "Robert Collier / ロバート・コリアー",
+    "translation_ja": "成功とは、小さな努力を毎日毎日積み重ねた結果である。",
+    "vocab_note": "sum of ~（〜の総和） / day in and day out（毎日毎日・来る日も来る日も）",
+    "tags": ["habit", "morning", "learning"]
+  },
+  {
+    "id": "q006",
+    "quote": "You don't have to be great to start, but you have to start to be great.",
+    "author": "Zig Ziglar / ジグ・ジグラー",
+    "translation_ja": "始めるために偉大である必要はないが、偉大になるためには始めなければならない。",
+    "vocab_note": "don't have to ~（〜する必要はない） / to不定詞の副詞的用法（〜するために）",
+    "tags": ["morning", "action"]
+  },
+  {
+    "id": "q007",
+    "quote": "The future depends on what you do today.",
+    "author": "Mahatma Gandhi / マハトマ・ガンディー",
+    "translation_ja": "未来は、今日あなたが何をするかにかかっている。",
+    "vocab_note": "depend on ~（〜次第である・〜にかかっている） / what you do（あなたがすること）",
+    "tags": ["morning", "action", "habit"]
+  },
+  {
+    "id": "q008",
+    "quote": "Step by step. I can't see any other way of accomplishing anything.",
+    "author": "Michael Jordan / マイケル・ジョーダン",
+    "translation_ja": "一歩一歩進むこと。それ以外に何かを成し遂げる方法は見当たらない。",
+    "vocab_note": "step by step（一歩ずつ着実に） / way of ~ing（〜する方法） / accomplish（成し遂げる）",
+    "tags": ["habit", "focus", "exam"]
+  },
+  {
+    "id": "q009",
+    "quote": "Genius is one percent inspiration and ninety-nine percent perspiration.",
+    "author": "Thomas Edison / トーマス・エジソン",
+    "translation_ja": "天才とは、1％のひらめきと99％の努力である。",
+    "vocab_note": "inspiration（ひらめき） / perspiration（発汗・たゆまぬ努力）",
+    "tags": ["exam", "habit", "learning"]
+  },
+  {
+    "id": "q010",
+    "quote": "Do what you can, with what you have, where you are.",
+    "author": "Theodore Roosevelt / セオドア・ルーズベルト",
+    "translation_ja": "今いる場所で、持っているものを使い、できることをやりなさい。",
+    "vocab_note": "関係代名詞what（〜すること/もの）と関係副詞where（〜する場所で）の並列",
+    "tags": ["morning", "action", "focus"]
+  },
+  {
+    "id": "q011",
+    "quote": "A journey of a thousand miles begins with a single step.",
+    "author": "Lao Tzu / 老子",
+    "translation_ja": "千里の道も一歩から始まる。",
+    "vocab_note": "begin with ~（〜から始まる） / single（たった一つの）",
+    "tags": ["morning", "habit", "action"]
+  },
+  {
+    "id": "q012",
+    "quote": "Failure is simply the opportunity to begin again, this time more intelligently.",
+    "author": "Henry Ford / ヘンリー・フォード",
+    "translation_ja": "失敗とは、より賢くやり直すための絶好の好機にすぎない。",
+    "vocab_note": "opportunity to V（Vする機会） / intelligently（賢明に・知的に）",
+    "tags": ["resilience", "learning", "exam"]
+  },
+  {
+    "id": "q013",
+    "quote": "If you can dream it, you can do it.",
+    "author": "Walt Disney / ウォルト・ディズニー",
+    "translation_ja": "夢見ることができれば、それは実現できる。",
+    "vocab_note": "dream（他動詞：〜を夢見る・思い描く）",
+    "tags": ["morning", "action"]
+  },
+  {
+    "id": "q014",
+    "quote": "Don't watch the clock; do what it does. Keep going.",
+    "author": "Sam Levenson / サム・レヴェンソン",
+    "translation_ja": "時計を見てはいけない。時計と同じように進み続けなさい。",
+    "vocab_note": "keep ~ing（〜し続ける） / what it does（時計がすること）",
+    "tags": ["focus", "night", "habit"]
+  },
+  {
+    "id": "q015",
+    "quote": "It does not matter how slowly you go as long as you do not stop.",
+    "author": "Confucius / 孔子",
+    "translation_ja": "止まりさえしなければ、どんなにゆっくり進んでも構わない。",
+    "vocab_note": "It does not matter how ~（どれほど〜でも問題ない） / as long as ~（〜する限り）",
+    "tags": ["night", "habit", "resilience"]
+  },
+  {
+    "id": "q016",
+    "quote": "Hard work beats talent when talent fails to work hard.",
+    "author": "Tim Notke / ティム・ノッケ",
+    "translation_ja": "才能があっても努力を怠れば、努力が才能に打ち勝つ。",
+    "vocab_note": "beat（〜に打ち勝つ） / fail to V（Vし損ねる・Vしない）",
+    "tags": ["exam", "resilience", "habit"]
+  },
+  {
+    "id": "q017",
+    "quote": "Action is the foundational key to all success.",
+    "author": "Pablo Picasso / パブロ・ピカソ",
+    "translation_ja": "行動こそが、すべての成功への基本的な鍵である。",
+    "vocab_note": "foundational（基礎的な・土台の） / key to ~（〜への鍵）",
+    "tags": ["morning", "action"]
+  },
+  {
+    "id": "q018",
+    "quote": "The only limit to our realization of tomorrow will be our doubts of today.",
+    "author": "Franklin D. Roosevelt / フランクリン・D・ルーズベルト",
+    "translation_ja": "明日の実現を遮る唯一の限界は、今日抱いている疑念だけである。",
+    "vocab_note": "limit to ~（〜に対する限界） / realization（実現） / doubt（疑念）",
+    "tags": ["night", "resilience", "exam"]
+  },
+  {
+    "id": "q019",
+    "quote": "Our greatest glory is not in never falling, but in rising every time we fall.",
+    "author": "Confucius / 孔子",
+    "translation_ja": "最大の栄光は一度も倒れないことではなく、倒れるたびに起き上がることにある。",
+    "vocab_note": "not in A, but in B（AではなくBにある） / every time S V（SがVするたびに）",
+    "tags": ["resilience", "exam"]
+  },
+  {
+    "id": "q020",
+    "quote": "Energy and persistence conquer all things.",
+    "author": "Benjamin Franklin / ベンジャミン・フランクリン",
+    "translation_ja": "エネルギーと粘り強さは、あらゆる困難を乗り越える。",
+    "vocab_note": "persistence（粘り強さ・根気） / conquer（〜を克服する・征服する）",
+    "tags": ["exam", "resilience", "focus"]
+  },
+  {
+    "id": "q021",
+    "quote": "Never give up on a dream just because of the time it will take to accomplish it. The time will pass anyway.",
+    "author": "Earl Nightingale / アール・ナイチンゲール",
+    "translation_ja": "達成に時間がかかるからといって夢を諦めてはいけない。時間はどうせ過ぎていくのだから。",
+    "vocab_note": "give up on ~（〜を諦める） / just because of ~（ただ〜という理由だけで）",
+    "tags": ["night", "resilience", "habit"]
+  },
+  {
+    "id": "q022",
+    "quote": "Small deeds done are better than great deeds planned.",
+    "author": "Peter Marshall / ピーター・マーシャル",
+    "translation_ja": "計画された大業よりも、実行された小さな行いの方が優れている。",
+    "vocab_note": "deed（行い・行為） / 過去分詞の後置修飾（done / planned）",
+    "tags": ["morning", "action", "habit"]
+  },
+  {
+    "id": "q023",
+    "quote": "The secret of getting ahead is getting started.",
+    "author": "Mark Twain / マーク・トウェイン",
+    "translation_ja": "前進するための秘訣は、まず始めることだ。",
+    "vocab_note": "get ahead（前進する・成功する） / get started（着手する）",
+    "tags": ["morning", "action"]
+  },
+  {
+    "id": "q024",
+    "quote": "Life is growth. You grow or you die.",
+    "author": "Phil Knight (Shoe Dog) / フィル・ナイト（『SHOE DOG』）",
+    "translation_ja": "人生とは成長だ。成長するか、死ぬか、そのどちらかしかない。",
+    "vocab_note": "growth（成長） / A or B（AかBかの二者択一）",
+    "tags": ["action", "resilience"]
+  },
+  {
+    "id": "q025",
+    "quote": "Have faith in yourself, but also have faith in faith. Not faith as others define it. Faith as you define it.",
+    "author": "Phil Knight (Shoe Dog) / フィル・ナイト（『SHOE DOG』）",
+    "translation_ja": "自分自身を信じろ。そして「信じること」そのものも信じろ。他人が定義する信念ではなく、君自身が定義する信念を信じるのだ。",
+    "vocab_note": "have faith in ~（〜を信頼する・信じる） / define（〜を定義する）",
+    "tags": ["night", "resilience"]
+  },
+  {
+    "id": "q026",
+    "quote": "How can I leave my mark on the world, I thought, unless I get out there first and see it?",
+    "author": "Phil Knight (Shoe Dog) / フィル・ナイト（『SHOE DOG』）",
+    "translation_ja": "まず外の世界へ飛び出し、自分の目で見てみなければ、どうしてこの世界に自分の足跡を残すことができるだろうか。",
+    "vocab_note": "leave one's mark on ~（〜に足跡・影響を残す） / unless ~（〜しない限り）",
+    "tags": ["action", "learning"]
+  },
+  {
+    "id": "q027",
+    "quote": "Beating the competition is relatively easy. Beating yourself is a never-ending commitment.",
+    "author": "Phil Knight (Shoe Dog) / フィル・ナイト（『SHOE DOG』）",
+    "translation_ja": "ライバルに勝つことは比較的たやすい。だが、自分自身に打ち勝つことは、終わりのない挑戦だ。",
+    "vocab_note": "relatively（比較的） / commitment（献身・やり抜く決意）",
+    "tags": ["exam", "night", "resilience"]
+  },
+  {
+    "id": "q028",
+    "quote": "Reality is nonlinear, Zen says. No future, no past. All is now.",
+    "author": "Phil Knight (Shoe Dog) / フィル・ナイト（『SHOE DOG』）",
+    "translation_ja": "現実は非線形だ、と禅は説く。未来もなく、過去もない。すべては「今」にあるのだ。",
+    "vocab_note": "nonlinear（非線形の・一直線ではない） / All is now（すべては今ここにある）",
+    "tags": ["focus", "night"]
+  },
+  {
+    "id": "q029",
+    "quote": "You are remembered, he said, prophetically, for the rules you break.",
+    "author": "Phil Knight (Shoe Dog) / フィル・ナイト（『SHOE DOG』）",
+    "translation_ja": "人は自分が破ったルールによって記憶に残るものだ、と彼は預言めいた口調で言った。",
+    "vocab_note": "be remembered for ~（〜によって記憶される） / prophetically（預言めいて）",
+    "tags": ["action", "night"]
+  },
+  {
+    "id": "q030",
+    "quote": "Believe in yourself. Not in the you who believes in me. Not the me who believes in you. Believe in the you who believes in yourself.",
+    "author": "Kamina (Gurren Lagann) / カミナ（『天元突破グレンラガン』）",
+    "translation_ja": "お前を信じろ！おれが信じるお前でもない。お前が信じる俺でもない。お前が信じる、お前を信じろ！",
+    "vocab_note": "believe in ~（〜の存在・可能性を信じる） / the you who ~（〜するお前）",
+    "tags": ["resilience", "exam"]
+  },
+  {
+    "id": "q031",
+    "quote": "We are what we repeatedly do. Excellence, then, is not an act, but a habit.",
+    "author": "Will Durant / ウィル・デュラント",
+    "translation_ja": "私たちは繰り返し行うことの総体である。ゆえに卓越とは単発の行為ではなく、習慣なのだ。",
+    "vocab_note": "repeatedly（繰り返し） / excellence（卓越・優秀さ） / not A, but B（AではなくB）",
+    "tags": ["habit", "morning", "exam"]
+  },
+  {
+    "id": "q032",
+    "quote": "The expert in anything was once a beginner.",
+    "author": "Helen Hayes / ヘレン・ヘイズ",
+    "translation_ja": "どんな分野の達人も、かつては初心者だった。",
+    "vocab_note": "expert in ~（〜の専門家） / once（かつて・以前は）",
+    "tags": ["learning", "morning", "resilience"]
+  },
+  {
+    "id": "q033",
+    "quote": "Live as if you were to die tomorrow. Learn as if you were to live forever.",
+    "author": "Mahatma Gandhi / マハトマ・ガンディー",
+    "translation_ja": "明日死ぬかのように生きよ。永遠に生きるかのように学べ。",
+    "vocab_note": "as if + 仮定法（まるで〜であるかのように） / be to V（〜する予定だ・運命だ）",
+    "tags": ["learning", "night", "exam"]
+  },
+  {
+    "id": "q034",
+    "quote": "The limits of my language mean the limits of my world.",
+    "author": "Ludwig Wittgenstein / ルートヴィヒ・ウィトゲンシュタイン",
+    "translation_ja": "私の言語の限界は、私の世界の限界を意味する。",
+    "vocab_note": "limit（限界） / mean（〜を意味する）",
+    "tags": ["learning", "night", "focus"]
+  },
+  {
+    "id": "q035",
+    "quote": "To have another language is to possess a second soul.",
+    "author": "Charlemagne / カール大帝",
+    "translation_ja": "もう一つの言語を持つことは、第二の魂を持つことである。",
+    "vocab_note": "To V is to V（VすることはVすることだ） / possess（〜を所有する）",
+    "tags": ["learning", "morning", "exam"]
+  },
+  {
+    "id": "q036",
+    "quote": "Focus is a matter of deciding what things you're not going to do.",
+    "author": "John Carmack / ジョン・カーマック",
+    "translation_ja": "集中とは、「何をやらないか」を決めることである。",
+    "vocab_note": "a matter of ~ing（〜することの問題・本質） / decide what ~（何を〜するか決める）",
+    "tags": ["focus", "night", "exam"]
+  },
+  {
+    "id": "q037",
+    "quote": "Discipline is choosing between what you want now and what you want most.",
+    "author": "Abraham Lincoln / エイブラハム・リンカーン",
+    "translation_ja": "規律とは、「今ほしいもの」と「一番ほしいもの」のどちらかを選ぶことである。",
+    "vocab_note": "discipline（規律・自己鍛錬） / choose between A and B（AとBの間で選ぶ）",
+    "tags": ["exam", "habit", "focus"]
+  },
+  {
+    "id": "q038",
+    "quote": "An investment in knowledge pays the best interest.",
+    "author": "Benjamin Franklin / ベンジャミン・フランクリン",
+    "translation_ja": "知識への投資は、最も高い利息をもたらす。",
+    "vocab_note": "investment in ~（〜への投資） / interest（利息・利益）",
+    "tags": ["learning", "exam", "morning"]
+  },
+  {
+    "id": "q039",
+    "quote": "Education is not the filling of a pail, but the lighting of a fire.",
+    "author": "William Butler Yeats / W・B・イェイツ",
+    "translation_ja": "教育とはバケツを満たすことではなく、火を灯すことである。",
+    "vocab_note": "pail（バケツ・桶） / lighting of a fire（火を灯すこと）",
+    "tags": ["learning", "morning"]
+  },
+  {
+    "id": "q040",
+    "quote": "Well begun is half done.",
+    "author": "Aristotle / アリストテレス",
+    "translation_ja": "始め良ければ半ば終わり。",
+    "vocab_note": "Well begun（うまく始められたこと） / half done（半分終わった状態）",
+    "tags": ["morning", "action"]
+  },
+  {
+    "id": "q041",
+    "quote": "The man who moves a mountain begins by carrying away small stones.",
+    "author": "Confucius / 孔子",
+    "translation_ja": "山を動かす者は、まず小さな石を運び去ることから始める。",
+    "vocab_note": "begin by ~ing（〜することから始める） / carry away（運び去る）",
+    "tags": ["habit", "morning", "action"]
+  },
+  {
+    "id": "q042",
+    "quote": "Where focus goes, energy flows.",
+    "author": "Tony Robbins / トニー・ロビンズ",
+    "translation_ja": "意識が向かうところに、エネルギーは流れる。",
+    "vocab_note": "Where S V（SがVするところへ） / flow（流れる）",
+    "tags": ["focus", "morning", "action"]
+  },
+  {
+    "id": "q043",
+    "quote": "Starve your distractions, feed your focus.",
+    "author": "Daniel Goleman / ダニエル・ゴールマン",
+    "translation_ja": "気晴らしを飢えさせ、集中に栄養を与えよ。",
+    "vocab_note": "starve（〜を飢えさせる） / distraction（気を散らすもの・雑念）",
+    "tags": ["focus", "night", "exam"]
+  },
+  {
+    "id": "q044",
+    "quote": "One day or day one. You decide.",
+    "author": "Paulo Coelho / パウロ・コエーリョ",
+    "translation_ja": "「いつか」にするか、「1日目」にするか。決めるのはあなただ。",
+    "vocab_note": "one day（いつか将来） / day one（始まりの初日）",
+    "tags": ["morning", "action"]
+  },
+  {
+    "id": "q045",
+    "quote": "Amateurs sit and wait for inspiration, the rest of us just get up and go to work.",
+    "author": "Stephen King / スティーヴン・キング",
+    "translation_ja": "アマチュアは座ってひらめきを待つ。残りの私たちはただ立ち上がって仕事に向かう。",
+    "vocab_note": "wait for ~（〜を待つ） / the rest of us（残りの私たち）",
+    "tags": ["habit", "action", "focus"]
+  },
+  {
+    "id": "q046",
+    "quote": "Motivation is what gets you started. Habit is what keeps you going.",
+    "author": "Jim Ryun / ジム・ライアン",
+    "translation_ja": "モチベーションは始めるきっかけをくれる。習慣は続けさせてくれる。",
+    "vocab_note": "get O started（Oを始めさせる） / keep O going（Oを続けさせる）",
+    "tags": ["habit", "morning", "learning"]
+  },
+  {
+    "id": "q047",
+    "quote": "Luck is what happens when preparation meets opportunity.",
+    "author": "Seneca / セネカ",
+    "translation_ja": "幸運とは、準備と機会が出会うときに起こるものだ。",
+    "vocab_note": "preparation（準備） / meet opportunity（好機に出会う）",
+    "tags": ["exam", "habit", "learning"]
+  },
+  {
+    "id": "q048",
+    "quote": "It is not that we have a short time to live, but that we waste a lot of it.",
+    "author": "Seneca / セネカ",
+    "translation_ja": "人生が短いのではない。私たちがその多くを浪費しているのだ。",
+    "vocab_note": "It is not that A, but that B（AなのではなくBなのだ） / waste（浪費する）",
+    "tags": ["night", "focus", "exam"]
+  },
+  {
+    "id": "q049",
+    "quote": "Difficulties strengthen the mind, as labor does the body.",
+    "author": "Seneca / セネカ",
+    "translation_ja": "労働が身体を鍛えるように、困難は心を強くする。",
+    "vocab_note": "strengthen（〜を強化する） / 代動詞does（= strengthens）",
+    "tags": ["resilience", "exam", "night"]
+  },
+  {
+    "id": "q050",
+    "quote": "The impediment to action advances action. What stands in the way becomes the way.",
+    "author": "Marcus Aurelius / マルクス・アウレリウス",
+    "translation_ja": "行動への障害が行動を前進させる。行く手を阻むものこそが、道となる。",
+    "vocab_note": "impediment（障害・妨げ） / stand in the way（行く手を阻む）",
+    "tags": ["resilience", "night", "focus"]
+  },
+  {
+    "id": "q051",
+    "quote": "You have power over your mind - not outside events. Realize this, and you will find strength.",
+    "author": "Marcus Aurelius / マルクス・アウレリウス",
+    "translation_ja": "あなたが支配できるのは外の世界の出来事ではなく、自分の心だけだ。これに気づけば強さが見つかる。",
+    "vocab_note": "have power over ~（〜を支配・制御する力がある） / realize（〜に気づく）",
+    "tags": ["focus", "night", "resilience"]
+  },
+  {
+    "id": "q052",
+    "quote": "Waste no more time arguing about what a good man should be. Be one.",
+    "author": "Marcus Aurelius / マルクス・アウレリウス",
+    "translation_ja": "良き人間とは何かを議論して時間を無駄にするな。自らそうなれ。",
+    "vocab_note": "waste time ~ing（〜して時間を浪費する） / argue about ~（〜について議論する）",
+    "tags": ["action", "morning", "focus"]
+  },
+  {
+    "id": "q053",
+    "quote": "First say to yourself what you would be; and then do what you have to do.",
+    "author": "Epictetus / エピクテトス",
+    "translation_ja": "まず自分自身に「どうありたいか」を告げよ。そして、なすべきことをせよ。",
+    "vocab_note": "say to oneself（心の中で自分に言い聞かせる） / have to do（しなければならない）",
+    "tags": ["morning", "action", "exam"]
+  },
+  {
+    "id": "q054",
+    "quote": "No man is free who is not master of himself.",
+    "author": "Epictetus / エピクテトス",
+    "translation_ja": "自分自身の主人でない者は、誰も自由ではない。",
+    "vocab_note": "master of oneself（自己を律する者） / 関係代名詞whoの分離修飾",
+    "tags": ["focus", "habit", "night"]
+  },
+  {
+    "id": "q055",
+    "quote": "The beautiful thing about learning is that no one can take it away from you.",
+    "author": "B.B. King / B・B・キング",
+    "translation_ja": "学びの素晴らしいところは、誰もそれをあなたから奪い去れないことだ。",
+    "vocab_note": "take A away from B（BからAを奪い去る）",
+    "tags": ["learning", "morning", "exam"]
+  },
+  {
+    "id": "q056",
+    "quote": "Tell me and I forget. Teach me and I remember. Involve me and I learn.",
+    "author": "Benjamin Franklin / ベンジャミン・フランクリン",
+    "translation_ja": "言われれば忘れる。教えられれば覚える。自ら関われば身につく。",
+    "vocab_note": "involve（〜を巻き込む・参加させる） / 命令文 + and（〜すれば）",
+    "tags": ["learning", "exam"]
+  },
+  {
+    "id": "q057",
+    "quote": "Anyone who stops learning is old, whether at twenty or eighty.",
+    "author": "Henry Ford / ヘンリー・フォード",
+    "translation_ja": "学ぶことをやめた人は、20歳であれ80歳であれ老いている。",
+    "vocab_note": "stop ~ing（〜するのをやめる） / whether A or B（AであれBであれ）",
+    "tags": ["learning", "habit"]
+  },
+  {
+    "id": "q058",
+    "quote": "Curiosity is the wick in the candle of learning.",
+    "author": "William Arthur Ward / ウィリアム・アーサー・ウォード",
+    "translation_ja": "好奇心は、学びというろうそくの芯である。",
+    "vocab_note": "curiosity（好奇心） / wick（ろうそくの芯）",
+    "tags": ["learning", "night"]
+  },
+  {
+    "id": "q059",
+    "quote": "I have no special talent. I am only passionately curious.",
+    "author": "Albert Einstein / アルベルト・アインシュタイン",
+    "translation_ja": "私に特別な才能はない。ただ熱烈な好奇心があるだけだ。",
+    "vocab_note": "passionately（情熱的に・熱烈に） / curious（好奇心の強い）",
+    "tags": ["learning", "morning", "focus"]
+  },
+  {
+    "id": "q060",
+    "quote": "In the middle of difficulty lies opportunity.",
+    "author": "Albert Einstein / アルベルト・アインシュタイン",
+    "translation_ja": "困難のただ中にこそ、機会が横たわっている。",
+    "vocab_note": "場所の副詞句が文頭に出る倒置（lies opportunity）",
+    "tags": ["resilience", "exam", "night"]
+  },
+  {
+    "id": "q061",
+    "quote": "It's not that I'm so smart, it's just that I stay with problems longer.",
+    "author": "Albert Einstein / アルベルト・アインシュタイン",
+    "translation_ja": "私が特別頭が良いわけではない。ただ人より長く問題に向き合い続けているだけだ。",
+    "vocab_note": "stay with ~（〜に取り組み続ける・離れずにいる）",
+    "tags": ["focus", "exam", "resilience"]
+  },
+  {
+    "id": "q062",
+    "quote": "Nothing in life is to be feared, it is only to be understood.",
+    "author": "Marie Curie / マリー・キュリー",
+    "translation_ja": "人生において恐れるべきものは何もない。ただ理解すべきものがあるだけだ。",
+    "vocab_note": "be to be + 過去分詞（〜されるべきである） / fear（〜を恐れる）",
+    "tags": ["learning", "exam", "resilience"]
+  },
+  {
+    "id": "q063",
+    "quote": "I was taught that the way of progress was neither swift nor easy.",
+    "author": "Marie Curie / マリー・キュリー",
+    "translation_ja": "進歩への道は速くもなく、容易でもないのだと私は教わった。",
+    "vocab_note": "neither A nor B（AでもBでもない） / swift（迅速な・速い）",
+    "tags": ["habit", "resilience", "night"]
+  },
+  {
+    "id": "q064",
+    "quote": "Success is stumbling from failure to failure with no loss of enthusiasm.",
+    "author": "Winston Churchill / ウィンストン・チャーチル",
+    "translation_ja": "成功とは、熱意を失わずに失敗から失敗へとよろめき進むことである。",
+    "vocab_note": "stumble（つまずく・よろめく） / enthusiasm（熱意・情熱）",
+    "tags": ["resilience", "exam"]
+  },
+  {
+    "id": "q065",
+    "quote": "If you're going through hell, keep going.",
+    "author": "Winston Churchill / ウィンストン・チャーチル",
+    "translation_ja": "もし地獄のただ中を歩いているなら、そのまま進み続けろ。",
+    "vocab_note": "go through ~（〜を経験する・通り抜ける） / keep going（進み続ける）",
+    "tags": ["resilience", "night", "exam"]
+  },
+  {
+    "id": "q066",
+    "quote": "Perfection is not attainable, but if we chase perfection we can catch excellence.",
+    "author": "Vince Lombardi / ヴィンス・ロンバルディ",
+    "translation_ja": "完璧には到達できない。だが完璧を追い求めれば、卓越をつかみ取ることができる。",
+    "vocab_note": "attainable（到達可能な） / chase（〜を追いかける）",
+    "tags": ["exam", "habit", "focus"]
+  },
+  {
+    "id": "q067",
+    "quote": "You miss 100% of the shots you don't take.",
+    "author": "Wayne Gretzky / ウェイン・グレツキー",
+    "translation_ja": "打たなかったシュートは100％外れる。",
+    "vocab_note": "take a shot（シュートを打つ・挑戦する） / 目的格関係代名詞の省略",
+    "tags": ["action", "morning"]
+  },
+  {
+    "id": "q068",
+    "quote": "I fear not the man who has practiced 10,000 kicks once, but I fear the man who has practiced one kick 10,000 times.",
+    "author": "Bruce Lee / ブルース・リー",
+    "translation_ja": "1万通りの蹴りを1回ずつ練習した男は恐れない。だが1つの蹴りを1万回練習した男を恐れる。",
+    "vocab_note": "practice（〜を反復練習する） / 現在完了（経験・継続）",
+    "tags": ["habit", "focus", "exam"]
+  },
+  {
+    "id": "q069",
+    "quote": "Knowing is not enough, we must apply. Willing is not enough, we must do.",
+    "author": "Bruce Lee / ブルース・リー",
+    "translation_ja": "知っているだけでは足りない、応用しなければならない。望むだけでは足りない、実行しなければならない。",
+    "vocab_note": "apply（〜を応用・適用する） / willing（意欲を持つこと）",
+    "tags": ["action", "learning", "exam"]
+  },
+  {
+    "id": "q070",
+    "quote": "The successful warrior is the average man, with laser-like focus.",
+    "author": "Bruce Lee / ブルース・リー",
+    "translation_ja": "成功する戦士とは、レーザーのような集中力を持った普通の人間である。",
+    "vocab_note": "average（平均的な・普通の） / laser-like（レーザーのように鋭い）",
+    "tags": ["focus", "night", "exam"]
+  },
+  {
+    "id": "q071",
+    "quote": "Simplicity is the ultimate sophistication.",
+    "author": "Leonardo da Vinci / レオナルド・ダ・ヴィンチ",
+    "translation_ja": "シンプルさこそが、究極の洗練である。",
+    "vocab_note": "simplicity（簡潔さ） / ultimate（究極の） / sophistication（洗練）",
+    "tags": ["focus", "morning", "night"]
+  },
+  {
+    "id": "q072",
+    "quote": "Learning never exhausts the mind.",
+    "author": "Leonardo da Vinci / レオナルド・ダ・ヴィンチ",
+    "translation_ja": "学びが心を疲れさせることは決してない。",
+    "vocab_note": "exhaust（〜を疲れ果てさせる・使い尽くす）",
+    "tags": ["learning", "night", "focus"]
+  },
+  {
+    "id": "q073",
+    "quote": "Reading is to the mind what exercise is to the body.",
+    "author": "Joseph Addison / ジョゼフ・アディソン",
+    "translation_ja": "読書と心の関係は、運動と身体の関係と同じである。",
+    "vocab_note": "A is to B what C is to D（AとBの関係はCとDの関係と同じ）",
+    "tags": ["learning", "exam", "morning"]
+  },
+  {
+    "id": "q074",
+    "quote": "A room without books is like a body without a soul.",
+    "author": "Marcus Tullius Cicero / キケロ",
+    "translation_ja": "本のない部屋は、魂のない身体のようなものだ。",
+    "vocab_note": "without ~（〜なしで） / be like ~（〜のようである）",
+    "tags": ["learning", "night"]
+  },
+  {
+    "id": "q075",
+    "quote": "The more that you read, the more things you will know. The more that you learn, the more places you'll go.",
+    "author": "Dr. Seuss / ドクター・スース",
+    "translation_ja": "読めば読むほど、多くのことを知る。学べば学ぶほど、多くの場所へ行ける。",
+    "vocab_note": "The + 比較級, the + 比較級（〜すればするほど、ますます〜）",
+    "tags": ["learning", "morning"]
+  },
+  {
+    "id": "q076",
+    "quote": "Your time is limited, so don't waste it living someone else's life.",
+    "author": "Steve Jobs / スティーブ・ジョブズ",
+    "translation_ja": "あなたの時間は限られている。だから他人の人生を生きることで無駄にしてはいけない。",
+    "vocab_note": "limited（限られた） / waste it ~ing（〜してそれを無駄にする）",
+    "tags": ["morning", "action", "focus"]
+  },
+  {
+    "id": "q077",
+    "quote": "Stay hungry. Stay foolish.",
+    "author": "Steve Jobs / スティーブ・ジョブズ",
+    "translation_ja": "ハングリーであれ。愚か者であれ。",
+    "vocab_note": "stay + 形容詞（ずっと〜のままでいる）",
+    "tags": ["morning", "action", "learning"]
+  },
+  {
+    "id": "q078",
+    "quote": "Concentrate all your thoughts upon the work in hand. The sun's rays do not burn until brought to a focus.",
+    "author": "Alexander Graham Bell / アレクサンダー・グラハム・ベル",
+    "translation_ja": "手元の仕事にすべての思考を集中させよ。太陽光も一点に集めなければ燃えない。",
+    "vocab_note": "concentrate A upon B（AをBに集中させる） / in hand（手元の・進行中の）",
+    "tags": ["focus", "exam", "morning"]
+  },
+  {
+    "id": "q079",
+    "quote": "The difference between ordinary and extraordinary is that little extra.",
+    "author": "Jimmy Johnson / ジミー・ジョンソン",
+    "translation_ja": "平凡と非凡の違いは、ほんの少しの「プラスアルファ」にある。",
+    "vocab_note": "ordinary（平凡な） / extraordinary（並外れた・非凡な） / extra（追加のひと押し）",
+    "tags": ["exam", "habit", "morning"]
+  },
+  {
+    "id": "q080",
+    "quote": "Fall seven times and stand up eight.",
+    "author": "Japanese Proverb / 日本のことわざ（七転び八起き）",
+    "translation_ja": "七回転んでも、八回起き上がれ。",
+    "vocab_note": "fall（倒れる・転ぶ） / stand up（立ち上がる）",
+    "tags": ["resilience", "exam", "habit"]
+  },
+  {
+    "id": "q081",
+    "quote": "Consistency is what transforms average into excellence.",
+    "author": "Tony Robbins / トニー・ロビンズ",
+    "translation_ja": "一貫した継続こそが、平凡を卓越へと変える。",
+    "vocab_note": "consistency（一貫性・継続性） / transform A into B（AをBへ変える）",
+    "tags": ["habit", "exam", "focus"]
+  },
+  {
+    "id": "q082",
+    "quote": "Little by little, a little becomes a lot.",
+    "author": "Tanzanian Proverb / タンザニアのことわざ",
+    "translation_ja": "少しずつ、わずかなものがやがて大きなものになる。",
+    "vocab_note": "little by little（少しずつ） / a little（少しのもの）",
+    "tags": ["habit", "morning", "learning"]
+  },
+  {
+    "id": "q083",
+    "quote": "He who has a why to live can bear almost any how.",
+    "author": "Friedrich Nietzsche / フリードリヒ・ニーチェ",
+    "translation_ja": "生きる「なぜ（目的）」を持つ者は、ほとんどあらゆる「いかに（困難）」にも耐えられる。",
+    "vocab_note": "He who ~（〜する人） / bear（〜に耐える）",
+    "tags": ["night", "resilience", "exam"]
+  },
+  {
+    "id": "q084",
+    "quote": "Between stimulus and response there is a space. In that space is our power to choose our response.",
+    "author": "Viktor E. Frankl / ヴィクトール・フランクル",
+    "translation_ja": "刺激と反応の間にはスペースがある。そのスペースにこそ、反応を選ぶ私たちの力がある。",
+    "vocab_note": "stimulus（刺激） / response（反応） / power to V（Vする力）",
+    "tags": ["focus", "night", "resilience"]
+  },
+  {
+    "id": "q085",
+    "quote": "Silence is not empty, it is full of answers.",
+    "author": "Zen Proverb / 禅の言葉",
+    "translation_ja": "静寂は空虚ではない。答えに満ちている。",
+    "vocab_note": "silence（静寂） / be full of ~（〜で満ちている）",
+    "tags": ["night", "focus"]
+  },
+  {
+    "id": "q086",
+    "quote": "Almost everything will work again if you unplug it for a few minutes, including you.",
+    "author": "Anne Lamott / アン・ラモット",
+    "translation_ja": "ほとんどのものは数分間プラグを抜けばまた動き出す。あなた自身も含めて。",
+    "vocab_note": "unplug（プラグを抜く・電源を切る） / including ~（〜を含めて）",
+    "tags": ["night", "focus", "morning"]
+  },
+  {
+    "id": "q087",
+    "quote": "Rest is not idleness; it is the preparation for the next leap.",
+    "author": "John Lubbock / ジョン・ラボック",
+    "translation_ja": "休息は怠惰ではない。次の跳躍のための準備である。",
+    "vocab_note": "idleness（怠惰・無為） / leap（跳躍・飛躍）",
+    "tags": ["focus", "habit", "night"]
+  },
+  {
+    "id": "q088",
+    "quote": "One language sets you in a corridor for life. Two languages open every door along the way.",
+    "author": "Frank Smith / フランク・スミス",
+    "translation_ja": "1つの言語は人生の廊下にあなたを導く。2つの言語はその途中のすべての扉を開く。",
+    "vocab_note": "corridor（廊下・回廊） / along the way（その途中で）",
+    "tags": ["learning", "morning", "exam"]
+  },
+  {
+    "id": "q089",
+    "quote": "Language is the road map of a culture. It tells you where its people come from and where they are going.",
+    "author": "Rita Mae Brown / リタ・メイ・ブラウン",
+    "translation_ja": "言語は文化の地図である。その人々がどこから来てどこへ向かうのかを教えてくれる。",
+    "vocab_note": "road map（案内図・指針） / come from（〜出身である・由来する）",
+    "tags": ["learning", "night"]
+  },
+  {
+    "id": "q090",
+    "quote": "If you talk to a man in a language he understands, that goes to his head. If you talk to him in his language, that goes to his heart.",
+    "author": "Nelson Mandela / ネルソン・マンデラ",
+    "translation_ja": "相手の理解できる言語で話せば頭に届く。相手の母語で話せば心に届く。",
+    "vocab_note": "go to one's head（頭に届く） / go to one's heart（心に響く）",
+    "tags": ["learning", "morning"]
+  },
+  {
+    "id": "q091",
+    "quote": "The best time to plant a tree was 20 years ago. The second best time is now.",
+    "author": "Chinese Proverb / 中国のことわざ",
+    "translation_ja": "木を植えるのに最良の時は20年前だった。次に良い時は、今である。",
+    "vocab_note": "plant a tree（木を植える） / the second best（2番目に良い）",
+    "tags": ["morning", "action", "habit"]
+  },
+  {
+    "id": "q092",
+    "quote": "Lose an hour in the morning, and you will spend all day looking for it.",
+    "author": "Richard Whately / リチャード・ウェイトリー",
+    "translation_ja": "朝の1時間を失えば、一日中それを探し回ることになる。",
+    "vocab_note": "spend 時間 ~ing（〜して時間を費やす） / look for ~（〜を探す）",
+    "tags": ["morning", "habit", "focus"]
+  },
+  {
+    "id": "q093",
+    "quote": "Early to bed and early to rise makes a man healthy, wealthy, and wise.",
+    "author": "Benjamin Franklin / ベンジャミン・フランクリン",
+    "translation_ja": "早寝早起きは人を健康にし、裕福にし、賢明にする。",
+    "vocab_note": "make O C（OをCの状態にする） / wealthy（裕福な） / wise（賢明な）",
+    "tags": ["morning", "habit"]
+  },
+  {
+    "id": "q094",
+    "quote": "Every morning we are born again. What we do today is what matters most.",
+    "author": "Buddha / ブッダ",
+    "translation_ja": "毎朝、私たちは新しく生まれ変わる。今日何をするかが最も大切なのだ。",
+    "vocab_note": "be born again（生まれ変わる） / matter（重要である）",
+    "tags": ["morning", "action", "focus"]
+  },
+  {
+    "id": "q095",
+    "quote": "The night is darkest just before the dawn.",
+    "author": "Thomas Fuller / トーマス・フラー",
+    "translation_ja": "夜明け前が一番暗い。",
+    "vocab_note": "darkest（最も暗い） / dawn（夜明け・黎明）",
+    "tags": ["night", "resilience", "exam"]
+  },
+  {
+    "id": "q096",
+    "quote": "Stars can't shine without darkness.",
+    "author": "D.H. Sidebottom / D・H・サイドボトム",
+    "translation_ja": "星は暗闇がなければ輝けない。",
+    "vocab_note": "shine（輝く） / without darkness（暗闇なしでは）",
+    "tags": ["night", "resilience"]
+  },
+  {
+    "id": "q097",
+    "quote": "Work hard in silence, let your success be your noise.",
+    "author": "Frank Ocean / フランク・オーシャン",
+    "translation_ja": "静寂の中で懸命に努力せよ。成功そのものに語らせよ。",
+    "vocab_note": "in silence（静かに・黙々と） / let O V（OにVさせる）",
+    "tags": ["night", "focus", "exam"]
+  },
+  {
+    "id": "q098",
+    "quote": "Quiet minds cannot be perplexed or frightened, but go on in fortune or misfortune at their own private pace.",
+    "author": "Robert Louis Stevenson / ロバート・ルイス・スティーヴンソン",
+    "translation_ja": "静かな心は動揺も恐れもせず、幸運でも不運でも自分自身の歩調で進み続ける。",
+    "vocab_note": "perplexed（当惑した） / at one's own pace（自分のペースで）",
+    "tags": ["night", "focus", "resilience"]
+  },
+  {
+    "id": "q099",
+    "quote": "By failing to prepare, you are preparing to fail.",
+    "author": "Benjamin Franklin / ベンジャミン・フランクリン",
+    "translation_ja": "準備を怠ることは、失敗する準備をしているのと同じだ。",
+    "vocab_note": "by ~ing（〜することによって） / fail to V（Vし損ねる・Vしない）",
+    "tags": ["exam", "habit", "action"]
+  },
+  {
+    "id": "q100",
+    "quote": "Success doesn't come from what you do occasionally, it comes from what you do consistently.",
+    "author": "Marie Forleo / マリー・フォーレオ",
+    "translation_ja": "成功はたまに行うことからではなく、一貫して続けることから生まれる。",
+    "vocab_note": "occasionally（たまに・時々） / consistently（一貫して・継続的に）",
+    "tags": ["habit", "exam", "morning"]
+  },
+  {
+    "id": "q101",
+    "quote": "Don't wish it were easier. Wish you were better.",
+    "author": "Jim Rohn / ジム・ローン",
+    "translation_ja": "もっと簡単ならいいのにと願うな。自分がもっと強くなればいいと願え。",
+    "vocab_note": "wish + 仮定法過去（〜であればいいのに）",
+    "tags": ["exam", "resilience", "action"]
+  },
+  {
+    "id": "q102",
+    "quote": "We must all suffer one of two things: the pain of discipline or the pain of regret.",
+    "author": "Jim Rohn / ジム・ローン",
+    "translation_ja": "人は皆、二つの痛みのどちらかを味わう。規律の痛みか、後悔の痛みかだ。",
+    "vocab_note": "suffer（〜を経験する・苦しむ） / regret（後悔）",
+    "tags": ["exam", "habit", "night"]
+  },
+  {
+    "id": "q103",
+    "quote": "What gets measured gets managed.",
+    "author": "Peter Drucker / ピーター・ドラッカー",
+    "translation_ja": "測定されるものは管理・改善される。",
+    "vocab_note": "get + 過去分詞（〜される） / measure（測定する）",
+    "tags": ["habit", "focus", "exam"]
+  },
+  {
+    "id": "q104",
+    "quote": "Efficiency is doing things right; effectiveness is doing the right things.",
+    "author": "Peter Drucker / ピーター・ドラッカー",
+    "translation_ja": "効率とは物事を正しく行うことであり、効果とは正しい物事を行うことである。",
+    "vocab_note": "efficiency（効率性） / effectiveness（有効性・効果）",
+    "tags": ["focus", "exam", "morning"]
+  },
+  {
+    "id": "q105",
+    "quote": "You do not rise to the level of your goals. You fall to the level of your systems.",
+    "author": "James Clear / ジェームズ・クリアー",
+    "translation_ja": "人は目標の高さまで引き上げられるのではない。仕組みのレベルまで落ちるのだ。",
+    "vocab_note": "rise to ~（〜の水準まで上がる） / fall to ~（〜の水準まで落ちる）",
+    "tags": ["habit", "exam", "focus"]
+  },
+  {
+    "id": "q106",
+    "quote": "Every action you take is a vote for the type of person you wish to become.",
+    "author": "James Clear / ジェームズ・クリアー",
+    "translation_ja": "あなたが取る一つ一つの行動は、「なりたい自分」への一票なのだ。",
+    "vocab_note": "take action（行動を起こす） / vote for ~（〜への一票・支持）",
+    "tags": ["habit", "morning", "action"]
+  },
+  {
+    "id": "q107",
+    "quote": "Quality is not an act, it is a habit.",
+    "author": "Aristotle / アリストテレス",
+    "translation_ja": "質とは単発の行為ではない。習慣である。",
+    "vocab_note": "quality（質・品質） / act（行為） / habit（習慣）",
+    "tags": ["habit", "focus"]
+  },
+  {
+    "id": "q108",
+    "quote": "The roots of education are bitter, but the fruit is sweet.",
+    "author": "Aristotle / アリストテレス",
+    "translation_ja": "教育の根は苦いが、その果実は甘い。",
+    "vocab_note": "root（根） / bitter（苦い・つらい） / fruit（果実・成果）",
+    "tags": ["learning", "exam", "resilience"]
+  },
+  {
+    "id": "q109",
+    "quote": "Knowledge speaks, but wisdom listens.",
+    "author": "Jimi Hendrix / ジミ・ヘンドリックス",
+    "translation_ja": "知識は語り、知恵は耳を傾ける。",
+    "vocab_note": "knowledge（知識） / wisdom（知恵）",
+    "tags": ["learning", "night", "focus"]
+  },
+  {
+    "id": "q110",
+    "quote": "To read without reflecting is like eating without digesting.",
+    "author": "Edmund Burke / エドマンド・バーク",
+    "translation_ja": "熟考せずに読むことは、消化せずに食べるようなものだ。",
+    "vocab_note": "reflect（熟考する・振り返る） / digest（消化する）",
+    "tags": ["learning", "exam", "focus"]
+  },
+  {
+    "id": "q111",
+    "quote": "He who asks a question is a fool for five minutes; he who does not ask a question remains a fool forever.",
+    "author": "Chinese Proverb / 中国のことわざ",
+    "translation_ja": "質問する者は5分間の愚か者だが、質問しない者は一生愚か者のままだ。",
+    "vocab_note": "remain + 補語（〜のままでいる） / forever（永遠に）",
+    "tags": ["learning", "action", "exam"]
+  },
+  {
+    "id": "q112",
+    "quote": "The mind is everything. What you think you become.",
+    "author": "Buddha / ブッダ",
+    "translation_ja": "心がすべてである。あなたが思う通りの人間に、あなたはなる。",
+    "vocab_note": "What you think（あなたが考えること） / become（〜になる）",
+    "tags": ["focus", "night", "morning"]
+  },
+  {
+    "id": "q113",
+    "quote": "Do not dwell in the past, do not dream of the future, concentrate the mind on the present moment.",
+    "author": "Buddha / ブッダ",
+    "translation_ja": "過去に留まらず、未来を夢想せず、心を「今この瞬間」に集中させよ。",
+    "vocab_note": "dwell in ~（〜にくよくよ留まる） / present moment（今この瞬間）",
+    "tags": ["focus", "night"]
+  },
+  {
+    "id": "q114",
+    "quote": "Patience is bitter, but its fruit is sweet.",
+    "author": "Jean-Jacques Rousseau / ジャン＝ジャック・ルソー",
+    "translation_ja": "忍耐は苦いが、その実りは甘い。",
+    "vocab_note": "patience（忍耐・辛抱強さ）",
+    "tags": ["resilience", "exam", "habit"]
+  },
+  {
+    "id": "q115",
+    "quote": "A river cuts through rock, not because of its power, but because of its persistence.",
+    "author": "Jim Watkins / ジム・ワトキンス",
+    "translation_ja": "川が岩を削るのは、その力強さゆえではなく、たゆまぬ継続ゆえである。",
+    "vocab_note": "cut through ~（〜を切り開く・貫通する） / persistence（粘り強さ・継続）",
+    "tags": ["habit", "resilience", "night"]
+  },
+  {
+    "id": "q116",
+    "quote": "Start where you are. Use what you have. Do what you can.",
+    "author": "Arthur Ashe / アーサー・アッシュ",
+    "translation_ja": "今いる場所から始めよ。今あるものを使え。できることをせよ。",
+    "vocab_note": "命令文の三段リズム / where you are（今いる場所）",
+    "tags": ["morning", "action"]
+  },
+  {
+    "id": "q117",
+    "quote": "Done is better than perfect.",
+    "author": "Sheryl Sandberg / シェリル・サンドバーグ",
+    "translation_ja": "完璧を目指すより、まず終わらせろ。",
+    "vocab_note": "Done（完了した状態） / better than ~（〜より優れている）",
+    "tags": ["action", "morning", "focus"]
+  },
+  {
+    "id": "q118",
+    "quote": "Nothing will work unless you do.",
+    "author": "Maya Angelou / マヤ・アンジェロウ",
+    "translation_ja": "あなたが動かない限り、何事もうまくいかない。",
+    "vocab_note": "work（うまくいく・機能する） / 代動詞do（= work 働く・行動する）",
+    "tags": ["action", "morning", "habit"]
+  },
+  {
+    "id": "q119",
+    "quote": "Perseverance is not a long race; it is many short races one after the other.",
+    "author": "Walter Elliot / ウォルター・エリオット",
+    "translation_ja": "忍耐とは長いマラソンではない。短い疾走を何度も繰り返すことだ。",
+    "vocab_note": "perseverance（忍耐・不屈の努力） / one after the other（次々と）",
+    "tags": ["exam", "habit", "focus"]
+  },
+  {
+    "id": "q120",
+    "quote": "Today's effort is tomorrow's confidence.",
+    "author": "Study Maxim / 学習の格言",
+    "translation_ja": "今日の努力が、明日の自信になる。",
+    "vocab_note": "effort（努力） / confidence（自信・確信）",
+    "tags": ["exam", "morning", "night", "habit"]
+  }
+]

@@ -1,0 +1,315 @@
+{
+  "levels": {
+    "standard": {
+      "label_ja": "共通テスト・MARCHレベル",
+      "short_label": "MARCH",
+      "badge_prefix": "STANDARD CHALLENGE",
+      "hashtag": "#共通テスト英語"
+    },
+    "high": {
+      "label_ja": "早慶・旧帝大レベル",
+      "short_label": "早慶レベル",
+      "badge_prefix": "S RANK CHALLENGE",
+      "hashtag": "#早慶英語"
+    },
+    "expert": {
+      "label_ja": "東大・京大レベル",
+      "short_label": "東大・京大レベル",
+      "badge_prefix": "EXPERT CHALLENGE",
+      "hashtag": "#東大英語"
+    },
+    "practical": {
+      "label_ja": "TOEIC900・ネイティブレベル",
+      "short_label": "ネイティブレベル",
+      "badge_prefix": "PRO ENGLISH",
+      "hashtag": "#ビジネス英語"
+    }
+  },
+  "templates": {
+    "translation": [
+      {
+        "id": "trans_01",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["これが訳せれば", "white"],
+          ["{short_label}。", "yellow"]
+        ],
+        "sub_text": "直訳でつまずきやすい英文和訳にチャレンジ",
+        "stamp_text": "英文和訳",
+        "narration": "これが自然に訳せれば、{label_ja}。"
+      },
+      {
+        "id": "trans_02",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["一読で訳せる？", "white"],
+          ["{short_label}の一文。", "yellow"]
+        ],
+        "sub_text": "制限時間は5秒。頭の中で訳してみよう",
+        "stamp_text": "読解挑戦",
+        "narration": "一読で訳せますか？{label_ja}の重要英文です。"
+      },
+      {
+        "id": "trans_03",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["単語は簡単なのに", "white"],
+          ["訳せない一文。", "yellow"]
+        ],
+        "sub_text": "知的な日本語に落とし込めるかチェック",
+        "stamp_text": "和訳力診断",
+        "narration": "単語は簡単なのに、意外と訳せない{label_ja}の一文。"
+      },
+      {
+        "id": "trans_04",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["記述で差がつく", "white"],
+          ["{short_label}の和訳。", "yellow"]
+        ],
+        "sub_text": "減点されない自然な日本語を5秒で作ろう",
+        "stamp_text": "記述対策",
+        "narration": "記述で差がつく、{label_ja}の英文和訳です。"
+      },
+      {
+        "id": "trans_05",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["初見で満点なら", "white"],
+          ["{short_label}級。", "yellow"]
+        ],
+        "sub_text": "文の論理をつかんで綺麗に訳しきろう",
+        "stamp_text": "実力テスト",
+        "narration": "初見で綺麗に訳せたら、{label_ja}の実力です。"
+      }
+    ],
+    "idiom_trap": [
+      {
+        "id": "idiom_01",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["9割が誤訳する", "white"],
+          ["{short_label}の罠。", "yellow"]
+        ],
+        "sub_text": "知っている表現ほど文脈に要注意",
+        "stamp_text": "誤訳注意",
+        "narration": "9割が引っかかる、{label_ja}の誤訳トラップ。"
+      },
+      {
+        "id": "idiom_02",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["そのまま訳すと危険。", "white"],
+          ["{short_label}の熟語。", "yellow"]
+        ],
+        "sub_text": "定番の意味だけでは解けない一文",
+        "stamp_text": "引っかけ",
+        "narration": "そのまま訳すと危険な、{label_ja}の重要表現です。"
+      },
+      {
+        "id": "idiom_03",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["直訳した人、", "white"],
+          ["全員アウトです。", "yellow"]
+        ],
+        "sub_text": "本当の意味を5秒で見抜けるか",
+        "stamp_text": "直訳厳禁",
+        "narration": "直訳すると意味が通らない、{label_ja}の重要熟語。"
+      },
+      {
+        "id": "idiom_04",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["見慣れた表現ほど", "white"],
+          ["実は怖い。", "yellow"]
+        ],
+        "sub_text": "入試・TOEICで何度も狙われる定番トラップ",
+        "stamp_text": "頻出トラップ",
+        "narration": "見慣れた単語の組み合わせほど危険。{label_ja}の罠です。"
+      },
+      {
+        "id": "idiom_05",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["本当の意味、", "white"],
+          ["5秒で言える？", "yellow"]
+        ],
+        "sub_text": "文脈の裏に隠れたニュアンスを掴もう",
+        "stamp_text": "熟語診断",
+        "narration": "本当の意味を5秒で言えますか？{label_ja}の熟語問題。"
+      }
+    ],
+    "syntax_complex": [
+      {
+        "id": "syntax_01",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["構文が見抜ければ", "white"],
+          ["{short_label}。", "yellow"]
+        ],
+        "sub_text": "挿入と骨格を切り分けて読み解こう",
+        "stamp_text": "超難関構文",
+        "narration": "この構文を見抜ければ、{label_ja}。"
+      },
+      {
+        "id": "syntax_02",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["長い一文を一瞬で解剖。", "white"],
+          ["{short_label}の構文。", "yellow"]
+        ],
+        "sub_text": "文の骨格さえ掴めば意味がすっと通る",
+        "stamp_text": "構文解剖",
+        "narration": "一見複雑な{label_ja}の構文。骨格を見抜けますか？"
+      },
+      {
+        "id": "syntax_03",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["5秒でSとVを", "white"],
+          ["見つけられる？", "yellow"]
+        ],
+        "sub_text": "修飾語を削ぎ落として本質を見抜こう",
+        "stamp_text": "SV発見",
+        "narration": "5秒で主語と動詞を見抜けますか？{label_ja}の難関構文。"
+      },
+      {
+        "id": "syntax_04",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["一読で通れば", "white"],
+          ["読解の上位層。", "yellow"]
+        ],
+        "sub_text": "長文読解で差がつく精読力を試そう",
+        "stamp_text": "精読テスト",
+        "narration": "一読で意味が通れば上位層。{label_ja}の精読チャレンジ。"
+      },
+      {
+        "id": "syntax_05",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["迷子になりやすい", "white"],
+          ["{short_label}の一文。", "yellow"]
+        ],
+        "sub_text": "構造の仕掛けを鮮やかに解き明かします",
+        "stamp_text": "構造解析",
+        "narration": "途中で迷子になりやすい、{label_ja}の重要構文です。"
+      }
+    ],
+    "grammar_nuance": [
+      {
+        "id": "nuance_01",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["微妙な違いがわかる？", "white"],
+          ["{short_label}の語法。", "yellow"]
+        ],
+        "sub_text": "語順とニュアンスの差を5秒で見抜こう",
+        "stamp_text": "語法問題",
+        "narration": "この微妙なニュアンス、見抜ければ{label_ja}。"
+      },
+      {
+        "id": "nuance_02",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["語順の違和感に気づける？", "white"],
+          ["{short_label}の文法。", "yellow"]
+        ],
+        "sub_text": "難関大・資格試験で狙われる核心ポイント",
+        "stamp_text": "文法チェック",
+        "narration": "語順の仕掛けに気づけますか？{label_ja}の文法問題。"
+      },
+      {
+        "id": "nuance_03",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["上級者ほど正確に", "white"],
+          ["使い分ける英語。", "yellow"]
+        ],
+        "sub_text": "ネイティブ感覚の核心を30秒で掴もう",
+        "stamp_text": "語法深掘り",
+        "narration": "上級者ほど正確に使い分ける、{label_ja}の語法です。"
+      },
+      {
+        "id": "nuance_04",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["英作文で減点される", "white"],
+          ["落とし穴。", "yellow"]
+        ],
+        "sub_text": "なんとなくの感覚を明確なルールへ",
+        "stamp_text": "正誤対策",
+        "narration": "英作文や正誤問題で狙われる、{label_ja}の落とし穴。"
+      },
+      {
+        "id": "nuance_05",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["1語の違いで", "white"],
+          ["意味が激変。", "yellow"]
+        ],
+        "sub_text": "5秒で正しいニュアンスを見抜こう",
+        "stamp_text": "ニュアンス",
+        "narration": "たった1語の違いで意味が変わる、{label_ja}の語法チェック。"
+      }
+    ],
+    "fill_in_blank": [
+      {
+        "id": "blank_01",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["5秒で即答できる？", "white"],
+          ["{short_label}の4択。", "yellow"]
+        ],
+        "sub_text": "ひっかかりやすい定番の空所補充問題",
+        "stamp_text": "4択クイズ",
+        "narration": "5秒で即答できますか？{label_ja}の定番4択問題。"
+      },
+      {
+        "id": "blank_02",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["空欄に入るのはどれ？", "white"],
+          ["{short_label}の語法。", "yellow"]
+        ],
+        "sub_text": "根拠をもって1つに絞り込もう",
+        "stamp_text": "空所補充",
+        "narration": "空欄に入るのはどれでしょう？{label_ja}の重要語法です。"
+      },
+      {
+        "id": "blank_03",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["9割が迷う定番4択。", "white"],
+          ["根拠まで言える？", "yellow"]
+        ],
+        "sub_text": "なんとなく選ばずルールで即決しよう",
+        "stamp_text": "根拠チェック",
+        "narration": "なんとなく選ぶと危険。{label_ja}の頻出4択です。"
+      },
+      {
+        "id": "blank_04",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["これ落とすと痛い。", "white"],
+          ["{short_label}の頻出問。", "yellow"]
+        ],
+        "sub_text": "入試・TOEICで何度も出る鉄板問題",
+        "stamp_text": "必答問題",
+        "narration": "本番で落とすと痛い、{label_ja}の超頻出4択クイズ。"
+      },
+      {
+        "id": "blank_05",
+        "badge": "{badge_prefix}",
+        "main_lines": [
+          ["初見で何秒で解ける？", "white"],
+          ["{short_label}テスト。", "yellow"]
+        ],
+        "sub_text": "タイムを測ってコメント欄で教えてね",
+        "stamp_text": "5秒診断",
+        "narration": "初見で何秒で解けますか？{label_ja}の実力診断。"
+      }
+    ]
+  }
+}

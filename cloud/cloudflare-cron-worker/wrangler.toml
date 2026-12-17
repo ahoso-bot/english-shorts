@@ -1,0 +1,15 @@
+name = "pomodoro-weekly-cron"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[triggers]
+# Every Sunday at 01:00 UTC (= Sunday 10:00 JST)
+crons = ["0 1 * * 0"]
+
+[vars]
+GITHUB_BRANCH = "main"
+POMODORO_PRESET = "morning_1h_25x2"
+BATCH_SIZE = "1"
+VOCAB_STEP = "50"
+PUBLISH_TIME = "18:00"
+INTERVAL_HOURS = "168"

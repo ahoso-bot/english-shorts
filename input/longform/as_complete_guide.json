@@ -1,0 +1,349 @@
+{
+  "mode": "lecture",
+  "title": "たった2文字「as」の入試用法を完全制覇！分析しすぎず型で見抜く7つのルール",
+  "subtitle": "5秒チャレンジ付き｜前置詞・接続詞・譲歩・as if まで一撃で整理",
+  "level": "high",
+  "thumbnail_headline": "「as」を7つの型で完全攻略！",
+  "thumbnail_sub": "難関大の英文解釈で迷わない前置詞・接続詞・譲歩の見抜き方",
+  "thumbnail_sample_en": "Very democratic as juries are, they are very aristocratic...",
+  "intro_narration": "突然ですが、たった2文字の単語「as」の意味が文中で決まらず、手が止まっていませんか？asは分析しすぎが禁物です。今回は、難関大の英文解釈に必要な7つの型に絞って完全攻略します。まずは5秒チャレンジから挑戦しましょう。",
+  "sections": [
+    {
+      "chapter_title": "まずは5秒チャレンジ！文頭に出る as の正体",
+      "chapter_subtitle": "形容詞・副詞＋as SV の譲歩構文",
+      "chapter_narration": "第1章、まずは5秒チャレンジです。文頭に形容詞が飛び出したこの英文、正しく訳せるか音声を聴きながら考えてみてください。",
+      "slides": [
+        {
+          "layout": "question",
+          "badge": "CHALLENGE / 5秒で和訳",
+          "sentence": "Very democratic as juries are in their composition, they are very aristocratic in their likes and dislikes.",
+          "english_audio": "Very democratic as juries are in their composition, they are very aristocratic in their likes and dislikes.",
+          "sub_text": "Very democratic as juries are の as をどう訳す？",
+          "skip_shorts": true
+        },
+        {
+          "layout": "countdown",
+          "badge": "THINK TIME (5s)",
+          "fixed_duration": 5.0,
+          "sfx": "timer_5s",
+          "sentence": "Very democratic as juries are in their composition, they are very aristocratic in their likes and dislikes.",
+          "sub_text": "5秒で日本語訳を頭の中で組み立ててみよう",
+          "skip_shorts": true
+        },
+        {
+          "layout": "answer",
+          "badge": "ANSWER / 譲歩の as",
+          "stamp": "形容詞＋as SV ＝ 〜だが",
+          "sentence": "Very democratic as juries are in their composition, they are very aristocratic in their likes and dislikes.",
+          "translation": "陪審員は構成においては非常に民主主義的ではあるが、好き嫌いにおいてはかなり貴族的である。",
+          "core_phrase": "Very democratic as juries are",
+          "core_meaning": "陪審員は非常に民主的ではあるが（譲歩）",
+          "sub_text": "Although juries are very democratic... の語順に戻して解釈する",
+          "narration": "答えは「陪審員は構成においては非常に民主主義的ではあるが、好き嫌いにおいてはかなり貴族的である」です。文頭に形容詞が来て、後ろに as SV と続いたら、Although の譲歩として見抜きましょう。"
+        },
+        {
+          "layout": "concept",
+          "badge": "RULE 01 / 譲歩の倒置",
+          "title": "「形容詞・副詞・無冠詞名詞＋as SV」は譲歩",
+          "bullets": [
+            "元の語順（Although S V 形容詞…）に戻して「たしかに〜だが」と解釈する",
+            "文頭には形容詞のほか、副詞・無冠詞名詞・動詞の原形が来ることもある",
+            "原則は「〜だけれども」だが、最終的には前後の文脈から判断する"
+          ],
+          "callout": "形容詞・副詞・無冠詞名詞 ＋ as SV ＝ Although SV ...（〜だけれども）",
+          "narration": "この型は、形容詞だけでなく副詞や無冠詞名詞が文頭に出ることもあります。形を見たらすぐに、Although の通常の語順に戻すクセをつけてください。"
+        },
+        {
+          "layout": "example",
+          "badge": "EXAMPLE 01 / 副詞＋as SV",
+          "title": "副詞 Much が文頭に出る譲歩の as",
+          "sentence": "Much as I enjoyed American food, I couldn't last four days without an Indian meal.",
+          "english_audio": "Much as I enjoyed American food, I couldn't last four days without an Indian meal.",
+          "translation": "私はアメリカ料理を気に入ってはいたが、インド料理なしでは4日と持たなかった。",
+          "focus_phrase": "Much as I enjoyed",
+          "core_phrase": "Much as S V",
+          "core_meaning": "SはとてもVするけれども（副詞＋as SV）",
+          "note": "副詞 Much が文頭に出た譲歩構文。Although I enjoyed ... much と同じ。",
+          "narration": "副詞の Much が文頭に出た定番パターンです。Although I enjoyed American food much に戻せば、「とても気に入ってはいたが」と一発で訳せます。"
+        }
+      ]
+    },
+    {
+      "chapter_title": "前置詞 as と「〜のように」を見抜く合図",
+      "chapter_subtitle": "as＋名詞・形容詞は「〜として」1択／不完全文は「〜のように」",
+      "chapter_narration": "第2章、基本でありながら入試で差がつく「前置詞のas」と「〜のように」の判別法を整理します。",
+      "slides": [
+        {
+          "layout": "concept",
+          "badge": "RULE 02 / as＋名詞・形容詞",
+          "title": "as＋名詞［形容詞］の意味は「〜として」の1つだけ",
+          "bullets": [
+            "was founded as a ... company（〜の会社として設立された）が基本形",
+            "describe as animal-like のように形容詞が来ても「〜として」と同じ感覚でOK",
+            "as a child / as an adult も「子ども／大人として」→「〜のときに・になって」"
+          ],
+          "callout": "as ＋ 名詞［形容詞］＝「〜として」（意味を広げすぎないのがコツ）",
+          "narration": "asの後ろに名詞や形容詞が来る場合、意味は「〜として」の1つだけで大丈夫です。as a child を「子どものときに」と訳すのも、大人が当時の自分を「子どもとして」振り返っているからです。"
+        },
+        {
+          "layout": "example",
+          "badge": "EXAMPLE 02 / as＋名詞",
+          "title": "前置詞 as「〜として」と冠詞の読み取り",
+          "sentence": "The De La Rue Company of Great Britain was founded as a paper and printing company in 1821.",
+          "english_audio": "The De La Rue Company of Great Britain was founded as a paper and printing company in 1821.",
+          "translation": "イギリスのデ・ラ・ルー社は1821年に製紙および印刷会社として設立された。",
+          "focus_phrase": "was founded as a paper and printing company",
+          "core_phrase": "be founded as A",
+          "core_meaning": "Aとして設立される（aが1つなので会社は1つ）",
+          "note": "不定冠詞 a が1つなので「製紙および印刷会社」という1つの会社を指す。",
+          "narration": "was founded as で「〜として設立された」です。なお、不定冠詞の a が1つだけなので、製紙会社と印刷会社の2社ではなく、製紙および印刷を行う1つの会社だと正確に読み取りましょう。"
+        },
+        {
+          "layout": "example",
+          "badge": "EXAMPLE 03 / 不完全文の as",
+          "title": "後ろが省略された不完全文なら「〜のように」",
+          "sentence": "You must focus the body and make it aware, as you would your fingers that were about to pick something up.",
+          "english_audio": "You must focus the body and make it aware, as you would your fingers that were about to pick something up.",
+          "translation": "何かをつまみあげようとする指に神経を集中させるであろうように、肉体に神経を集中させ意識している状態にしなければならない。",
+          "focus_phrase": "as you would your fingers",
+          "core_phrase": "as you would (focus)",
+          "core_meaning": "あなたが集中させるであろうように（不完全文＝様態）",
+          "note": "would の後ろの原形動詞 focus が省略。不完全な文は「〜のように」の手がかり。",
+          "narration": "as you would の後ろに原形動詞が抜けています。このようにasに続く文が不完全な場合、「〜のように」と訳す強力な手がかりになります。前の must focus との対比で、省略された focus を補いましょう。"
+        },
+        {
+          "layout": "comparison",
+          "badge": "CHECK / 頻出の落とし穴",
+          "title": "as we know と as we know it の決定的な違い",
+          "left_title": "カンマあり・目的語なし",
+          "left_lines": [
+            "Democracy, as we know, is...",
+            "「私たちが知っているように、民主主義は…」",
+            "文全体を修飾する「〜のように」",
+            "例：as everyone knows（誰もが知るように）"
+          ],
+          "right_title": "it あり・名詞＋as＋p.p.",
+          "right_lines": [
+            "Democracy as we know it is...",
+            "「私たちが知っているような民主主義は…」",
+            "直前の名詞を修飾する「〜ような〈名詞〉」",
+            "名詞＋as＋p.p.（as it is p.p. の省略）も同じ"
+          ],
+          "narration": "ここは入試で差がつくポイントです。目的語がない as we know は「知っているように」。一方、it が付いた Democracy as we know it は、前の名詞を修飾して「私たちが知っているような民主主義」になります。"
+        }
+      ]
+    },
+    {
+      "chapter_title": "「〜につれて」と「Sの姿」を表す as",
+      "chapter_subtitle": "変化動詞とのセット ＆ 名詞＋as S be",
+      "chapter_narration": "第3章、接続詞 as の中でも訳し分けが重要な「比例（〜につれて）」と「ありのままの姿（as S be）」を見ていきます。",
+      "slides": [
+        {
+          "layout": "example",
+          "badge": "EXAMPLE 04 / 変化＋as",
+          "title": "変化を表す動詞とセットなら「〜するにつれて」",
+          "sentence": "As the hair of Yale students grows long, business at campus barbershops grows short.",
+          "english_audio": "As the hair of Yale students grows long, business at campus barbershops grows short.",
+          "translation": "エール大の学生の髪が長くなるに従って、大学構内の理髪店の商売は儲からなくなる。",
+          "focus_phrase": "As the hair ... grows long",
+          "core_phrase": "as S grows ~",
+          "core_meaning": "Sが〜になるにつれて［に従って］",
+          "note": "grow＋形容詞のような「変化」を表す文が来ると「〜するにつれて」と訳す。",
+          "narration": "grows long は「長くなる」という変化を表します。as SV の中にこうした変化の動詞があるときは、「〜のとき」をより細かく捉えて「〜するにつれて」「〜に従って」と訳しましょう。"
+        },
+        {
+          "layout": "concept",
+          "badge": "RULE 04 / 名詞＋as S be",
+          "title": "「名詞＋as S be」は what S be（〜の姿）と同じ",
+          "bullets": [
+            "the world as it is ＝ what the world is（現在の世界の姿）",
+            "the world as it was ＝ 過去の［当時の］世界の姿",
+            "such as it is ＝「大したものではないが、今の姿のままの〜」もセットで暗記"
+          ],
+          "callout": "名詞 ＋ as S be ＝「Sの姿」（as it is / as it was / as man needs it to be）",
+          "narration": "what S be で「Sの姿」を表すのと同じように、名詞＋as S be でも「〜の姿」を表せます。the world as it was なら「当時の世界の姿」、such as it is なら「大したものではない今の姿」となります。"
+        },
+        {
+          "layout": "example",
+          "badge": "EXAMPLE 05 / 名詞＋as S be",
+          "title": "ありのままの世界 vs 人間が求める世界の姿",
+          "sentence": "One reason is that these thinkers were not simply trying to explain the world as it was, but rather the world as man needs it to be—unified, comprehensible, and ultimately systematic.",
+          "english_audio": "One reason is that these thinkers were not simply trying to explain the world as it was, but rather the world as man needs it to be—unified, comprehensible, and ultimately systematic.",
+          "translation": "1つには、これらの思想家たちが、世界の実像だけでなく、むしろ人間が求める世界、すなわち統一されて理解しやすく究極までに組織化された世界の姿を説明しようとしていたからである。",
+          "focus_phrase": "the world as it was, but rather the world as man needs it to be",
+          "core_phrase": "the world as it was",
+          "core_meaning": "当時の世界の姿（世界の実像）",
+          "note": "not simply A but rather B の対比。as man needs it to be は「こうあってほしい姿」。",
+          "narration": "not simply A but rather B の対比の中で、the world as it was（当時の世界の実像）と、the world as man needs it to be（人間が求める世界の姿）が見事に対照されています。"
+        }
+      ]
+    },
+    {
+      "chapter_title": "カンマ＋as＋前置詞 ＆ as if の核心",
+      "chapter_subtitle": "挿入の比較と、時制・省略を見抜くルール",
+      "chapter_narration": "第4章、長文で頻出する「カンマ＋as＋前置詞」と、時制の感覚が問われる「as if / as though」を押さえましょう。",
+      "slides": [
+        {
+          "layout": "example",
+          "badge": "EXAMPLE 06 / カンマ＋as＋前置詞",
+          "title": "カンマ＋as in / at / with ... は「〜と同じように」",
+          "sentence": "But in London, as in all modern cities, it is the individual that counts.",
+          "english_audio": "But in London, as in all modern cities, it is the individual that counts.",
+          "translation": "しかし、あらゆる現代都市におけるのと同じように、ロンドンでも重要なのはまさに個人なのである。",
+          "focus_phrase": "as in all modern cities",
+          "core_phrase": "as ＋ 前置詞...",
+          "core_meaning": "〜において［と］同じように（count＝重要である）",
+          "note": "as in / as at / as with の形はすべて「〜と同じように」。It is ~ that は強調構文。",
+          "narration": "カンマの後ろに as in や as at、as with のように「as＋前置詞」が来たら、「〜におけるのと同じように」と訳します。後半の it is the individual that counts は強調構文で、count は「重要である」です。"
+        },
+        {
+          "layout": "comparison",
+          "badge": "RULE 06 / as if・as though",
+          "title": "as if SV の時制ルールと S＋be の省略",
+          "left_title": "時制で筆者の距離感を読む",
+          "left_lines": [
+            "現在形・will → 近いこと＝現実のことのように捉える",
+            "過去形（仮定法）→ 遠いこと＝非現実のこと",
+            "成り立ち：as (it would/will be) if SV の省略",
+            "as though SV もまったく同じ扱い"
+          ],
+          "right_title": "接続詞のあとの S＋be 省略",
+          "right_lines": [
+            "as if ＋ 〜ing（例：as if trying to...）",
+            "as though ＋ 前置詞句（例：as though in photos）",
+            "主節の主語と同じ S＋be が省略されている",
+            "直前に she was や they were を補って読む"
+          ],
+          "narration": "as if や as though は「まるで〜かのように」です。後ろが現在形や will なら筆者は現実のことのように捉えており、過去形なら非現実のニュアンス。さらに、S＋be が省略されて分詞や前置詞句が直結する形も頻出です。"
+        },
+        {
+          "layout": "example",
+          "badge": "EXAMPLE 07 / as if＋現在形",
+          "title": "現在形で「まるで現実のように」表す as if",
+          "sentence": "A man and woman have a child; for a period of time it is as if they are the only three people in the world.",
+          "english_audio": "A man and woman have a child; for a period of time it is as if they are the only three people in the world.",
+          "translation": "男女に子どもが生まれる。ある期間、彼らはまるで世界で無比の3人であるかのようである。",
+          "focus_phrase": "as if they are the only three people",
+          "core_phrase": "as if SV（現在形）",
+          "core_meaning": "まるで本当にSVであるかのようだ",
+          "note": "were ではなく現在形 are を使うことで、筆者が現実のことのように捉えていると示す。",
+          "narration": "ここでは仮定法の were ではなく現在形の are が使われています。筆者にとって、それが本当に現実の感覚に近いことを示す現在形です。"
+        },
+        {
+          "layout": "example",
+          "badge": "EXAMPLE 08 / as if＋〜ing",
+          "title": "S＋be が省略された as if 〜ing の見抜き方",
+          "sentence": "She spoke each word with a terrible clarity, as if trying to burn it into my brain.",
+          "english_audio": "She spoke each word with a terrible clarity, as if trying to burn it into my brain.",
+          "translation": "彼女は、まるで私の脳にそれを焼き付けようとでもするかのように、1つ1つの言葉を恐るべき明晰さでひと言ずつ話した。",
+          "focus_phrase": "as if trying to burn it",
+          "core_phrase": "as if (S be) ~ing",
+          "core_meaning": "まるで〜しているかのように（S＋be の省略）",
+          "note": "as if (she was / were) trying... の省略。接続詞の直後の分詞はS＋beを補う。",
+          "narration": "as if の直後に trying が来ていますが、これは she was または she were の省略です。接続詞のあとの S＋be はよく省略されるので、スムーズに補って訳しましょう。"
+        }
+      ]
+    },
+    {
+      "chapter_title": "総仕上げ！Just as SV1, so SV2 の難関長文",
+      "chapter_subtitle": "just を目印に、長い一文の骨格を一撃で見抜く",
+      "chapter_narration": "第5章、総仕上げの演習問題です。長い1文でも、Just as と so の呼応が見えれば一瞬で構造が崩れます。",
+      "slides": [
+        {
+          "layout": "concept",
+          "badge": "FINAL RULE / Just as ... so ...",
+          "title": "Just as SV1, (so) SV2 ＝「ちょうど〜のように、…」",
+          "bullets": [
+            "just が付いていたら迷わず「（ちょうど）〜のように」と訳す",
+            "後半の so は省略されることもあるが、あれば主節の合図になる",
+            "コペルニクス（前半）とカント（後半）の対比を骨格にして読む"
+          ],
+          "callout": "Just as SV1, (so) SV2 ＝「ちょうど SV1 であるように、SV2 である」",
+          "narration": "Just as SV1, so SV2 の形は、just を目印に「ちょうど〜のように」と即決できます。どんなに長い1文でも、この2つの大きなカタマリを見抜けば迷子になりません。"
+        },
+        {
+          "layout": "example",
+          "badge": "FINAL PRACTICE / 難関大演習",
+          "title": "Just as ... so ... と前置詞 as のダブル活用",
+          "sentence": "Just as the motions of the heavenly bodies are explained by Copernicus as appearances due to our position on a moving earth, so, according to Kant, the position and extension of things in space, and the succession of events in time, are only phenomena or appearances, due to the peculiar constitution of our faculties of perception.",
+          "english_audio": "Just as the motions of the heavenly bodies are explained by Copernicus as appearances due to our position on a moving earth, so, according to Kant, the position and extension of things in space, and the succession of events in time, are only phenomena or appearances, due to the peculiar constitution of our faculties of perception.",
+          "translation": "ちょうどコペルニクスによって、天体の動きが移動している地球上の私たちの位置に起因する見かけとして説明されているように、カントによると、空間における物事の位置と広がり、時間における出来事の連続性は、私たちの認知能力に特有な構造に起因する現象、すなわち見かけでしかないのだ。",
+          "focus_phrase": "Just as ... explained as appearances, so ...",
+          "core_phrase": "Just as SV1, so SV2",
+          "core_meaning": "ちょうど〜のように、…（＋前置詞 as＝〜として）",
+          "note": "phenomena or appearances は「AすなわちB」の同格。due to＝〜に起因する。",
+          "narration": "前半では「天体の動きが見かけ『として』説明されるように」と、Just as と前置詞の as が両方使われています。そして so 以下で「カントによると空間や時間の性質も認知能力の構造による見かけにすぎない」と対応させています。型さえ見抜けば、こうした硬派な哲学英文もスッキリ読めます。",
+          "skip_shorts": true
+        }
+      ]
+    }
+  ],
+  "shorts_clips": [
+    {
+      "sentence": "Very democratic as juries are in their composition, they are very aristocratic in their likes and dislikes.",
+      "level": "high",
+      "question_format": "syntax_complex",
+      "natural_translation": "陪審員は構成においては非常に民主主義的ではあるが、好き嫌いにおいてはかなり貴族的である。",
+      "grammar_summary": "形容詞＋as SV は譲歩「〜だけれども」。Although juries are very democratic... に戻して解釈する。",
+      "core_phrase": "Very democratic as juries are",
+      "core_meaning": "非常に民主的ではあるが（形容詞＋as SV の譲歩）",
+      "key_points": [
+        "文頭の形容詞＋as SV は譲歩のサイン",
+        "Although juries are very democratic... の語順に戻す"
+      ],
+      "explanations": [
+        {
+          "badge": "POINT 01",
+          "stamp": "譲歩の倒置 as",
+          "focus_phrase": "Very democratic as juries are",
+          "main_lines": [
+            ["形容詞 ＋ as SV", "white"],
+            ["＝ Although SV（〜だが）", "yellow"]
+          ],
+          "sub_text": "形容詞を元の位置に戻して解釈する",
+          "narration": "文頭に形容詞が飛び出し、直後に as SV が来たら譲歩の合図。Although juries are very democratic に戻しましょう。",
+          "reveal_effect": "frosted_glass",
+          "camera_motion": "zoom_in"
+        }
+      ]
+    }
+  ],
+  "summary_items": [
+    {
+      "label": "01",
+      "phrase": "as ＋ 名詞［形容詞］",
+      "meaning": "「〜として」の1つに絞る（as a child / describe as ~）"
+    },
+    {
+      "label": "02",
+      "phrase": "as ＋ 不完全文 ／ Just as SV",
+      "meaning": "「（ちょうど）〜のように」（省略・just が目印）"
+    },
+    {
+      "label": "03",
+      "phrase": "as SV（変化動詞）",
+      "meaning": "「〜するにつれて・従って」（grow＋形容詞など）"
+    },
+    {
+      "label": "04",
+      "phrase": "名詞 ＋ as S be",
+      "meaning": "「Sの姿」（the world as it is ＝ what the world is）"
+    },
+    {
+      "label": "05",
+      "phrase": "カンマ ＋ as ＋ 前置詞",
+      "meaning": "「〜におけるのと同じように」（as in / at / with）"
+    },
+    {
+      "label": "06",
+      "phrase": "形容詞・副詞 ＋ as SV",
+      "meaning": "「〜だけれども」（Although の語順に戻す譲歩）"
+    },
+    {
+      "label": "07",
+      "phrase": "as if / as though",
+      "meaning": "「まるで〜かのように」（現在＝現実／過去＝非現実・省略注意）"
+    }
+  ],
+  "outro_narration": "お疲れさまでした。as の7つの型、スッキリ整理できましたか？分析しすぎず、形から一撃で見抜く練習を重ねていきましょう。分かりやすかったら高評価とチャンネル登録もよろしくお願いします。"
+}

@@ -1,0 +1,538 @@
+[
+  {
+    "id": "listening_q15",
+    "question_number": 15,
+    "theme": "クラシックカーの撮影",
+    "format_tag": "対話選択・4択",
+    "image_path": "input/listening/images/q15.jpg",
+    "question_en": "Which picture shows the photo the speakers actually took?",
+    "question_ja": "話し手たちが実際に撮った写真はどれですか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！音声を聞いて、1番から4番から選んでね。",
+    "dialogue": [
+      {"speaker": "Man", "text": "Did you manage to take a dramatic photo of that classic sports car by the clock tower?"},
+      {"speaker": "Woman", "text": "We tried! At first, we waited for a stormy sky with lightning and opened the upward-swinging doors, just like in that famous movie."},
+      {"speaker": "Man", "text": "Sounds epic! Did you get the shot?"},
+      {"speaker": "Woman", "text": "Not then—the rain poured in so hard we had to shut the doors immediately. We came back the next afternoon under clear skies and took the photo with all the doors closed instead."},
+      {"speaker": "Question", "text": "Question. Which picture shows the photo the speakers actually took?"}
+    ],
+    "answer": 4,
+    "answer_label_ja": "晴天の下・ドアをすべて閉めた状態",
+    "reveal_ja": "正解は、4番！晴天の下でドアをすべて閉めています。",
+    "explanation_ja": "嵐とドア全開は雨で断念。翌日の晴天の下で、ドアを全部閉めて撮影した4番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"We came back the next afternoon under clear skies and took the photo with all the doors closed instead.\"",
+      "basis": "翌日の「晴天」の下で「ドアをすべて閉めた状態」で撮影した④が正解",
+      "trap": "冒頭の「嵐と稲妻＋ドア全開（①）」は雨で断念したボツ案",
+      "vocab": "epic（壮大な） / pour in（激しく降り込む） / immediately（すぐに）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q16",
+    "question_number": 16,
+    "theme": "動画サムネイルのデザイン",
+    "format_tag": "対話選択・4択",
+    "image_path": "input/listening/images/q16.jpg",
+    "question_en": "Which picture shows the thumbnail design the speakers choose?",
+    "question_ja": "話し手たちが選んだサムネイルはどれですか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！音声を聞いて、1番から4番から選んでね。",
+    "dialogue": [
+      {"speaker": "Man", "text": "We need a cover image for our comedy video about staying calm during an emergency. Which one works best?"},
+      {"speaker": "Woman", "text": "Look at the ones with flames drawn on the wall. Throwing both hands up in panic looks super dramatic."},
+      {"speaker": "Man", "text": "True, though the whole joke is acting completely unbothered even when chaos is behind you."},
+      {"speaker": "Woman", "text": "Good point. Let's pick the one where he sits calmly holding his mug while flames are drawn behind him."},
+      {"speaker": "Question", "text": "Question. Which picture shows the thumbnail design the speakers choose?"}
+    ],
+    "answer": 2,
+    "answer_label_ja": "後ろに炎・マグを持って落ち着いて座る",
+    "reveal_ja": "正解は、2番！後ろに炎があり落ち着いて座っています。",
+    "explanation_ja": "両手を上げてパニックになる4番はコンセプトと逆。後ろに炎が描かれていてマグを持って座る2番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"Let's pick the one where he sits calmly holding his mug while flames are drawn behind him.\"",
+      "basis": "「後ろに炎」＋「マグカップを持って落ち着いて座る」②が正解",
+      "trap": "「炎＋両手を上げてパニック（④）」はコンセプトと逆で不採用",
+      "vocab": "in panic（パニックになって） / unbothered（動じない） / chaos（混乱）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q17",
+    "question_number": 17,
+    "theme": "天気の急変と外出",
+    "format_tag": "場面選択・4択",
+    "image_path": "input/listening/images/q17.jpg",
+    "question_en": "Which picture shows what happened right after the rain started?",
+    "question_ja": "雨が降り始めた直後に起きた場面はどれですか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！雨が降り始めた直後の場面を選んでね。",
+    "dialogue": [
+      {"speaker": "Woman", "text": "You look soaked! Didn't you check the weather forecast before going out?"},
+      {"speaker": "Man", "text": "No, the sun was shining brightly when I left home, so I didn't bring anything at first."},
+      {"speaker": "Woman", "text": "When did the weather change?"},
+      {"speaker": "Man", "text": "Halfway down the street, dark clouds rolled in and I stopped to look up at the sky. Luckily, I was right next to a convenience store, so I bought an umbrella and kept walking through the pouring rain."},
+      {"speaker": "Question", "text": "Question. Which picture shows what happened right after the rain started?"}
+    ],
+    "answer": 3,
+    "answer_label_ja": "傘を買って土砂降りの中を歩く",
+    "reveal_ja": "正解は、3番！傘を買って雨の中を歩いている場面です。",
+    "explanation_ja": "晴天の出発は1番、曇り空を見上げたのは2番。雨が降り始めた直後に傘を買って歩き続けた3番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"...so I bought an umbrella and kept walking through the pouring rain.\"",
+      "basis": "雨が降り始めた直後に「傘をさして雨の中を歩き続けた」③が正解",
+      "trap": "①は晴天の出発時、②は雨が降る直前の曇り空、④は帰宅後",
+      "vocab": "soaked（ずぶ濡れの） / roll in（雲が押し寄せる） / pouring rain（土砂降り）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q18",
+    "question_number": 18,
+    "theme": "小鳥キャラクターのアニメーション",
+    "format_tag": "対話選択・4択",
+    "image_path": "input/listening/images/q18.jpg",
+    "question_en": "Which scene do the speakers decide to use for their animation?",
+    "question_ja": "アニメーションに使うことに決めた場面はどれですか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！音声を聞いて、1番から4番から選んでね。",
+    "dialogue": [
+      {"speaker": "Woman", "text": "We're making a short comedy clip with this trotting bird character. Which background should we pick?"},
+      {"speaker": "Man", "text": "At first I thought about having the bird carry a small bag while hurrying through the woods."},
+      {"speaker": "Woman", "text": "Hmm, if it's holding a bag in the forest, it looks more like a serious journey than a lighthearted joke."},
+      {"speaker": "Man", "text": "Fair point. Let's have it swing its wings freely while trotting past a bench on the sidewalk instead."},
+      {"speaker": "Question", "text": "Question. Which picture shows the scene the speakers decide to use for their short animation?"}
+    ],
+    "answer": 4,
+    "answer_label_ja": "歩道のベンチ前・両翼を振って小走り",
+    "reveal_ja": "正解は、4番！ベンチの前を両翼を振って走っています。",
+    "explanation_ja": "森の中で袋を持つ1番は重すぎるため却下。歩道のベンチの前を両翼を自由に振って走る4番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"Let's have it swing its wings freely while trotting past a bench on the sidewalk instead.\"",
+      "basis": "「歩道のベンチの前」を「両翼を自由に振りながら小走り」する④が正解",
+      "trap": "最初の案「森の中で袋を抱えて走る（①）」は重すぎると見送り",
+      "vocab": "trot（小走りに行く） / woods（森） / lighthearted（気軽な・陽気な）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q19",
+    "question_number": 19,
+    "theme": "マスコットキャラクターの反応",
+    "format_tag": "対話選択・4択",
+    "image_path": "input/listening/images/q19.jpg",
+    "question_en": "Which sticker design does the woman prefer?",
+    "question_ja": "女性はどのスタンプのデザインを好んでいますか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！音声を聞いて、1番から4番から選んでね。",
+    "dialogue": [
+      {"speaker": "Man", "text": "Look at these four sticker ideas for our school festival mascot. Which one do you like best?"},
+      {"speaker": "Woman", "text": "I like the ones with the pile of cookies on the plate—they look fun. Actually, wait. A single giant rice ball is much easier to recognize on a small phone screen."},
+      {"speaker": "Man", "text": "Good point. Should the character keep a blank, calm face?"},
+      {"speaker": "Woman", "text": "No, having its mouth wide open in shock makes the giant rice ball look way funnier!"},
+      {"speaker": "Question", "text": "Question. Which sticker design does the woman prefer?"}
+    ],
+    "answer": 3,
+    "answer_label_ja": "大きなおにぎり1つ・口を開けて驚く",
+    "reveal_ja": "正解は、3番！大きなおにぎりの前で驚いています。",
+    "explanation_ja": "クッキーの山盛りは取り消して大きなおにぎり1つに変更。さらに無表情ではなく驚いて口を大きく開ける3番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"A single giant rice ball... having its mouth wide open in shock makes it way funnier!\"",
+      "basis": "「大きなおにぎり1つ」＋「口を大きく開けて驚いている」③が正解",
+      "trap": "冒頭の「クッキーの山盛り（②④）」と「無表情（①②）」は不採用",
+      "vocab": "pile of（山盛りの） / recognize（見分ける） / blank face（無表情）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q20",
+    "question_number": 20,
+    "theme": "受験勉強のスタイル",
+    "format_tag": "発話選択・4択",
+    "image_path": "input/listening/images/q20.jpg",
+    "question_en": "Which picture best matches the talk?",
+    "question_ja": "話の内容と最もよく合っているものはどれですか？",
+    "hook_ja": "共通テスト・リスニング！英語を聞いて、正しいイラストを1つ選んでね。",
+    "dialogue": [
+      {"speaker": "Man", "text": "When I started studying at my desk tonight, I stacked five thick reference books beside me and tried to think through every detail with a pen in hand. However, seeing that huge pile just stressed me out. So I cleared the stack away, left only one open notebook in front of me, and put on my headphones to concentrate."}
+    ],
+    "answer": 4,
+    "answer_label_ja": "積み上げた本なし・ヘッドホン着用",
+    "reveal_ja": "正解は、4番！本を片付けてヘッドホンを着けています。",
+    "explanation_ja": "5冊の参考書はストレスになるので片付け、開いたノート1冊だけを残してヘッドホンを着けた4番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"So I cleared the stack away, left only one open notebook... and put on my headphones.\"",
+      "basis": "積み上げた本はなく「ノート1冊」＋「ヘッドホン着用」の④が正解",
+      "trap": "冒頭の「5冊を積み上げてペンを持って考える（①）」は開始時の状態",
+      "vocab": "stack（積み上げる） / stress out（ストレスを与える） / concentrate（集中する）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q21",
+    "question_number": 21,
+    "theme": "豪華な大階段と時計",
+    "format_tag": "対話選択・4択",
+    "image_path": "input/listening/images/q21.jpg",
+    "question_en": "Where and how will the actor wait in the scene?",
+    "question_ja": "その場面で俳優はどこにどんな服装で立ちますか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！音声を聞いて、1番から4番から選んでね。",
+    "dialogue": [
+      {"speaker": "Woman", "text": "For the grand hall scene, should the lead actor wait at the bottom of the stairs?"},
+      {"speaker": "Man", "text": "Let's place him at the top of the staircase right next to the big wall clock—it frames the shot much better."},
+      {"speaker": "Woman", "text": "Got it. Will he be in his everyday coat and shoulder bag?"},
+      {"speaker": "Man", "text": "No, this is the evening banquet scene, so he needs to be dressed in a formal tuxedo."},
+      {"speaker": "Question", "text": "Question. Where and how will the actor wait in the scene?"}
+    ],
+    "answer": 1,
+    "answer_label_ja": "階段上の時計の横・タキシード",
+    "reveal_ja": "正解は、1番！時計の横の階段上でタキシードを着ています。",
+    "explanation_ja": "階段の下ではなく大きな時計の横の階段上に立ち、普段着のコートではなく正装のタキシードを着る1番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"...at the top of the staircase right next to the big wall clock... in a formal tuxedo.\"",
+      "basis": "「階段上の時計の横」＋「タキシード」の①が正解",
+      "trap": "bottom of the stairs（③④）や everyday coat（②④）は否定される",
+      "vocab": "staircase（階段） / banquet（晩餐会） / formal tuxedo（正装のタキシード）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q22",
+    "question_number": 22,
+    "theme": "天気と服装",
+    "format_tag": "発話選択・4択",
+    "image_path": "input/listening/images/q22.jpg",
+    "question_en": "Which picture best matches the talk?",
+    "question_ja": "話の内容と最もよく合っているものはどれですか？",
+    "hook_ja": "共通テスト・リスニング！英語を聞いて、正しいイラストを1つ選んでね。",
+    "dialogue": [
+      {"speaker": "Woman", "text": "The morning forecast promised bright sunshine all day, so I walked out in just a T-shirt and a cap without a coat or umbrella. Of course, as soon as I reached the main street, it started raining hard!"}
+    ],
+    "answer": 3,
+    "answer_label_ja": "雨が降っている・Tシャツとキャップ",
+    "reveal_ja": "正解は、3番！Tシャツとキャップ姿で雨に降られています。",
+    "explanation_ja": "晴れ予報を信じてTシャツとキャップだけで出かけたところ、大通りに出たとたん雨が降り出した3番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"...just a T-shirt and a cap without a coat or umbrella... it started raining hard!\"",
+      "basis": "「雨降り」＋「Tシャツとキャップ（傘なし）」の③が正解",
+      "trap": "冒頭の bright sunshine（①）は外れた天気予報の内容",
+      "vocab": "forecast（天気予報） / promise（約束する・見込む） / without（〜なしで）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q23",
+    "question_number": 23,
+    "theme": "広場のスピーカーと時計",
+    "format_tag": "発話選択・4択",
+    "image_path": "input/listening/images/q23.jpg",
+    "question_en": "Which picture best matches the announcement?",
+    "question_ja": "案内の内容と最もよく合っているものはどれですか？",
+    "hook_ja": "共通テスト・リスニング！設備と時計の針に注目して選んでね。",
+    "dialogue": [
+      {"speaker": "Man", "text": "Attention, residents. We will run a test of the tall loudspeaker pole in the central plaza today. Please note that the test has been moved from noon to three fifteen in the afternoon."}
+    ],
+    "answer": 3,
+    "answer_label_ja": "背の高い拡声器ポール・午後3時15分",
+    "reveal_ja": "正解は、3番！拡声器ポールで時計は3時15分です。",
+    "explanation_ja": "テストするのは背の高い拡声器ポール。時刻は正午12時から午後3時15分へ変更されたため3番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"...tall loudspeaker pole... moved from noon to three fifteen in the afternoon.\"",
+      "basis": "「背の高い拡声器ポール」＋「3時15分」の③が正解",
+      "trap": "noon（12時＝①）は変更前の時刻なので注意",
+      "vocab": "resident（住民） / loudspeaker（拡声器） / noon（正午）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q24",
+    "question_number": 24,
+    "theme": "管制室のオペレーター",
+    "format_tag": "対話選択・4択",
+    "image_path": "input/listening/images/q24.jpg",
+    "question_en": "Which picture shows what the operator is doing now?",
+    "question_ja": "オペレーターが今している様子はどれですか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！音声を聞いて、1番から4番から選んでね。",
+    "dialogue": [
+      {"speaker": "Man", "text": "Is Mark still sitting at the console checking the sound wave monitor?"},
+      {"speaker": "Woman", "text": "He finished that a minute ago and switched the main screen to the contour map."},
+      {"speaker": "Man", "text": "Should I go talk to him?"},
+      {"speaker": "Woman", "text": "Wait a second—he's standing up right now, reporting the map data over his handheld radio."},
+      {"speaker": "Question", "text": "Question. Which picture shows what the operator is doing now?"}
+    ],
+    "answer": 4,
+    "answer_label_ja": "等高線地図モニター・立って無線で連絡",
+    "reveal_ja": "正解は、4番！地図モニターの前で立って無線機を使っています。",
+    "explanation_ja": "波形の確認は終わり地図モニターへ切り替え済み。今は立ち上がって無線機で報告しているため4番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"...switched the main screen to the contour map.\" / \"...standing up... handheld radio.\"",
+      "basis": "「地図（等高線）モニター」＋「立って無線機で報告」の④が正解",
+      "trap": "sitting と sound wave monitor（①）は1分前に終了した行動",
+      "vocab": "console（操作盤） / contour map（等高線地図） / handheld radio（携帯無線機）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q25",
+    "question_number": 25,
+    "theme": "部屋の片付けと指さし",
+    "format_tag": "対話選択・4択",
+    "image_path": "input/listening/images/q25.jpg",
+    "question_en": "Which picture shows what the man is doing now?",
+    "question_ja": "男性は今何をしていますか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！音声を聞いて、1番から4番から選んでね。",
+    "dialogue": [
+      {"speaker": "Woman", "text": "Thanks for helping me tidy up the living room. Did you already move that taped cardboard box into the hallway?"},
+      {"speaker": "Man", "text": "Yes, I just carried it out of the room. Now, where should we put this potted plant?"},
+      {"speaker": "Woman", "text": "Let's leave it right there in the corner for now."},
+      {"speaker": "Man", "text": "Got it. I'll just point to the spot so we remember where it goes after we vacuum."},
+      {"speaker": "Question", "text": "Question. Which picture shows what the man is doing now?"}
+    ],
+    "answer": 2,
+    "answer_label_ja": "鉢植えの観葉植物を指さしている",
+    "reveal_ja": "正解は、2番！鉢植えの観葉植物を指さしています。",
+    "explanation_ja": "段ボール箱はすでに部屋の外へ運び出し済み。今は観葉植物の置き場所を指さしている2番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"...carried it out of the room... I'll just point to the spot...\"",
+      "basis": "段ボール箱はなく「鉢植えの観葉植物」を「指さしている」②が正解",
+      "trap": "冒頭の「段ボール箱（①③）」はすでに部屋から運び出されている",
+      "vocab": "tidy up（片付ける） / potted plant（鉢植えの植物） / vacuum（掃除機をかける）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q26",
+    "question_number": 26,
+    "theme": "登校前の準備",
+    "format_tag": "発話選択・4択",
+    "image_path": "input/listening/images/q26.jpg",
+    "question_en": "Which picture best matches the talk?",
+    "question_ja": "話の内容と最もよく合っているものはどれですか？",
+    "hook_ja": "共通テスト・リスニング！壁のものと行動に注目して選んでね。",
+    "dialogue": [
+      {"speaker": "Man", "text": "Before leaving for school this morning, I put my backpack on and checked the sunny sky through the bedroom window. Then I glanced at the round clock on the wall and realized I still had ten minutes left. So I took my bag off and neatly stacked my textbooks on the desk before heading out."}
+    ],
+    "answer": 4,
+    "answer_label_ja": "丸い壁掛け時計・机に教科書を積む",
+    "reveal_ja": "正解は、4番！丸い時計の下で机に教科書を積んでいます。",
+    "explanation_ja": "リュックを背負って窓を見たのは最初の行動。壁の丸い時計を見て余裕があると気づき、バッグを下ろして机に教科書を積んだ4番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"...glanced at the round clock... took my bag off and neatly stacked my textbooks on the desk.\"",
+      "basis": "壁に「丸い時計」があり、リュックを下ろして「机に教科書を積む」④が正解",
+      "trap": "冒頭の「リュックを背負って窓を見た（①）」は時計を見る前の行動",
+      "vocab": "glance at（ちらっと見る） / take off（下ろす） / neatly（きれいに）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q27",
+    "question_number": 27,
+    "theme": "ダンス動画のポーズと衣装",
+    "format_tag": "対話選択・4択",
+    "image_path": "input/listening/images/q27.jpg",
+    "question_en": "Which costume and pose do they choose for their video?",
+    "question_ja": "ダンス動画用に選んだ衣装とポーズはどれですか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！音声を聞いて、1番から4番から選んでね。",
+    "dialogue": [
+      {"speaker": "Woman", "text": "How should we film the chorus part of our hero-themed dance video?"},
+      {"speaker": "Man", "text": "At first I tried wearing both the crown and the headphones while throwing both arms up in the air."},
+      {"speaker": "Woman", "text": "That looks energetic, though the crown might fall off during fast moves."},
+      {"speaker": "Man", "text": "Right, it kept slipping! So we decided to ditch the crown, keep only the headphones on, and do a sharp one-knee step instead."},
+      {"speaker": "Question", "text": "Question. Which picture shows the costume and pose the speakers choose for their dance video?"}
+    ],
+    "answer": 2,
+    "answer_label_ja": "王冠なし・ヘッドホンで片膝ステップ",
+    "reveal_ja": "正解は、2番！王冠を外して片膝ステップをしています。",
+    "explanation_ja": "王冠と両腕上げの3番はズレ落ちるため却下。王冠をやめてヘッドホンだけにし、片膝を上げるステップにした2番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"...decided to ditch the crown, keep only the headphones on, and do a sharp one-knee step instead.\"",
+      "basis": "「ヘッドホンのみ」で「片膝を上げるステップ」の②が正解",
+      "trap": "冒頭の「王冠＋両腕上げ（③）」は最初に試してボツになった案",
+      "vocab": "fall off（落ちる） / ditch（やめる・捨てる） / sharp（キレのある）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q28",
+    "question_number": 28,
+    "theme": "港の巨大怪獣",
+    "format_tag": "対話選択・4択",
+    "image_path": "input/listening/images/q28.jpg",
+    "question_en": "Which scene is the director describing?",
+    "question_ja": "監督が説明しているシーンはどれですか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！怪獣の向きと道具に注目してね。",
+    "dialogue": [
+      {"speaker": "Woman", "text": "How does the harbor scene end in your monster movie?"},
+      {"speaker": "Man", "text": "Instead of shining a spotlight at the creature, the scientist watches quietly from the pier through a pair of binoculars."},
+      {"speaker": "Woman", "text": "Is the monster still facing toward the scientist?"},
+      {"speaker": "Man", "text": "No, it finally turns away to the right, heading back toward the city skyline."},
+      {"speaker": "Question", "text": "Question. Which scene is the director describing?"}
+    ],
+    "answer": 3,
+    "answer_label_ja": "右を向く怪獣・双眼鏡で見つめる",
+    "reveal_ja": "正解は、3番！右を向いた怪獣を双眼鏡で見ています。",
+    "explanation_ja": "ライトではなく双眼鏡で見つめ、怪獣は科学者側ではなく右方向へ向き直っている3番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"...through a pair of binoculars.\" / \"...turns away to the right...\"",
+      "basis": "「双眼鏡」＋「右向きに背を向ける怪獣」の③が正解",
+      "trap": "spotlight（②④）や左向き（①）はどちらも否定されている",
+      "vocab": "pier（桟橋・埠頭） / binoculars（双眼鏡） / turn away（背を向ける）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q29",
+    "question_number": 29,
+    "theme": "クルーズ船の船首での記念写真",
+    "format_tag": "対話選択・4択",
+    "image_path": "input/listening/images/q29.jpg",
+    "question_en": "Which photo did the speakers actually take on the cruise?",
+    "question_ja": "クルーズで実際に撮った写真はどれですか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！時間帯とポーズに注目してね。",
+    "dialogue": [
+      {"speaker": "Man", "text": "Look at these photos from our boat trip. Did you manage to take that famous movie pose at the front of the ship?"},
+      {"speaker": "Woman", "text": "I wanted to! In the afternoon when seagulls were flying around, I tried standing at the bow with both arms stretched out wide."},
+      {"speaker": "Man", "text": "That must look great!"},
+      {"speaker": "Woman", "text": "Well, the deck was so crowded during the day that I felt too embarrassed, so I didn't take a picture then. We went back out at night under the stars instead, and I just held onto the wooden railing while my friend took the shot."},
+      {"speaker": "Question", "text": "Question. Which picture shows the photo the speakers actually took on the cruise?"}
+    ],
+    "answer": 4,
+    "answer_label_ja": "星空の夜・手すりに掴まっている",
+    "reveal_ja": "正解は、4番！星空の夜に手すりに掴まっています。",
+    "explanation_ja": "昼間に両腕を広げる1番は恥ずかしくて未遂。代わりに星空の夜に外へ出て、手すりに掴まって撮った4番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"We went back out at night under the stars instead, and I just held onto the wooden railing...\"",
+      "basis": "「夜（星空の下）」に「手すりに掴まって」撮影した④が正解",
+      "trap": "冒頭の「午後に両腕を広げようとした（①）」は恥ずかしくて未遂",
+      "vocab": "bow（船首） / embarrassed（恥ずかしい） / railing（手すり）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q30",
+    "question_number": 30,
+    "theme": "ヨーロッパ観光のスクーターツアー",
+    "format_tag": "発話選択・4択",
+    "image_path": "input/listening/images/q30.jpg",
+    "question_en": "Which picture best matches the talk?",
+    "question_ja": "話の内容と最もよく合っているものはどれですか？",
+    "hook_ja": "共通テスト・リスニング！人数と背景に注目して選んでね。",
+    "dialogue": [
+      {"speaker": "Woman", "text": "During my vacation in Rome last month, I rented a classic scooter to explore the city. At first, I rode around a large fountain plaza by myself. Later in the afternoon, my friend joined me on the back seat, and we rode together past the famous ancient amphitheater."}
+    ],
+    "answer": 3,
+    "answer_label_ja": "友人と二人乗り・古代円形闘技場のそば",
+    "reveal_ja": "正解は、3番！二人乗りで円形闘技場のそばを走っています。",
+    "explanation_ja": "噴水広場を一人で走ったのは前半の行動。午後後半に友人と二人乗りで古代円形闘技場のそばを走った3番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"...my friend joined me on the back seat, and we rode together past the famous ancient amphitheater.\"",
+      "basis": "「友人と二人乗り」で「古代円形闘技場のそば」を走る③が正解",
+      "trap": "冒頭の「噴水広場を一人で走る（②）」は前半の行動",
+      "vocab": "explore（探索する） / by oneself（一人で） / amphitheater（円形闘技場）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q31",
+    "question_number": 31,
+    "theme": "映画のあらすじ（客船の避難シーン）",
+    "format_tag": "場面選択・4択",
+    "image_path": "input/listening/images/q31.jpg",
+    "question_en": "Which picture shows the scene the woman is describing?",
+    "question_ja": "女性が説明している場面はどれですか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！印象に残った場面を選んでね。",
+    "dialogue": [
+      {"speaker": "Man", "text": "Have you seen that classic disaster movie about the ocean liner?"},
+      {"speaker": "Woman", "text": "Yes, I watched it last night! The most tense scene for me wasn't when the lookout spotted the iceberg, or even when the lifeboats were lowered into the water."},
+      {"speaker": "Man", "text": "Oh, really? Which part stood out to you?"},
+      {"speaker": "Woman", "text": "Right after the ship started tilting, when the passengers stood on the slanted deck hastily tying on their life jackets."},
+      {"speaker": "Question", "text": "Question. Which picture shows the scene the woman is describing?"}
+    ],
+    "answer": 2,
+    "answer_label_ja": "傾いた甲板で急いで救命胴衣を結ぶ",
+    "reveal_ja": "正解は、2番！傾いた甲板で救命胴衣を結ぶ場面です。",
+    "explanation_ja": "氷山発見1番やボート降下3番は明確に否定。船が傾き始め、乗客が急いで救命胴衣を結ぶ2番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"...passengers stood on the slanted deck hastily tying on their life jackets.\"",
+      "basis": "傾いたデッキで「救命胴衣を着けている」②が正解",
+      "trap": "氷山発見①とボート降下③は wasn't when... で否定されている",
+      "vocab": "spot（見つける） / tilt（傾く） / slanted（斜めの） / hastily（急いで）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q32",
+    "question_number": 32,
+    "theme": "映画撮影の舞台裏（時計台とスケボー）",
+    "format_tag": "場面選択・4択",
+    "image_path": "input/listening/images/q32.jpg",
+    "question_en": "Which picture shows the scene they are filming right now?",
+    "question_ja": "現在撮影している場面はどれですか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！今撮っている場面を選んでね。",
+    "dialogue": [
+      {"speaker": "Woman", "text": "Hey, look over there! They're shooting a scene for that time-travel movie in our town today."},
+      {"speaker": "Man", "text": "Oh, cool! Earlier this morning, I saw the actor riding a skateboard down the street, and before that he was in a garage setting up wires on a giant clock."},
+      {"speaker": "Woman", "text": "What are they filming now?"},
+      {"speaker": "Man", "text": "Right now he's standing still in front of the town clock tower with his skateboard tucked under his arm, waiting for the director's cue."},
+      {"speaker": "Question", "text": "Question. Which picture shows the scene they are filming right now?"}
+    ],
+    "answer": 3,
+    "answer_label_ja": "時計台の前でスケボーを抱えて待つ",
+    "reveal_ja": "正解は、3番！時計台の前でスケボーを抱えて立っています。",
+    "explanation_ja": "ガレージ1番やスケボー走行2番は今朝以前の場面。今撮っているのは時計台の前で合図を待つ3番です。",
+    "explanation_card": {
+      "key_quote": "\"Right now he's standing still in front of the town clock tower with his skateboard tucked under his arm.\"",
+      "basis": "現在撮影中なのは「時計台の前でスケボーを抱えて立つ」③",
+      "trap": "①は早朝前のガレージ、②は今朝早くの走行シーンで現在ではない",
+      "vocab": "shoot a scene（撮影する） / tucked under one's arm（小脇に抱えて） / cue（合図）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q33",
+    "question_number": 33,
+    "theme": "グループ学習の経過",
+    "format_tag": "場面選択・4択",
+    "image_path": "input/listening/images/q33.jpg",
+    "question_en": "Which shows the moment the boy finally understood the problem?",
+    "question_ja": "男子生徒がついに問題を理解した瞬間はどれですか？",
+    "hook_ja": "共通テスト・リスニングに挑戦！理解した瞬間の場面を選んでね。",
+    "dialogue": [
+      {"speaker": "Woman", "text": "How did your study session with Mia go yesterday?"},
+      {"speaker": "Man", "text": "It was tough at first—I sat resting my chin in my hand, totally stuck on a difficult math problem."},
+      {"speaker": "Woman", "text": "Did she help you figure it out?"},
+      {"speaker": "Man", "text": "Yes! She pointed at my notebook with her pen to explain the formula, and right after that, it clicked! I raised one finger as the answer finally came to me, and we celebrated at the end."},
+      {"speaker": "Question", "text": "Question. Which picture shows the moment the boy finally understood the math problem?"}
+    ],
+    "answer": 3,
+    "answer_label_ja": "ピンときて人差し指を立てる瞬間",
+    "reveal_ja": "正解は、3番！答えが浮かんで人差し指を立てています。",
+    "explanation_ja": "1番は悩み中、2番は説明中、4番は最後のお祝い。ついに理解した瞬間は人差し指を立てた3番です。",
+    "explanation_card": {
+      "key_quote": "\"...it clicked! I raised one finger as the answer finally came to me...\"",
+      "basis": "「答えが浮かんで人差し指を1本立てた」③が理解した瞬間",
+      "trap": "①は行き詰まり、②は説明中、④はお祝いで「理解した瞬間」ではない",
+      "vocab": "stuck on（行き詰まって） / figure out（解き明かす） / click（ピンとくる）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  },
+  {
+    "id": "listening_q34",
+    "question_number": 34,
+    "theme": "明日の天気と気温の予報",
+    "format_tag": "発話選択・4択",
+    "image_path": "input/listening/images/q34.jpg",
+    "question_en": "Which diagram matches tomorrow's weather forecast?",
+    "question_ja": "明日の天気予報と合っている図はどれですか？",
+    "hook_ja": "共通テスト・リスニング！天気の変化と気温の矢印に注目してね。",
+    "dialogue": [
+      {"speaker": "Man", "text": "Here is the weather forecast for tomorrow. Although today started off sunny before turning cloudy, tomorrow will begin with overcast skies, followed by rain in the afternoon. Even though it's going to rain, warm air moving in from the south means temperatures will actually rise compared to today."}
+    ],
+    "answer": 3,
+    "answer_label_ja": "くもり→雨・気温は上昇（↑）",
+    "reveal_ja": "正解は、3番！くもりから雨で、気温は上がります。",
+    "explanation_ja": "晴れからくもりは今日の天気。明日はくもりから雨になり、暖かい空気が入るため気温が上がる3番が正解です。",
+    "explanation_card": {
+      "key_quote": "\"...tomorrow will begin with overcast skies, followed by rain... temperatures will actually rise.\"",
+      "basis": "明日は「くもり→雨」で気温は「上昇（↑）」の③が正解",
+      "trap": "「晴れ→くもり（①②）」は今日の天気、「雨＝気温低下（④）」の思い込みに注意",
+      "vocab": "overcast（一面に曇った） / followed by（続いて〜） / compared to（〜と比べて）"
+    },
+    "cta_ja": "聞き取れた？保存して本番前に復習しよう！"
+  }
+]

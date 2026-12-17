@@ -1,0 +1,226 @@
+{
+  "version": "2.0",
+  "description": "High-CTR, spoiler-free YouTube Shorts title template stock organized by question_format and psychological angle. Zero LLM cost at runtime.",
+  "angles": {
+    "rank_challenge": "ランク挑戦・プライド刺激型（難関大・TOEIC等の基準を提示）",
+    "trap_alert": "誤答トラップ・損失回避型（9割が間違える・引っ掛け警告）",
+    "speed_quiz": "タイムアタック・即答型（5秒・3秒・一読で解けるか）",
+    "curiosity_gap": "ギャップ・違和感発見型（見た目は簡単なのに訳せない/選べない）",
+    "exam_practical": "受験・資格直結型（頻出・差がつく・入試本番で狙われる）",
+    "self_check": "実力診断・コメント誘発型（何秒で解けた？初見でわかる？）"
+  },
+  "templates": {
+    "fill_in_blank": [
+      {
+        "id": "fib_trap_01",
+        "angle": "trap_alert",
+        "template": "【{short_label}】9割がひっかかる定番4択。{teaser_hint}見抜ける？ #英語学習 #shorts"
+      },
+      {
+        "id": "fib_trap_02",
+        "angle": "trap_alert",
+        "template": "【{short_label}】意外と間違える空所補充。あなたは5秒で即答できる？ #英語学習 #shorts"
+      },
+      {
+        "id": "fib_speed_01",
+        "angle": "speed_quiz",
+        "template": "【{short_label}】5秒で即答できたら合格圏。空欄に入るのはどれ？ #英語学習 #shorts"
+      },
+      {
+        "id": "fib_speed_02",
+        "angle": "speed_quiz",
+        "template": "【{short_label}】制限時間5秒。{teaser_hint}の4択クイズに挑戦 #英語学習 #shorts"
+      },
+      {
+        "id": "fib_rank_01",
+        "angle": "rank_challenge",
+        "template": "【{short_label}】これ落とすと痛い！頻出英文法4択チャレンジ #英語学習 #shorts"
+      },
+      {
+        "id": "fib_rank_02",
+        "angle": "rank_challenge",
+        "template": "【{short_label}】偏差値60の壁。空欄に最適な1つを選べる？ #英語学習 #shorts"
+      },
+      {
+        "id": "fib_gap_01",
+        "angle": "curiosity_gap",
+        "template": "【{short_label}】簡単そうに見えて実は罠。空欄の正解わかる？ #英語学習 #shorts"
+      },
+      {
+        "id": "fib_gap_02",
+        "angle": "curiosity_gap",
+        "template": "【{short_label}】「なんとなく」で選ぶと不正解。根拠まで言える？ #英語学習 #shorts"
+      },
+      {
+        "id": "fib_exam_01",
+        "angle": "exam_practical",
+        "template": "【{short_label}】入試・TOEIC超頻出！{teaser_hint}の4択チェック #英語学習 #shorts"
+      },
+      {
+        "id": "fib_self_01",
+        "angle": "self_check",
+        "template": "【{short_label}】初見で何秒で解けた？定番4択で実力テスト #英語学習 #shorts"
+      }
+    ],
+    "syntax_complex": [
+      {
+        "id": "syn_rank_01",
+        "angle": "rank_challenge",
+        "template": "【{short_label}】「{core_phrase}」構造を見抜いて訳せる？｜難関構文 #英語学習 #shorts"
+      },
+      {
+        "id": "syn_rank_02",
+        "angle": "rank_challenge",
+        "template": "【{short_label}】これが一読で訳せれば上位層。難関構文を5秒で解剖 #英語学習 #shorts"
+      },
+      {
+        "id": "syn_trap_01",
+        "angle": "trap_alert",
+        "template": "【{short_label}】直訳すると意味不明？「{core_phrase}」の正体 #英語学習 #shorts"
+      },
+      {
+        "id": "syn_trap_02",
+        "angle": "trap_alert",
+        "template": "【{short_label}】9割が読み違える構文。「{core_phrase}」に注意 #英語学習 #shorts"
+      },
+      {
+        "id": "syn_speed_01",
+        "angle": "speed_quiz",
+        "template": "【{short_label}】5秒でSとVを見つけられる？「{core_phrase}」 #英語学習 #shorts"
+      },
+      {
+        "id": "syn_gap_01",
+        "angle": "curiosity_gap",
+        "template": "【{short_label}】単語は簡単なのに訳せない。「{core_phrase}」の罠 #英語学習 #shorts"
+      },
+      {
+        "id": "syn_exam_01",
+        "angle": "exam_practical",
+        "template": "【{short_label}】長文読解で差がつく構文「{core_phrase}」を完全攻略 #英語学習 #shorts"
+      },
+      {
+        "id": "syn_self_01",
+        "angle": "self_check",
+        "template": "【{short_label}】初見で訳せたらすごい。「{core_phrase}」に挑戦 #英語学習 #shorts"
+      }
+    ],
+    "translation": [
+      {
+        "id": "tr_rank_01",
+        "angle": "rank_challenge",
+        "template": "【{short_label}】「{core_phrase}」自然に訳せれば合格レベル #英語学習 #shorts"
+      },
+      {
+        "id": "tr_trap_01",
+        "angle": "trap_alert",
+        "template": "【{short_label}】そのまま訳すと不自然。「{core_phrase}」の正しい和訳 #英語学習 #shorts"
+      },
+      {
+        "id": "tr_speed_01",
+        "angle": "speed_quiz",
+        "template": "【{short_label}】5秒で和訳できる？「{core_phrase}」｜英文和訳 #英語学習 #shorts"
+      },
+      {
+        "id": "tr_gap_01",
+        "angle": "curiosity_gap",
+        "template": "【{short_label}】知っている単語だけなのに訳せない一文に挑戦 #英語学習 #shorts"
+      },
+      {
+        "id": "tr_exam_01",
+        "angle": "exam_practical",
+        "template": "【{short_label}】記述模試で減点されやすい英文和訳「{core_phrase}」 #英語学習 #shorts"
+      },
+      {
+        "id": "tr_self_01",
+        "angle": "self_check",
+        "template": "【{short_label}】あなたの和訳は何点？「{core_phrase}」を5秒で訳そう #英語学習 #shorts"
+      }
+    ],
+    "idiom_trap": [
+      {
+        "id": "idm_trap_01",
+        "angle": "trap_alert",
+        "template": "【{short_label}】9割が誤訳する「{core_phrase}」本当の意味は？ #英語学習 #shorts"
+      },
+      {
+        "id": "idm_trap_02",
+        "angle": "trap_alert",
+        "template": "【{short_label}】直訳厳禁！「{core_phrase}」に隠された意味 #英語学習 #shorts"
+      },
+      {
+        "id": "idm_gap_01",
+        "angle": "curiosity_gap",
+        "template": "【{short_label}】「{core_phrase}」をそのまま訳した人、要注意です #英語学習 #shorts"
+      },
+      {
+        "id": "idm_speed_01",
+        "angle": "speed_quiz",
+        "template": "【{short_label}】5秒で意味が出る？誤訳しやすい「{core_phrase}」 #英語学習 #shorts"
+      },
+      {
+        "id": "idm_exam_01",
+        "angle": "exam_practical",
+        "template": "【{short_label}】入試・TOEICで狙われる熟語トラップ「{core_phrase}」 #英語学習 #shorts"
+      },
+      {
+        "id": "idm_self_01",
+        "angle": "self_check",
+        "template": "【{short_label}】初見で引っかからずに訳せる？「{core_phrase}」 #英語学習 #shorts"
+      }
+    ],
+    "grammar_nuance": [
+      {
+        "id": "grm_gap_01",
+        "angle": "curiosity_gap",
+        "template": "【{short_label}】微妙な違いがわかる？「{core_phrase}」の語法 #英語学習 #shorts"
+      },
+      {
+        "id": "grm_trap_01",
+        "angle": "trap_alert",
+        "template": "【{short_label}】実は意味が変わる？「{core_phrase}」の語順トラップ #英語学習 #shorts"
+      },
+      {
+        "id": "grm_speed_01",
+        "angle": "speed_quiz",
+        "template": "【{short_label}】5秒で違和感に気づける？「{core_phrase}」の文法 #英語学習 #shorts"
+      },
+      {
+        "id": "grm_rank_01",
+        "angle": "rank_challenge",
+        "template": "【{short_label}】上級者ほど正確に使い分ける「{core_phrase}」 #英語学習 #shorts"
+      },
+      {
+        "id": "grm_exam_01",
+        "angle": "exam_practical",
+        "template": "【{short_label}】英作文・正誤問題で狙われる「{core_phrase}」 #英語学習 #shorts"
+      },
+      {
+        "id": "grm_self_01",
+        "angle": "self_check",
+        "template": "【{short_label}】ネイティブ感覚で見抜ける？「{core_phrase}」 #英語学習 #shorts"
+      }
+    ]
+  },
+  "fallback_templates": {
+    "default": "【{short_label}】5秒で見抜ける？｜{fmt_label} #英語学習 #shorts"
+  },
+  "pinned_comment_templates": {
+    "fill_in_blank": [
+      "何秒で解けましたか？⏱️\n初見で正解できた方は「👍」、ひっかかった方は「💡」で教えてください！\n\n🔑 今日の復習ポイント：\n{core_phrase} ＝ {core_meaning}",
+      "根拠まで含めて即答できましたか？📝\n「迷った選択肢」があればコメント欄で教えてください！次回以降の解説の参考にします。\n\n🔑 今日の核：\n{core_phrase} ＝ {core_meaning}"
+    ],
+    "syntax_complex": [
+      "一読で構造が見抜けましたか？📖\n「どこで詰まったか」「自分の訳し方」をぜひコメントでアウトプットしてみてください！（書くと記憶定着率が上がります）\n\n🔑 今日の重要構文：\n{core_phrase} ＝ {core_meaning}",
+      "初見で訳せた方は「🔥」、あと一歩だった方は「✍️」で教えてください！\n\n🔑 今日の復習ポイント：\n{core_phrase} ＝ {core_meaning}"
+    ],
+    "translation": [
+      "あなたの和訳はどうなりましたか？✍️\nコメント欄に自分なりの訳を書いてアウトプットすると定着が早まります！\n\n🔑 今日の表現：\n{core_phrase} ＝ {core_meaning}"
+    ],
+    "idiom_trap": [
+      "誤訳トラップに引っかかりませんでしたか？👀\n初見で正解なら「🔥」、騙されたら「😅」で教えてください！\n\n🔑 今日の表現：\n{core_phrase} ＝ {core_meaning}"
+    ],
+    "grammar_nuance": [
+      "ニュアンスの違いに気づけましたか？💡\n「これも紛らわしい！」という英語表現があればコメントでリクエストしてください。\n\n🔑 今日のポイント：\n{core_phrase} ＝ {core_meaning}"
+    ]
+  }
+}

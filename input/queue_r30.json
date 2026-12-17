@@ -1,0 +1,368 @@
+[
+  {
+    "sentence": "But other people and other foods will on the whole be expected to provide satisfaction, so loss of one good thing does not mean loss of everything worth having.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["But other people and other foods", "white"],
+      ["will on the whole be expected", "yellow"],
+      ["to provide satisfaction,", "yellow"],
+      ["so loss of one good thing", "white"],
+      ["does not mean loss of everything", "cyan"],
+      ["worth having.", "cyan"]
+    ],
+    "natural_translation": "しかし、他の人や他の食べ物も概して満足を与えてくれると期待できるので、良いものを一つ失っても、持つ価値のあるものすべてを失うことにはならない。",
+    "literal_translation": "しかし他の人々や他の食べ物は概して満足を与えると期待されるだろうから、一つの良いものの喪失は、持つ価値のあるすべてのものの喪失を意味しない。",
+    "translation_lines": [
+      ["他の人や食べ物も満足を与えると", "white"],
+      ["期待できるので、一つ失っても", "white"],
+      ["価値あるもの全てを失うわけではない。", "yellow"]
+    ],
+    "translation_sub_text": "not ＋ everything ＝ 部分否定（すべてが〜わけではない）",
+    "answer_narration": "つなげると、他の人や食べ物も満足を与えてくれるので、一つ失っても価値あるものすべてを失うわけではない、となります。",
+    "grammar_summary": "be expected to do（〜すると期待される）の間に副詞句 on the whole（概して）が挿入。後半は not と everything による部分否定で、worth having（持つ価値のある）が everything を後置修飾している。",
+    "core_phrase": "not ... everything worth having",
+    "core_meaning": "価値あるものすべてを〜わけではない",
+    "key_points": [
+      "will on the whole be expected to do：on the whole（概して）の挿入",
+      "does not mean loss of everything：not ＋ everything は部分否定",
+      "everything worth having：worth doing が後ろから修飾"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / INSERTION",
+        "stamp": "挿入を外す",
+        "focus_phrase": "will on the whole be expected to",
+        "main_lines": [
+          ["will (on the whole) be expected to", "white"],
+          ["on the whole ＝ 概して", "yellow"],
+          ["＝ 概して満足を与えると期待される", "cyan"]
+        ],
+        "sub_text": "be expected to do：〜すると期待される",
+        "narration": "on the whole は概してという挿入。外すと be expected to provide、満足を与えると期待される、です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PARTIAL NEGATION",
+        "stamp": "部分否定に注意",
+        "focus_phrase": "does not mean loss of everything",
+        "main_lines": [
+          ["× すべてを失うことはない", "strike"],
+          ["not ＋ everything ＝ 部分否定", "yellow"],
+          ["＝ すべてを失うわけではない", "cyan"]
+        ],
+        "sub_text": "worth having ＝ 持つ価値のある",
+        "narration": "not と everything は部分否定。良いものを一つ失っても、すべてを失うわけではない、という意味です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "NEGATION",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      ["not ＋ everything", "yellow"],
+      ["＝ すべてが〜わけではない", "cyan"]
+    ],
+    "cta_narration": "on the whole は挿入、not と everything で部分否定。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "This mind-damaging work is just right for robots, which can engage in it indefinitely, without getting bored or irritated; they can also do it more reliably and correctly.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["This mind-damaging work", "yellow"],
+      ["is just right for robots,", "white"],
+      ["which can engage in it indefinitely,", "cyan"],
+      ["without getting bored or irritated;", "cyan"],
+      ["they can also do it", "white"],
+      ["more reliably and correctly.", "white"]
+    ],
+    "natural_translation": "この心をむしばむ仕事はロボットにうってつけだ。ロボットなら退屈もいらいらもせずに際限なくこなせるし、しかもより確実かつ正確にできる。",
+    "literal_translation": "この精神を損なう仕事はロボットにちょうど適しており、ロボットは退屈したりいらいらしたりすることなく、無期限にそれに従事できる。彼らはまたそれをより確実に正確に行うことができる。",
+    "translation_lines": [
+      ["心をむしばむ仕事はロボット向きだ。", "white"],
+      ["退屈もいらいらもせず延々とこなし、", "white"],
+      ["しかもより確実で正確だ。", "yellow"]
+    ],
+    "translation_sub_text": ", which ＝ そしてそれ（ロボット）は",
+    "answer_narration": "つなげると、心をむしばむ仕事はロボット向きだ。退屈もせず延々とこなし、しかもより確実で正確だ、となります。",
+    "grammar_summary": "コンマ付きの非制限用法 which は先行詞 robots に情報を補足し、『そしてロボットは〜』と前から訳し下ろす。without doing は『〜することなく』、engage in ~ は『〜に従事する』。",
+    "core_phrase": "robots, which ...",
+    "core_meaning": "ロボット、そしてそれは〜",
+    "key_points": [
+      ", which：非制限用法。先行詞は robots で、前から訳し下ろす",
+      "engage in it indefinitely：それに際限なく従事する",
+      "without getting bored or irritated：退屈もいらいらもせずに"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / NON-RESTRICTIVE",
+        "stamp": "コンマ付き which",
+        "focus_phrase": "robots, which can engage in it",
+        "main_lines": [
+          ["× 従事できるロボットに向いている", "strike"],
+          ["robots, which ＝ そしてロボットは", "yellow"],
+          ["＝ ロボット向きだ。ロボットは〜", "cyan"]
+        ],
+        "sub_text": "非制限用法は前から訳し下ろす",
+        "narration": "コンマ付きの which は非制限用法。ロボット向きだ、そしてロボットは延々とこなせる、と訳し下ろします。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "RELATIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / WITHOUT",
+        "stamp": "without doing",
+        "focus_phrase": "without getting bored or irritated",
+        "main_lines": [
+          ["engage in it indefinitely", "white"],
+          ["without ＋ 動名詞 ＝ 〜せずに", "yellow"],
+          ["＝ 退屈もいらいらもせず延々と", "cyan"]
+        ],
+        "sub_text": "get bored ＝ 退屈する",
+        "narration": "without に動名詞が続いて、〜せずに。退屈もいらいらもせず、延々と仕事をこなせるわけです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR FOCUS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["名詞, which ＝ そしてそれは", "yellow"],
+      ["without doing ＝ 〜せずに", "cyan"]
+    ],
+    "cta_narration": "コンマ付き which は訳し下ろし、without doing は〜せずに。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "What is useful is a good understanding of how sentences are constructed, and a familiarity with common grammatical terms so that we can discuss the language more easily.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["What is useful is", "yellow"],
+      ["a good understanding", "cyan"],
+      ["of how sentences are constructed,", "white"],
+      ["and a familiarity", "cyan"],
+      ["with common grammatical terms", "white"],
+      ["so that we can discuss the language more easily.", "white"]
+    ],
+    "natural_translation": "役に立つのは、文がどう組み立てられているかをよく理解することと、言語についてもっと楽に議論できるよう一般的な文法用語に慣れておくことだ。",
+    "literal_translation": "有用なものは、文がどのように構成されているかについての十分な理解と、私たちが言語をより容易に議論できるように、一般的な文法用語への精通である。",
+    "translation_lines": [
+      ["役に立つのは、文の構造の理解と", "white"],
+      ["楽に議論できるよう", "white"],
+      ["文法用語に慣れておくことだ。", "yellow"]
+    ],
+    "translation_sub_text": "What is useful is A and B（役に立つのはAとBだ）",
+    "answer_narration": "つなげると、役に立つのは、文の構造をよく理解することと、楽に議論できるよう文法用語に慣れておくことだ、となります。",
+    "grammar_summary": "What is useful が主語の疑似分裂文で、2つ目の is の補語が a good understanding ... と a familiarity ... の2つ。so that S can ~ は『Sが〜できるように』という目的を表す。",
+    "core_phrase": "What is useful is A and B",
+    "core_meaning": "役に立つのはAとBだ",
+    "key_points": [
+      "What is useful：関係代名詞 what の節が主語（役に立つもの）",
+      "補語は a good understanding と a familiarity の2つ",
+      "so that we can ~：〜できるように（目的）"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / WHAT IS",
+        "stamp": "is が2つの文",
+        "focus_phrase": "What is useful is",
+        "main_lines": [
+          ["[What is useful] is ~", "white"],
+          ["主語 ＝ What is useful", "yellow"],
+          ["＝ 役に立つのは〜だ", "cyan"]
+        ],
+        "sub_text": "what 節の主語＋本動詞 is",
+        "narration": "is が2回出るのは what 節が主語だから。役に立つのは〜だ、と答えを後ろに置いて訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / PARALLEL",
+        "stamp": "補語は2つ",
+        "focus_phrase": "understanding ... and a familiarity",
+        "main_lines": [
+          ["is [a good understanding ...]", "white"],
+          ["and [a familiarity with terms]", "yellow"],
+          ["＝ 構造の理解と用語への慣れ", "cyan"]
+        ],
+        "sub_text": "so that S can ~ ＝ 〜できるように",
+        "narration": "and が結ぶのは understanding と familiarity。構造の理解と、議論のための文法用語への慣れです。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PARALLEL",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "insight"
+      }
+    ],
+    "takeaway_lines": [
+      ["What is useful is A and B", "yellow"],
+      ["＝ 役に立つのはAとBだ", "cyan"]
+    ],
+    "cta_narration": "What 節が主語、補語は理解と慣れの2つ。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "The attitude that is most in need of change now is the way we view the relationship of ourselves and our countries with other lands.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["The attitude", "yellow"],
+      ["that is most in need of change now", "white"],
+      ["is the way we view", "cyan"],
+      ["the relationship of ourselves and our countries", "white"],
+      ["with other lands.", "white"]
+    ],
+    "natural_translation": "今最も変える必要がある態度は、私たち自身や自国と他国との関係をどう捉えるか、という見方である。",
+    "literal_translation": "今最も変化を必要としている態度は、私たちが私たち自身と私たちの国々の他の国々との関係を見る方法である。",
+    "translation_lines": [
+      ["今最も変えるべき態度は、", "white"],
+      ["自分や自国と他国との関係を", "white"],
+      ["どう見るか、ということだ。", "yellow"]
+    ],
+    "translation_sub_text": "the way S V（SがVする方法・やり方）",
+    "answer_narration": "つなげると、今最も変えるべき態度は、自分や自国と他国との関係をどう見るか、ということだ、となります。",
+    "grammar_summary": "主語 The attitude を that is most in need of change now が修飾し、動詞 is の補語が the way we view ~（関係副詞 how の代わりの the way S V）。the relationship of A with B は『AとBとの関係』。",
+    "core_phrase": "the way we view ~",
+    "core_meaning": "私たちが〜を見る見方",
+    "key_points": [
+      "in need of ~：〜を必要として（most で最上級）",
+      "主語 The attitude ... の動詞は2つ目の is",
+      "the way S V：SがVする方法（the way how とは言わない）",
+      "the relationship of A with B：AとBとの関係"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / SKELETON",
+        "stamp": "主語と動詞",
+        "focus_phrase": "The attitude ... is the way",
+        "main_lines": [
+          ["The attitude [that is ... now]", "white"],
+          ["S ＝ The attitude ／ V ＝ is", "yellow"],
+          ["＝ 最も変えるべき態度は〜だ", "cyan"]
+        ],
+        "sub_text": "in need of ~ ＝ 〜を必要として",
+        "narration": "主語は The attitude、that 節を挟んで動詞は2つ目の is。今最も変えるべき態度は、と始めます。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / THE WAY",
+        "stamp": "the way S V",
+        "focus_phrase": "the way we view the relationship",
+        "main_lines": [
+          ["× その道は私たちが見る", "strike"],
+          ["the way ＋ S V ＝ SがVする方法", "yellow"],
+          ["＝ 関係をどう見るか", "cyan"]
+        ],
+        "sub_text": "the relationship of A with B ＝ AとBの関係",
+        "narration": "the way の直後に S V が続くと、SがVする方法。他国との関係をどう見るか、という意味です。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "GRAMMAR FOCUS",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      ["the way S V", "yellow"],
+      ["＝ SがVする方法・見方", "cyan"]
+    ],
+    "cta_narration": "動詞は2つ目の is、the way S V はSがVする方法。復習用に、いいねと保存をして覚えてね。"
+  },
+  {
+    "sentence": "A major problem in developing countries is that it is often not matched by a corresponding increase in the amount of food, so there is not enough available for everyone.",
+    "level": "standard",
+    "question_format": "syntax_complex",
+    "display_chunks": [
+      ["A major problem in developing countries", "yellow"],
+      ["is that it is often not matched", "cyan"],
+      ["by a corresponding increase", "white"],
+      ["in the amount of food,", "white"],
+      ["so there is not enough", "white"],
+      ["available for everyone.", "white"]
+    ],
+    "natural_translation": "発展途上国の大きな問題は、それに見合うだけ食料が増えないことが多く、全員に行き渡るだけの量がないということだ。",
+    "literal_translation": "発展途上国における主要な問題は、それがしばしば食料の量の相応の増加によって釣り合わされず、その結果すべての人にとって利用できる十分なものがないということである。",
+    "translation_lines": [
+      ["途上国の大きな問題は、", "white"],
+      ["それに見合う食料の増加がなく", "white"],
+      ["全員に行き渡らないことだ。", "yellow"]
+    ],
+    "translation_sub_text": "A is matched by B（AにBが見合う・釣り合う）",
+    "answer_narration": "つなげると、途上国の大きな問題は、それに見合う食料の増加がないことが多く、全員に行き渡らないことだ、となります。",
+    "grammar_summary": "S is that ~（Sは〜ということだ）の SVC 構文。that 節内の A is not matched by B は『AにBが釣り合わない』で、能動に直すと B does not match A。it はこの抜粋の前文で述べられた内容（人口の増加など）を指す。",
+    "core_phrase": "is not matched by ~",
+    "core_meaning": "〜が釣り合わない・追いつかない",
+    "key_points": [
+      "A major problem ... is that ~：問題は〜ということだ（SVC）",
+      "it is not matched by a corresponding increase：見合う増加が伴わない",
+      "corresponding：それに相応する",
+      "not enough available for everyone：全員に行き渡る量がない"
+    ],
+    "explanations": [
+      {
+        "type": "syntax_omit",
+        "badge": "POINT 01 / SVC",
+        "stamp": "is that の文型",
+        "focus_phrase": "A major problem ... is that",
+        "main_lines": [
+          ["S ＝ A major problem", "white"],
+          ["is that ~ ＝ 補語の名詞節", "yellow"],
+          ["＝ 大きな問題は〜ということだ", "cyan"]
+        ],
+        "sub_text": "that 節が C になる SVC",
+        "narration": "is that の that 節は補語。途上国の大きな問題は、〜ということだ、と訳します。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "SKELETON",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "highlight"
+      },
+      {
+        "type": "grammar_nuance",
+        "badge": "POINT 02 / MATCHED BY",
+        "stamp": "受動態を能動に",
+        "focus_phrase": "not matched by a corresponding increase",
+        "main_lines": [
+          ["× 増加によって合わされない", "strike"],
+          ["B does not match A（能動）", "yellow"],
+          ["＝ 見合うだけ食料が増えない", "cyan"]
+        ],
+        "sub_text": "corresponding ＝ それに相応する",
+        "narration": "受動態は能動に直すと自然です。それに見合うだけ食料が増えない、という意味になります。",
+        "reveal_effect": "frosted_glass",
+        "reveal_label": "PASSIVE",
+        "reveal_start_idx": 1,
+        "camera_motion": "static",
+        "sfx": "debunk"
+      }
+    ],
+    "takeaway_lines": [
+      ["A is not matched by B", "yellow"],
+      ["＝ BがAに追いつかない", "cyan"]
+    ],
+    "cta_narration": "is that は補語の名詞節、matched by は能動に直して訳す。復習用に、いいねと保存をして覚えてね。"
+  }
+]
