@@ -18,9 +18,9 @@ on:
         type: string
         default: "auto"
       batch_size:
-        description: "Number of episodes to generate in 'auto' mode (default: 3 per week)"
+        description: "Number of episodes to generate in 'auto' mode (default: 1 per day)"
         type: string
-        default: "3"
+        default: "1"
       vocab_bank:
         description: "Vocabulary bank ('auto' rotates all 5 university/exam banks)"
         type: choice
@@ -49,9 +49,9 @@ on:
         type: string
         default: "18:00"
       interval_hours:
-        description: "Hours between scheduled uploads across episodes (56h = 3/week)"
+        description: "Hours between scheduled uploads across episodes (24h = daily)"
         type: string
-        default: "56"
+        default: "24"
 
 jobs:
   plan-matrix:
