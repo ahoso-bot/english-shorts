@@ -4,7 +4,7 @@ compatibility_date = "2026-01-01"
 
 [triggers]
 # Every Sunday at 01:00 UTC (= Sunday 10:00 JST)
-crons = ["0 1 * * 0"]
+crons = ["0 1 * * SUN"]
 
 [vars]
 GITHUB_BRANCH = "main"
