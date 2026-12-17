@@ -65,15 +65,16 @@ STATE_KEY = "pomodoro/state.json"
 def _get_s3_client():
     try:
         import boto3
+        from botocore.config import Config
     except ImportError:
         print("Error: boto3 is required for Cloudflare R2 sync. Install with: pip install boto3", file=sys.stderr)
         sys.exit(1)
 
     _load_dotenv_if_present()
-    endpoint = os.environ.get("R2_ENDPOINT_URL", "").strip()
-    key_id = os.environ.get("R2_ACCESS_KEY_ID", "").strip()
-    secret = os.environ.get("R2_SECRET_ACCESS_KEY", "").strip()
-    bucket = os.environ.get("R2_BUCKET_NAME", "").strip()
+    endpoint = os.environ.get("R2_ENDPOINT_URL", "").strip().strip('"').strip("'").rstrip("/")
+    key_id = os.environ.get("R2_ACCESS_KEY_ID", "").strip().strip('"').strip("'")
+    secret = os.environ.get("R2_SECRET_ACCESS_KEY", "").strip().strip('"').strip("'")
+    bucket = os.environ.get("R2_BUCKET_NAME", "").strip().strip('"').strip("'")
     missing = [
         name for name, val in [
             ("R2_ENDPOINT_URL", endpoint),
@@ -91,12 +92,20 @@ def _get_s3_client():
         )
         sys.exit(1)
 
+    if len(key_id) != 32 or len(secret) != 64:
+        print(
+            f"Warning: R2 key length looks unusual (R2_ACCESS_KEY_ID={len(key_id)} chars [expected 32], "
+            f"R2_SECRET_ACCESS_KEY={len(secret)} chars [expected 64]). Check GitHub Secrets / .env.",
+            file=sys.stderr,
+        )
+
     client = boto3.client(
         "s3",
         endpoint_url=endpoint,
         aws_access_key_id=key_id,
         aws_secret_access_key=secret,
         region_name="auto",
+        config=Config(signature_version="s3v4", s3={"addressing_style": "path"}),
     )
     return client, bucket
 
