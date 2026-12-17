@@ -20,6 +20,16 @@ on:
         description: "Number of episodes to generate in 'auto' mode (e.g. 1 or 2 per week)"
         type: string
         default: "1"
+      vocab_bank:
+        description: "Vocabulary bank (university/exam level)"
+        type: choice
+        default: "teppeki_target"
+        options:
+          - teppeki_target
+          - systan
+          - passtan_p1
+          - sokujuku
+          - complete
       vocab_step:
         description: "Vocabulary words per episode (50 for 1h, 100 for 2h)"
         type: string
@@ -143,7 +153,8 @@ jobs:
       - name: Render Pomodoro Episode #${{ matrix.job.episode }} (No.${{ matrix.job.vocab_start }}~)
         run: |
           python -u scripts/produce_pomodoro.py \
-            --preset "${{ github.event.inputs.preset }}" \
+            --preset "${{ inputs.preset }}" \
+            --vocab-bank "${{ inputs.vocab_bank }}" \
             --episode "${{ matrix.job.episode }}" \
             --vocab-start "${{ matrix.job.vocab_start }}" \
             --workers 4 \
@@ -151,7 +162,7 @@ jobs:
             --force
 
       - name: Upload YouTube Scheduled Video (Optional)
-        if: ${{ github.event.inputs.upload_to_youtube == true }}
+        if: ${{ inputs.upload_to_youtube }}
         env:
           YOUTUBE_CLIENT_SECRET_JSON: ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
           YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
@@ -183,7 +194,7 @@ jobs:
           retention-days: 14
 
       - name: Upload MP4 Artifact (when not uploaded directly to YouTube)
-        if: ${{ github.event.inputs.upload_to_youtube == false }}
+        if: ${{ !inputs.upload_to_youtube }}
         uses: actions/upload-artifact@v4
         with:
           name: pomodoro-ep-${{ matrix.job.episode }}-video
