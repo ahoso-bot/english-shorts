@@ -23,13 +23,14 @@ export default {
     const payload = {
       ref: env.GITHUB_BRANCH || "main",
       inputs: {
-        preset: env.POMODORO_PRESET || "morning_1h_25x2",
+        preset: env.POMODORO_PRESET || "auto",
+        vocab_bank: env.VOCAB_BANK || "auto",
         episodes: "auto",
-        batch_size: env.BATCH_SIZE || "1",
+        batch_size: env.BATCH_SIZE || "3",
         vocab_step: env.VOCAB_STEP || "50",
         upload_to_youtube: "true",
         publish_time: env.PUBLISH_TIME || "18:00",
-        interval_hours: env.INTERVAL_HOURS || "168",
+        interval_hours: env.INTERVAL_HOURS || "56",
       },
     };
 

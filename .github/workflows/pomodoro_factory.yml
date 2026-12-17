@@ -4,27 +4,29 @@ on:
   workflow_dispatch:
     inputs:
       preset:
-        description: "Pomodoro preset from input/pomodoro/presets.json"
+        description: "Pomodoro preset ('auto' rotates morning/midnight/exam)"
         type: choice
-        default: "morning_1h_25x2"
+        default: "auto"
         options:
+          - auto
           - morning_1h_25x2
           - midnight_2h_25x4
           - exam_2h_50x2
           - demo_2min
       episodes:
-        description: "'auto' (use R2 state.json) OR comma-separated episode numbers (e.g. 2,3,4)"
+        description: "'auto' (use R2 state.json) OR comma-separated episode numbers (e.g. 4,5,6)"
         type: string
         default: "auto"
       batch_size:
-        description: "Number of episodes to generate in 'auto' mode (e.g. 1 or 2 per week)"
+        description: "Number of episodes to generate in 'auto' mode (default: 3 per week)"
         type: string
-        default: "1"
+        default: "3"
       vocab_bank:
-        description: "Vocabulary bank (university/exam level)"
+        description: "Vocabulary bank ('auto' rotates all 5 university/exam banks)"
         type: choice
-        default: "teppeki_target"
+        default: "auto"
         options:
+          - auto
           - teppeki_target
           - systan
           - passtan_p1
@@ -37,7 +39,7 @@ on:
       upload_to_youtube:
         description: "Upload finished video directly to YouTube scheduled queue"
         type: boolean
-        default: false
+        default: true
       start_date:
         description: "First YouTube publish date YYYY-MM-DD (JST, optional; blank = tomorrow)"
         type: string
@@ -47,9 +49,9 @@ on:
         type: string
         default: "18:00"
       interval_hours:
-        description: "Hours between scheduled uploads across episodes"
+        description: "Hours between scheduled uploads across episodes (56h = 3/week)"
         type: string
-        default: "168"
+        default: "56"
 
 jobs:
   plan-matrix:
@@ -81,11 +83,22 @@ jobs:
           python - << 'EOF'
           import json, os, subprocess
 
-          raw_ep = "${{ github.event.inputs.episodes }}".strip().lower()
-          batch_size = max(1, int("${{ github.event.inputs.batch_size }}" or "1"))
-          vocab_step = max(1, int("${{ github.event.inputs.vocab_step }}" or "50"))
+          raw_ep = "${{ inputs.episodes }}".strip().lower()
+          raw_preset = "${{ inputs.preset }}".strip()
+          raw_bank = "${{ inputs.vocab_bank }}".strip()
+          batch_size = max(1, int("${{ inputs.batch_size }}" or "3"))
+          vocab_step = max(1, int("${{ inputs.vocab_step }}" or "50"))
           total_vocab = 1324
           has_r2 = bool(os.environ.get("R2_ENDPOINT_URL"))
+
+          preset_cycle = ["morning_1h_25x2", "midnight_2h_25x4", "exam_2h_50x2"]
+          bank_cycle = ["teppeki_target", "systan", "passtan_p1", "sokujuku", "complete"]
+
+          def _pick_preset(ep_num):
+              return preset_cycle[(ep_num - 1) % len(preset_cycle)] if raw_preset == "auto" else raw_preset
+
+          def _pick_bank(ep_num):
+              return bank_cycle[(ep_num - 1) % len(bank_cycle)] if raw_bank == "auto" else raw_bank
 
           jobs = []
           is_auto = (raw_ep == "auto")
@@ -93,19 +106,31 @@ jobs:
               if has_r2:
                   out = subprocess.check_output(["python", "scripts/r2_sync.py", "get-state"], text=True).strip()
                   st = json.loads(out)
-                  start_ep = int(st.get("next_episode", 2))
-                  start_vocab = int(st.get("next_vocab_start", 51))
+                  start_ep = int(st.get("next_episode", 4))
+                  start_vocab = int(st.get("next_vocab_start", 151))
               else:
-                  start_ep, start_vocab = 2, 51
+                  start_ep, start_vocab = 4, 151
               for i in range(batch_size):
                   ep = start_ep + i
                   vs = ((start_vocab - 1 + i * vocab_step) % total_vocab) + 1
-                  jobs.append({"episode": ep, "vocab_start": vs, "slot_index": i})
+                  jobs.append({
+                      "episode": ep,
+                      "vocab_start": vs,
+                      "slot_index": i,
+                      "preset": _pick_preset(ep),
+                      "vocab_bank": _pick_bank(ep),
+                  })
           else:
               eps = [int(x.strip()) for x in raw_ep.split(",") if x.strip().isdigit()] or [1]
               for i, ep in enumerate(eps):
                   vs = (((ep - 1) * vocab_step) % total_vocab) + 1
-                  jobs.append({"episode": ep, "vocab_start": vs, "slot_index": i})
+                  jobs.append({
+                      "episode": ep,
+                      "vocab_start": vs,
+                      "slot_index": i,
+                      "preset": _pick_preset(ep),
+                      "vocab_bank": _pick_bank(ep),
+                  })
 
           with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
               f.write(f"jobs_json={json.dumps(jobs)}\n")
@@ -150,11 +175,11 @@ jobs:
           R2_BUCKET_NAME: ${{ secrets.R2_BUCKET_NAME }}
         run: python -u scripts/r2_sync.py pull-assets
 
-      - name: Render Pomodoro Episode #${{ matrix.job.episode }} (No.${{ matrix.job.vocab_start }}~)
+      - name: Render Pomodoro Episode #${{ matrix.job.episode }} [${{ matrix.job.preset }} / ${{ matrix.job.vocab_bank }}]
         run: |
           python -u scripts/produce_pomodoro.py \
-            --preset "${{ inputs.preset }}" \
-            --vocab-bank "${{ inputs.vocab_bank }}" \
+            --preset "${{ matrix.job.preset }}" \
+            --vocab-bank "${{ matrix.job.vocab_bank }}" \
             --episode "${{ matrix.job.episode }}" \
             --vocab-start "${{ matrix.job.vocab_start }}" \
             --workers 4 \
